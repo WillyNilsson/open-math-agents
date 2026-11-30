@@ -1,0 +1,6819 @@
+{
+ "EQ_CN_15_s0_0000": {
+  "matrices": [
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_CN_15_s0_0001": {
+  "matrices": [
+   [
+    [
+     3
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_CN_16_s0_0006": {
+  "operators": "UBA",
+  "rules": {
+   "ABABB": [
+    "AAB",
+    "ABB"
+   ],
+   "ABABU": [
+    "AAU",
+    "ABABA",
+    "ABU"
+   ],
+   "ABAUB": [
+    "AA",
+    "ABAB"
+   ],
+   "ABAUU": [
+    "",
+    "AUB"
+   ],
+   "AUBB": [
+    "B"
+   ],
+   "AUBU": [
+    "ABA",
+    "U"
+   ],
+   "AUUB": [],
+   "UUU": [
+    ""
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_CN_16_s0_0007": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    ""
+   ],
+   "UB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_CN_16_s1_0005": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_17_s0_0000": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s0_0001": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUA",
+    "UBUBB"
+   ],
+   "UAUBUBB": [
+    "UAUBUA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBUBA": [
+    "UAUA",
+    "UBUAUBA"
+   ],
+   "UBUBBUBB": [
+    "UBUAUA",
+    "UBUAUBB",
+    "UBUBBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s0_0002": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAAUAA": [
+    "UAUAAUB",
+    "UAUBUAA",
+    "UAUBUB"
+   ],
+   "UAUAAUAB": [
+    "UAUBUAB",
+    "UBUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUAUAA": [
+    "UBUAUB"
+   ],
+   "UBUBUA": [
+    "UAUAA",
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s0_0003": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAA": [
+    "UAUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s1_0000": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUAA": [
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s1_0001": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_17_s1_0002": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_17_s1_0003": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUAA",
+    "UBUB"
+   ],
+   "UAUBUAA": [
+    "UAUBUB"
+   ],
+   "UBUAAUAA": [
+    "UBUAAUB",
+    "UBUBUAA",
+    "UBUBUB"
+   ],
+   "UBUAAUAB": [
+    "UAUA",
+    "UB",
+    "UBUAUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s1_0004": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBUBA": [
+    "UA",
+    "UAUBUA",
+    "UBUB"
+   ],
+   "UAUBBUBB": [
+    "UAUAUA",
+    "UAUAUBB",
+    "UAUBBUA"
+   ],
+   "UBUAUBB": [
+    "UBUAUA"
+   ],
+   "UBUBUA": [
+    "UAUA",
+    "UAUBB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s1_0005": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_17_s1_0006": {
+  "matrices": [
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_17_s1_0007": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_18_s0_0001": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_18_s0_0002": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_18_s0_0008": {
+  "matrices": [
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_18_s0_0009": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_18_s0_0012": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUA",
+    "UBUBB"
+   ],
+   "UAUBUBB": [
+    "UAUBUA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBUBA": [
+    "UAUA",
+    "UBUAUBA"
+   ],
+   "UBUBBUBB": [
+    "UBUAUA",
+    "UBUAUBB",
+    "UBUBBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0013": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUAA": [
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0014": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAA": [
+    "UAUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0015": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBUBA": [
+    "UA",
+    "UAUBUA",
+    "UBUB"
+   ],
+   "UAUBBUBB": [
+    "UAUAUA",
+    "UAUAUBB",
+    "UAUBBUA"
+   ],
+   "UBUAUBB": [
+    "UBUAUA"
+   ],
+   "UBUBUA": [
+    "UAUA",
+    "UAUBB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0016": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0017": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0018": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0019": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUAB": [],
+   "UAUAUA": [],
+   "UAUAUBA": [
+    "UBUA"
+   ],
+   "UAUBUA": [],
+   "UBUAUA": [],
+   "UBUAUB": [
+    "UAUA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBUA": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0020": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s0_0021": {
+  "operators": "ABU",
+  "rules": {
+   "UAA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0010": {
+  "operators": "BAU",
+  "rules": {
+   "UAA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0011": {
+  "operators": "BAU",
+  "rules": {
+   "UAA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0012": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUAUB": [],
+   "UAUBUA": [
+    "UBUB"
+   ],
+   "UAUBUB": [],
+   "UBUAUB": [],
+   "UBUBA": [],
+   "UBUBUAB": [
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0013": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUB": [],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0014": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0015": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0016": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUAA",
+    "UBUB"
+   ],
+   "UAUBUAA": [
+    "UAUBUB"
+   ],
+   "UBUAAUAA": [
+    "UBUAAUB",
+    "UBUBUAA",
+    "UBUBUB"
+   ],
+   "UBUAAUAB": [
+    "UAUA",
+    "UB",
+    "UBUAUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0017": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0018": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_18_s1_0019": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAAUAA": [
+    "UAUAAUB",
+    "UAUBUAA",
+    "UAUBUB"
+   ],
+   "UAUAAUAB": [
+    "UAUBUAB",
+    "UBUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUAUAA": [
+    "UBUAUB"
+   ],
+   "UBUBUA": [
+    "UAUAA",
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0005": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0010": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0023": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0032": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0033": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUA",
+    "UBUBB"
+   ],
+   "UAUBUBB": [
+    "UAUBUA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBUBA": [
+    "UAUA",
+    "UBUAUBA"
+   ],
+   "UBUBBUBB": [
+    "UBUAUA",
+    "UBUAUBB",
+    "UBUBBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0034": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUAA": [
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0036": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0037": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUUUA": [],
+   "UAUAUUUB": [
+    "UBUA",
+    "UBUBB"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBUBA": [
+    "UAUAUU",
+    "UBUAUBA"
+   ],
+   "UBUBBUBB": [
+    "UBUAUA",
+    "UBUAUBB",
+    "UBUBBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0038": {
+  "operators": "UBA",
+  "rules": {
+   "ABABAAAB": [
+    "AB",
+    "ABABABB"
+   ],
+   "ABABAAAU": [],
+   "ABABBABAAAB": [
+    "",
+    "ABAAAB",
+    "ABABBABABB"
+   ],
+   "ABABBABAAAU": [
+    "ABAAAU"
+   ],
+   "ABABBABB": [
+    "ABB",
+    "AUAA"
+   ],
+   "ABABBABU": [
+    "AB",
+    "ABABBAB",
+    "ABU"
+   ],
+   "ABABBAU": [
+    "AB",
+    "ABABBAB",
+    "AU"
+   ],
+   "ABABU": [
+    "ABAB"
+   ],
+   "ABAU": [
+    "ABAB"
+   ],
+   "AUAAAB": [
+    "",
+    "ABABB"
+   ],
+   "AUAAAU": [],
+   "UU": [
+    "U"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0040": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUAUB": [],
+   "UAUBA": [],
+   "UAUBUAB": [
+    "UBUB"
+   ],
+   "UAUBUB": [],
+   "UBUAUB": [],
+   "UBUBUA": [
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0041": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUB": [],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0042": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     3
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0043": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0044": {
+  "matrices": [
+   [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   [
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0045": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     3
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0046": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0047": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0050": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBUBA": [
+    "UAUAAUBA",
+    "UAUABUBA",
+    "UBUB"
+   ],
+   "UAUBBUBB": [
+    "UAUAAUAA",
+    "UAUAAUAB",
+    "UAUAAUBB",
+    "UAUABUAA",
+    "UAUABUAB",
+    "UAUABUBB",
+    "UAUBBUAA",
+    "UAUBBUAB"
+   ],
+   "UBUAUBB": [
+    "UBUAUAA",
+    "UBUAUAB"
+   ],
+   "UBUBUA": [
+    "UAUAA",
+    "UAUAB",
+    "UAUBB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0051": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUAA",
+    "UAUAB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0052": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUABUAAB": [
+    "UAUAAUAAB"
+   ],
+   "UAUABUAB": [
+    "UAUAAUAA",
+    "UAUAAUAB",
+    "UAUABUAA"
+   ],
+   "UAUABUBA": [
+    "UAUAAUBA",
+    "UBUB"
+   ],
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UBUAUAAB": [],
+   "UBUAUAB": [
+    "UBUAUAA"
+   ],
+   "UBUBUA": [
+    "UAUAA",
+    "UAUAB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0053": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0054": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBUAB": [
+    "UAUAAUAB",
+    "UAUBAUAB",
+    "UBUB"
+   ],
+   "UAUBBUBB": [
+    "UAUAAUAA",
+    "UAUAAUBA",
+    "UAUAAUBB",
+    "UAUBAUAA",
+    "UAUBAUBA",
+    "UAUBAUBB",
+    "UAUBBUAA",
+    "UAUBBUBA"
+   ],
+   "UBUAUBB": [
+    "UBUAUAA",
+    "UBUAUBA"
+   ],
+   "UBUBUA": [
+    "UAUAA",
+    "UAUBA",
+    "UAUBB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0055": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUAA",
+    "UAUBA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0056": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUBAB": [
+    "UAUAAB"
+   ],
+   "UAUBAUAB": [
+    "UAUAAUAB",
+    "UBUB"
+   ],
+   "UAUBAUBA": [
+    "UAUAAUAA",
+    "UAUAAUBA",
+    "UAUBAUAA"
+   ],
+   "UBUAB": [
+    "B"
+   ],
+   "UBUAUBA": [
+    "UBUAUAA"
+   ],
+   "UBUBUA": [
+    "UAUAA",
+    "UAUBA"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0057": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0058": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UAUAB",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUAA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0064": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0065": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUBA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0066": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0067": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUB": [],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0068": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUB": [],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0069": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0070": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0071": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0074": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0075": {
+  "operators": "ABU",
+  "rules": {
+   "UAUUUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUUUBB": [
+    "UAUUUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0076": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0077": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUAAB": [
+    "UBUAAA",
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0078": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0079": {
+  "operators": "ABU",
+  "rules": {
+   "UBUAAA": [
+    "UAUAUA",
+    "UBUB"
+   ],
+   "UBUAAB": [
+    "UAUAUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0080": {
+  "operators": "ABU",
+  "rules": {
+   "UBUAAA": [
+    "UAUAUA"
+   ],
+   "UBUAAB": [
+    "UAUAUB",
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0081": {
+  "matrices": [
+   [
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0082": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUAAA": [
+    "UBUB"
+   ],
+   "UBUAAB": [
+    "",
+    "UAUB",
+    "UBUAB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0083": {
+  "matrices": [
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0084": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     3
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0085": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0086": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UBUAAB": [
+    "UAUAUB",
+    "UBUAAA",
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0087": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UBUAAA": [
+    "UAUAUB",
+    "UBUB"
+   ],
+   "UBUAAB": [
+    "",
+    "UAUB",
+    "UBUAB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0089": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0090": {
+  "matrices": [
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0091": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0092": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0094": {
+  "matrices": [
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0095": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0096": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBB": [
+    "UBUA",
+    "UBUBBA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0097": {
+  "operators": "ABU",
+  "rules": {
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBA": [
+    "UAUAUA",
+    "UBUA"
+   ],
+   "UBUBBB": [
+    "UAUAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0098": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0099": {
+  "matrices": [
+   [
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   [
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0100": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBBA": [
+    "",
+    "UAUB",
+    "UBUBA"
+   ],
+   "UBUBBB": [
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0101": {
+  "matrices": [
+   [
+    [
+     3
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     3
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0102": {
+  "matrices": [
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0103": {
+  "operators": "ABU",
+  "rules": {
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBA": [
+    "UAUAUA"
+   ],
+   "UBUBBB": [
+    "UAUAUB",
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0104": {
+  "matrices": [
+   [
+    [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     0,
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   ]
+  ],
+  "prime": 3,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0105": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBB": [
+    "UAUAUB",
+    "UBUA",
+    "UBUBBA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0106": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UBUBBA": [
+    "",
+    "UAUB",
+    "UBUBA"
+   ],
+   "UBUBBB": [
+    "UAUAUB",
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0109": {
+  "matrices": [
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0110": {
+  "matrices": [
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0113": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUUUAA": [
+    "UBUUUB"
+   ],
+   "UBUUUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0114": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0115": {
+  "matrices": [
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0117": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0118": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAAUAA": [
+    "UAUAAUB",
+    "UAUBUAA",
+    "UAUBUB"
+   ],
+   "UAUAAUAB": [
+    "UAUBUAB",
+    "UBUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUAUAA": [
+    "UBUAUB"
+   ],
+   "UBUBUA": [
+    "UAUAA",
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0119": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAA": [
+    "UAUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0120": {
+  "matrices": [
+   [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  ],
+  "prime": 3,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0121": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s0_0122": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0123": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s0_0125": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [
+    "B"
+   ],
+   "UAUAAUAA": [
+    "UAA",
+    "UBUU"
+   ],
+   "UAUAAUAB": [
+    "UA",
+    "UAB",
+    "UAUAAUA"
+   ],
+   "UAUAAUAUUUA": [
+    "",
+    "UAUAAUAUAA",
+    "UAUUUA"
+   ],
+   "UAUAAUAUUUB": [
+    "UAUUUB"
+   ],
+   "UAUAAUB": [
+    "UA",
+    "UAUAAUA",
+    "UB"
+   ],
+   "UAUAB": [
+    "UAUA"
+   ],
+   "UAUAUUUA": [
+    "UA",
+    "UAUAUAA"
+   ],
+   "UAUAUUUB": [],
+   "UAUB": [
+    "UAUA"
+   ],
+   "UBUUUA": [
+    "",
+    "UAUAA"
+   ],
+   "UBUUUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0013": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0020": {
+  "operators": "BAU",
+  "rules": {
+   "UAA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0021": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0022": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0023": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUB": [],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0024": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUAUB": [],
+   "UAUBUA": [
+    "UBUB"
+   ],
+   "UAUBUB": [],
+   "UBUAUB": [],
+   "UBUBA": [],
+   "UBUBUAB": [
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0025": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUB": [],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0026": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0027": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0029": {
+  "operators": "BAU",
+  "rules": {
+   "UAA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0030": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0031": {
+  "operators": "BAU",
+  "rules": {
+   "UAA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0032": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUAUB": [],
+   "UAUBUA": [
+    "UBUB"
+   ],
+   "UAUBUB": [],
+   "UBUAUB": [],
+   "UBUBA": [],
+   "UBUBUAB": [
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0033": {
+  "operators": "BAU",
+  "rules": {
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UAUAU"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0034": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UAUB": [],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0036": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUAA": [
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0037": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0038": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUAA",
+    "UBUB"
+   ],
+   "UAUBUAA": [
+    "UAUBUB"
+   ],
+   "UBUAAUAA": [
+    "UBUAAUB",
+    "UBUBUAA",
+    "UBUBUB"
+   ],
+   "UBUAAUAB": [
+    "UAUA",
+    "UB",
+    "UBUAUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0039": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [
+    "UBUAA"
+   ],
+   "UAUAUBA": [
+    "UBUB"
+   ],
+   "UAUAUBB": [],
+   "UBUAAUA": [
+    "UAUBUAA"
+   ],
+   "UBUAAUBA": [
+    "UAUBUB"
+   ],
+   "UBUAAUBB": [],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0040": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [
+    "UBUAA"
+   ],
+   "UAUAUBA": [],
+   "UAUAUBB": [
+    "UBUB"
+   ],
+   "UBUAAUA": [
+    "UAUBUAA"
+   ],
+   "UBUAAUBA": [],
+   "UBUAAUBB": [
+    "UAUBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0041": {
+  "operators": "AUB",
+  "rules": {
+   "BABAA": [
+    "BAA"
+   ],
+   "BABABA": [
+    "BUBU"
+   ],
+   "BABABU": [
+    "BA",
+    "BAU"
+   ],
+   "BABAUBABA": [
+    "BU",
+    "BUBABU"
+   ],
+   "BABUA": [
+    "A"
+   ],
+   "BABUBABU": [
+    "BABU"
+   ],
+   "BABUBUU": [
+    "BU",
+    "BUBABU"
+   ],
+   "BABUU": [
+    "",
+    "BABU",
+    "U"
+   ],
+   "BAUA": [],
+   "BAUBAA": [],
+   "BAUBABAU": [
+    "BABAUBA",
+    "BAUBABA"
+   ],
+   "BAUBABU": [],
+   "BAUBAU": [],
+   "BAUBUA": [
+    "A",
+    "BAA"
+   ],
+   "BAUBUBA": [
+    "BA",
+    "BABAUBU",
+    "BABUBA",
+    "BAU"
+   ],
+   "BAUBUBU": [
+    "BU",
+    "BUBABU"
+   ],
+   "BAUBUU": [
+    "",
+    "BABU",
+    "U"
+   ],
+   "BAUU": [
+    "BAU"
+   ],
+   "BUBAA": [
+    "BAA"
+   ],
+   "BUBABAU": [
+    "BA",
+    "BABAUBU",
+    "BAU",
+    "BUBABA"
+   ],
+   "BUBABUBA": [
+    "BUBA"
+   ],
+   "BUBABUBU": [
+    "BABAUBA",
+    "BUBU"
+   ],
+   "BUBAU": [
+    "",
+    "BABU"
+   ],
+   "BUBUA": [
+    "BAA"
+   ],
+   "BUBUBA": [
+    "BABUBU"
+   ],
+   "BUBUBU": [
+    "BABA",
+    "BABAU"
+   ],
+   "BUBUUA": [],
+   "BUBUUBA": [],
+   "BUBUUBUA": [],
+   "BUBUUBUBA": [
+    "BUBUU"
+   ],
+   "BUBUUBUBU": [],
+   "BUBUUBUU": [],
+   "BUBUUU": [
+    "BUBUU"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0042": {
+  "operators": "ABU",
+  "rules": {
+   "UABUAA": [
+    "UAA"
+   ],
+   "UABUABUAB": [
+    "UABUB",
+    "UAUB"
+   ],
+   "UABUABUB": [
+    "UBUB"
+   ],
+   "UABUAUB": [],
+   "UABUBA": [
+    "A"
+   ],
+   "UABUBB": [
+    "",
+    "B",
+    "UABUB"
+   ],
+   "UABUBUB": [
+    "UABUAB"
+   ],
+   "UAUAA": [],
+   "UAUAB": [
+    "UAUA"
+   ],
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UA",
+    "UAB",
+    "UBUB"
+   ],
+   "UAUBUB": [],
+   "UBUAA": [
+    "UAA"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ],
+   "UBUAUB": [
+    "UABUAB",
+    "UB"
+   ],
+   "UBUBA": [
+    "UABA"
+   ],
+   "UBUBB": [
+    "UAB",
+    "UABB",
+    "UBUB"
+   ],
+   "UBUBUB": [
+    "UABUB",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0043": {
+  "operators": "ABU",
+  "rules": {
+   "AB": [
+    "A"
+   ],
+   "UAA": [],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0044": {
+  "operators": "ABU",
+  "rules": {
+   "UAAUAA": [
+    "UABUB",
+    "UAUB"
+   ],
+   "UAAUABUB": [
+    "UAA"
+   ],
+   "UAAUAUB": [],
+   "UAAUBA": [
+    "UABA"
+   ],
+   "UAAUBB": [
+    "UAAUB",
+    "UAB",
+    "UABB"
+   ],
+   "UABUAA": [
+    "UAAUAB"
+   ],
+   "UABUAB": [
+    "UAA"
+   ],
+   "UABUAUB": [],
+   "UABUBA": [
+    "A"
+   ],
+   "UABUBB": [
+    "",
+    "B",
+    "UABUB"
+   ],
+   "UAUAA": [],
+   "UAUAB": [
+    "UAUA"
+   ],
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UA",
+    "UAAUB",
+    "UAB"
+   ],
+   "UBUAA": [
+    "UAAUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ],
+   "UBUAUB": [
+    "UAAUAB",
+    "UB"
+   ],
+   "UBUB": [
+    "UAA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0045": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0047": {
+  "operators": "UBA",
+  "rules": {
+   "AAUB": [
+    "",
+    "AUA"
+   ],
+   "AAUU": [
+    "AA"
+   ],
+   "AB": [
+    "A"
+   ],
+   "AUAU": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0048": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0049": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0050": {
+  "matrices": [
+   [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  ],
+  "prime": 3,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0052": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0054": {
+  "operators": "ABU",
+  "rules": {
+   "UAUUUA": [],
+   "UAUUUB": [
+    "",
+    "UBUBA"
+   ],
+   "UBUBAUBA": [
+    "UAUU",
+    "UBA"
+   ],
+   "UBUBAUBB": [
+    "UA",
+    "UBB",
+    "UBUBAUA"
+   ],
+   "UBUBB": [
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0055": {
+  "matrices": [
+   [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0056": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAABUAAB": [
+    "UAUAAAUAAA",
+    "UAUAAAUAAB",
+    "UAUAAAUB",
+    "UAUAABUAAA",
+    "UAUAABUB",
+    "UAUBUAAA",
+    "UAUBUAAB",
+    "UAUBUB"
+   ],
+   "UAUAABUAB": [
+    "UAUAAAUAB",
+    "UAUBUAB",
+    "UBUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUAUAAB": [
+    "UBUAUAAA",
+    "UBUAUB"
+   ],
+   "UBUBUA": [
+    "UAUAAA",
+    "UAUAAB",
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0057": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAAB": [
+    "UAUAAA",
+    "UAUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0058": {
+  "matrices": [
+   [
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0059": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0060": {
+  "matrices": [
+   [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0061": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAAAUAAA": [
+    "UAUAAAUB",
+    "UAUBUAAA",
+    "UAUBUB"
+   ],
+   "UAUAAAUAAB": [
+    "UAUAAAUAB",
+    "UAUBUAAB",
+    "UAUBUAB",
+    "UBUB"
+   ],
+   "UAUAAB": [
+    "",
+    "UAUAB",
+    "UBUA"
+   ],
+   "UBUAUAAA": [
+    "UBUAUB"
+   ],
+   "UBUBUA": [
+    "UAUAAA",
+    "UAUB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0062": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAAA": [
+    "UAUB"
+   ],
+   "UAUAAB": [
+    "",
+    "UAUAB",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0063": {
+  "operators": "BAU",
+  "rules": {
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBA": [
+    "UAUAUA"
+   ],
+   "UBUBBB": [
+    "UAUAUB",
+    "UBUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0064": {
+  "matrices": [
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0065": {
+  "operators": "BAU",
+  "rules": {
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBA": [
+    "UAUAUA",
+    "UBUA"
+   ],
+   "UBUBBB": [
+    "UAUAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0066": {
+  "matrices": [
+   [
+    [
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     0,
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   ]
+  ],
+  "prime": 3,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0067": {
+  "matrices": [
+   [
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0069": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0070": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0073": {
+  "operators": "BUA",
+  "rules": {
+   "AAUB": [
+    "",
+    "AUA"
+   ],
+   "AAUUAUB": [
+    "AAA",
+    "AAAAUA",
+    "AUAU"
+   ],
+   "AAUUAUU": [
+    "AAAAAAA",
+    "AAAAAUU",
+    "AAUUAAA"
+   ],
+   "AAUUB": [
+    "AAUU"
+   ],
+   "AAUUU": [
+    "AAAAU"
+   ],
+   "AB": [
+    "A"
+   ],
+   "AUAAUU": [
+    "AUAAAA"
+   ],
+   "AUAUA": [
+    "AAAA",
+    "AAUU"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0074": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBA": [
+    "UB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0075": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0076": {
+  "matrices": [
+   [
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0078": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0079": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBBUBA": [
+    "UA",
+    "UAUBBAUBA",
+    "UAUBUA",
+    "UBUB"
+   ],
+   "UAUBBBUBBB": [
+    "UAUAUA",
+    "UAUAUBBA",
+    "UAUAUBBB",
+    "UAUBBAUA",
+    "UAUBBAUBBA",
+    "UAUBBAUBBB",
+    "UAUBBBUA",
+    "UAUBBBUBBA"
+   ],
+   "UBUAUBBB": [
+    "UBUAUA",
+    "UBUAUBBA"
+   ],
+   "UBUBUA": [
+    "UAUA",
+    "UAUBBA",
+    "UAUBBB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0080": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBB": [
+    "UAUA",
+    "UAUBBA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0081": {
+  "operators": "BAU",
+  "rules": {
+   "UBUAAA": [
+    "UAUAUA"
+   ],
+   "UBUAAB": [
+    "UAUAUB",
+    "UBUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0082": {
+  "matrices": [
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0083": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBBA": [
+    "",
+    "UAUBA",
+    "UBUA"
+   ],
+   "UAUBBBUBBA": [
+    "UA",
+    "UAUBBBUBA",
+    "UAUBUA",
+    "UBUB"
+   ],
+   "UAUBBBUBBB": [
+    "UAUAUA",
+    "UAUAUBBB",
+    "UAUBBBUA"
+   ],
+   "UBUAUBBB": [
+    "UBUAUA"
+   ],
+   "UBUBUA": [
+    "UAUA",
+    "UAUBBB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0084": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBBA": [
+    "",
+    "UAUBA",
+    "UBUA"
+   ],
+   "UAUBBB": [
+    "UAUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0085": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     3
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0086": {
+  "operators": "BAU",
+  "rules": {
+   "UBUAAA": [
+    "UAUAUA",
+    "UBUB"
+   ],
+   "UBUAAB": [
+    "UAUAUB"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0087": {
+  "matrices": [
+   [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0088": {
+  "matrices": [
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0089": {
+  "matrices": [
+   [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0092": {
+  "matrices": [
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0093": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0094": {
+  "operators": "ABU",
+  "rules": {
+   "UAUUUAA": [
+    "UAUUUB",
+    "UBUBUA"
+   ],
+   "UAUUUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0095": {
+  "operators": "ABU",
+  "rules": {
+   "UAUUUAA": [
+    "UAUUUB"
+   ],
+   "UAUUUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0096": {
+  "operators": "UBA",
+  "rules": {
+   "AAUB": [
+    "",
+    "AUA"
+   ],
+   "AAUU": [
+    ""
+   ],
+   "AB": [
+    "A"
+   ],
+   "AUAU": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0097": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0098": {
+  "operators": "UBA",
+  "rules": {
+   "AAUB": [
+    "",
+    "AUA"
+   ],
+   "AAUUA": [
+    "A",
+    "AUAU"
+   ],
+   "AAUUB": [
+    "",
+    "AAUU",
+    "B"
+   ],
+   "AAUUU": [
+    "AUAU",
+    "U"
+   ],
+   "AB": [
+    "A"
+   ],
+   "AUAAUU": [
+    "AU"
+   ],
+   "AUAUAU": [],
+   "AUAUB": [
+    "AUAU"
+   ],
+   "AUAUUA": [
+    "",
+    "AAUU"
+   ],
+   "AUAUUB": [
+    "AUAUA",
+    "AUAUU"
+   ],
+   "AUAUUU": [
+    "AUAUU"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0102": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0103": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0105": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UBUAA",
+    "UBUAB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0106": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUAAB": [],
+   "UBUAB": [
+    "UBUAA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0108": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUAB",
+    "UBUBB"
+   ],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBUBB": [
+    "UAUBUAB"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBA": [
+    "UBUABA"
+   ],
+   "UBUBBUBA": [
+    "UAUA",
+    "UBUABUBA"
+   ],
+   "UBUBBUBB": [
+    "UBUABUAB",
+    "UBUABUBB",
+    "UBUBBUAB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0109": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UBUAA",
+    "UBUBA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0112": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUBA",
+    "UBUBB"
+   ],
+   "UAUBUBB": [
+    "UAUBUBA"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBUAB": [
+    "UAUA",
+    "UBUBAUAB"
+   ],
+   "UBUBBUBB": [
+    "UBUBAUBA",
+    "UBUBAUBB",
+    "UBUBBUBA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0113": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUBA": [
+    "",
+    "UAUB",
+    "UBUAB"
+   ],
+   "UBUBB": [
+    "UBUAA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0114": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0116": {
+  "matrices": [
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0117": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUAA",
+    "UBUAB",
+    "UBUBB"
+   ],
+   "UAUBUBB": [
+    "UAUBUAA",
+    "UAUBUAB"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBUBA": [
+    "UAUA",
+    "UBUAAUBA",
+    "UBUABUBA"
+   ],
+   "UBUBBUBB": [
+    "UBUAAUAA",
+    "UBUAAUAB",
+    "UBUAAUBB",
+    "UBUABUAA",
+    "UBUABUAB",
+    "UBUABUBB",
+    "UBUBBUAA",
+    "UBUBBUAB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0118": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     5
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0120": {
+  "matrices": [
+   [
+    [
+     6
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0121": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUAA",
+    "UBUBA",
+    "UBUBB"
+   ],
+   "UAUBUBB": [
+    "UAUBUAA",
+    "UAUBUBA"
+   ],
+   "UBUAB": [
+    "",
+    "UAUB"
+   ],
+   "UBUBBUAB": [
+    "UAUA",
+    "UBUAAUAB",
+    "UBUBAUAB"
+   ],
+   "UBUBBUBB": [
+    "UBUAAUAA",
+    "UBUAAUBA",
+    "UBUAAUBB",
+    "UBUBAUAA",
+    "UBUBAUBA",
+    "UBUBAUBB",
+    "UBUBBUAA",
+    "UBUBBUBA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0122": {
+  "operators": "UBA",
+  "rules": {
+   "AAUB": [
+    "",
+    "AUA"
+   ],
+   "AAUU": [
+    "AAAA"
+   ],
+   "AB": [
+    "A"
+   ],
+   "AUAU": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0123": {
+  "matrices": [
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0124": {
+  "matrices": [
+   [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0125": {
+  "matrices": [
+   [
+    [
+     3
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ],
+   [
+    [
+     2
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0126": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0127": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUAUA": [],
+   "UAUAUB": [
+    "UBUA"
+   ],
+   "UAUBUA": [],
+   "UBUAB": [],
+   "UBUAUA": [],
+   "UBUAUBA": [
+    "UAUA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBUA": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0128": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0129": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0130": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [],
+   "UBUUUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUUUBB": [
+    "UBUUUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0131": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAUA": [],
+   "UBUUUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUUUBB": [
+    "UAUAUB",
+    "UBUUUA"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0134": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0135": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAA": [
+    "UAUA",
+    "UBA",
+    "UBAA"
+   ],
+   "UAUAB": [
+    "UBAB"
+   ],
+   "UAUAUA": [
+    "UBAUA",
+    "UBUA"
+   ],
+   "UAUAUBUA": [],
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UBB"
+   ],
+   "UBAUAA": [
+    "",
+    "A",
+    "UBAUA"
+   ],
+   "UBAUAB": [
+    "B"
+   ],
+   "UBAUAUA": [
+    "UA",
+    "UAUBUA"
+   ],
+   "UBAUAUBUA": [
+    "UBUA"
+   ],
+   "UBAUBA": [
+    "UA",
+    "UAUBUA"
+   ],
+   "UBAUBB": [
+    "UBB"
+   ],
+   "UBAUBUA": [],
+   "UBUAUA": [],
+   "UBUAUBUA": [
+    "UBUA"
+   ],
+   "UBUBA": [
+    "UBUB"
+   ],
+   "UBUBB": [],
+   "UBUBUA": [
+    "UAUA",
+    "UB",
+    "UBA"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0136": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBUAA": [
+    "UBUAUA"
+   ],
+   "UAUBBUAB": [],
+   "UAUBBUBUAA": [
+    "UBUBUAUA"
+   ],
+   "UAUBBUBUAB": [],
+   "UBUAUBB": [
+    "UAUBBUB"
+   ],
+   "UBUBUAA": [
+    "UAUA"
+   ],
+   "UBUBUAB": [],
+   "UBUBUB": [
+    "UAUBB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0137": {
+  "operators": "ABU",
+  "rules": {
+   "UAUA": [
+    "UBB"
+   ],
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBA": [
+    "UAUBB",
+    "UBA",
+    "UBAA"
+   ],
+   "UAUBBB": [
+    "UBAB"
+   ],
+   "UBAUAA": [
+    "",
+    "A",
+    "UBAUA"
+   ],
+   "UBAUAB": [
+    "B"
+   ],
+   "UBAUAUBB": [
+    "UBB"
+   ],
+   "UBAUAUBUA": [
+    "UBUA"
+   ],
+   "UBAUBA": [
+    "UBB"
+   ],
+   "UBAUBB": [
+    "UA",
+    "UAUBUA"
+   ],
+   "UBAUBUA": [],
+   "UBBUA": [
+    "UAUBB"
+   ],
+   "UBBUBA": [
+    "UA",
+    "UAUBUA"
+   ],
+   "UBBUBB": [
+    "UBAUA",
+    "UBUA"
+   ],
+   "UBBUBUA": [],
+   "UBUAUBB": [],
+   "UBUAUBUA": [
+    "UBUA"
+   ],
+   "UBUBA": [
+    "UBUB"
+   ],
+   "UBUBB": [],
+   "UBUBUA": [
+    "UAUBB",
+    "UB",
+    "UBA"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0138": {
+  "operators": "ABU",
+  "rules": {
+   "BA": [
+    "B"
+   ],
+   "UAUA": [],
+   "UBB": [],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0139": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBUAA": [],
+   "UAUBBUAB": [
+    "UBUAUA"
+   ],
+   "UAUBBUBUAA": [],
+   "UAUBBUBUAB": [
+    "UBUBUAUA"
+   ],
+   "UBUAUBB": [
+    "UAUBBUB"
+   ],
+   "UBUBUAA": [],
+   "UBUBUAB": [
+    "UAUA"
+   ],
+   "UBUBUB": [
+    "UAUBB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0140": {
+  "operators": "ABU",
+  "rules": {
+   "BA": [
+    "B"
+   ],
+   "UAUA": [],
+   "UBB": [],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0142": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAA": [
+    "UAUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0143": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBBUBA": [
+    "UA",
+    "UAUBUA",
+    "UBUB"
+   ],
+   "UAUBBUBB": [
+    "UAUAUA",
+    "UAUAUBB",
+    "UAUBBUA"
+   ],
+   "UBUAUBB": [
+    "UBUAUA"
+   ],
+   "UBUBUA": [
+    "UAUA",
+    "UAUBB"
+   ],
+   "UBUBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0144": {
+  "operators": "ABU",
+  "rules": {
+   "UAUBA": [
+    "",
+    "UBUA"
+   ],
+   "UAUBB": [
+    "UAUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0145": {
+  "matrices": [
+   [
+    [
+     1
+    ]
+   ],
+   [
+    [
+     4
+    ]
+   ],
+   [
+    [
+     6
+    ]
+   ]
+  ],
+  "prime": 7,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0146": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAAUAA": [
+    "UAUAAUB",
+    "UAUBUAA",
+    "UAUBUB"
+   ],
+   "UAUAAUAB": [
+    "UAUBUAB",
+    "UBUBUU"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUBUUUA": [
+    "UAUAA",
+    "UAUB"
+   ],
+   "UBUBUUUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0147": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAA": [
+    "UAUB"
+   ],
+   "UAUAB": [
+    "",
+    "UBUA"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0148": {
+  "matrices": [
+   [
+    [
+     4,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     1
+    ]
+   ]
+  ],
+  "prime": 5,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0149": {
+  "operators": "ABU",
+  "rules": {
+   "UAUAA": [
+    "UAUB"
+   ],
+   "UAUABUAA": [
+    "UAA",
+    "UAUABUB",
+    "UB"
+   ],
+   "UAUABUAB": [
+    "UAB",
+    "UBUU"
+   ],
+   "UBUUUA": [
+    "",
+    "UAUAB"
+   ],
+   "UBUUUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0151": {
+  "operators": "ABU",
+  "rules": {
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBB": [
+    "UAUAU"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0152": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0153": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUAB": [],
+   "UAUAUA": [],
+   "UAUAUBA": [
+    "UBUA"
+   ],
+   "UAUBUA": [],
+   "UBUAUA": [],
+   "UBUAUB": [
+    "UAUA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBUA": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0154": {
+  "operators": "ABU",
+  "rules": {
+   "UAA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0155": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0157": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0158": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0159": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0160": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUAB": [],
+   "UAUAUA": [],
+   "UAUAUBA": [
+    "UBUA"
+   ],
+   "UAUBUA": [],
+   "UBUAUA": [],
+   "UBUAUB": [
+    "UAUA"
+   ],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ],
+   "UBUBUA": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0161": {
+  "operators": "ABU",
+  "rules": {
+   "BB": [],
+   "UAUA": [],
+   "UBUA": [],
+   "UBUBA": [
+    "",
+    "UAUB"
+   ]
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0162": {
+  "matrices": [
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "prime": 2,
+  "type": "finite"
+ },
+ "EQ_ON_19_s1_0163": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ },
+ "EQ_ON_19_s1_0164": {
+  "operators": "ABU",
+  "rules": {
+   "AA": [],
+   "UAB": [
+    "UA"
+   ],
+   "UAUA": [],
+   "UAUBA": [
+    "A"
+   ],
+   "UAUBB": [
+    "",
+    "B",
+    "UAUB"
+   ],
+   "UBUA": [
+    "",
+    "UAUB"
+   ],
+   "UBUB": []
+  },
+  "type": "symbolic"
+ }
+}
