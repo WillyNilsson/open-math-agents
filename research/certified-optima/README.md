@@ -28,7 +28,7 @@ TPTP GRP736-1 has a finite model, and the least possible finite size is 28. The 
 
 [GRP736-1 models](GRP736-verified.zip) · [Three Quo Vadis refutations](QuoVadis-verified.zip) · [Earlier collection of twelve Boolean-algebra certificates](../external-verifiers/README.md)
 
-The six Boolean-algebra refutations from the earlier round have also been converted into standalone native TSTP derivations, each starting from the two archived clauses and ending in the empty clause. Their original literature attribution and Ivy proofs remain available. [Six native TSTP proofs and checker](BOO-six-TSTP.zip) · [GDV and Vampire replay](TSTP-external-check.txt)
+The six Boolean-algebra refutations from the earlier round have also been converted into standalone native TSTP derivations, each starting from the two archived clauses and ending in the empty clause. Their original literature attribution and Ivy proofs remain available. [Six native TSTP proofs and checker](BOO-six-TSTP.zip) · [GDV and Vampire replay](TSTP-external-check.txt) · [27,305 individual inference receipts and full replay](TPTP-Semantic-Audit.zip)
 
 [Archive checksums](SHA256SUMS)
 
