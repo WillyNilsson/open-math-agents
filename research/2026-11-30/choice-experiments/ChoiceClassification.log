@@ -1,0 +1,2 @@
+'ChoiceExperiments.classifies_iff_observes_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChoiceExperiments.boundary_itself_classifies' depends on axioms: [propext, Classical.choice, Quot.sound]

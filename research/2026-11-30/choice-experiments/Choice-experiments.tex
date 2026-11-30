@@ -1,0 +1,120 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm,top=22mm,bottom=20mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,hyperref}
+\definecolor{colorink}{RGB}{23,59,76}
+\definecolor{panel}{RGB}{239,246,244}
+\definecolor{linegray}{RGB}{180,204,201}
+\definecolor{links}{RGB}{12,95,104}
+\hypersetup{colorlinks=true,urlcolor=links,linkcolor=links,pdftitle={Which choice experiments identify a behavioral type?},pdfsubject={Deterministic experimental design and preference elicitation}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt plus .5pt}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}
+\newcommand{\heading}[1]{{\sffamily\bfseries\Large\color{colorink}#1\par}\vspace{1mm}}
+\pagestyle{plain}\raggedbottom
+\begin{document}
+\noindent{\small\sffamily\color{colorink} DECISION SCIENCE\hfill 30 NOVEMBER 2026}\par
+\vspace{6mm}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\color{colorink}Which choice experiments\\identify a behavioral type?\par}
+\vspace{3mm}
+{\large\itshape Two conjectures of Healy and Leo, and an extension to tied favorites\par}
+\vspace{4mm}
+Healy and Leo ask how to tell whether the menus offered in an experiment suffice to classify a decision-maker. They conjecture two extensions of their graph construction to deterministic choice functions. We prove both for every finite set of alternatives. In a model covering all choice functions, an experiment identifies the decision-maker's type exactly when it distinguishes every pair of neighboring functions of different types. When choice functions must maximize a strict ranking, the authors' restriction rule recovers the labeled permutohedron. For the second conjecture, an adjacent-swap path theorem of Baldiga and Green (2013) already supplies the main ingredient.
+
+\medskip\heading{1. Which menus determine a type?}
+
+Let \(X\) be a finite, nonempty set of alternatives. A \emph{menu} is a nonempty subset \(S\) of \(X\). A deterministic choice function \(c\) specifies one alternative \(c(S)\in S\) for every menu. Thus the space of choice functions is the Cartesian product \(\mathcal C=\prod_{S\ne\varnothing}S\), over subsets of \(X\). A complete model assigns a type \(\tau(c)\) to every \(c\in\mathcal C\). An experiment observes the choices on a fixed set \(D\) of menus. It classifies the model if any two functions agreeing on \(D\) have the same type.
+
+Join two functions by an edge when they differ on exactly one menu. Label that edge by its differing menu. A boundary edge joins two different types.
+
+\textbf{Theorem 1.} An experiment classifies the complete model if and only if it includes the label of every boundary edge. In particular, the set of distinct boundary-edge labels is the unique inclusion-minimal classifying experiment.
+
+\emph{Proof.} If an experiment omits the label of a boundary edge, its two endpoints agree on all observed menus and have different types. Conversely, suppose two functions agree on all observed menus. Change the first function into the second by replacing its choices one differing menu at a time. Every intermediate function is feasible, and each modified menu is unobserved. If the endpoints have different types, some step changes type and hence is a boundary edge with an unobserved label. This proves both directions. The minimality statement follows since the labels themselves classify and each is necessary. \(\square\)
+
+For example, consider the type that chooses \(a\) over \(b\) in the pair \(\{a,b\}\) and chooses \(b\) when \(c\) is added. With no cross-menu restriction, the two observations \(\{a,b\}\) and \(\{a,b,c\}\) determine membership in this type. Holding either observation fixed at the specified choice while varying the other can change membership. The two menus are therefore precisely the boundary labels.
+
+\clearpage
+\heading{2. Recovering the graph of rankings}
+
+For a strict total ranking \(P\), let \(c_P(S)\) be the highest-ranked item in \(S\). Its binary choices determine the entire ranking. Retain in \(\mathcal C\) just these ranking-maximizing functions. Under the restriction rule of Healy and Leo, two distinct retained functions are \emph{restricted neighbors} if no third retained function lies on any shortest path between them in the original graph. Label the edge by every menu on which the two endpoints differ. This uses the paper's strict-ranking model, in which each menu choice maximizes the same ranking. If one requires transitivity solely of the binary choices and leaves larger menus unrestricted, the second assertion would be false: three alternatives then admit six transitive binary patterns and three independent full-menu choices, giving 18 retained vertices rather than the six rankings.
+
+The original graph has Hamming distance: each step changes one coordinate, and updating each differing coordinate once attains that bound. A function \(e\) belongs to some shortest path from \(c\) to \(d\) exactly when \[
+e(S)\in\{c(S),d(S)\}\qquad\text{for every menu }S.\tag{1}
+\] Indeed, a shortest path never changes a common choice and changes each differing choice directly to its final value. Conversely, under (1) one can update the coordinates on which \(e\) differs from \(c\), followed by those on which \(e\) differs from \(d\).
+
+\textbf{Theorem 2.} The map \(P\mapsto c_P\) identifies the restricted, labeled graph with the labeled permutohedron. Its edges exchange consecutive items in a ranking. If \(a,b\) are the exchanged items, the labels are exactly the menus containing both \(a,b\) and containing no item ranked above them.
+
+\emph{Proof.} First let \(Q\) exchange consecutive \(a,b\) in \(P\). Binary choices on all pairs except \(\{a,b\}\) agree under \(P\) and \(Q\). Any retained function satisfying (1) must preserve those comparisons. Its choice on \(\{a,b\}\) yields exactly one of the two endpoint rankings. Thus no third retained function is between them. A menu changes its winner exactly when both exchanged items are present and all higher items absent. This establishes the edge and its labels.
+
+Now let \(P,Q\) be distinct and differ by more than one adjacent exchange. Remove their longest common initial sequence and let \(b\) be the first remaining item in \(Q\). In \(P\), the item \(b\) occurs strictly after the first remaining position. Let \(a\) be its immediate predecessor and obtain \(R\) by swapping \(a,b\) in \(P\). Every menu whose winner changes contains both \(a,b\) and contains no item before \(a\) in \(P\). In particular it contains none of the removed common prefix. Since \(b\) is first in the rest of \(Q\), the new winner \(b\) is exactly what \(Q\) selects from that menu. On all other menus \(R\) agrees with \(P\). Thus \(c_R\) satisfies (1). The ranking \(R\) differs from \(P\) and also from \(Q\), since \(P,Q\) do not differ by a single adjacent swap. The third retained vertex \(c_R\) prevents a restricted edge. \(\square\)
+
+For example, take \(P=abcd\) and \(Q=cadb\), listed best first. The construction gives \(R=acbd\). Its only changes from \(P\) are on \(\{b,c\}\) and \(\{b,c,d\}\). On both menus \(R\) and \(Q\) choose \(c\). Thus \(R\) is a retained interior point of an ambient shortest path.
+
+\medskip\begin{center}\setlength{\fboxsep}{9pt}\fcolorbox{linegray}{panel}{\begin{minipage}{0.90\linewidth}\small
+\textbf{A small example.} With three alternatives, the full graph has 24 possible choice functions and 60 edges. Retaining ranking-maximizing behavior leaves six rankings, joined in a hexagon. Edges are labeled by the menus that can tell the two rankings apart.
+\end{minipage}}\end{center}
+\clearpage
+\heading{3. Earlier preference geometry}
+
+Baldiga and Green's Proposition 1 constructs an adjacent-swap path between any two rankings on which each menu changes its winner at most once, using reverse bubble sort and relabeling the target ranking. Hence every interior ranking on that path satisfies (1). This supplies the nonneighbor implication of Theorem 2 from a 2013 result. The direct construction in our proof only needs the first suitable swap.
+
+Nishimura and Ok's top-difference metric sums the cardinality of the symmetric differences of the two sets of best alternatives over all menus. For strict rankings it is exactly twice the Hamming distance of their choice functions. They identify its restriction to rankings with the weighted adjacent-swap distance whose weight at positions \(k,k+1\) is \(2^{n-k}\), with \(n=|X|\) and positions numbered from one. The identity appears immediately before Proposition 3.3 in their Section 3.4. It also gives the converse half of Theorem 2: a minimum-weight adjacent-swap path between nonneighbors contains an intermediate ranking that attains equality in the Hamming triangle inequality. Each edge weight equals twice its menu-disagreement count. The direct proof above identifies one such intermediate explicitly and preserves the edge labels. The metric identity is prior work. We have not located an earlier publication that addresses the two conjectures under Healy and Leo's formulation by name.
+
+\medskip\heading{Verification}
+
+The Lean 4.33.1 proofs verify the criterion for classifying a complete model, the characterization of restricted ranking neighbors by adjacent swaps, and the exact menu labels of those swaps. They also verify that coordinate condition (1) is equivalent to membership in a shortest path in the full menu-response graph. The extension to tied favorites on pages 4 and 5 has a mathematical proof and independent finite checks.
+
+The proofs concern the information in a fixed collection of noiseless deterministic menu choices. Whether people respond consistently or a behavioral model describes observed frequencies requires data. The accompanying Python program checks all 16 effective experiment designs for three alternatives by comparing observation fibers with graph components. It separately computes shortest-path intervals for all ranking pairs through seven alternatives, up to relabeling, and verifies the edge labels. It finds 15,120 restricted edges on 5,040 rankings at seven alternatives. The proofs establish the results for arbitrary finite size.
+
+\medskip\heading{References}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Paul J. Healy and Greg Leo, ``Which experiments test a model?'', \emph{Journal of Economic Theory} \textbf{235} (2026), 106191. The two conjectures are in the closing discussion. The restricted-neighbor definition is in Section 5. \href{https://doi.org/10.1016/j.jet.2026.106191}{Journal article} $\cdot$ \href{https://healy.econ.ohio-state.edu/papers/Healy_Leo-Minimal_Experiments.pdf}{Authors' version, pp. 21 and 41}.
+\item
+  Katherine Baldiga and Jerry Green, ``Assent-maximizing social choice,'' \emph{Social Choice and Welfare} \textbf{40} (2013), 439--460. \href{https://doi.org/10.1007/s00355-011-0614-6}{Journal article} $\cdot$ \href{https://micro.econ.kit.edu/downloads/Baldiga_Assent-Maximizing_Social_Choice_8.30.11.pdf}{Manuscript, Proposition 1}.
+\item
+  Hiroki Nishimura and Efe A. Ok, ``A Class of Dissimilarity Semimetrics for Preference Relations,'' \emph{Mathematics of Operations Research} \textbf{49} (2024), 2249--2270. \href{https://doi.org/10.1287/moor.2022.0351}{Journal article} $\cdot$ \href{https://hirokinishimura.com/wp-content/uploads/2023/10/PrefMetric.pdf}{Authors' version, Section 3.4, p. 19}.
+\end{enumerate}
+
+\clearpage
+\heading{4. When subjects report all tied favorites}
+
+Healy and Leo suggest extending their ranking graph to allow ties, while observing that incentives can make truthful elicitation of indifference difficult. Here is an explicit graph for an experiment recording \textbf{the complete set of tied favorites} on every queried menu. The theorem concerns these reports under deterministic, truthful responses.
+
+Let \(X\) be a finite, nonempty set. A weak order \(P\) is an ordered partition into nonempty tiers, listed from best to worst. Its report \(c_P(S)\) on a nonempty menu \(S\) consists of all members of \(S\) in the first tier that meets \(S\). The ambient graph has as vertices all correspondences reporting any nonempty subset of each menu, with an edge if exactly one menu's report differs. Its distance is the number of menus with different reported sets. Retain the correspondences \(c_P\) arising from weak orders. Two distinct retained vertices are restricted neighbors if no third retained vertex lies on any shortest ambient path between them. Their edge label is the set of menus on which their reports differ.
+
+\textbf{Theorem.} Two weak orders are restricted neighbors if and only if their lists of tiers have the same prefix and suffix and differ in one consecutive piece of the form \[
+  U\mid (T\setminus U) \quad\longleftrightarrow\quad T\mid(U\setminus T),
+\] where \(U,T\) are distinct nonempty subsets of the changed piece, with union the entire piece, and empty tiers are omitted. The edge is labeled by the menus avoiding every higher prefix tier and intersecting at least two of the three groups \(U\setminus T\), \(U\cap T\), and \(T\setminus U\).
+
+\emph{Proof.} For any two correspondences \(c,d\), a third correspondence \(e\) lies on an ambient shortest path exactly when \(e(S)\in\{c(S),d(S)\}\) for every menu \(S\). Each coordinate can be changed once, directly to its final report.
+
+Suppose weak orders \(P,Q\) have a common initial tier \(H\). The menu consisting of all remaining alternatives then forces every intermediate weak order to have top tier exactly \(H\). Menus meeting \(H\) have the common report \(H\cap S\), and menus avoiding \(H\) concern only the remaining alternatives. We can therefore remove the entire common prefix. Write \(Y\) for the remaining alternatives, and \(U,T\) for the distinct top tiers of \(P,Q\) on \(Y\).
+
+Form a weak order by putting \(T\) first and retaining the order induced by \(P\) on \(Y\setminus T\). On menus intersecting \(T\) its report is that of \(Q\), and elsewhere its report is that of \(P\). It is distinct from \(P\) since its top tier is \(T\). Thus adjacency requires that it equal \(Q\), or equivalently that \(P,Q\) agree after restricting them to \(Y\setminus T\). Interchanging the endpoints gives agreement on \(Y\setminus U\) as well.
+
+Conversely, suppose these two restrictions agree. On the menu \(Y\) any intermediate weak order must report exactly \(U\) or exactly \(T\). In the first case its top tier is \(U\), and its restriction to the rest must coincide with the shared restriction there: every menu disjoint from \(U\) has an identical endpoint report. This gives \(P\) (reports on pairs determine the weak order). Similarly, a top tier \(T\) forces \(Q\). Thus the two restriction equalities are sufficient for adjacency.
+
+Put \(W=Y\setminus(U\cup T)\). In \(P\) the top tier is \(U\), while on \(Y\setminus U\) the order agrees with \(Q\), where \(T\setminus U\) is tied strictly above \(W\) whenever nonempty. Thus \(P\) starts with \(U\mid(T\setminus U)\) followed by its restriction to \(W\). Symmetrically \(Q\) starts with \(T\mid(U\setminus T)\), and both restrictions to \(W\) agree. This is exactly the stated replacement, which also implies the two restriction equalities. Finally, on menus that avoid the prefix, direct inspection of the two tier lists gives the label condition. \(\square\)
+
+For example, \(\{a,b\}\mid\{c\}\) and \(\{b,c\}\mid\{a\}\) are neighbors. The full three-item menu reports \(\{a,b\}\) at one endpoint and \(\{b,c\}\) at the other. An intermediate order must start with one of these two exact sets, and the remaining singleton forces it to be an endpoint. This edge would be missed by a description using only splits and merges of adjacent tiers.
+
+\clearpage
+\heading{5. Designing experiments with ties}
+
+Suppose every weak order is assigned a behavioral type, and a fixed experiment observes some collection of menus. It identifies the type precisely when it distinguishes every restricted edge with differently typed endpoints. Indeed, consider two endpoints with identical observations, and induct on their ambient Hamming distance. If they are neighbors they are joined within their observation fiber. Otherwise an interior weak order lies on an ambient shortest path, so it has the same observations and smaller distance to each endpoint. Induction gives two paths within the fiber, and their concatenation joins the original pair. Thus a fiber containing different types necessarily contains a boundary edge. Necessity follows directly from its endpoints. The edge-label characterization gives an explicit family of menu sets to hit when designing the experiment.
+
+\textbf{Counting all edges.} Let \(E_n\) be the number of undirected restricted edges for \(n\) labeled alternatives. Its exponential generating function is \[
+\sum_{n\ge 0} E_n\frac{z^n}{n!}
+=\frac{e^{3z}-3e^z+2}{2(2-e^z)^2}.
+\] To count oriented edges, choose the ordered partitions of the prefix and suffix and assign each of the \(k\ge1\) alternatives of the intervening piece to one of the three groups. This gives \(3^k-3\) possibilities: the three constant assignments would give an empty top tier on one side or identical top tiers. The first unequal tier and the shared tail uniquely determine the decomposition. The exponential generating function of an ordered partition is \(1/(2-e^z)\) by expansion as a sequence of nonempty sets. The middle piece contributes \(e^{3z}-3e^z+2\). Dividing by two forgets the orientation.
+
+\textbf{Independent finite checks.} The accompanying script uses the ambient shortest-path criterion to enumerate all possible intermediate weak orders, employing relabeling symmetry. It compares the resulting adjacencies and menu labels with the formula. For \(n=2,3,4,5,6\), the respective edge counts are \(3,30,279,2790,30903\). At \(n=6\) it checks all pairs up to relabeling among 4,683 weak orders. The theorem is proved for arbitrary finite \(n\) above.
+
+\textbf{Related work and scope.} The motivating suggestion appears in a footnote of Paul J. Healy and Greg Leo, ``Which experiments test a model?'', \emph{Journal of Economic Theory} \textbf{235} (2026), 106191. Their main model treats the choice of a single alternative on each menu. Section 6 also allows a prescribed number of top-ranked items under strict preferences. The observation rule here records the full favorite set. Nishimura and Ok's top-difference metric instead counts individual changes in membership of the favorite set, so its metric intervals on weak orders can differ. On a two-item menu, for example, the top set \(\{a,b\}\) is intermediate in their metric between \(\{a\}\) and \(\{b\}\), whereas in the present Hamming graph the latter reports are one edge apart. We found no reference stating this entire-tier adjacency rule for the specified observation model. Publication priority has not been established.
+
+\end{document}

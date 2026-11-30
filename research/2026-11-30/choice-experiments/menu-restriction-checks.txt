@@ -1,0 +1,3 @@
+Checked all 2048 feasible menu families on four items.
+Compared 224659 distinct response-pattern pairs across families.
+The interval graph and projected-swap graph agree on all 45798 edges.

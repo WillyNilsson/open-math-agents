@@ -1,0 +1,7 @@
+Unrestricted choices, n=3: 24 vertices, 60 edges, all 16 experiment designs.
+Rational choices, n=2: 2 rankings, 1 restricted edges.
+Rational choices, n=3: 6 rankings, 6 restricted edges.
+Rational choices, n=4: 24 rankings, 36 restricted edges.
+Rational choices, n=5: 120 rankings, 240 restricted edges.
+Rational choices, n=6: 720 rankings, 1800 restricted edges.
+Rational choices, n=7: 5040 rankings, 15120 restricted edges.

@@ -1,0 +1,5 @@
+Tied-best-set reports, n=2: 3 weak orders, 3 restricted edges; all interval and label checks passed.
+Tied-best-set reports, n=3: 13 weak orders, 30 restricted edges; all interval and label checks passed.
+Tied-best-set reports, n=4: 75 weak orders, 279 restricted edges; all interval and label checks passed.
+Tied-best-set reports, n=5: 541 weak orders, 2790 restricted edges; all interval and label checks passed.
+Tied-best-set reports, n=6: 4683 weak orders, 30903 restricted edges; all interval and label checks passed.
