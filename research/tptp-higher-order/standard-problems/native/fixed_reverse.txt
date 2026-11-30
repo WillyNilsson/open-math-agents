@@ -1,0 +1,1 @@
+intro mono; exact fixed_lower _ (mono _ _ (fixed_closed mono))

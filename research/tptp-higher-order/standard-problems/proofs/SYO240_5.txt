@@ -1,0 +1,10 @@
+  intro monotone
+  let F : a → b → Prop := fun x y =>
+    ∀ V : a → b → Prop, (∀ i j, cK V i j → V i j) → V x y
+  have closed : ∀ x y, cK F x y → F x y := by
+    intro x y kf V hv
+    exact hv x y (monotone F V (fun i j hij => hij V hv) x y kf)
+  have reverseInclusion : ∀ x y, F x y → cK F x y := by
+    intro x y h
+    exact h (cK F) (monotone (cK F) F closed)
+  exact ⟨F, funext fun x => funext fun y => propext ⟨closed x y, reverseInclusion x y⟩⟩

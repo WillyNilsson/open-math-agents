@@ -1,0 +1,11 @@
+  rintro ⟨base, advance, _, _, induction⟩ u v half
+  let R := fun x y => cDOUBLE y x ∨ cDOUBLE (cS y) (cS x)
+  have zero : R c0 c0 := Or.inl base
+  have one : R (cS c0) c0 := Or.inr (advance c0 c0 base)
+  have step : ∀ x y, R x y → R (cS (cS x)) (cS y) := by
+    intro x y h
+    rcases h with h | h
+    · exact Or.inl (advance y x h)
+    · exact Or.inr (advance (cS y) (cS x) h)
+  exact (induction R R u v ⟨half, zero, zero, one, one, fun x y h =>
+    ⟨step x y h.1, step x y h.2⟩⟩).1

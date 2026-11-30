@@ -1,0 +1,4 @@
+intro h u v huv
+  let R := fun x y => cDOUBLE y x ∨ cDOUBLE (cS y) (cS x)
+  exact (h.2.2.2.2 R R u v ⟨huv,half_zero h,half_zero h,half_one h,half_one h,
+    fun x y hp => ⟨half_step h x y hp.1,half_step h x y hp.2⟩⟩).1

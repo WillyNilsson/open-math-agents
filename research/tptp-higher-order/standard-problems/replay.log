@@ -1,0 +1,18 @@
+Problems/PUZ098^5.p: OK
+Problems/PUZ122^5.p: OK
+Problems/SYO240^5.p: OK
+Problems/SYO336^5.p: OK
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'PUZ098_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PUZ122_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SYO240_5' depends on axioms: [propext, Quot.sound]
+'SYO336_5' does not depend on any axioms
+'TSTPSYO240_5.fixed_lower' does not depend on any axioms
+'TSTPSYO240_5.fixed_closed' does not depend on any axioms
+'TSTPSYO240_5.fixed_reverse' does not depend on any axioms
+'TSTPSYO240_5.fixed_equality' depends on axioms: [propext, Quot.sound]
+'TSTPSYO240_5.fixed_point' depends on axioms: [propext, Quot.sound]
+'TSTPSYO336_5.half_zero' does not depend on any axioms
+'TSTPSYO336_5.half_one' does not depend on any axioms
+'TSTPSYO336_5.half_step' does not depend on any axioms
+'TSTPSYO336_5.half_complete' does not depend on any axioms

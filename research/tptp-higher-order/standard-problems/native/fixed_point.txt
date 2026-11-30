@@ -1,0 +1,1 @@
+intro mono; exact ⟨_, fixed_equality mono⟩

@@ -1,0 +1,100 @@
+namespace Checkerboard
+
+-- An element can have many successors, but each target has at most one source.
+def InfiniteRel {T : Type} (k : T → Prop) : Prop :=
+  ∃ (r : T → T → Prop) (m : T),
+    (∀ x y v, r x v → r y v → x = y) ∧
+    k m ∧ ∀ x, k x → ∃ y, r x y ∧ k y ∧ y ≠ m
+
+theorem finiteInsert {T : Type} (k : T → Prop) (a : T) (hk : ¬ InfiniteRel k) :
+    ¬ InfiniteRel (fun x => k x ∨ x = a) := by
+  classical
+  rintro ⟨r, m, unique, hm, next⟩
+  apply hk
+  by_cases ha : k a
+  · have inside : ∀ x : T, k x ∨ x = a → k x := by
+      rintro x (h | rfl) <;> assumption
+    refine ⟨r, m, unique, inside m hm, ?_⟩
+    intro x hx
+    obtain ⟨y, hr, hy, hne⟩ := next x (Or.inl hx)
+    exact ⟨y, hr, inside y hy, hne⟩
+  · have inside : ∀ x : T, x ≠ a → k x ∨ x = a → k x := by
+      intro x hne h
+      exact h.resolve_right hne
+    by_cases hma : m = a
+    · subst m
+      obtain ⟨b, hab, hb, hba⟩ := next a (Or.inr rfl)
+      refine ⟨r, b, unique, inside b hba hb, ?_⟩
+      intro x hx
+      obtain ⟨y, hxy, hy, hya⟩ := next x (Or.inl hx)
+      refine ⟨y, hxy, inside y hya hy, ?_⟩
+      intro hyb
+      subst y
+      exact ha (unique x a b hxy hab ▸ hx)
+    · obtain ⟨b, hab, hb, hbm⟩ := next a (Or.inr rfl)
+      -- If a is isolated except for its loop, no remaining source can reach a.
+      by_cases hba : b = a
+      · subst b
+        refine ⟨r, m, unique, inside m hma hm, ?_⟩
+        intro x hx
+        obtain ⟨y, hxy, hy, hym⟩ := next x (Or.inl hx)
+        have hya : y ≠ a := by
+          intro he; subst y
+          exact ha (unique x a a hxy hab ▸ hx)
+        exact ⟨y, hxy, inside y hya hy, hym⟩
+      · let t := fun x y => x ≠ a ∧ y ≠ a ∧ (r x y ∨ (r x a ∧ y = b))
+        refine ⟨t, m, ?_, inside m hma hm, ?_⟩
+        · intro x y v ⟨hxa, _, hx⟩ ⟨hya, _, hy⟩
+          rcases hx with hx | ⟨hx,rfl⟩
+          · rcases hy with hy | ⟨_,rfl⟩
+            · exact unique x y v hx hy
+            · exact (hxa (unique x a _ hx hab)).elim
+          · rcases hy with hy | ⟨hy,_⟩
+            · exact (hya (unique y a _ hy hab)).elim
+            · exact unique x y a hx hy
+        · intro x hx
+          have hxa : x ≠ a := fun he => ha (he ▸ hx)
+          obtain ⟨y, hxy, hy, hym⟩ := next x (Or.inl hx)
+          by_cases hya : y = a
+          · subst y
+            exact ⟨b, ⟨hxa, hba, Or.inr ⟨hxy,rfl⟩⟩, inside b hba hb, hbm⟩
+          · exact ⟨y, ⟨hxa, hya, Or.inl hxy⟩, inside y hya hy, hym⟩
+
+def ArchiveInfinite {I : Type} (k : I → I → Prop) :=
+  ∃ (h : I → I → I → I → Prop) (m n : I),
+    (∀ x1 y1 x2 y2 u v, h x1 y1 u v ∧ h x2 y2 u v → x1 = x2 ∧ y1 = y2) ∧
+    k m n ∧ ∀ x y, k x y → ∃ u v, h x y u v ∧ k u v ∧ ¬ (u = m ∧ v = n)
+
+theorem pairBridge {I : Type} (k : I → I → Prop) :
+    ArchiveInfinite k ↔ InfiniteRel (fun p : I × I => k p.1 p.2) := by
+  constructor
+  · rintro ⟨h,m,n,uq,hm,go⟩
+    refine ⟨fun x v => h x.1 x.2 v.1 v.2, (m,n), ?_, hm, ?_⟩
+    · intro x y v h1 h2
+      exact Prod.ext (uq _ _ _ _ _ _ ⟨h1,h2⟩).1 (uq _ _ _ _ _ _ ⟨h1,h2⟩).2
+    · intro x hx
+      obtain ⟨u,v,hr,hk,hmn⟩ := go x.1 x.2 hx
+      exact ⟨(u,v), hr, hk, fun he => hmn ⟨congrArg Prod.fst he,congrArg Prod.snd he⟩⟩
+  · rintro ⟨r,⟨m,n⟩,uq,hm,go⟩
+    refine ⟨fun x y u v => r (x,y) (u,v), m,n,?_,hm,?_⟩
+    · intro x y s t u v ⟨hr,hs⟩
+      exact ⟨congrArg Prod.fst (uq _ _ _ hr hs),congrArg Prod.snd (uq _ _ _ hr hs)⟩
+    · intro x y hxy
+      obtain ⟨⟨u,v⟩,hr,hk,hmn⟩ := go (x,y) hxy
+      exact ⟨u,v,hr,hk,fun he => hmn (Prod.ext he.1 he.2)⟩
+
+theorem finiteInsertPair {I : Type} (k : I → I → Prop) (m n : I)
+    (fin : ¬ ArchiveInfinite k) :
+    ¬ ArchiveInfinite (fun u v => k u v ∨ (u = m ∧ v = n)) := by
+  intro hinf
+  apply finiteInsert (fun p : I × I => k p.1 p.2) (m,n) (fun h => fin ((pairBridge k).mpr h))
+  have hp := (pairBridge _).mp hinf
+  simpa only [Prod.ext_iff] using hp
+
+theorem finiteList {T : Type} (l : List T) : ¬ InfiniteRel (fun p => p ∈ l) := by
+  induction l with
+  | nil => rintro ⟨_, _, _, hm, _⟩; exact List.not_mem_nil hm
+  | cons a t ih =>
+    simpa only [List.mem_cons, or_comm] using finiteInsert (fun p => p ∈ t) a ih
+
+end Checkerboard

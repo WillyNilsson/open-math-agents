@@ -1,0 +1,20 @@
+  intro hi hx hn hf ho he hb
+  subst cCKB_INJ; subst cCKB_XPL; subst cCKB_INF; subst cCKB_FIN
+  subst cCKB_ODD; subst cCKB_EVEN; subst cCKB_BLACK
+  let o := [c1, s (s (c1)), s (s (s (s (c1)))), s (s (s (s (s (s (c1))))))]
+  let e := [s (c1), s (s (s (c1))), s (s (s (s (s (c1))))), s (s (s (s (s (s (s (c1)))))))]
+  let isBlack := fun u v => (u ∈ o ∧ v ∈ o) ∨ (u ∈ e ∧ v ∈ e)
+  let pairs := fun (l : List Individual) => l.flatMap (fun u => l.map (fun v => (u,v)))
+  let bb := pairs o ++ pairs e
+  have membership (u v : Individual) (l : List Individual) :
+      (u,v) ∈ pairs l ↔ u ∈ l ∧ v ∈ l := by
+    simp [pairs,List.mem_flatMap,List.mem_map,Prod.mk.injEq]
+  have eqsets : (fun p : Individual × Individual => p ∈ bb) =
+      (fun p => isBlack p.1 p.2) := by
+    funext ⟨u,v⟩
+    exact propext (by simp only [bb,List.mem_append,membership,isBlack])
+  have fin := Checkerboard.finiteList bb
+  rw [eqsets] at fin
+  have result : ¬ Checkerboard.ArchiveInfinite isBlack :=
+    fun h => fin ((Checkerboard.pairBridge _).mp h)
+  simpa only [Checkerboard.ArchiveInfinite,isBlack,o,e,List.mem_cons,List.not_mem_nil,or_false] using result

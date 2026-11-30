@@ -1,0 +1,4 @@
+intro h x y hr
+  rcases hr with hr | hr
+  · exact Or.inl (h.2.1 _ _ hr)
+  · exact Or.inr (h.2.1 _ _ hr)

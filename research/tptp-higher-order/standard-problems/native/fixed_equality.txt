@@ -1,0 +1,1 @@
+intro mono; exact funext fun x => funext fun y => propext ⟨fixed_closed mono x y, fixed_reverse mono x y⟩

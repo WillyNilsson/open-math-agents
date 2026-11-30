@@ -1,0 +1,92 @@
+README.md: OK
+algebra/Countermodels.lean: OK
+algebra/Exact.lean: OK
+algebra/PathProofs.lean: OK
+algebra/Problems/ALG288^5.p: OK
+algebra/Problems/ALG289^5.p: OK
+algebra/Problems/ALG291^5.p: OK
+algebra/Problems/ALG293^5.p: OK
+algebra/Problems/ALG295^5.p: OK
+algebra/Problems/ALG296^5.p: OK
+algebra/Problems/ALG297^5.p: OK
+algebra/README.md: OK
+algebra/RootParameter.lean: OK
+algebra/model_files.py: OK
+algebra/models/ALG288^5.s: OK
+algebra/models/ALG289^5.s: OK
+algebra/models/ALG291^5.s: OK
+algebra/models/ALG293^5.s: OK
+algebra/models/ALG297^5.s: OK
+algebra/proposed-repair/Repair297.lean: OK
+algebra/proposed-repair/Repair297Exact.lean: OK
+algebra/proposed-repair/repair_297.py: OK
+algebra/translate.py: OK
+independent-parse/Independent.lean: OK
+independent-parse/README.md: OK
+independent-parse/build_audit.py: OK
+independent-parse/read_ast.c: OK
+replay.sh: OK
+standard-problems/Certificates.lean: OK
+standard-problems/INPUTS.sha256: OK
+standard-problems/NativeSteps.lean: OK
+standard-problems/Problems/PUZ098^5.p: OK
+standard-problems/Problems/PUZ122^5.p: OK
+standard-problems/Problems/SYO240^5.p: OK
+standard-problems/Problems/SYO336^5.p: OK
+standard-problems/README.md: OK
+standard-problems/check_native.py: OK
+standard-problems/native/SYO240^5.s: OK
+standard-problems/native/SYO336^5.s: OK
+standard-problems/native/fixed_closed.txt: OK
+standard-problems/native/fixed_equality.txt: OK
+standard-problems/native/fixed_lower.txt: OK
+standard-problems/native/fixed_point.txt: OK
+standard-problems/native/fixed_reverse.txt: OK
+standard-problems/native/half_complete.txt: OK
+standard-problems/native/half_one.txt: OK
+standard-problems/native/half_step.txt: OK
+standard-problems/native/half_zero.txt: OK
+standard-problems/proofs/Helpers.txt: OK
+standard-problems/proofs/PUZ098_5.txt: OK
+standard-problems/proofs/PUZ122_5.txt: OK
+standard-problems/proofs/SYO240_5.txt: OK
+standard-problems/proofs/SYO336_5.txt: OK
+standard-problems/replay.log: OK
+standard-problems/replay.sh: OK
+standard-problems/translate.py: OK
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Problems/PUZ098^5.p: OK
+Problems/PUZ122^5.p: OK
+Problems/SYO240^5.p: OK
+Problems/SYO336^5.p: OK
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'PUZ098_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PUZ122_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SYO240_5' depends on axioms: [propext, Quot.sound]
+'SYO336_5' does not depend on any axioms
+'TSTPSYO240_5.fixed_lower' does not depend on any axioms
+'TSTPSYO240_5.fixed_closed' does not depend on any axioms
+'TSTPSYO240_5.fixed_reverse' does not depend on any axioms
+'TSTPSYO240_5.fixed_equality' depends on axioms: [propext, Quot.sound]
+'TSTPSYO240_5.fixed_point' depends on axioms: [propext, Quot.sound]
+'TSTPSYO336_5.half_zero' does not depend on any axioms
+'TSTPSYO336_5.half_one' does not depend on any axioms
+'TSTPSYO336_5.half_step' does not depend on any axioms
+'TSTPSYO336_5.half_complete' does not depend on any axioms
+'TPS.Tree.counter288' depends on axioms: [propext]
+'TPS.Tree.counter289' depends on axioms: [propext]
+'TPS.Tree.counter291' depends on axioms: [propext]
+'TPS.Tree.counter293' depends on axioms: [propext]
+'TPS.RootParameter.counter297' depends on axioms: [propext]
+'PathProofs.ALG295' does not depend on any axioms
+'PathProofs.ALG296' does not depend on any axioms
+'Repair297.proposed_repair' does not depend on any axioms
+'TPS.Tree.counter288' depends on axioms: [propext]
+'TPS.Tree.counter289' depends on axioms: [propext]
+'TPS.Tree.counter291' depends on axioms: [propext]
+'TPS.Tree.counter293' depends on axioms: [propext]
+'TPS.RootParameter.counter297' depends on axioms: [propext]
+'PUZ098_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PUZ122_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SYO240_5' depends on axioms: [propext, Quot.sound]
+'SYO336_5' does not depend on any axioms

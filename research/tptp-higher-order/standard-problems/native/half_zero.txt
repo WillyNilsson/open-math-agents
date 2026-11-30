@@ -1,0 +1,1 @@
+intro h; exact Or.inl h.1

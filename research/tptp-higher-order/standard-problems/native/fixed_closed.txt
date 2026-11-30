@@ -1,0 +1,1 @@
+intro mono x y hx v hv; exact hv x y (mono _ v (fixed_lower v hv) x y hx)
