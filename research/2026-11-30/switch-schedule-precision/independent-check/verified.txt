@@ -1,0 +1,11 @@
+Rank 10: 1 flat classes, 16 relative facets
+Rank 9: 23 flat classes, 297 relative facets
+Rank 8: 83 flat classes, 845 relative facets
+Rank 7: 127 flat classes, 1044 relative facets
+Rank 6: 115 flat classes, 744 relative facets
+Rank 5: 61 flat classes, 325 relative facets
+Rank 4: 30 flat classes, 122 relative facets
+Rank 3: 10 flat classes, 31 relative facets
+Rank 2: 4 flat classes, 8 relative facets
+Rank 1: 1 flat classes, 1 relative facets
+All 455 nonzero flat classes passed using 7,813 ambient hyperplanes.
