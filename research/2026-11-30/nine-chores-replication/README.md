@@ -44,3 +44,5 @@ The full command runs both the input comparison and the refutation check. Its JS
 | Propagation reasons | 8,088,323 |
 
 The SHA-256 of the SMT input is `65b0e3d6b2f234a6391db058771b8597a7bdd6feb003813ddc88630843ceab5b`. The independent finite check relies on the written reduction for its applicability to arbitrary nonnegative nine-chore instances. It does not decide the conjecture for an unrestricted number of chores. The original working paper remains unrefereed.
+
+The original authors’ verifier also completed a fresh full replay on the same proof data. [Upstream checker output](upstream-replay.txt).
