@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "input": {
+    "input_sha256": "65b0e3d6b2f234a6391db058771b8597a7bdd6feb003813ddc88630843ceab5b",
+    "variables": 21,
+    "domain_assertions": 27,
+    "surjective_clauses": 18150,
+    "empty_bundle_assignments": 1533,
+    "retained_deletion_literals": 191104
+  },
+  "proof": {
+    "input_axioms": 4550,
+    "arithmetic_axioms": 370780,
+    "derived_clauses": 172146,
+    "propagation_reasons": 8088323
+  },
+  "distinct_certified_arithmetic_clauses": 370780,
+  "empty_clause_derived": true
+}

@@ -9,3 +9,9 @@
 [Four answers on matrices, tableaux, and root systems](four-answers/README.md) collects the Grabowski, Stanley, Adams and Adamczak results, with full proofs, prior work, verification details and reproducible sources. [Read the paper](four-answers/Four-Mathematical-Answers.pdf).
 
 For Adamczak’s question, the additional [registry statement](https://github.com/WillyNilsson/open-math-agents/blob/formalize-mo-8558/statements/mo-8558.lean) and [kernel-checked proof](https://github.com/WillyNilsson/open-math-agents/blob/prove-mo-8558/proofs/mo-8558.lean) are on dedicated branches. The [statement](four-answers/registry/statement-verdict.json) and [proof](four-answers/registry/proof-verdict.json) receipts are from the registry’s local checker. Upstream review is a separate step.
+
+## Best–worst surveys and fair division
+
+[How many survey questions can hide an inconsistent ranking model?](best-worst-surveys/README.md) gives the ten-item construction, its proof for arbitrarily many items, and an exact way to evaluate observable survey inequalities.
+
+[A second check of the nine-chore EFX certificate](nine-chores-replication/README.md) supplies an independent Python verifier and the successful replay of the original authors’ finite certificate.

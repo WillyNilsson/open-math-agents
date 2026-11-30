@@ -1,0 +1,1 @@
+48 coordinates, 24 vertices, affine dimension 22. All 144 opposite-parity facet scores verified exactly.

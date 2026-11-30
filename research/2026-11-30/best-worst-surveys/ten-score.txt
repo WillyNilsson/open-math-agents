@@ -1,0 +1,2 @@
+Ten-menu score on all 10! rankings. Counts by score 0–6: [845268, 921152, 915308, 594488, 267748, 67240, 17596]
+Sharp bound = 6 ; total = 3628800 ; score shift = 0

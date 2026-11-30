@@ -1,0 +1,10 @@
+2 alternatives: 6 complete signed-score histograms match
+3 alternatives: 10 complete signed-score histograms match
+4 alternatives: 16 complete signed-score histograms match
+5 alternatives: 12 complete signed-score histograms match
+6 alternatives: 8 complete signed-score histograms match
+7 alternatives: 4 complete signed-score histograms match
+8 alternatives: 2 complete signed-score histograms match
+9 alternatives: 1 complete signed-score histograms match
+6 alternatives: 57 menus, 165 exact compatible menu/model checks; smallest refuting panel 3; sum 6/2 > 2
+10 alternatives: 1013 menus, 10018 exact compatible menu/model checks; smallest refuting panel 10; sum 40/6 > 6

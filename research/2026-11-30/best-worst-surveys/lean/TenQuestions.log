@@ -1,0 +1,4 @@
+'TenQuestions.hit_implies_disagreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenQuestions.ten_probes_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenQuestions.ten_menu_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenQuestions.no_distribution_matches_ten_questions' depends on axioms: [propext, Classical.choice, Quot.sound]

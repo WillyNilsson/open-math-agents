@@ -1,0 +1,5 @@
+'BestWorstChoice.ThreeBlock.triangle_contraction' depends on axioms: [propext, Quot.sound]
+'BestWorstChoice.ThreeBlock.maximum_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BestWorstChoice.ThreeBlock.digit_unique' depends on axioms: [propext, Quot.sound]
+'BestWorstChoice.ThreeBlock.leadingPosition_of_bounds' depends on axioms: [propext, Quot.sound]
+'BestWorstChoice.ThreeBlock.decode_all_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

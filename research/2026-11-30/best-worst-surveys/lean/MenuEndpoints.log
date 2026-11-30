@@ -1,0 +1,4 @@
+'BestWorstChoice.MenuEndpoints.endpoints' depends on axioms: [propext]
+'BestWorstChoice.MenuEndpoints.fixed_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BestWorstChoice.MenuEndpoints.menu_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BestWorstChoice.MenuEndpoints.all_menu_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
