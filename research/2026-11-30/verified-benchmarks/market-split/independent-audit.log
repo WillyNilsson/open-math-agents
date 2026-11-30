@@ -1,0 +1,8 @@
+Upstream: ZIB-AOPT/QOBLIB @ 55384509a610f040bea517a6c16079ce5c4edf0d
+Allocations SHA-256: 65ed5d8adcc904f2821d59443e5916523833db88283c085274152c14dc90015b
+156 official instance Git blobs matched.
+156 independently checked allocations, 1404 exact integer equalities.
+156 correct allocations accepted after replacement of all input comments by a false solution.
+12480 / 12480 one-bit mutations were rejected.
+156 / 156 balanced row-swap negative controls were rejected.
+96 recovered allocations equal the planted allocation in 96 original comments.

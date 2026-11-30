@@ -23,3 +23,5 @@ For Adamczak’s question, the additional [registry statement](https://github.co
 ## Exact answers with public verification protocols
 
 [Switch scheduling, equational logic and register machines](verified-benchmarks/README.md) collects three exact 100-configuration lower bounds that close the sparse QOBLIB benchmark, seven counterexamples accepted on replay by the SAIR Lean judge, and exact register-machine proofs. Each result includes its original problem source, a reproducible check and the scope of its verification.
+
+[Which QOBLIB Market Split instances share an allocation?](verified-benchmarks/market-split/README.md) gives the sharp maximum at each of thirteen sizes, the complete classification of same-width triples, and Lean-checked feasible solutions for the full benchmark. [Dimension-six quantum measurement replay](verified-benchmarks/quantum-measurements/README.md) records our check of an earlier published proof archive.

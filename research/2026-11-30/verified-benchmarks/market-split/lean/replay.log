@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Allocations SHA-256: 65ed5d8adcc904f2821d59443e5916523833db88283c085274152c14dc90015b
+Group03.lean: 12 feasibility theorems, 36 equations, no axioms; source sha256 56219a6dabd9053dd4493891a3b90f699c0c598420cdee08ccec8c7cf9cf34bd
+Group04.lean: 12 feasibility theorems, 48 equations, no axioms; source sha256 f395bb90164b0f0c9afe77048bbed579add49d27ff4b92b37c4c99551818089e
+Group05.lean: 12 feasibility theorems, 60 equations, no axioms; source sha256 e62de41c68583b9266ba1d3be56eead9fcf0c28ca115055ad132a89187f4d4d3
+Group06.lean: 12 feasibility theorems, 72 equations, no axioms; source sha256 ae4ad8d7bc15f2a30dc4007dee8bccc525042cd23858986dda1d20825b33dd16
+Group07.lean: 12 feasibility theorems, 84 equations, no axioms; source sha256 826533bf9ed32331df475a01ba72fa211b0a8fd8d558c9601cae767d2a71f4f8
+Group08.lean: 12 feasibility theorems, 96 equations, no axioms; source sha256 73aba5d591835033a3aa74296696956aebf9b954df0cacd163c6b23f19fcce83
+Group09.lean: 12 feasibility theorems, 108 equations, no axioms; source sha256 0bfea10b17008cf89d86470992be5f6f31e43bdcaca18c5260c89cdfc3820aec
+Group10.lean: 12 feasibility theorems, 120 equations, no axioms; source sha256 f630c2516fc0da8c8c2c45508b229a8c21babfc0f689f4b022f2271d6d979c59
+Group11.lean: 12 feasibility theorems, 132 equations, no axioms; source sha256 91ed2442fe29b32db4670e5db6e3655c702d5990ba81d714313c8c981d1af510
+Group12.lean: 12 feasibility theorems, 144 equations, no axioms; source sha256 a2c87af7fe030d655c0fe8992b9119c4f67525c6c26e6a045c02c9be9e814e65
+Group13.lean: 12 feasibility theorems, 156 equations, no axioms; source sha256 424dfd169240e8cce2ff60550dc934a50451bbf804b4a579535e2022e7c45570
+Group14.lean: 12 feasibility theorems, 168 equations, no axioms; source sha256 5fc1dd0a9ae23969535d309a8f740551425ae24061c0f01a7981e38387b3e437
+Group15.lean: 12 feasibility theorems, 180 equations, no axioms; source sha256 78337804f1ca60ba1e85ac33053a7093cecb314f18c09ac93f1ea328e03f6b81
+PASS: 156 explicit existence theorems; 1404 exact row equations.
