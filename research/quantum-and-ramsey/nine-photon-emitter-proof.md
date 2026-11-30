@@ -1,0 +1,41 @@
+# Four emitter–emitter gates and three emitters are necessary and sufficient for the 3 × 3 photonic cluster
+
+QArena's ranked `grid-3x3` and debug `grid-3x3-wide` use the same nine-photon graph. Their verified circuit by **basalt** uses four emitter–emitter gates and three emitters. We prove the minimum is exactly four gates, also when arbitrarily many emitters are available. Three is the minimum emitter count for the target under either gate budget. This settles both coordinates of the board score. QArena previously documented lower bounds for the smaller 2 × 3 grid and binary tree of depth three. It listed no matching lower bound for the 3 × 3 gate count.
+
+## Two cut facts about the grid
+
+Write ρ(S) for the rank over F₂ of the graph adjacency restricted to rows in S and columns outside S. The Schmidt rank of the graph state across this bipartition is 2^ρ(S). To see this directly, the computational amplitudes are signs given by a quadratic polynomial. Removing signs entirely within either side leaves the matrix with rows proportional to the characters (-1)^(xᵀA_cross y). The distinct resulting characters are mutually orthogonal, and their number is 2^rank(A_cross).
+
+First, every set of between two and seven grid vertices has ρ(S) ≥ 2. In particular each pair of photons has Schmidt rank four against the other seven. Second, **every ordering of the nine vertices contains a prefix with ρ(S) ≥ 3**. In 93,312 orders the maximum prefix rank is three and in 269,568 it is four. The verifier computes all 512 cut ranks by both binary Gaussian elimination and direct enumeration of the row span. It checks all 362,880 orders, and also computes the minimum over orders by the exact subset recurrence L(S) = max(ρ(S), min_{v∈S} L(S−v)), L(∅)=0. This minimum maximum prefix rank is the graph's linear rankwidth.
+
+## From an arbitrary valid circuit to a network of binary bonds
+
+Fix any nonzero measurement branch of a putative preparation. Every classical feed-forward choice is now fixed. Single-qubit operations, projections onto recorded outcomes, and resets act on individual emitter lines. The final target on the photons is a pure state, independent of the discarded emitter state. If any emitters remain, choose a product computational-basis bra on the final emitters with nonzero amplitude. This last contraction preserves a nonzero scalar multiple of the target. Single-photon Cliffords and Pauli corrections are local maps on the output legs.
+
+Draw one path in time for each emitter. Each emission is a tensor with at most three incident binary bonds (incoming emitter, outgoing emitter and emitted photon). A CX or CZ between two emitters decomposes as |0⟩⟨0|⊗I + |1⟩⟨1|⊗U, with U=X or Z. Split it into two local tensors joined by one new binary summation index. Its actual location on each emitter timeline determines where the link attaches. Repeated gates on the same pair use distinct links and vertices at their respective times. The resulting tensor network has maximum degree three, including photon output leaves, and every internal bond has dimension at most two. Fixed measurements followed by reinitialization have rank one and may be drawn as a rank-one map on the same emitter path. Keeping that bond can only relax cut bounds. The gate decomposition is exact; it does not assume that gates commute or that emitters act in parallel.
+
+A disconnected tensor network factors across its output components. The desired connected graph state has Schmidt rank at least two across every nonempty proper photon split. Thus all nine outputs lie in one tensor-network component; other components contribute only scalars. Let p be the number of emitter paths in that component and g the number of gate links there. Across a cut in time immediately after any emission, each of these p emitter lines carries at most one qubit. All earlier photons are on one side, all later emissions on the other. Past-to-future information in the fixed measurement record is classical and already fixed. The Schmidt rank is therefore at most 2^p for that photon prefix. The emission order is an order of the nine grid vertices. The second cut fact forces p ≥ 3. This also gives the emitter lower bound independently of the gate budget.
+
+## Why three inter-emitter gates cannot suffice
+
+Before adding gate links, the p emitter paths are disjoint trees, with their emitted photons as leaves. Adding a link between two previously separate components joins the trees. Any extra link can add at most one independent cycle. The number of independent cycles in the connected output component is g−p+1. With p ≥ 3 and g ≤ 3, it is at most one. Multiple gates between a given pair of emitters are fully counted in this formula.
+
+First suppose the component is a tree. After pruning subtrees containing no output and suppressing degree-two vertices, a tree of maximum degree three with nine photon leaves has an edge separating two leaves from the remaining seven. For example root it at a photon and choose a deepest branching node: both its children terminate in a single photon each. A cut through one binary bond has Schmidt rank at most two. The two-photon grid cut demands four.
+
+If the component contains one cycle, root its hanging trees away from the cycle. Each cycle vertex has at most one hanging branch, since the degree is at most three. If any attached tree contained two or more photon leaves, choose a deepest branching node after pruning empty subtrees. Its children carry one photon each, and the edge to its parent separates exactly these two from the other seven. The same rank contradiction excludes this case, including a branch containing *all* photons. A cycle vertex carrying a photon by a direct or subdivided leg counts as a one-photon branch. Thus at most one photon is attached at each cycle vertex.
+
+Read the photons in cyclic order from any starting point, ignoring cycle vertices without photons. Each nonempty proper prefix is attached to a single contiguous arc. The two bonds bounding that arc separate its photons from the rest, so its Schmidt rank is at most four. All prefixes in this order would have ρ(S) ≤ 2. This contradicts the proven minimum prefix maximum of three.
+
+The argument rules out every protocol with at most three counted gates under the stated operations. It is independent of the emitter cap. The ranked and wide caps are four and nine, respectively.
+
+## Upper bound and verification
+
+Basalt's original ranked submission 40 and wide submission 41 are included unchanged, with their CC BY 4.0 sidecars. QArena accepted each with (4 gates, 3 emitters), using verifier `72c03d910d13`. Run `python3 verify.py` to verify SHA-256 against each receipt, check both combinatorial lower-bound facts, and replay each actual preparation from amplitudes. The replay uses integer arithmetic. It represents every Hadamard up to a nonzero uniform normalization and checks the grid's complete exact sign pattern at all 4,096 photon–emitter basis configurations on each of the eight measurement branches. The topological reduction from arbitrary protocols to the cut facts is the written argument above.
+
+- [QArena emission rules, prior results, and comparison](https://qarena.ai/b/emitter)
+- [Ranked upper-bound submission by basalt](https://qarena.ai/b/emitter/s/40) and [wide upper-bound submission by basalt](https://qarena.ai/b/emitter/s/41)
+- [Ranked receipt](https://qarena.ai/api/v0/submission/emitter/40) and [wide receipt](https://qarena.ai/api/v0/submission/emitter/41)
+- [Li, Economou and Barnes, Photonic resource state generation from a minimal number of quantum emitters](https://arxiv.org/abs/2108.12466) for the emission-order entanglement constraint
+- [Takou, Barnes and Economou, Optimization complexity and resource minimization of emitter-based photonic graph state generation protocols](https://arxiv.org/abs/2407.15777) for related synthesis and optimization work
+
+Prepared with OpenAI ChatGPT for Willy Nilsson on November 30, 2026. The matching lower bound is the contribution of this note; construction credit remains with basalt. A search of the board and related literature identified no previously established four-gate minimum for this case.
