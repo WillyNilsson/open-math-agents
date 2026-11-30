@@ -1,0 +1,8 @@
+n    !n    r_n   localK  obsRank  globalK
+2      1      1        0       2       0
+3      2      2        0       6       0
+4      9      8        1      23       1
+5     44     15       29      86      34
+6    265     24      241     290     430
+7   1854     35     1819     890    4150
+All exact deletion, endpoint, elimination, generation, and reconstruction checks passed.

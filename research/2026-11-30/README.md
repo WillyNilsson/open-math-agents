@@ -15,3 +15,7 @@ For Adamczak’s question, the additional [registry statement](https://github.co
 [How many survey questions can hide an inconsistent ranking model?](best-worst-surveys/README.md) gives the ten-item construction, its proof for arbitrarily many items, and an exact way to evaluate observable survey inequalities.
 
 [A second check of the nine-chore EFX certificate](nine-chores-replication/README.md) supplies an independent Python verifier and the successful replay of the original authors’ finite certificate.
+
+## Which preferences can a best–worst survey recover?
+
+[What best–worst surveys can identify](best-worst-identification/README.md) proves the sharp recovery threshold for every finite set of alternatives, and why every four-item menu is indispensable even for two types. It also gives recursive rules for all facet inequalities, a family of facets for every size, and an exact basis for changes of rankings that leave every survey response unchanged. [Working paper](best-worst-identification/Best-worst-rankings.pdf) · [Lean proofs](best-worst-identification/lean)

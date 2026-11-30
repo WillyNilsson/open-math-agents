@@ -1,0 +1,3 @@
+'BestWorstChoice.FiveItems.population_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BestWorstChoice.FiveItems.all_menus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BestWorstChoice.FiveItems.all_menu_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

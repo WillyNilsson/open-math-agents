@@ -1,0 +1,130 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=20mm,bottom=21mm,left=23mm,right=23mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,microtype,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{RGB}{25,55,70}
+\definecolor{teal}{RGB}{5,94,88}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={What best-worst surveys can identify}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus .5pt}\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Best--worst survey design}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\newcommand{\sect}[1]{\par\medskip{\color{ink}\sffamily\bfseries\Large #1\par}\smallskip}
+\newcommand{\subh}[1]{\par\smallskip{\color{ink}\sffamily\bfseries #1\par}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\im}{\operatorname{im}}
+\begin{document}
+{\footnotesize\sffamily\color{teal} MATHEMATICAL PSYCHOLOGY \hfill WORKING PAPER \(\cdot\) 30 NOVEMBER 2026}\par
+\vspace{4mm}
+{\fontsize{27}{31}\selectfont\sffamily\bfseries\color{ink}What best--worst surveys\\can identify\par}
+\vspace{2mm}
+{\large A sharp threshold for recovering preferences, and recursive inequalities for testing a population model\par}
+\vspace{1mm}
+Consider a survey offering any subset of at least two items from a finite set. On each menu it records the \emph{joint} probabilities of the named best and worst items. A person is modeled by a strict ranking, and the population by an arbitrary distribution on rankings, common to all menus. Two questions arise. Can any such population produce the observed table? If it can, is that population uniquely determined? We address both questions for exact probabilities.
+
+\subh{The guaranteed recovery threshold}
+\begin{center}
+\begin{tabularx}{.96\linewidth}{@{}l X@{}}\toprule
+Number of items & Populations guaranteed to be uniquely identified\\\midrule
+Two or three & Every distribution on the possible rankings.\\
+Four & Every distribution supported on at most 11 rankings. Two different 12-ranking populations can agree.\\
+Five or more & Every distribution supported on at most 3 rankings. Two different 4-ranking populations can agree.\\\bottomrule
+\end{tabularx}
+\end{center}
+Uniqueness is against \emph{all} distributions, including competitors with unrestricted support. With at least five items, the guarantee for three ranking types already follows from menus of size at most four. Every individual four-item menu is indispensable, even to guarantee recovery of two types.
+
+\subh{Two populations that even an ideal survey cannot distinguish}
+Each column is a population with equal weights. A word lists items from favorite to least favorite.
+\begin{center}
+\begin{tabular}{@{}cc@{}}\toprule Population 1 & Population 2\\\midrule
+\texttt{EABCD} & \texttt{EABDC}\\
+\texttt{EBADC} & \texttt{EBACD}\\
+\texttt{ABDCE} & \texttt{ABCDE}\\
+\texttt{BACDE} & \texttt{BADCE}\\\bottomrule\end{tabular}
+\end{center}
+All eight types are different. Across every one of the 26 menus, the two columns give exactly the same probabilities of every ordered best--worst response. Page 2 proves the general threshold. Pages 3--5 give the observable-inequality result, its relation to established polyhedral methods, and a family of actual facets. The general construction is finite. We computed the complete catalog through four items.
+
+\newpage
+\sect{Proof of the recovery threshold}
+For two or three items a full-menu report specifies the entire ranking. For four items write \(w(abcd)\) for the discrepancy between two populations on that ranking. Equal full-menu responses imply \(w(abcd)+w(acbd)=0\). Equal responses on the menu \(\{a,b,c\}\), with \(a\) best and \(c\) worst, give
+\[
+ w(dabc)+w(adbc)+w(abdc)+w(abcd)=0.
+\]
+The two middle terms cancel by the full-menu equation. Hence moving the last item to the front reverses the discrepancy, as does interchanging the middle two positions. A four-cycle and that adjacent transposition generate the symmetric group. The discrepancy is consequently a constant times permutation parity. Conversely this parity vector gives zero on every menu: the two interior positions cancel on the full menu, the four insertion positions cancel on each triple, and exchanging the two omitted labels pairs the completions of each binary report. This is the one-dimensional dependence in Doignon's four-item theorem [2].
+
+A nonzero parity discrepancy has twelve entries of each sign. A population of at most eleven types cannot supply twelve negative changes from its weights. The uniform even and odd populations give the matching counterexample.
+
+Now let a population \(\mu\) on any number of items have at most three types, and suppose \(\nu\) has the same responses. Restrict the two populations to any four items. The restricted \(\mu\) still has at most three types, so their distributions on the \emph{full local rankings} agree by the four-item result. The same is immediate on smaller sets. Encode each full ranking by its binary comparison bits. Every pair of bits uses at most four items. Thus all one-bit and two-bit laws agree under \(\mu,\nu\).
+
+Three distinct binary strings can be separated by two bit coordinates. Choose a coordinate that divides the three strings, then a coordinate distinguishing the two that were still together. Call these bits \(A,B\). Only three of the four cells of \((A,B)\) are occupied, and their probabilities agree under both populations. On three corners of a square the indicator of any one corner equals an affine function of \(A,B\). Therefore for any further comparison bit \(C\), the expectation of \(C\) times that indicator is fixed by the moments of \(C,CA,CB\). It is either zero or the entire cell mass under \(\mu\), and hence under \(\nu\). Each cell therefore carries the same full ranking and the same weight. For two types use one separating bit; for one type the comparisons are deterministic.
+
+For sharpness with five items use three binary switches: the position of \(E\) at the first or last position, the internal order of \(A,B\), and the internal order of \(C,D\). Keep the \(A,B\) block ahead of \(C,D\). The two columns on page 1 are the even and odd \emph{switch} populations. A menu omitting \(E\) cannot read its position. A menu containing \(E\) has one endpoint fixed by that position. Its other endpoint depends on at most one pair switch once the position is fixed. Both parity populations therefore have the same response law. Appending any number of fixed bottom items preserves equality: menus crossing into those items reveal at most the old best and a fixed worst. \(\square\)
+
+\subh{Every four-item survey question is necessary}
+Choose any quartet \(A,B,C,D\). Give equal weights to \(ABCD,BADC\) in one population and \(ABDC,BACD\) in another. Append every outside item to each ranking in the same fixed order. Only the exact quartet reads both pair orientations: a smaller menu inside it misses a pair member, while a menu with an outsider has a fixed worst and reads at most one orientation. The quartet distinguishes the populations. Any menu design guaranteeing recovery of two types must therefore include all \(\binom n4\) four-item menus, even if larger menus are available.
+
+\newpage
+\sect{All valid data, conditioned on the observed endpoints}
+Marley's 2006 question asks for an affine description of model predictions [1,2]. Let \(P_n\) be the convex hull of all ranking response vectors. A facet is a supporting face of codimension one relative to its affine hull. The following finite rule produces the affine hull and each distinct facet in observable coordinates. Its cost can grow rapidly.
+
+Write \(\lambda_i=p_X(a,b)\) for the \emph{observed} full-menu probability of endpoints \(i=(a,b)\), and \(y\) for all the proper-menu coordinates. There are \(t=n(n-1)\) endpoint classes. Conditional on \(i\), the ranking between \(a\) and \(b\) is an arbitrary ranking \(\sigma\) on the other \(n-2\) items. Let \(Q_i(\sigma)\) be its proper-menu response vector. A menu containing neither endpoint has the child response. A menu containing both has fixed endpoints. With only \(a\) present, use the child's worst marginal; with only \(b\) present use its best marginal. Singleton inner menus give deterministic answers.
+
+Let \(P_i=\operatorname{conv}\{Q_i(\sigma)\}\). Conditional mixing gives the exact fiber
+\[
+   \lambda_i\ge0,\quad \sum_i\lambda_i=1,\qquad y\in\sum_i\lambda_i P_i .
+\]
+Here the weighted sum consists of one freely chosen point of each scaled set, added together. For each \(i\) choose one ranking response \(c_i\) in that class. Set \(L_i=\spn(P_i-c_i)\), \(L=\sum_i L_i\), and \(d=\dim L\). The affine hull is \(\sum\lambda_i=1\) and \(z=y-\sum\lambda_i c_i\in L\): differences inside classes span \(L\), and differences between reference points give \(t-1\) independent endpoint directions.
+
+\subh{The facet rule}
+Use any rational system of \(d\) coordinates on \(L\). From all within-class differences \(Q_i(\sigma)-Q_i(\tau)\), take every \(d-1\) linearly independent choices. For each set take both primitive perpendicular covectors \(u\). When \(d=1\), use the empty set; when \(d=0\), skip this step. For each \(i\) set \(h_i=\max_{\sigma} u(Q_i(\sigma)-c_i)\). Keep \(u\) if the differences among maximizers within their respective classes together span dimension \(d-1\). Deduplicate signed directions. Each retained inequality is
+\[
+                         u(z)\ \le\ \sum_i\lambda_i h_i.
+\]
+Also include \(\lambda_i\ge0\) when \(\sum_{j\ne i} L_j=L\). This last condition holds in this model for every \(i\) (see the accompanying endpoint proof).
+
+\subh{Why this exhausts the facets}
+A tight face meeting all endpoint classes has dimension \(t-1\) plus the rank of the tight within-class differences. Thus the rank test is exact and every such facet contributes a listed perpendicular. The class offsets are forced by equality on every class. A face missing two classes has dimension at most \(t-3+d\). A facet missing one class must be the face \(\lambda_i=0\), whose dimension is \(t-2+\dim\sum_{j\ne i}L_j\). These cases prove the rule in the affine hull. This is an application of Cayley and Minkowski-sum geometry [3].
+
+\newpage
+\sect{A recursion directly from smaller inequalities}
+A second construction builds observable inequalities from the actual facets for \(n-2\) items. It explains why checking arbitrary integer score directions can be replaced by a finite positive-dependence test. The underlying cone duality and extended-formulation principles are classical [4].
+
+Include the population mass as an extra coordinate, form the cone over each probability polytope, and use intrinsic coordinates on its span. For zero or one item the cone is the nonnegative line. Suppose the child cone \(C\) has been constructed and has nonnegative facet forms \(f_1,\ldots,f_s\). From each endpoint class the local response map of page 3 maps a child mass and probabilities linearly into the parent. Write \(A\) for the full-row-rank matrix combining these maps in intrinsic parent coordinates. Then the parent cone is \(A(C^t)\). Its affine equations follow from membership of the augmented observation vector in the column span of the original response map and requiring mass one.
+
+Make a matrix \(Z\) whose columns are the \(f_j\) in their separate endpoint blocks. Take a matrix \(H\) whose rows span \(\ker A\) after transposition of the kernel vectors. A parent linear form \(u\) is valid precisely when
+\[
+                 A^\top u=Z\alpha,\qquad \alpha\ge0 .
+\]
+This is the elementary dual cone of a product. The right-hand side is of the required form exactly when \(HZ\alpha=0\). Every nonnegative dependence among the columns of \(HZ\) is a conic combination of \emph{minimal positive dependences}. Indeed, inside its support take a smallest positive dependence. This has a one-dimensional kernel on its support, since otherwise a signed perturbation could reach a zero coordinate while remaining nonnegative. Subtract a positive multiple so that at least one coordinate vanishes and iterate.
+
+Enumerate subsets of at most \(1+\rank(HZ)\) columns with one-dimensional kernel and a strictly positive kernel vector. Solve \(A^\top u=Z\alpha\) for each. The results generate all valid forms. To retain exactly the facets, keep the directions for which the span of tight child rays mapped into the parent has codimension one. Normalize positive multiples and remove duplicates. On the mass-one slice this gives the desired inequalities. For augmented observations \(x=(1,p)\), let \(U\) embed intrinsic coordinates in the observation space. Pick independent rows \(R\) and put \(D=(U_R)^{-1}\). The observable equations are \(x=UDx_R\) and the inequalities are \(u^\top D x_R\ge0\). All computations use exact rational arithmetic.
+
+\subh{Numerical checks and scope}
+Two exact implementations recover the two facets on two items, six on three, and all 144 of Doignon's facets on four. At four items the endpoint rule gives 12 endpoint facets and 132 facets meeting every class. At five items there are 160 response coordinates and affine dimension 85, consistent with the general dimension formula of \href{https://arxiv.org/abs/2608.25558}{Mallahi-Karai and Salamat (2026)}. The positive-dependence matrix has 120 columns and rank 34. The code verifies the eight-column example on page 5. We have not enumerated all five-item facets. Both procedures may use factorially many internal responses; neither establishes a practical complexity bound.
+
+\newpage
+\sect{A concrete facet beyond four alternatives}
+For \(a,b\in S\subseteq X\), define the observable alternating sum
+\[
+        q_S(a,b)=\sum_{S\subseteq T\subseteq X}(-1)^{|T|-|S|}p_T(a,b).
+\]
+In a ranking with \(a\) above \(b\), the menus producing these endpoints are exactly the subsets of the interval from \(a\) to \(b\) that contain both. Inclusion--exclusion therefore makes \(q_S(a,b)\) the probability that this interval has item set exactly \(S\). For distinct \(a,b,c,d\), with other items allowed, the inequality
+\[
+                 q_{abc}(a,b)+q_{acd}(d,a)\ \ge\ q_{abcd}(d,b)
+\]
+has an immediate interpretation. A consecutive four-letter word with endpoints \(d,b\) and interior \(\{a,c\}\) is either \(dacb\) or \(dcab\). The former contains \(acb\) and the latter \(dca\). At five items exactly 112 out of 120 rankings give equality. Their affine dimension is 84 in an 85-dimensional polytope, so the inequality is a facet. It uses all five items: a strict support depending on four alone would have size divisible by five, since the fifth has five insertion positions. Here the size is eight.
+
+\subh{Facet lifting to all sizes}
+Call the nonnegative difference between the two sides \(f\). It is zero or one on rankings. At four and five items, signed trades show that the observable functions vanishing wherever \(f=0\) are precisely the multiples of \(f\). An independent rank calculation verifies the five-item case. For a larger item set let \(g\) be any observable affine function vanishing there. Keep a prefix and suffix fixed, and permute four distinguished singleton blocks together with at most one nonempty block of fillers whose internal order is fixed. On this family \(g\) is an observable score for the four or five blocks: a menu reads its first and last occupied blocks, or just one such block if the fixed prefix or suffix supplies an endpoint. Contiguity of distinguished letters is preserved. Hence \(g\) takes one common value on the strict configurations in this family.
+
+In every strict ranking, one of \(acb,dca\) is consecutive. The fourth letter can be separated by a single block of fillers. Permute these four or five blocks to make the canonical strict word \(acbd\), keeping the fillers in their relative order. Slide that word past one filler at a time by the same argument. Finally, to interchange adjacent fillers \(x,y\), consider the eight rankings obtained by flipping each of \((a,c),(b,d),(x,y)\) in the word \(acbdxy\), with the rest fixed. Every menu misses at least one of these three changes in its response, so the alternating sum of every observable score is zero. Only the core \(acbd\) is strict, giving \(g(acbdxy)=g(acbdyx)\). All strict rankings therefore have one common value under \(g\). Thus \(g\) is a multiple of \(f\), which proves the asserted codimension and facet property for every \(n\ge4\).
+
+{\footnotesize
+\subh{References and verification}
+[1] A. A. J. Marley and J. J. Louviere, \href{https://doi.org/10.1016/j.jmp.2005.05.003}{Some probabilistic models of best, worst, and best--worst choices} (2005). \href{https://archive.dimacs.rutgers.edu/Workshops/RandomUtility/abstracts.html}{2006 problem presentation}.
+[2] J.-P. Doignon, \href{https://doi.org/10.1016/j.jmp.2023.102769}{The best-worst-choice polytope on four alternatives} (2023).
+[3] B. Huber, J. Rambau and F. Santos, \href{https://doi.org/10.1007/s100970050003}{The Cayley Trick} (2000).
+[4] E. Balas, \href{https://doi.org/10.1016/S0167-5060(08)70342-X}{Disjunctive programming} (1979).
+Compiled in Willy Nilsson's research workspace with ChatGPT assistance. The working paper has not undergone peer review. The accompanying repository identifies the scope of the Lean files and exact enumerations.}
+\end{document}

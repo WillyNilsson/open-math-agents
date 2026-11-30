@@ -1,0 +1,5 @@
+120 rankings, 160 best–worst events, observation rank 86.
+30 cube trades have rank 29; 10 lifted parity trades have rank 9.
+All 40 trades are invisible and their union spans the full rank-34 kernel.
+29 cubes and the 5 front lifts have a 34-by-34 minor of determinant +1.
+They give a basis of the complete integer kernel as well as the real kernel.

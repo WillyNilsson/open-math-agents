@@ -1,0 +1,35 @@
+# The full-menu endpoint decomposition
+
+Work with all menus on a finite alternative set X and their ordered best–worst probabilities. Write I for all ordered pairs (a,b) of different members of X and let t=|I|. For a deterministic ranking with best a and worst b, its restriction to Y=X minus {a,b} is an arbitrary strict ranking on Y. Denote the vector of the original proper-menu responses by Q_i(σ), where i=(a,b) and σ is the inner ranking.
+
+There is an explicit affine map from the inner best–worst polytope to this proper-menu vector. A menu containing neither endpoint has its original inner response. A menu containing both has response (a,b). If a alone occurs, its companion is the worst remaining inner item, whose law is a column sum of the inner joint response. If b alone occurs the other law is the corresponding best marginal. Empty and singleton inner restrictions have the uniquely prescribed response whenever needed. Including all inner menus recovers the input, so the affine map is injective. For an inner universe of size 0 or 1 use a point with the unique ranking.
+
+Let $P_i$ be the convex hull of $Q_i(σ)$. Let $c_i$ be one of those vectors and $L_i$ the linear span of the within-fiber differences. Put $L=\sum_i L_i$ and $d=\dim L$. In the full-menu coordinates write $λ_i=p_X(a,b)$. Write y for the proper-menu coordinates. The entire affine hull is given by
+
+$$\sum_i λ_i=1,\qquad y-\sum_i λ_i c_i\in L.$$
+
+Indeed, subtracting a reference vertex in each color spans $\{0\}\times L$, and the differences between the t reference vertices have t−1 independent color components. Thus the affine dimension is $t-1+d$. For any nonnegative normalized observed $λ$, feasibility is exactly $y\in\sum_i λ_i P_i$. This follows by conditioning on the endpoints and, conversely, mixing conditional rankings with those observed weights.
+
+## A finite rule indexing the actual facets
+
+Take the finite list E of all differences $Q_i(σ)-Q_i(τ)$ within individual fibers. Build a rational coordinate selector $R$ whose restriction to L is a vector-space isomorphism onto $\mathbb R^d$, taking the rational span onto $\mathbb Q^d$. The pivot coordinates in an integer basis for L give such a selector. For each selection of d−1 independent vectors from RE, form the two nonzero primitive integer covectors u perpendicular to their span. One can use signed maximal minors and divide by their common gcd. Deduplicate signed rays and use the empty tuple when $d=1$. With $d=0$ there are no such rays.
+
+For such u define $v_{iσ}=R(Q_i(σ)-c_i)$ and $h_i=\max_σ u v_{iσ}$. Mark the σ attaining $h_i$. Keep u precisely when the marked differences within colors together have rank $d-1$. Output
+
+$$uR\!\left(y-\sum_i λ_i c_i\right)\le\sum_i λ_i h_i.$$
+
+These are exactly the facets meeting every endpoint fiber. On the hyperplane of equality the available rankings within color i are exactly the marked ones. The affine dimension of the face is $t-1$ plus the rank of the marked differences, by the same reference-vertex argument as above. Conversely, in an exposed face meeting all colors, the offsets in λ are fixed, up to the affine-hull equations, by the requirement of attaining equality on each color. A supporting normal annihilates all marked differences. For a facet those differences span a subspace of codimension one in L, so this normal appears on the enumeration list. Different signed rays give distinct facets.
+
+A face omitting two or more colors has dimension at most $t-3+d$. A facet omitting one color i must equal the face $λ_i=0$, because this supporting face already contains it. Its dimension is $t-2+\dim(\sum_{j\ne i}L_j)$. All the inequalities $λ_i\ge0$ are in fact facets.
+
+For that last assertion, the inner rankings are connected by adjacent swaps; the corresponding proper-menu differences span $L_i$. Write one as swapping x,y in $(a,P,x,y,Q,b)$. When Q is nonempty take its last letter q. Make three binary choices: put a globally first or last, flip the adjacent x,y pair, and flip the adjacent q,b pair in the remaining list. The eight resulting prediction vectors have signed alternating sum zero. On a menu without a only the pair flips matter. If a is present it supplies one endpoint; after fixing a's position the other endpoint can only depend on one of the two pair flips, since the first or last occupied block is fixed by the menu. The alternating sum therefore vanishes for each response coordinate. Among the four rankings with a first, pair off by the x,y flip, giving the desired difference and one from the endpoint fiber (a,q). Among the four with a last, pair off by the q,b flip, preserving the first endpoint even when x,y are at the start. Thus the desired difference lies in the span of other fibers. Reversal handles Q empty with P nonempty. These cases exhaust n≥5. For n=4 the alternating sum of all 24 ranking vectors is zero. For every observed ordered endpoint pair on a given menu, the positive and negative completions cancel. This can be seen directly for menu size four (swap the interior two), three (the missing item has four possible insertion positions, with alternating signs), and two (relabel the two absent alternatives). Within each full-menu fiber the two rankings have opposite signs. This expresses its segment difference in terms of the other eleven. For n≤3 all fibers are points.
+
+Everything in this facet prescription is a finite integer determinant, a comparison of integers, or an observable affine expression. It yields an irredundant system relative to the affine hull. The number of candidate flats can be enormous; this construction gives no polynomial-delay or practical unrestricted enumeration claim. Geometrically the marked-faces rule is the familiar Cayley/Minkowski common-normal-fan principle. The reduction by conditioning on the observed grand-menu endpoints, the explicit smaller-alternative coordinate maps and the all-vertical-facets argument are particular to the survey model.
+
+## An explicit genuinely five-item facet
+
+For S containing a,b define $q_S(a,b)=\sum_{S\subseteq T\subseteq X}(-1)^{|T|-|S|}p_T(a,b)$. Inclusion–exclusion makes it the probability that S is exactly a consecutive block in the underlying ranking with endpoints a,b. On X={a,b,c,d,e},
+
+$$q_{abc}(a,b)+q_{acd}(d,a)-q_{abcd}(d,b)\ge0.$$
+
+A consecutive four-letter block with endpoints d,b is either dacb or dcab. The former contains acb, the latter dca. This proves validity. The independent script verifies all 120 rankings and computes ranks over the integers. In 160 observable coordinates the full affine dimension is 85 and the tight affine dimension 84. Exactly eight rankings have positive slack, all equal to one. A score on any four-item subuniverse has a positive support size divisible by five, since the omitted item has five possible insertion positions. This proves that the facet is genuinely five-item. The count also differs from that of every single five-item-system Block–Marschak nonnegativity inequality (their strict supports have sizes 24, 6 or 4).

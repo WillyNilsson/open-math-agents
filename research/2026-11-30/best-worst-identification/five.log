@@ -1,0 +1,14 @@
+Five items, 120 rankings, 160 response coordinates.
+Full affine dimension = 85 ; tight affine dimension = 84
+Scores among all rankings: {0: 112, 1: 8}
+Nonzero coefficients of the affine facet:
++1 p[abc](a,b)
++1 p[acd](d,a)
+-1 p[abcd](a,b)
+-1 p[abcd](d,a)
+-1 p[abcd](d,b)
+-1 p[abce](a,b)
+-1 p[acde](d,a)
++1 p[abcde](a,b)
++1 p[abcde](d,a)
++1 p[abcde](d,b)
