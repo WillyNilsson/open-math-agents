@@ -1,0 +1,17 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+The 676 entries match the Lean witness. E12820 holds on all 17,576 triples.
+Checked all 6,859 triples for the order-19 obstruction. Total weight is 6 modulo 9.
+Checking Algebra12820.lean
+Checking Coords12820.lean
+Checking Uniform12820.lean
+Checking OrbitCount.lean
+Checking Assemble12820.lean
+Checking E19Potential.lean
+Checking Exception12820.lean
+Checking E12820Witness.lean
+Checking Least12820.lean
+'Minimum12820.minimum12820' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minimum12820.minimum33419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minimum12820.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+All nine modules rebuilt. Both minima and the general lower bound passed.
