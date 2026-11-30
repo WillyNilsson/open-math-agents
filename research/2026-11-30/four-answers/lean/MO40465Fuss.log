@@ -1,0 +1,2 @@
+'MO40465.counts_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO40465.fuss_count_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]

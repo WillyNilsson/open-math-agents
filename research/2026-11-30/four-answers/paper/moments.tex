@@ -1,0 +1,32 @@
+\section{All moments of the shifted circular law}\label{mom}
+\noindent\textit{Radek Adamczak, December 2009.}
+Let $\nu_a$ denote the limiting distribution of the squared singular values of $X_n/\sqrt n-zI$, where the entries have the centered unit-variance circular-law normalization and $a=|z|^2$. Adamczak asked for an expression for its moments in binomial coefficients. For every $k\ge0$ one has
+\[
+ \boxed{\displaystyle \mu_k(a)=\int x^k\,d\nu_a(x)
+ =\frac{1}{k+1}\sum_{j=0}^k\binom{k+1}{j}\binom{2k}{k-j}a^j.}
+\]
+Thus the first three positive-order moments are $1+a$, $2+4a+a^2$ and $5+15a+9a^2+a^3$. At $z=0$ the moments are the Catalan numbers. At $|z|=1$, Vandermonde's identity gives $\mu_k(1)=\binom{3k+1}{k}/(k+1)$.
+
+\paragraph{Proof.} For the Stieltjes transform with the convention $m(w)=\int(x-w)^{-1}\,d\nu_a(x)$, the established shifted circular-law equation is
+\[
+ m(w)^{-1}=-w(1+m(w))+\frac{a}{1+m(w)}.
+\]
+This is equation (3.1) of Bourgade, Yau and Yin. The limit law has compact support. Hence $M(t)=\sum_{k\ge0}\mu_k(a)t^k$ satisfies $m(1/t)=-tM(t)$ near zero. Put $U=tM$. Substitution gives
+\[
+ U(1-U)^2=t(1+(a-1)U),\qquad U=t\Phi(U),\qquad \Phi(u)=\frac{1+(a-1)u}{(1-u)^2}.
+\]
+Lagrange inversion on the branch $U(0)=0$ gives $(k+1)\mu_k(a)=[u^k]\Phi(u)^{k+1}$. Now write $1+(a-1)u=(1-u)(1+au/(1-u))$. Expanding the last factor by the binomial theorem yields
+\[
+ [u^k]\Phi(u)^{k+1}=\sum_{j=0}^k\binom{k+1}{j}a^j[u^{k-j}](1-u)^{-(k+1+j)}.
+\]
+The remaining coefficient is $\binom{2k}{k-j}$, as asserted. For input variance $\sigma^2>0$, scaling multiplies the coefficient of $|z|^{2j}$ by $\sigma^{2(k-j)}$. This evaluates the moments of the limiting measure. Convergence of empirical moments of a given matrix ensemble may require additional integrability hypotheses.
+
+\paragraph{Formal verification.} The accompanying Lean proofs construct the unique normalized power series satisfying the displayed cubic and evaluate its coefficients at every order. After writing $U=tM$, they build $M$ by iteration from zero with $M\mapsto 1+t((a-1)M+2M^2-tM^3)$. Agreement through degree $k-1$ of two inputs forces agreement through degree $k$ of the outputs. Thus every coefficient stabilizes after finitely many iterations. The identification of this branch with the limiting probability law uses the published transform equation.
+
+\paragraph{Independent calculation.} A free-Wick expansion pairs opposite parities in an alternating word of length $n$ in a circular variable and its adjoint. Weight an unmatched letter by $v$ and put $P_0=1$. Separating the unmatched first letter from its possible partners gives
+\[
+ P_n=vP_{n-1}+\sum_{1\le j\le n/2}P_{2j-2}P_{n-2j}.
+\]
+For $n=2k$, the unmatched letters come in equal numbers of the two kinds, giving $\mu_k(a)=P_{2k}(\sqrt a)$. The accompanying integer computation agreed with all 3,321 coefficients for $0\le k\le80$.
+
+\smallskip\noindent\href{https://mathoverflow.net/questions/8558}{Adamczak's original question}\quad $\cdot$\quad\href{https://math.nyu.edu/~bourgade/papers/CircularBulk.pdf}{Bourgade, Yau and Yin, \textit{Local Circular Law for Random Matrices}}\quad $\cdot$\quad\href{https://lefttosolve.com/p/mo-8558}{Left to Solve listing}

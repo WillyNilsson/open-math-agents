@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=20mm,bottom=21mm,left=24mm,right=24mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,xcolor}
+\definecolor{ink}{RGB}{24,54,73}
+\definecolor{teal}{RGB}{12,98,85}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,pdfborder={0 0 0}]{hyperref}
+\hypersetup{pdftitle={Four answers to questions on matrices, tableaux, and root systems},pdfsubject={Mathematical proofs and verification notes}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 0.5pt}
+\setlength{\emergencystretch}{1.2em}
+\raggedbottom
+\begin{document}
+{\small\sffamily MATHOVERFLOW AND LEFT TO SOLVE \hfill NOVEMBER 2026}\par
+\vspace{7mm}
+{\sffamily\bfseries\color{ink}\fontsize{26}{29}\selectfont Four answers on matrices, tableaux,\\[2pt] and root systems\par}
+\vspace{2mm}
+A finite automaton can read a matrix two rows at a time. How complicated can the resulting generating function be? Grabowski's 2010 question has examples of every algebraic degree, all using the same small alphabet. Three further questions have answers through log-gas equilibria, root geometry, and power series.
+\vspace{1mm}
+
+\begin{tabular*}{\textwidth}{@{}l@{\quad}p{11.3cm}@{\extracolsep{\fill}}r@{}}
+\textbf{Posed}&\textbf{Question and result}&\textbf{Page}\\[3pt]
+2010 & \hyperref[matrix]{\textbf{Grabowski.} Every algebraic degree occurs for the kernel-weighted series and its value at the same rational point.} & \pageref{matrix}\\[5pt]
+2015 & \hyperref[shape]{\textbf{Stanley.} An explicit limiting curve for partitions maximizing the number of semistandard Young tableaux at fixed area.} & \pageref{shape}\\[5pt]
+2010 & \hyperref[roots]{\textbf{Adams.} A type-independent proof explains a Coxeter-number identity by orthogonal projection.} & \pageref{roots}\\[5pt]
+2009 & \hyperref[mom]{\textbf{Adamczak.} A finite binomial sum gives every moment of the squared singular values of a shifted circular-law matrix in the limit.} & \pageref{mom}
+\end{tabular*}
+\vspace{3mm}
+
+\includegraphics[width=\textwidth]{tableau-curves.png}
+
+{\small\textbf{Stanley's maximizing shapes.} In each panel the gray staircase is an exact maximizer found by exhaustive enumeration in a $12\times12$ square. The green curve is the limit for that area fraction. Rows run downward. At $\alpha=1/8$ the longest row first spans the full width in the limit.}\par
+\vspace{2mm}
+{\small\textbf{Verification.} The proofs are written out below. For the matrix construction, Lean verifies regular recognition by overlapping windows, the path-kernel and counting formulas, the Fuss--Catalan series identities, and both irreducibility arguments. For the fourth it verifies the all-orders binomial evaluation from the published transform equation. The paper supplies the connections to the original problems and the remaining arguments. Source files and rerun instructions accompany the paper.}
+\clearpage\input{grabowski}
+\clearpage\input{stanley}
+\clearpage\input{adams}
+\clearpage\input{moments}
+\end{document}

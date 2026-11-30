@@ -1,0 +1,64 @@
+\section{A geometric proof of Adams's identity}\label{roots}
+
+Jeffrey Adams reported a verification by Dynkin type in 2010 and asked for a conceptual proof. The argument here identifies each term in his identity with the squared length of an orthogonal projection. \href{https://mathoverflow.net/questions/38992}{Original question, MathOverflow 38992.}
+
+Let $R$ be an irreducible reduced crystallographic root system in a Euclidean space. Write $\alpha_1,\ldots,\alpha_r$ for the simple roots, $\theta$ for the highest root, and $\alpha_0=-\theta$. The marks $n_j$ satisfy
+\[
+ n_0=1,\qquad \sum_{j=0}^{r} n_j\alpha_j=0 .
+\]
+Delete a vertex $k$ with $n_k>1$ from the extended Dynkin diagram. Denote the remaining connected components by $D_i$, their root subsystems by $R_i$, their spans by $V_i$, and their Coxeter numbers by $h_i$. Roots from distinct components are orthogonal. The surviving simple roots form a basis of the ambient space, since the displayed relation spans the space of relations among the extended simple roots and its coefficient at $k$ is nonzero. Thus the $V_i$ give an orthogonal direct sum decomposition.
+
+\subsection*{Averaging over root lines}
+
+For any irreducible finite root system $S$ with a choice of positive roots $S^+$, put $\beta^\vee=2\beta/(\beta,\beta)$ and consider
+\[
+ T(x)=\sum_{\beta\in S^+}(x,\beta^\vee)\beta.
+\]
+Each summand is twice the orthogonal projection onto a root line. The Weyl group permutes these lines, so $T$ commutes with its action. The eigenspaces of the self-adjoint operator $T$ are therefore invariant. Irreducibility of the reflection representation makes $T$ scalar. Its trace is $2|S^+|$, and the root-count formula $|S|=h\,\mathrm{rank}(S)$ identifies the scalar as the Coxeter number $h$. Consequently
+\[
+ h(x,x)=\sum_{\beta\in S^+}(x,\beta)(x,\beta^\vee).
+\]
+We also use $(\alpha_j,\rho^\vee)=1$ for every simple root of $S$, where $\rho^\vee=\tfrac12\sum_{\beta\in S^+}\beta^\vee$. Indeed, reflection in $\alpha_j$ permutes the positive coroots other than $\alpha_j^\vee$ and sends $\alpha_j^\vee$ to its negative. Comparing the resulting expression for the reflection of $\rho^\vee$ with the reflection formula gives the pairing.
+
+\subsection*{Projection of a deleted long root}
+
+Suppose $\alpha_k$ is long. Set $v=-\alpha_k$, and denote its projection onto $V_i$ by $v_i$. Every positive root $\beta$ in $R_i$ is a nonnegative integral combination of simple roots having nonpositive inner product with $\alpha_k$. Hence $(v,\beta)\geq 0$. Crystallographic integrality and maximality of the length of $v$ give
+\[
+ \frac{2(v,\beta)}{(v,v)}\in\mathbb Z,
+ \qquad 0\leq \frac{2(v,\beta)}{(v,v)}
+ \leq\frac{2\|\beta\|}{\|v\|}\leq 2.
+\]
+Equality at $2$ would imply $\beta=v$ by equality in Cauchy--Schwarz. This is impossible since the coefficient of $v$ at $\alpha_0$ in the surviving basis is $1/n_k$, whereas each subsystem root has integral coordinates there. Thus the only nonzero value of $(v_i,\beta)=(v,\beta)$ is $(v,v)/2$.
+
+In the root-line identity for $x=v_i$ the summands with $(v_i,\beta)=0$ also have $(v_i,\beta^\vee)=0$. Pulling the common first factor out of the other terms gives
+\[
+ h_i(v_i,v_i)=(v,v)(v_i,\rho_i^\vee).
+\]
+The projection of the relation on the extended simple roots now gives
+\[
+ v_i=\sum_{j\in D_i}\frac{n_j}{n_k}\alpha_j,
+ \qquad
+ (v_i,\rho_i^\vee)=\frac{1}{n_k}\sum_{j\in D_i}n_j.
+\]
+In particular we have the componentwise formula
+\[
+ \frac{\sum_{j\in D_i}n_j}{h_i n_k}
+ =\frac{(v_i,v_i)}{(v,v)}.
+\]
+The right sides sum to $1$ by orthogonality. Hence
+\[
+ \boxed{\displaystyle\sum_i\frac{1}{h_i}\sum_{j\in D_i} n_j=n_k.}
+\]
+
+\subsection*{Projection of a deleted short root}
+
+If $\alpha_k$ is short, then $\alpha_k^\vee$ is long in the dual system. The same extended nodes, represented by their coroots, satisfy
+\[
+ \sum_{j=0}^r n_j^\vee\alpha_j^\vee=0,
+ \qquad n_j^\vee=n_j\frac{(\alpha_j,\alpha_j)}{(\theta,\theta)} .
+\]
+Here $\theta^\vee$ is the highest short root of the dual system. The undeleted coroots generate the systems $R_i^\vee$, which have the same Weyl groups and Coxeter numbers as $R_i$. The exclusion of the equality case also holds in the dual calculation, including when $n_k^\vee=1$. A subsystem coroot equal to $-\alpha_k^\vee$ would be the coroot of a subsystem root equal to $-\alpha_k$, already excluded by its coordinate $1/n_k$ in the original basis. All other steps apply unchanged to the coroots. They give
+\[
+ \boxed{\displaystyle\sum_i\frac{1}{h_i}\sum_{j\in D_i} n_j^\vee=n_k^\vee.}
+\]
+In this case each normalized summand is the proportion of the squared length of $-\alpha_k^\vee$ in its component span.

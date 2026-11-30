@@ -1,0 +1,49 @@
+\section{Every algebraic degree from locally recognized matrices}\label{matrix}
+\noindent\textit{\L{}ukasz Grabowski, September 2010.}
+For a finite automaton reading successive diagonal square windows of a banded matrix, let $\mathcal M$ be the recognized matrices and write
+\[
+ F(x)=\sum_{M\in\mathcal M}\dim\ker M\;x^{\#\mathrm{rows}(M)}.
+\]
+Grabowski proposed two possible dichotomies, one for the function and one for its values at rational points. The following construction disproves both.
+
+\paragraph{Theorem.} For every integer $m\ge2$ an automaton on the same alphabet of $2\times2$ integer matrices, with entries of absolute value at most $2$, recognizes a family of symmetric tridiagonal matrices for which
+\[
+ [\mathbb C(x,F_m):\mathbb C(x)]=m,\qquad
+ [\mathbb Q(F_m(1/h)):\mathbb Q]=m\quad\text{for every integer }h\ge2.
+\]
+The automaton may depend on $m$. In particular, the single evaluation point $x=1/4$ works for every degree.
+
+\paragraph{A path remembers the sum of its signs.} Label the $n+1$ edges of a path by $s_1,\ldots,s_{n+1}\in\{-1,1\}$. On the $n$ interior vertices use the symmetric tridiagonal matrix with $M_{ii}=s_i+s_{i+1}$ and $M_{i,i+1}=-s_{i+1}$. Impose $v_0=v_{n+1}=0$. The equation $Mv=0$ says that all $s_i(v_i-v_{i-1})$ equal a single number $c$. It follows that $v_j=c\sum_{i\le j}s_i$. Thus the kernel has dimension one precisely when the sign sum vanishes, and otherwise has dimension zero.
+
+A diagonal $2\times2$ window determines three consecutive signs. Its off-diagonal entry gives the middle sign, and subtracting that sign from its two diagonal entries gives both outer signs. Successive windows must agree on their two shared signs. A finite automaton can check this agreement, pass the first three signs and then each new final sign to a sign-word automaton, and accept exactly its language. In particular there is no multiplicity from competing encodings. We use the diagonal band covered by these windows, as in the original question's finite unweighted counts.
+
+\paragraph{Counting zero sums.} Set $L=2(m-1)$. Take any nonempty concatenation of the two length-$L$ sign blocks
+\[
+ A=(+)^m(-)^{m-2},\qquad B=(-)^L.
+\]
+This is a regular language. Distinct block words give distinct sign words, since both blocks have the same length and different first signs. Their respective sign sums are $2$ and $-2(m-1)$. To give a nonzero kernel a word with $j$ occurrences of $B$ must have exactly $(m-1)j$ occurrences of $A$. For $j\ge1$ there are $\binom{mj}{j}$ choices, each of matrix size $Lmj-1$. All such sizes are at least three. A one-block word falling below the size cutoff has zero sign-balanced contribution. Consequently
+\[
+ xF_m(x)=B_m(x^{Lm})-1,\qquad B_m(z)=\sum_{j\ge0}\binom{mj}{j}z^j.
+\]
+The number of words of $r$ blocks is $2^r$, so the series converges absolutely for $|x|<2^{-1/L}$, including every evaluation point in the theorem.
+
+\paragraph{The degree over the function field.} Let $C(z)=1+zC(z)^m$ be the branch with $C(0)=1$. Lagrange inversion for $C-1=z(1+C-1)^m$ gives $[z^j]C=\binom{mj}{j}/((m-1)j+1)$. Differentiating the defining equation and comparing coefficients gives
+\[
+ B_m=C+(m-1)zC'=\frac{C}{m-(m-1)C},\qquad C=\frac{mB_m}{1+(m-1)B_m}.
+\]
+Put $y=x^L$ and $u=yC(y^m)$. Then $u=y(1+u^m)$ and $\mathbb C(x,F_m)=\mathbb C(x,u)$. As a rational map in $u$, $y=u/(1+u^m)$ has degree $m$. In detail, $(1+u^m)y-u$ is irreducible in $\mathbb C[u,y]$, being linear in $y$ with coprime coefficients. Gauss's lemma now gives $[\mathbb C(u):\mathbb C(y)]=m$.
+
+Rescaling word lengths could in principle reduce an algebraic degree. Here $y$ has a simple zero at $u=0$. Hence $T^L-y$ is Eisenstein over the discrete valuation ring $\mathbb C[u]_{(u)}$. Consequently $[\mathbb C(x,u):\mathbb C(u)]=L$, whereas $[\mathbb C(x):\mathbb C(y)]=L$. Computing the degree of the same tower in both orders gives $[\mathbb C(x,u):\mathbb C(x)]=m$.
+
+\paragraph{The degree of each value.} At $x=1/h$ the series converge, $u>0$, and $v=1/u$ satisfies
+\[
+ v^m-h^L v^{m-1}+1=0.
+\]
+Here $a=h^L\ge 4^{m-1}>m$. We give a short irreducibility argument. If a root $z$ has $|z|\ge1$, then $|z-a|=|z|^{1-m}\le1$, so $\operatorname{Re}z\ge a-1$. Every root has real part at least $-1$. If the polynomial factored over $\mathbb Q$, Gauss's lemma would give two nonconstant monic integer factors, both with constant term of absolute value one. Each factor must have a root of absolute value at least one, because the product of its root moduli equals one. Thus the sum of the real parts of the roots of a degree-$r$ factor is at least $(a-1)-(r-1)=a-r$, counting multiplicity. Summing over the two factors gives at least $2a-m>a$. Yet the coefficient of $v^{m-1}$ gives the sum of all roots as exactly $a$. This contradiction proves irreducibility. The rational expressions for $F_m$, $B_m$, $C$, and $v$ are invertible at $x=1/h$ by positivity and the displayed relations, so $\mathbb Q(F_m(1/h))=\mathbb Q(v)$. This proves the second degree assertion.
+
+For example, $m=2$ gives $F_2(x)=\big((1-4x^4)^{-1/2}-1\big)/x$ and
+\[
+ F_2(1/4)=\frac{32}{\sqrt{63}}-4.
+\]
+\paragraph{Context.} The two explicit rational-or-transcendental proposals are false. The broader question of describing the entire set of possible values, and Grabowski's motivation involving lamplighter groups, extend beyond these two proposals. Related quadratic examples appear in the work of Ara and Claramunt on lamplighter-group invariants, notably Theorem 4.13 and Remark 4.14. We found no prior reference establishing the every-degree construction for this matrix model.\par
+\smallskip\noindent\href{https://mathoverflow.net/questions/40465}{Grabowski's original question}\quad $\cdot$\quad \href{https://doi.org/10.1007/s10801-021-01044-8}{Ara and Claramunt (2021)}\quad $\cdot$\quad\href{https://lefttosolve.com/p/mo-40465}{Left to Solve listing}

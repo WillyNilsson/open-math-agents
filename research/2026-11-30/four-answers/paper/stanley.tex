@@ -1,0 +1,214 @@
+\section{The shape maximizing the number of tableaux}\label{shape}
+
+In March 2015 Richard Stanley asked which Young diagram inside a
+$p\times p$ square, with about $\alpha p^2$ boxes, admits the most
+semistandard tableaux with entries in $\{1,\ldots,p\}$.
+There is a unique asymptotic shape for each $0<\alpha<1$.
+It changes form at $\alpha=1/8$ and $7/8$.
+The explicit density comes from a two-wall logarithmic equilibrium problem
+solved by Filippo Colomo and Andrei Pronko in 2013.
+We identify the two problems and prove convergence for maximizers with
+any prescribed sequence of integer areas.
+\href{https://mathoverflow.net/questions/198984/maximizing-the-number-of-semistandard-young-tableaux}{Stanley's question};
+\href{https://doi.org/10.1103/PhysRevE.88.042125}{Colomo--Pronko, \emph{Physical Review E} 88, 042125 (2013)}.
+
+\subsection*{The limiting diagram}
+
+Fix integers $0\le n_p\le p^2$ with $n_p/p^2\to\alpha$.
+Choose any maximizing partition
+$\lambda^{(p)}=(\lambda_1,\ldots,\lambda_p)$ of $n_p$, padding it with
+zero rows. Scale both axes by $1/p$ and measure row depth downward.
+For the density $\rho_\alpha$ specified below, put
+$F(x)=\int_0^x\rho_\alpha(s)\,ds$ and let $Q$ be its increasing quantile.
+The outer boundary from the lower left corner of the square to its upper
+right corner converges uniformly to
+\[
+                 (x-F(x),\,1-F(x)),\qquad 0\le x\le2.
+\]
+Here $x$ is distance along the boundary in the horizontal-plus-vertical
+metric. One can also read the entire curve directly as normalized row
+lengths, including the longest row:
+\[
+ \max_{1\le j\le p}
+ \left|\frac{\lambda_j}{p}-
+    \left[Q(1-j/p)-(1-j/p)\right]\right|\longrightarrow0 .
+\]
+
+For $0<\alpha\le1/8$, put
+\[
+ t=\sqrt{\frac{\alpha}{1+\alpha}},\qquad
+ a=\frac{1-t}{1+t},\qquad b=\frac{1+t}{1-t}.
+\]
+The density is one on $(0,a)$, zero on $(b,2)$, and on $a<x<b$ equals
+\[
+  \rho_\alpha(x)=\frac{2}{\pi}
+  \arctan\sqrt{\frac{a(b-x)}{b(x-a)}} .
+\]
+At $\alpha=1/8$ the right endpoint of the support reaches $b=2$.
+
+For $1/8<\alpha\le1/2$, put
+\[
+ t=\frac{1+4\alpha}{5-4\alpha},\qquad
+ a=\frac{(\sqrt3-\sqrt{t})^2}{2(1+t)},\qquad
+ b=\frac{(\sqrt3+\sqrt{t})^2}{2(1+t)}.
+\]
+The density is one on both $(0,a)$ and $(b,2)$. For $a<x<b$ it equals
+\[
+ \rho_\alpha(x)=1+\frac{2}{\pi}\arctan\sqrt{\frac{a(b-x)}{b(x-a)}}
+                  -\frac{2}{\pi}\arctan\sqrt{
+                     \frac{(2-a)(b-x)}{(2-b)(x-a)}} .
+\]
+At $\alpha=1/2$ the two endpoints are $1\mp\sqrt3/2$.
+For $1/2<\alpha<1$, set $\rho_\alpha(x)=\rho_{1-\alpha}(2-x)$.
+Values at isolated endpoints have no effect on the curve.
+
+\subsection*{Why tableau counts lead to this density}
+
+List the shifted row lengths in increasing order,
+\[
+ k_i=\lambda_{p+1-i}+i-1,\qquad 1\le i\le p .
+\]
+This bijects diagrams in the square with $p$ distinct sites in
+$\{0,\ldots,2p-1\}$. The area is $\sum_i k_i-p(p-1)/2$.
+The tableau count is $s_\lambda(1^p)$, which by Weyl's dimension formula
+equals $\prod_{i<j}(k_j-k_i)/(j-i)$. Write $x_i=k_i/p$.
+At fixed area the optimal diagram therefore maximizes
+\[
+     J_p=\frac{1}{p^2}\sum_{i\ne j}\log|x_i-x_j|.
+\]
+For $\mu_p=p^{-1}\sum_i\delta_{x_i}$, every subsequential weak limit
+is a probability measure on $[0,2]$ of mean $m=\alpha+1/2$.
+Every interval of length $L$ contains at most $pL+1$ sites, so the
+limit has a density $0\le\rho\le1$.
+
+Whenever $\mu_p$ tends weakly to $\rho(x)\,dx$, the energies converge to
+\[
+                   J(\rho)=\iint\log|x-y|\rho(x)\rho(y)\,dx\,dy .
+\]
+Indeed, truncating the logarithm from below at $\log\eta$, $0<\eta<1$,
+gives a continuous kernel on the compact square. Its diagonal contributes
+only $p^{-1}\log\eta$. The $k$th neighbor on either side of a site is
+at least $k/p$ away. Thus the omitted off-diagonal terms have total
+absolute value at most
+\[
+    \frac2p\sum_{1\le k\le p\eta}\log\frac{p\eta}{k}
+    \le\frac2p\int_0^{p\eta}\log\frac{p\eta}{s}\,ds=2\eta .
+\]
+The continuous error is also at most $2\eta$, by $\rho\le1$.
+First let $p\to\infty$ and then $\eta\downarrow0$.
+
+Conversely every admissible $\rho$ is approximable by diagrams of
+the \emph{exact} prescribed areas $n_p$. If $Q_\rho$ is its quantile, set
+$k_i=\lfloor pQ_\rho((i-1/2)/p)\rfloor$. The density bound gives
+$Q_\rho(v)-Q_\rho(u)\ge v-u$, so these sites are distinct and lie in
+$\{0,\ldots,2p-1\}$. Their empirical measures converge by Riemann sums.
+Their diagram's area consequently differs from $n_p$ by $o(p^2)$.
+Add or remove that many corner boxes, in the required direction.
+Every nonempty diagram admits a removable corner and every diagram short
+of the full square admits an addable corner within it.
+Each operation moves mass $1/p$ by $1/p$, so the total change in
+Wasserstein distance tends to zero. The corrected configurations have
+the same weak limit and the energy convergence just proved.
+
+Every subsequential limit of maximizers therefore maximizes $J$ amongst
+the densities of the specified mean. Strict concavity gives uniqueness.
+For completeness, with $h$ the difference of two admissible densities and
+$\widehat h(u)=\int e^{iux}h(x)\,dx$, zero total mass gives
+\[
+ -\iint\log|x-y|h(x)h(y)\,dx\,dy
+      =\int_0^\infty\frac{|\widehat h(u)|^2}{u}\,du .
+\]
+To verify the formula, insert $e^{-\epsilon u}$ in the right-hand
+integrand. Inside the double integral one can subtract $1$ from the
+cosine because $\int h=0$. Integrating $(\cos(ru)-1)e^{-\epsilon u}/u$
+gives $-\tfrac12\log(1+r^2/\epsilon^2)$. The additive constant vanishes
+against $h(x)h(y)$. The logarithmic singularity is integrable against
+bounded densities, giving the identity as $\epsilon\downarrow0$.
+The right side is positive for $h\ne0$ by uniqueness of Fourier
+transforms, as required.
+
+\subsection*{Identification with the two-wall equilibrium}
+
+Consider $J(\rho)+(\log q)\int x\rho(x)\,dx$ with $0<q<1$, initially
+allowing all means. This is the Colomo--Pronko variational problem on
+$[0,R]$ with $R=2$ and fugacity $q$. Here their fugacity has been renamed
+to distinguish it from the diagram's area. Their equations (5.20),
+(5.22), and (B.2) give the first density above with $t=\sqrt q$ and
+mean $(1+q)/(2(1-q))$. Its support reaches the right wall at $q=1/9$.
+Their equations (5.28)--(5.30) and (B.3) give the second density.
+In this regime the mean, obtained by differentiating (5.30) as in (5.15),
+is $1+3(t-1)/(4(1+t))$. Setting the mean to $\alpha+1/2$ yields the
+stated $t$ in each case. At a prescribed mean the tilt is constant, so its
+optimizer is the required optimizer of $J$. Continuity as $q\uparrow1$
+gives the half-area case. Reflection preserves $J$ and sends the mean
+$m$ to $2-m$, giving every remaining area.
+\href{https://arxiv.org/pdf/1306.6207}{Colomo--Pronko, Section 5 and Appendix B}.
+
+Spread each occupied site's mass uniformly over its length-$1/p$ cell.
+The resulting distribution function $F_p$ tends uniformly to the
+continuous $F$. The polygonal boundary is exactly
+$(x-F_p(x),1-F_p(x))$. Occupied cells contribute upward steps and
+vacant cells rightward steps. This proves uniform convergence of the
+entire boundary in the asserted parametrization. Its limiting area is
+$\int_0^1(Q(u)-u)\,du=m-1/2=\alpha$.
+
+\subsection*{Control of the longest and shortest rows}
+
+It remains to justify the stronger statement for individual row lengths
+at the ends of the profile. Suppose $0<\alpha<1/8$, so the equilibrium
+support ends at $b<2$. Put
+\[
+          U(z)=2\int\log|z-y|\rho_\alpha(y)\,dy+z\log q .
+\]
+The first variation gives a constant value on $(a,b)$, where one can
+transfer mass in either direction, and at most that value on $(b,2]$,
+where one can add mass. The potential is continuous at $b$ by the
+density bound. Also $U''(x)=-2\int(x-y)^{-2}\rho_\alpha(y)\,dy<0$
+for $b<x\le2$. Thus $U$ strictly decreases to the right of $b$.
+
+Suppose a maximizing configuration contains a site $x\ge b+\varepsilon$
+along a subsequence. Choose small $0<\delta<\varepsilon/4$ and two
+intervals $I,J$ compactly inside $(a,b)$ such that all differences
+$z-y$, $y\in I$, $z\in J$, lie in $[\delta,2\delta]$.
+Weak convergence and $0<\rho_\alpha<1$ give at least $cp^2$ ordered pairs
+of occupied $y\in I$ and vacant $z\in J$ for some $c>0$.
+Only $o(p)$ sites of $[b+\varepsilon/2,2]$ are occupied. Each
+difference $d=z-y$ comes from at most $p$ pairs. Hence some pair has
+$x-d$ vacant. Replace the occupied sites $x,y$ by $x-d,z$.
+The site sum, and therefore the prescribed area, stays fixed.
+
+For the set $S$ of unchanged sites, the functions
+$p^{-1}\sum_{s\in S}\log|w-s|$ converge to
+$\int\log|w-s|\rho_\alpha(s)\,ds$ uniformly over lattice sites
+$w\notin S$. For a truncated kernel this follows from weak convergence
+and uniform continuity on a compact square. The omitted tail is again
+at most $2\eta$, using the separation of lattice sites on either side
+of $w$. The interaction between the two moved particles has absolute
+size $O(\log(p)/p)$ at this normalization. Thus the change in $pJ_p$ is
+\[
+              U(x-d)-U(x)+U(z)-U(y)+o(1).
+\]
+The two band values cancel. Strict decrease and compactness bound the
+first difference below by a positive constant, contradicting maximality.
+
+It follows that the largest occupied site tends to $b$; weak convergence
+provides the matching lower bound. The smallest tends to zero, since
+every neighborhood of zero has positive mass. Reflection handles the
+opposite void for $\alpha>7/8$. For all other areas the support is the
+entire interval and both endpoint assertions follow from weak convergence.
+In each case the support is a single interval and $Q$ is continuous up to
+its endpoints. Pointwise convergence of the discrete quantiles on the
+interior, together with the endpoint control, implies uniform convergence
+by monotonicity. Subtracting the row shift now gives the asserted uniform
+row-length formula.
+
+This resolves Stanley's asymptotic shape question. The finite maximizer
+can depend on the exact integer area. The density and its two regimes
+are the published Colomo--Pronko ones.
+
+\paragraph{A directly observable transition.} The longest row has limiting fraction $Q(1)-1$ of the square's width. Substituting the support endpoint $b=(1+t)/(1-t)$ in the first regime and $Q(1)=2$ thereafter yields
+\[
+ \lim_{p\to\infty}\frac{\lambda_1}{p}=
+ \begin{cases}2\alpha+2\sqrt{\alpha(1+\alpha)},&0<\alpha\le1/8,\\ 1,&1/8\le\alpha<1.\end{cases}
+\]
+Thus the limiting top row first spans the full square at one eighth of its area. Reflection gives the corresponding behavior of the shortest row at seven eighths.

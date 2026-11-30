@@ -1,0 +1,3 @@
+'MO40465.rational_special_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO40465.reciprocal_integer_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO40465.quarter_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]

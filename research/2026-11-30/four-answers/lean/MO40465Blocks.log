@@ -1,0 +1,4 @@
+'MO40465.dirichlet_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO40465.shape_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO40465.nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO40465.encoded_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
