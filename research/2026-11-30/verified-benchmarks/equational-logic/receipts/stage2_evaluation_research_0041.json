@@ -1,0 +1,30 @@
+{
+  "status": "accepted",
+  "error_code": "ACCEPTED",
+  "message": "certificate accepted",
+  "verdict": "false",
+  "artifact_path": "/workspace/scratch/42f051730496/logic_track/artifacts/stage2_evaluation_research_0041.008d7dae01ce",
+  "direct_declarations": [
+    "And",
+    "And.intro",
+    "EquationLHS",
+    "EquationRHS",
+    "Exists",
+    "Exists.intro",
+    "Goal",
+    "Magma",
+    "Not",
+    "submission",
+    "submission.Point",
+    "submission.fails",
+    "submission.holds",
+    "submission.model"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "stdout": "",
+  "stderr": ""
+}

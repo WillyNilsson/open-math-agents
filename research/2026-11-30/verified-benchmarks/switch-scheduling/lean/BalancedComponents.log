@@ -1,0 +1,4 @@
+'ScheduleBound.edge_count' depends on axioms: [propext, choice, Quot.sound]
+'ScheduleBound.balanced' depends on axioms: [propext, choice, Quot.sound]
+'ScheduleBound.component_charge' depends on axioms: [propext, choice, Quot.sound]
+'ScheduleBound.regroup' depends on axioms: [propext, choice, Quot.sound]

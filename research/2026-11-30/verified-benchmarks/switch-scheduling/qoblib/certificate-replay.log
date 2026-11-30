@@ -1,0 +1,18 @@
+B100_100_7 13.427 5.297 B100_100_7: 21968 short balanced blocks, 1 certificate leaves; exact lower bound 100.
+QOBLIB Birkhoff Decomposition Solution Checker Version 1.2
+  Instance B100_100_7:     Valid decomposition with 100 permutation matrices
+
+VALID: All 1 instances verified successfully
+
+B100_100_9 17.476 8.657 B100_100_9: 22784 short balanced blocks, 86 certificate leaves; exact lower bound 100.
+QOBLIB Birkhoff Decomposition Solution Checker Version 1.2
+  Instance B100_100_9:     Valid decomposition with 100 permutation matrices
+
+VALID: All 1 instances verified successfully
+
+B100_100_10 11.799 9.953 B100_100_10: 21084 short balanced blocks, 271 certificate leaves; exact lower bound 100.
+QOBLIB Birkhoff Decomposition Solution Checker Version 1.2
+  Instance B100_100_10:     Valid decomposition with 100 permutation matrices
+
+VALID: All 1 instances verified successfully
+

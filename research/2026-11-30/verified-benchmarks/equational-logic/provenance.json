@@ -1,0 +1,61 @@
+{
+  "date_utc": "2026-11-30",
+  "judge_commit": "817a4653bf762584931d49c6714c9fcfab7df66a",
+  "lean": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "dataset_commit": "cf2e964ae911e21421bc9dbf7e28cc8df7291983",
+  "source_files": {
+    "stage2_evaluation_research": {
+      "url": "https://huggingface.co/datasets/SAIRfoundation/equational-theories-selected-problems/resolve/cf2e964ae911e21421bc9dbf7e28cc8df7291983/data/stage2_evaluation_research.jsonl",
+      "sha256": "bf662bba8bc85b68342a89586e70468667422a21734acbb52efebcec4c94f5a2"
+    },
+    "research_order5_hard": {
+      "url": "https://huggingface.co/datasets/SAIRfoundation/equational-theories-selected-problems/resolve/cf2e964ae911e21421bc9dbf7e28cc8df7291983/data/research_order5_hard.jsonl",
+      "sha256": "94d9a25b63a3746da78327d844ed5d34f2ec50750963b20b9c889e535e969cdc"
+    }
+  },
+  "records": {
+    "stage2_evaluation_research_0034": {
+      "source_record_sha256_including_line_ending": "dbc55792206a50e9cdaf4af41c57f6a6ced5b4b6e6fe769870add8c4fb8eb141",
+      "certificate_sha256": "c8e3ce8b4fa500d96d49ffabc6a61779aee448755443df76d03c1bf9a7497dbb",
+      "verdict": "false",
+      "status": "accepted"
+    },
+    "stage2_evaluation_research_0041": {
+      "source_record_sha256_including_line_ending": "fd1662c2dd3b3f65fd3c12cb0745eab30e47bb72db60036f209ba0acb985663c",
+      "certificate_sha256": "ad50a08715c9302d9f574dd8c4db0ce0c57f45c416465153361572cccbccf24b",
+      "verdict": "false",
+      "status": "accepted"
+    },
+    "stage2_evaluation_research_0058": {
+      "source_record_sha256_including_line_ending": "9c31e9364fdec8412a942cc9624d8425724544b4a6d6d676653cf91523cf1aee",
+      "certificate_sha256": "20fcd8646b6a48ec462c52d9e53e6acba9c07e06f657ea56c4d574c781491fe5",
+      "verdict": "false",
+      "status": "accepted"
+    },
+    "stage2_evaluation_research_0063": {
+      "source_record_sha256_including_line_ending": "dfcdbe023a6eb0956b9d1d94e05c5802c919515a2090797d9766e646ef3a86cb",
+      "certificate_sha256": "e5ead773182334fad3e1fabe243272913519eced71fb284b41517ac05dc22031",
+      "verdict": "false",
+      "status": "accepted"
+    },
+    "stage2_evaluation_research_0064": {
+      "source_record_sha256_including_line_ending": "1fad4970c2b5dcfc2ed53d300bfd48d18ca6e83dd3698893c1cc50ef8a083781",
+      "certificate_sha256": "6531aa81f87cb5933d6e1234b471bdd9187f1f78e56f0f66edae001bb2a3eae4",
+      "verdict": "false",
+      "status": "accepted"
+    },
+    "research_order5_hard_0043": {
+      "source_record_sha256_including_line_ending": "dd4492b5aa98f34bd4f0d0cd4c2363086e9c32eac4322ca3ec7dcd11be1ea625",
+      "certificate_sha256": "c605ed0dbe37c615e45d5e3034e807a96fb1fc84a384cb63f14a617b3aac423f",
+      "verdict": "false",
+      "status": "accepted"
+    },
+    "research_order5_hard_0100": {
+      "source_record_sha256_including_line_ending": "b2f03da547d5a4a19a570d1123177191a918046da99d9ed31662ae52d36eedbe",
+      "certificate_sha256": "a702d8d48d91a17194b23430f17fb79c41fd5ce0b89c804e217099e89e49a0e9",
+      "verdict": "false",
+      "status": "accepted"
+    }
+  }
+}

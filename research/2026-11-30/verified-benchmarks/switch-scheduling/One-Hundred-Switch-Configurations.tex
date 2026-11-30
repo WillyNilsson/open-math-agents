@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=22mm,bottom=22mm,left=23mm,right=23mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,microtype,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{RGB}{25,55,70}\definecolor{teal}{RGB}{5,94,88}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Three traffic matrices that require 100 switch configurations}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Minimum Birkhoff decomposition}\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus .5pt}
+\newcommand{\subh}[1]{\par\smallskip{\sffamily\bfseries\color{ink}#1\par}}
+\newcommand{\bigtitle}[1]{{\fontsize{24}{27}\selectfont\sffamily\bfseries\color{ink}#1\par}}
+\begin{document}
+{\footnotesize\sffamily\color{teal} OPERATIONS RESEARCH \hfill CERTIFICATE NOTE \(\cdot\) 30 NOVEMBER 2026}\par
+\vspace{2mm}\bigtitle{Three traffic matrices that require\newline 100 switch configurations}
+A switch has 100 inputs and 100 outputs. In each configuration every input connects to exactly one output and every output receives exactly one input. A schedule chooses configurations and the fraction of time spent in each. Given the traffic demand between every input and output, what is the fewest configurations that can realize it exactly?
+
+\subh{Result}
+For each of the three QOBLIB instances below, the minimum is \textbf{100}, with arbitrary nonnegative real durations. The published data already provide a schedule of length 100. Andr\'as Cz\'egel's October 2026 study certified a lower bound of 99 for these three instances and settled the other 187 instances in the sparse collection. Together the results determine the exact minimum for all 190 sparse instances in that collection. The dense collection is a separate set of instances. [1--3]
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Instance & Selected rows & Positive cells & Max. components$^*$ & Min. terms\\\midrule
+\texttt{B100\_100\_7}  & 39, 69 & 139 & $\le39$ & 100\\
+\texttt{B100\_100\_9}  & 2, 55  & 139 & $\le39$ & 100\\
+\texttt{B100\_100\_10} & 26, 56 & 136 & $\le36$ & 100\\\bottomrule
+\end{tabular}\\
+{\footnotesize Rows here are numbered from one. $^*$Certified upper bound.}
+\end{center}
+\subh{How two rows constrain every schedule}
+For a matrix $D$ a schedule is $D=\sum_{s=1}^k w_sP_s$, where $P_s$ are permutation matrices, $w_s>0$, and $\sum_s w_s=1$. Choose two distinct rows. Make a vertex for every positive cell in each row. A configuration picks one cell in each row. Join those vertices by an edge of weight $w_s$, retaining parallel edges when needed. Every vertex occurs. In each connected component the total demand on its left equals that on its right: each counts the sum of that component's edge weights once.
+
+With $v$ vertices and $c$ components the graph needs at least $v-c$ edges, since each component contains a spanning tree. Consequently an upper bound on the number of disjoint equal-subtotal groups gives a lower bound on the number of configurations. This is Cz\'egel's two-line bound. The contribution here is to certify the required component caps for the three remaining sparse matrices using short groups, integer charges and exhaustive branches.
+
+\subh{A reduction before checking the certificates}
+Pair off any equal single entries on opposite sides. A partition with the largest possible number of groups can isolate each such pair. If the entries already share a group, split off the pair when a remainder exists. If they belong to different groups, isolate the pair and merge the remainders. Their combined left and right totals still agree, and the number of groups is preserved. Repeating the operation removes 16, 16 and 14 matched pairs, respectively. All remaining entries are positive.
+
+\newpage
+\bigtitle{How to verify the lower bounds}
+\subh{The single certificate for instance 7}
+Assign a nonnegative charge to each of the 107 remaining cells. The certificate gives integer numerators, all over the common denominator $8{,}000{,}000$. Every nonempty balanced group has total charge at least one. For groups of at least eight cells this follows from the minimum charge $1/8$. For the smaller groups one checks every equal left and right subtotal. An independent verifier also checks this without a size cutoff, enumerating only subsets that could cost less than one together with a subset on the opposite side.
+
+The charge on all remaining cells sums to $191{,}791{,}127/8{,}000{,}000<24$. The number of disjoint groups among them is therefore at most 23. Including the 16 matched groups gives $c\le39$, and the schedule needs at least $139-39=100$ configurations.
+
+\subh{Certificates for instances 9 and 10}
+List all balanced groups of at most seven remaining cells. There are 22,784 for instance 9 and 21,084 for instance 10. At a branch, pick a listed group $B$. Every candidate partition either contains $B$, consuming its cells, or omits $B$. This gives two exhaustive cases. At each ordinary leaf a new vector of integer charges certifies an upper bound on the number of groups still possible.
+
+In detail, let $A$ be the remaining cells and call a short group allowed if the branch has neither excluded it nor consumed any of its cells. A certificate supplies $s>0$ and nonnegative integers $y_i$ such that every allowed short group obeys
+\[
+       \sum_{i\in B}y_i\ \ge\ (8-|B|)s .
+\]
+Give cell $i$ charge $(s+y_i)/(8s)$. Then every allowed short group has charge at least one. Every group with eight or more cells has the same guarantee from the $s$ term. A partition of $A$ therefore has at most $\lfloor (|A|s+\sum_{i\in A}y_i)/(8s)\rfloor$ groups. The checker combines this bound with the groups already fixed. All arithmetic on the supplied certificates is exact.
+
+The tree for instance 9 has 85 splits and 86 charge leaves. The tree for instance 10 has 270 splits and 271 leaves. In two of those leaves the checker computes the maximum on the small remaining set directly. It lists all balanced subgroups, picks a remaining cell, and maximizes one plus the optimum on the remainder over all groups containing that cell. Working through both branches proves the two component caps on page 1.
+
+\subh{Checks, attribution and status}
+The upstream QOBLIB Rust checker v1.2 accepted the three 100-term schedules at zero tolerance. A separate integer calculation reconstructs each matrix entry from the public generating schedule. Two implementations independently replayed the lower bounds. The computation uses classical hardware. The result is a public working note and has not been accepted as a QOBLIB submission or independently peer reviewed.
+
+{\footnotesize
+[1] T. Koch et al., \href{https://doi.org/10.1038/s43588-026-00991-1}{The Quantum Optimization Benchmarking Library}, \emph{Nature Computational Science} (2026). \href{https://zib-aopt.github.io/QOBLIB/problem/03/}{Problem 03 and public instances}.
+[2] A. Cz\'egel, \href{https://arxiv.org/abs/2610.25837}{Exact minimum Birkhoff decompositions of doubly stochastic matrices with finite precision} (2026), Table 8. \href{https://github.com/tg90000/rcs-birkhoff/tree/a9f1864f0104c26f2fd8434a44de79e4e6644602}{Fixed source and schedules}. [3] \href{https://github.com/WillyNilsson/open-math-agents/tree/research-notes-2026-11-30/research/2026-11-30/verified-benchmarks/switch-scheduling}{Certificates, replays and verification records}. Prepared in Willy Nilsson's research workspace with ChatGPT assistance.}
+\end{document}

@@ -1,0 +1,3 @@
+B100_100_7: 139 positive cells, at most 39 components; 100 terms necessary, 100 terms verified exactly. Residual charge 191791127/8000000.
+B100_100_9: 139 positive cells, at most 39 components. 100 terms necessary and sufficient. 22784 small balanced blocks, {'splits': 85, 'dual leaves': 86}.
+B100_100_10: 136 positive cells, at most 36 components. 100 terms necessary and sufficient. 21084 small balanced blocks, {'splits': 270, 'dual leaves': 269, 'exact leaves': 2}.

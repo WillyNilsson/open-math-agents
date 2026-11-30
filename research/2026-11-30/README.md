@@ -19,3 +19,7 @@ For Adamczak’s question, the additional [registry statement](https://github.co
 ## Which preferences can a best–worst survey recover?
 
 [What best–worst surveys can identify](best-worst-identification/README.md) proves the sharp recovery threshold for every finite set of alternatives, and why every four-item menu is indispensable even for two types. It also gives recursive rules for all facet inequalities, a family of facets for every size, and an exact basis for changes of rankings that leave every survey response unchanged. [Working paper](best-worst-identification/Best-worst-rankings.pdf) · [Lean proofs](best-worst-identification/lean)
+
+## Exact answers with public verification protocols
+
+[Switch scheduling, equational logic and register machines](verified-benchmarks/README.md) collects three exact 100-configuration lower bounds that close the sparse QOBLIB benchmark, seven counterexamples accepted on replay by the SAIR Lean judge, and exact register-machine proofs. Each result includes its original problem source, a reproducible check and the scope of its verification.
