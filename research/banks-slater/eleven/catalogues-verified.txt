@@ -1,0 +1,3 @@
+5 vertices: 12 disjoint orbits cover all 1024 labeled tournaments.
+6 vertices: 56 disjoint orbits cover all 32768 labeled tournaments.
+7 vertices: 456 disjoint orbits cover all 2097152 labeled tournaments.

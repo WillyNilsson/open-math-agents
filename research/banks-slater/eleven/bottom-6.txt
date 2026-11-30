@@ -1,0 +1,1 @@
+d 6 base graphs 56 valid incoming multisets 42334 checked 2709376 outside Slater roots 0 disjoint 0
