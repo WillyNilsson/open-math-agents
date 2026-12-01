@@ -1,0 +1,18 @@
+{
+  "count": 174,
+  "scope": "issue and PR titles and bodies, state=all, retrieved 2026-12-01; comments not globally scanned",
+  "matches": [
+    {
+      "number": 111,
+      "title": "Resolve op_458e9e86: no [[11,3,3]] code has weight-four generators",
+      "url": "https://github.com/Naixu-Guo/quantum-open-problems/pull/111",
+      "exact_parameters": false
+    },
+    {
+      "number": 110,
+      "title": "[Update] No weight-four generators for an [[11,3,3]] stabilizer code (op_458e9e86ccbddccb)",
+      "url": "https://github.com/Naixu-Guo/quantum-open-problems/issues/110",
+      "exact_parameters": false
+    }
+  ]
+}

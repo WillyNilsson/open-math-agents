@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "claim": "W_opt(10,2,4)=6 for binary stabilizer codes, including degenerate codes",
+  "scope": "Exact arithmetic certificates and exhaustive upper-witness checks; see PROOF.md for the structural proof",
+  "linear_identity_coefficients_checked_exactly": 11,
+  "equality_constraint_count": 12,
+  "equality_constraint_rank": 11,
+  "displayed_five_by_five_determinant": -16384,
+  "hypothetical_weight_five_A": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    8,
+    50,
+    80,
+    55,
+    40,
+    22
+  ],
+  "hypothetical_weight_five_B": [
+    1,
+    0,
+    0,
+    0,
+    90,
+    248,
+    560,
+    1040,
+    1165,
+    760,
+    232
+  ],
+  "hypothetical_weight_five_shadow": [
+    0,
+    0,
+    5,
+    0,
+    80,
+    216,
+    730,
+    720,
+    1480,
+    600,
+    265
+  ],
+  "weight_two_shadow_count": 5,
+  "weight_four_binary_masks": [
+    15,
+    23,
+    27,
+    29,
+    30
+  ],
+  "distinct_mask_pairs_checked": 10,
+  "upper_witness_stabilizer_rank": 8,
+  "upper_witness_maximum_generator_weight": 6,
+  "upper_witness_stabilizer_weight_enumerator": {
+    "0": 1,
+    "6": 90,
+    "8": 135,
+    "10": 30
+  },
+  "upper_witness_Paulis_tested_by_weight": {
+    "1": 30,
+    "2": 405,
+    "3": 3240,
+    "4": 17010
+  },
+  "upper_witness_centralizer_counts_by_weight": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 90
+  },
+  "upper_witness_logical_counts_by_weight": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 90
+  },
+  "upper_witness_distance": 4,
+  "upper_witness_logical_Pauli": "IXIZYIIXII"
+}
