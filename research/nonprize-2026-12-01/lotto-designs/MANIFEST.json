@@ -1,0 +1,306 @@
+{
+  "prepared": "2026-12-01",
+  "scope": "Compact public research evidence, two claims; archived validation retained; packaging-only checks.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3373,
+      "sha256": "6e93070df0e4995215377460278cd5897b9df7788479954699617a74c269847c",
+      "archived_source": null,
+      "archived_source_sha256": null,
+      "byte_identical_to_archive": false
+    },
+    {
+      "path": "covering-25/16-9-3-4-4.cnf.gz",
+      "bytes": 79290,
+      "sha256": "798f567a24455d495e69c8ccaf5ed3747e211fe489f2bd95906a6a217e6c4134",
+      "archived_source": "covering-25/16-9-3-4-4.cnf",
+      "archived_source_sha256": "c80e13644a47e8628a78c1ffafbf009691ad41875780648141bfe1bc33b79b36",
+      "byte_identical_to_archive": false,
+      "transformation": "Deterministic gzip; unpacked bytes match the archived source exactly."
+    },
+    {
+      "path": "covering-25/16-9-3-4-4.drat.log",
+      "bytes": 386,
+      "sha256": "7c7291ea35bceeb6d55daba1fae7d01b25f985b69aacecd846830c2a62e51e43",
+      "archived_source": "covering-25/16-9-3-4-4.drat.log",
+      "archived_source_sha256": "7c7291ea35bceeb6d55daba1fae7d01b25f985b69aacecd846830c2a62e51e43",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/16-9-3-4-4.drup.gz",
+      "bytes": 434956,
+      "sha256": "66fbb1f3d842eb0218bf33499cbbab9bfba48ba2027cb5e7a15407c58f39a673",
+      "archived_source": "covering-25/16-9-3-4-4.drup",
+      "archived_source_sha256": "cd52992d0eea263af454b5e5221de7ef47d6851b6518e2beeb43d86eb0445aac",
+      "byte_identical_to_archive": false,
+      "transformation": "Deterministic gzip; unpacked bytes match the archived source exactly."
+    },
+    {
+      "path": "covering-25/16-9-3-4-4.json",
+      "bytes": 375,
+      "sha256": "febf5887fd4fd85bd6407e374fd9309c54375c9d4d78e119593f695c0e2f5c23",
+      "archived_source": "covering-25/16-9-3-4-4.json",
+      "archived_source_sha256": "febf5887fd4fd85bd6407e374fd9309c54375c9d4d78e119593f695c0e2f5c23",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/16.9.3.4.txt",
+      "bytes": 132,
+      "sha256": "73becd83e129c58a3cc4545c4a481c52ce498cab3034de66fd624a1da7e8d4dd",
+      "archived_source": "covering-25/16.9.3.4.txt",
+      "archived_source_sha256": "73becd83e129c58a3cc4545c4a481c52ce498cab3034de66fd624a1da7e8d4dd",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/25.9.3.6.txt",
+      "bytes": 174,
+      "sha256": "c69aa8f2de5a5f038f96591fe25e7e76953ca19b9bfb17cf99f7e5c0ada3d52b",
+      "archived_source": "covering-25/25.9.3.6.txt",
+      "archived_source_sha256": "c69aa8f2de5a5f038f96591fe25e7e76953ca19b9bfb17cf99f7e5c0ada3d52b",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/AUDIT_NOTE.md",
+      "bytes": 3850,
+      "sha256": "813b6f252ee3102ddb4b30b1b92a27feccd546fef12d2394f2f72dad2a73c8e3",
+      "archived_source": "covering-25/AUDIT_INDEPENDENT.md",
+      "archived_source_sha256": "016f9d427fbe59ae634aeab6214b76ac344dc6aea13df284c0282d11f37f3d85",
+      "byte_identical_to_archive": false,
+      "transformation": "Explicitly scoped extract; removes statements about the omitted redundant direct certificate."
+    },
+    {
+      "path": "covering-25/PROOF.md",
+      "bytes": 8461,
+      "sha256": "4eb308d4e29e1ee6df0a3a306eac5287eb06d23a6e6a721d76acc9e397e6b3ed",
+      "archived_source": "covering-25/PROOF.md",
+      "archived_source_sha256": "538c41eed9c96b52450c3e01b55d110cd8dd490e566f3f5f9d46559d42e57247",
+      "byte_identical_to_archive": false
+    },
+    {
+      "path": "covering-25/README.md",
+      "bytes": 5270,
+      "sha256": "d73bb099d0e2db8b6dead37ed392ea7bba5d418925cce5bfb47834bc391ca657",
+      "archived_source": "covering-25/README.md",
+      "archived_source_sha256": "61880833d4ebd2dcc873d8b106b98b54ee53738ddc47750bd3e55ef6ec545ff6",
+      "byte_identical_to_archive": false
+    },
+    {
+      "path": "covering-25/check_witness.py",
+      "bytes": 2237,
+      "sha256": "24dd8149359a7afaaca2dbfb17cfb1567902b30dfb66ec1a1cb5fbba5385be03",
+      "archived_source": "covering-25/check_witness.py",
+      "archived_source_sha256": "24dd8149359a7afaaca2dbfb17cfb1567902b30dfb66ec1a1cb5fbba5385be03",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/drat-trim.c",
+      "bytes": 59546,
+      "sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+      "archived_source": "covering-25/drat-trim.c",
+      "archived_source_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/membership_certificate.py",
+      "bytes": 4298,
+      "sha256": "c53eb4983979616a966db96764733efafc11735bdf2fe0454298e90b1b069a1c",
+      "archived_source": "covering-25/membership_certificate.py",
+      "archived_source_sha256": "c53eb4983979616a966db96764733efafc11735bdf2fe0454298e90b1b069a1c",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/requirements.txt",
+      "bytes": 22,
+      "sha256": "7a98cd9d00f78cae99dc2d3a8b98757f70e337184826d77dadf2086ca618c138",
+      "archived_source": "covering-25/requirements.txt",
+      "archived_source_sha256": "7a98cd9d00f78cae99dc2d3a8b98757f70e337184826d77dadf2086ca618c138",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/source-comparison.json",
+      "bytes": 844,
+      "sha256": "7ed895f7582b43e5a5225cb00d4ccf49633d0ab2260344573d5659b706b1800b",
+      "archived_source": "covering-25/source-comparison.json",
+      "archived_source_sha256": "7ed895f7582b43e5a5225cb00d4ccf49633d0ab2260344573d5659b706b1800b",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-25/verification.json",
+      "bytes": 2410,
+      "sha256": "7bed87681ded77ec6cce012b98035d38af4bdc46f8c6c615d2a039207767f757",
+      "archived_source": "covering-25/verification.json",
+      "archived_source_sha256": "5a580be3beb6e4ef5f3a0711f9e007915cfa18207c63d437d958e0b26717273f",
+      "byte_identical_to_archive": false
+    },
+    {
+      "path": "covering-family/README.md",
+      "bytes": 4628,
+      "sha256": "67ab9e61de31d5f9ccb7a390ba313da8d49d0895878e6cc7ed638d63b6bc700e",
+      "archived_source": "covering-family/README.md",
+      "archived_source_sha256": "0c5673c0eecbbea849d3f12a3bfeb716cc97153a942a30e7f6d5310b0f7679bf",
+      "byte_identical_to_archive": false
+    },
+    {
+      "path": "covering-family/SOURCES.md",
+      "bytes": 6242,
+      "sha256": "d6684404f8e44012179cf40ccb05bf642f075dc25546e297e106ce24e562d25d",
+      "archived_source": "covering-family/SOURCES.md",
+      "archived_source_sha256": "ac7f23c82d699e5268182483537f638cb438703088b31a2bc92932a57fd63edd",
+      "byte_identical_to_archive": false
+    },
+    {
+      "path": "covering-family/THEOREM.md",
+      "bytes": 10180,
+      "sha256": "86dbf1ae322e574d5a71b6bec9c3eb7d70c89045815c40511b2d6d31c795266b",
+      "archived_source": "covering-family/THEOREM.md",
+      "archived_source_sha256": "86dbf1ae322e574d5a71b6bec9c3eb7d70c89045815c40511b2d6d31c795266b",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/family.py",
+      "bytes": 5760,
+      "sha256": "fbd7d06ab88c991f8621e4f130a28775e7515fbcdaa8ff04b02cf41a6f66cf2f",
+      "archived_source": "covering-family/family.py",
+      "archived_source_sha256": "fbd7d06ab88c991f8621e4f130a28775e7515fbcdaa8ff04b02cf41a6f66cf2f",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/table-comparison.json",
+      "bytes": 7391,
+      "sha256": "12c646092dab15fc58a572456e3a6eabbb8e1cc53ef20b58541e9a923334755e",
+      "archived_source": "covering-family/table-comparison.json",
+      "archived_source_sha256": "12c646092dab15fc58a572456e3a6eabbb8e1cc53ef20b58541e9a923334755e",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/verification.json",
+      "bytes": 7152,
+      "sha256": "f9b36fb2ce18e9f2af5f91c5092d0c91a72de197f8fc0c28f27069f6822306dc",
+      "archived_source": "covering-family/verification.json",
+      "archived_source_sha256": "f9b36fb2ce18e9f2af5f91c5092d0c91a72de197f8fc0c28f27069f6822306dc",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/verify-exhaustive.log",
+      "bytes": 676,
+      "sha256": "70d5b1e21ad0b3d109c771d78ae7170d2ea607790b242794810e811754e89b56",
+      "archived_source": "covering-family/verify-exhaustive.log",
+      "archived_source_sha256": "70d5b1e21ad0b3d109c771d78ae7170d2ea607790b242794810e811754e89b56",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/verify_family.py",
+      "bytes": 4902,
+      "sha256": "f6a6271ab7427d3490a8e959b775d1305b94d57c7cbd20f0071f5be45520bf7a",
+      "archived_source": "covering-family/verify_family.py",
+      "archived_source_sha256": "f6a6271ab7427d3490a8e959b775d1305b94d57c7cbd20f0071f5be45520bf7a",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/verify_witnesses.cpp",
+      "bytes": 2303,
+      "sha256": "87ad292b385f6056b045986b5d61f98e74f62fc4fca3162254a05f3de94b1d41",
+      "archived_source": "covering-family/verify_witnesses.cpp",
+      "archived_source_sha256": "87ad292b385f6056b045986b5d61f98e74f62fc4fca3162254a05f3de94b1d41",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/16.6.3.6.txt",
+      "bytes": 99,
+      "sha256": "4c483011fc9aab2b235dc23e94bd82885d0a35db6c7278f2de7d5f3ccb1a20ad",
+      "archived_source": "covering-family/witnesses/16.6.3.6.txt",
+      "archived_source_sha256": "4c483011fc9aab2b235dc23e94bd82885d0a35db6c7278f2de7d5f3ccb1a20ad",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/21.8.3.6.txt",
+      "bytes": 130,
+      "sha256": "34b7fa69ded2e7e10be3e3f65f3cda54e59f422612d847bac366e55e6a03fcce",
+      "archived_source": "covering-family/witnesses/21.8.3.6.txt",
+      "archived_source_sha256": "34b7fa69ded2e7e10be3e3f65f3cda54e59f422612d847bac366e55e6a03fcce",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/24.9.3.6.txt",
+      "bytes": 147,
+      "sha256": "f6acfde6dfe65528640af19cbbf4e7032d1bd2d04fead69ed4507b09b92102c8",
+      "archived_source": "covering-family/witnesses/24.9.3.6.txt",
+      "archived_source_sha256": "f6acfde6dfe65528640af19cbbf4e7032d1bd2d04fead69ed4507b09b92102c8",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/26.10.3.6.txt",
+      "bytes": 161,
+      "sha256": "fee4a134e960ec90252753fca37c29b3ead68924c847c350752b35e687fd7106",
+      "archived_source": "covering-family/witnesses/26.10.3.6.txt",
+      "archived_source_sha256": "fee4a134e960ec90252753fca37c29b3ead68924c847c350752b35e687fd7106",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/29.11.3.6.txt",
+      "bytes": 177,
+      "sha256": "047d3eacd6d0d6855b4abeb6caa73fcce205a1d688825dae7e7fd6a440efd42d",
+      "archived_source": "covering-family/witnesses/29.11.3.6.txt",
+      "archived_source_sha256": "047d3eacd6d0d6855b4abeb6caa73fcce205a1d688825dae7e7fd6a440efd42d",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/31.12.3.6.txt",
+      "bytes": 190,
+      "sha256": "e402b81539e29a0874170dd38beee999f9b523e08a2e69b0deca99f90a791b48",
+      "archived_source": "covering-family/witnesses/31.12.3.6.txt",
+      "archived_source_sha256": "e402b81539e29a0874170dd38beee999f9b523e08a2e69b0deca99f90a791b48",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/32.12.3.6.txt",
+      "bytes": 193,
+      "sha256": "37e7113134d05c0827a0f01d82c50816d6f45389077a4879a566137f19980ecc",
+      "archived_source": "covering-family/witnesses/32.12.3.6.txt",
+      "archived_source_sha256": "37e7113134d05c0827a0f01d82c50816d6f45389077a4879a566137f19980ecc",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/34.13.3.6.txt",
+      "bytes": 206,
+      "sha256": "fc43af751f761b8ceb8033ba4293dd0ee4e900bcf02cb823a6c1731208949f67",
+      "archived_source": "covering-family/witnesses/34.13.3.6.txt",
+      "archived_source_sha256": "fc43af751f761b8ceb8033ba4293dd0ee4e900bcf02cb823a6c1731208949f67",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/36.14.3.6.txt",
+      "bytes": 219,
+      "sha256": "172af17b45bb412488a2eb756b591a5a3b30704572e47edab0727c512e87e7e8",
+      "archived_source": "covering-family/witnesses/36.14.3.6.txt",
+      "archived_source_sha256": "172af17b45bb412488a2eb756b591a5a3b30704572e47edab0727c512e87e7e8",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/37.14.3.6.txt",
+      "bytes": 222,
+      "sha256": "cf6dc07ac1a3df780f9180136d5cb28b4acc0aeca655dda5361dbfd3978f30e2",
+      "archived_source": "covering-family/witnesses/37.14.3.6.txt",
+      "archived_source_sha256": "cf6dc07ac1a3df780f9180136d5cb28b4acc0aeca655dda5361dbfd3978f30e2",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/39.15.3.6.txt",
+      "bytes": 235,
+      "sha256": "c1e9afd038051374795cebfb4559d36dc37a519b98b01a28ff677a10d3a7a9af",
+      "archived_source": "covering-family/witnesses/39.15.3.6.txt",
+      "archived_source_sha256": "c1e9afd038051374795cebfb4559d36dc37a519b98b01a28ff677a10d3a7a9af",
+      "byte_identical_to_archive": true
+    },
+    {
+      "path": "covering-family/witnesses/40.15.3.6.txt",
+      "bytes": 238,
+      "sha256": "374d23832a3f844d069a14243f3d157a01df761506cd06ea8af84cdd19904090",
+      "archived_source": "covering-family/witnesses/40.15.3.6.txt",
+      "archived_source_sha256": "374d23832a3f844d069a14243f3d157a01df761506cd06ea8af84cdd19904090",
+      "byte_identical_to_archive": true
+    }
+  ],
+  "manifest_scope": "Inventories research files; excludes this manifest and SHA256SUMS. Root SHA256SUMS includes this manifest and subordinate checksum files."
+}

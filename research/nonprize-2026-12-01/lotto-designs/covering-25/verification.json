@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "claim": "C(25,9,3,6)=6",
+  "witnesses": [
+    {
+      "parameters": {
+        "v": 25,
+        "k": 9,
+        "t": 3,
+        "m": 6
+      },
+      "blocks": 6,
+      "draws_checked": 177100,
+      "uncovered": 0,
+      "maximum_intersection_histogram": {
+        "3": 99690,
+        "4": 65878,
+        "5": 11036,
+        "6": 496
+      }
+    },
+    {
+      "parameters": {
+        "v": 16,
+        "k": 9,
+        "t": 3,
+        "m": 4
+      },
+      "blocks": 5,
+      "draws_checked": 1820,
+      "uncovered": 0,
+      "maximum_intersection_histogram": {
+        "3": 1251,
+        "4": 569
+      }
+    }
+  ],
+  "certificates": [
+    {
+      "stem": "16-9-3-4-4",
+      "variables": 8578,
+      "clauses": 17783,
+      "forbidden_multisets": 782,
+      "regenerated_formula_identical": true,
+      "drat_result": "s VERIFIED",
+      "cnf_sha256": "c80e13644a47e8628a78c1ffafbf009691ad41875780648141bfe1bc33b79b36",
+      "proof_sha256": "cd52992d0eea263af454b5e5221de7ef47d6851b6518e2beeb43d86eb0445aac"
+    }
+  ],
+  "proof_checker_commit": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985",
+  "proof_checker_source_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "package_scope": "Compact evidence: the certified (16,9,3,4,4) impossibility plus the complete combinatorial reduction proves C(25,9,3,6)>=6. The redundant direct (25,9,3,6,5) certificate is omitted.",
+  "record_scope": "Archived checks performed during the research round; packaging checked hashes and consistency only and did not rerun searches or proof checking.",
+  "storage": [
+    {
+      "file": "16-9-3-4-4.cnf.gz",
+      "bytes": 79290,
+      "sha256": "798f567a24455d495e69c8ccaf5ed3747e211fe489f2bd95906a6a217e6c4134",
+      "unpacked_file": "16-9-3-4-4.cnf",
+      "unpacked_bytes": 258859,
+      "unpacked_sha256": "c80e13644a47e8628a78c1ffafbf009691ad41875780648141bfe1bc33b79b36",
+      "format": "gzip",
+      "mtime": 0,
+      "stored_original_filename": ""
+    },
+    {
+      "file": "16-9-3-4-4.drup.gz",
+      "bytes": 434956,
+      "sha256": "66fbb1f3d842eb0218bf33499cbbab9bfba48ba2027cb5e7a15407c58f39a673",
+      "unpacked_file": "16-9-3-4-4.drup",
+      "unpacked_bytes": 1365583,
+      "unpacked_sha256": "cd52992d0eea263af454b5e5221de7ef47d6851b6518e2beeb43d86eb0445aac",
+      "format": "gzip",
+      "mtime": 0,
+      "stored_original_filename": ""
+    }
+  ]
+}

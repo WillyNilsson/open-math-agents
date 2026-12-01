@@ -1,0 +1,15 @@
+{
+  "v": 16,
+  "k": 9,
+  "match": 3,
+  "draw": 4,
+  "blocks": 4,
+  "variables": 8578,
+  "clauses": 17783,
+  "forbidden_multisets": 782,
+  "cnf_sha256": "c80e13644a47e8628a78c1ffafbf009691ad41875780648141bfe1bc33b79b36",
+  "satisfiable": false,
+  "proof_lines": 30433,
+  "proof_sha256": "cd52992d0eea263af454b5e5221de7ef47d6851b6518e2beeb43d86eb0445aac",
+  "seconds": 0.911
+}

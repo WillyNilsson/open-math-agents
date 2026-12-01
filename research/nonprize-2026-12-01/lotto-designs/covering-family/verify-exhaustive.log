@@ -1,0 +1,13 @@
+witnesses/16.6.3.6.txt: 8008 six-subsets; covered
+witnesses/21.8.3.6.txt: 54264 six-subsets; covered
+witnesses/24.9.3.6.txt: 134596 six-subsets; covered
+witnesses/26.10.3.6.txt: 230230 six-subsets; covered
+witnesses/29.11.3.6.txt: 475020 six-subsets; covered
+witnesses/31.12.3.6.txt: 736281 six-subsets; covered
+witnesses/32.12.3.6.txt: 906192 six-subsets; covered
+witnesses/34.13.3.6.txt: 1344904 six-subsets; covered
+witnesses/36.14.3.6.txt: 1947792 six-subsets; covered
+witnesses/37.14.3.6.txt: 2324784 six-subsets; covered
+witnesses/39.15.3.6.txt: 3262623 six-subsets; covered
+witnesses/40.15.3.6.txt: 3838380 six-subsets; covered
+TOTAL: 15263074 six-subsets; all covered
