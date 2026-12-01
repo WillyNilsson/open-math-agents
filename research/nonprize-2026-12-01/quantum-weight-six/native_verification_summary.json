@@ -1,0 +1,38 @@
+{
+  "base": "c307b21ebf97ce8dc1c7afe3f07fd581f9083e09",
+  "entry": "codes/10-4-3-c.json",
+  "change": "same binary stabilizer row space; maximum check weight 8 to 6",
+  "submission": {
+    "exit_code": 0,
+    "full_default_depth": true,
+    "board_advancing": true,
+    "canonical_duplicate_of": "10-4-3-c.json",
+    "used_for": "local staging, followed by existing-entry basis revision"
+  },
+  "native_gate": {
+    "exit_code": 0,
+    "refutation_seed": 561831871,
+    "summary": "no logical lighter than 3",
+    "orbit_fold": "12 at 50000 plus deep",
+    "RIS_seeds": 1,
+    "RIS_trials": 26200,
+    "fast_trials": 3930000,
+    "diff_class": "full"
+  },
+  "existing_certificate": {
+    "d": 3,
+    "d_exact": true,
+    "solver": "tropidist b03ec2d4077f",
+    "level": "solver",
+    "modified": false,
+    "justification": "binary stabilizer row space is unchanged"
+  },
+  "independent_exact_checks": {
+    "paulis_enumerated": 1048576,
+    "distance": 3,
+    "basis_weight": 6,
+    "signed_products": 64,
+    "lower_bound_rational_coefficients": 11
+  },
+  "scope": "Mathematical audits and native code validation. Final PR prose preflight is reported with the PR."
+}

@@ -1,0 +1,29 @@
+{
+  "n": 10,
+  "rank": 6,
+  "group_order": 64,
+  "original_weights": [
+    5,
+    8,
+    8,
+    8,
+    8,
+    7
+  ],
+  "basis_weights": [
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+  ],
+  "basis": [
+    "YYXZZIIIII",
+    "IIIIIZZZZZ",
+    "IIXXXZYYII",
+    "YZIIXYZIYI",
+    "ZYIXIYIZIY",
+    "IZYZIIYIZY"
+  ]
+}

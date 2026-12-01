@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "source_url": "https://www.codetables.de/QECC/QECC.php?k=4&n=10&q=4",
+  "source_last_modified": "2005-06-24",
+  "original_binary_rows": [
+    [
+      "1000110000",
+      "0001101010"
+    ],
+    [
+      "0001101010",
+      "1001011010"
+    ],
+    [
+      "0100111111",
+      "0001100110"
+    ],
+    [
+      "0001100110",
+      "0101011001"
+    ],
+    [
+      "0011111111",
+      "0000000000"
+    ],
+    [
+      "0000000000",
+      "0011111111"
+    ]
+  ],
+  "n": 10,
+  "rank": 6,
+  "group_order": 64,
+  "original_weights": [
+    6,
+    6,
+    8,
+    8,
+    8,
+    8
+  ],
+  "basis_weights": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "basis": [
+    "IYYZXIIXXI",
+    "IYZYIXXIIX",
+    "YIIXZYXIXI",
+    "XXIIIIYYXX",
+    "XIIZYXZIZI",
+    "IXYXIZZIIZ"
+  ],
+  "exact_distance": 3,
+  "low_weight_centralizer_counts": {
+    "3": 60
+  },
+  "low_weight_logical_counts": {
+    "3": 60
+  },
+  "logical_witness": "XIIIYIIYII",
+  "method": "all stabilizer products and all Paulis of weights one through three"
+}

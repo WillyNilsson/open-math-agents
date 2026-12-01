@@ -1,0 +1,41 @@
+{
+  "normalization": "A0=1; sum A=64; Bj=(sum_i K_j(i) A_i)/64; Sh1=(sum_i (-1)^i K1(i) A_i)/64",
+  "identity": "3-sum(A1..A5)=2 Sh1+4 A1+A2+2 A3+A10",
+  "constraint_vectors": {
+    "E0": "sum A-64 A0",
+    "E1": "sum K1 A-64 A1",
+    "E2": "sum K2 A-64 A2"
+  },
+  "LHS_minus_RHS_equals": {
+    "a": "-9/64",
+    "b": "-1/64",
+    "c": "-1/64"
+  },
+  "K1": [
+    30,
+    26,
+    22,
+    18,
+    14,
+    10,
+    6,
+    2,
+    -2,
+    -6,
+    -10
+  ],
+  "K2": [
+    405,
+    297,
+    205,
+    129,
+    69,
+    25,
+    -3,
+    -15,
+    -11,
+    9,
+    45
+  ],
+  "all_11_coefficients_verified_exactly": true
+}

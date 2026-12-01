@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact fractions",
+  "coefficients_checked": 11,
+  "common_coefficient_vector": [
+    "0",
+    "-1",
+    "-1",
+    "-1",
+    "-1",
+    "-1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "parameters": {
+    "n": 10,
+    "k": 4,
+    "distance_at_least": 3,
+    "stabilizer_order": 64
+  },
+  "identity": "3 - (A1+A2+A3+A4+A5) = 2 Sh1 + 4 A1 + A2 + 2 A3 + A10",
+  "maximum_number_of_nonidentity_stabilizers_of_weight_at_most_five": 3,
+  "required_independent_generators": 6,
+  "conclusion": "W_opt(10,4,d>=3) >= 6",
+  "scope": "All binary stabilizer codes, including degenerate and non-CSS codes. This certificate reproduces an existing lower bound."
+}

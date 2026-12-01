@@ -1,0 +1,51 @@
+{
+  "auditor": "root independent binary-symplectic implementation",
+  "physical_qubits": 10,
+  "rank": 6,
+  "logical_qubits": 4,
+  "commuting": true,
+  "same_projective_stabilizer": true,
+  "all_Paulis_checked": 1048576,
+  "distance": 3,
+  "logical_weight_distribution": {
+    "3": 60,
+    "4": 270,
+    "5": 930,
+    "6": 2415,
+    "7": 4080,
+    "8": 4560,
+    "9": 3090,
+    "10": 915
+  },
+  "basis_weights": [
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+  ],
+  "stabilizer_weight_distribution": {
+    "0": 1,
+    "5": 2,
+    "6": 5,
+    "7": 20,
+    "8": 25,
+    "9": 10,
+    "10": 1
+  },
+  "low_weight_span_ranks": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2,
+    "6": 6,
+    "7": 6,
+    "8": 6,
+    "9": 6,
+    "10": 6
+  },
+  "no_unused_qubits": true
+}
