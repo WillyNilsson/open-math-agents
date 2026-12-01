@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "n": 10,
+  "k": 1,
+  "distance": 4,
+  "maximum_generator_weight": 4,
+  "generators": [
+    "XIIIIIZIZZ",
+    "IXZIZIIIIZ",
+    "IZXIIZZIII",
+    "IIXXXIIIZI",
+    "YIIIIXYZII",
+    "XIIZZIIXII",
+    "IXIXIYIYII",
+    "IIIIZYXIYI",
+    "ZIXIIIIYIY"
+  ],
+  "stabilizer_rank": 9,
+  "signed_stabilizer_elements": 512,
+  "minus_identity_present": false,
+  "phase_free_Pauli_space_enumerated": 1048576,
+  "centralizer_size": 2048,
+  "stabilizer_weight_enumerator": {
+    "0": 1,
+    "4": 10,
+    "6": 160,
+    "8": 285,
+    "10": 56
+  },
+  "centralizer_weight_enumerator": {
+    "0": 1,
+    "4": 50,
+    "5": 72,
+    "6": 440,
+    "7": 240,
+    "8": 885,
+    "9": 200,
+    "10": 160
+  },
+  "logical_weight_enumerator": {
+    "4": 40,
+    "5": 72,
+    "6": 280,
+    "7": 240,
+    "8": 600,
+    "9": 200,
+    "10": 104
+  },
+  "logical_X": "ZXIXIIXIII",
+  "logical_Z": "YIXXIIIIIX",
+  "logical_pair_anticommutes": true,
+  "arithmetic": "Exact integer and literal signed Pauli multiplication"
+}

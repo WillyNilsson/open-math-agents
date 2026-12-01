@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "reviewer": "separate quantum fieldnote staging agent",
+  "generators": [
+    "XIIIIIZIZZ",
+    "IXZIZIIIIZ",
+    "IZXIIZZIII",
+    "IIXXXIIIZI",
+    "YIIIIXYZII",
+    "XIIZZIIXII",
+    "IXIXIYIYII",
+    "IIIIZYXIYI",
+    "ZIXIIIIYIY"
+  ],
+  "rank": 9,
+  "n": 10,
+  "k": 1,
+  "max_generator_weight": 4,
+  "commuting": true,
+  "signed_consistency": "Independent commuting Hermitian generators: no nonempty subset has identity phase-free support, so assigning all + signs cannot produce -I.",
+  "stabilizer_weight_distribution": {
+    "0": 1,
+    "4": 10,
+    "6": 160,
+    "8": 285,
+    "10": 56
+  },
+  "centralizer_counts_through_weight_four": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 50
+  },
+  "logical_counts_through_weight_four": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 40
+  },
+  "distance": 4,
+  "weight_four_logical_example": "XZXIIIIXII"
+}

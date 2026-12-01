@@ -1,0 +1,30 @@
+{
+  "parents": 3990,
+  "valid_parent_hyperplane_pairs": 729,
+  "minimum_maximum_generator_weight": 4,
+  "selected_parent_one_based": 3879,
+  "selected_functional": 120,
+  "selected_coefficients": [
+    1,
+    2,
+    4,
+    28,
+    97,
+    129,
+    170,
+    352,
+    644
+  ],
+  "selected_adjacency": [
+    832,
+    532,
+    98,
+    736,
+    898,
+    780,
+    141,
+    856,
+    689,
+    443
+  ]
+}

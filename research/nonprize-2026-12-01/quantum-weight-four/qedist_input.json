@@ -1,0 +1,20 @@
+{
+  "schema": "qedist.stabilizer.v1",
+  "n": 10,
+  "name": "Ten-qubit weight-four stabilizer",
+  "stabilizers": [
+    "XIIIIIZIZZ",
+    "IXZIZIIIIZ",
+    "IZXIIZZIII",
+    "IIXXXIIIZI",
+    "YIIIIXYZII",
+    "XIIZZIIXII",
+    "IXIXIYIYII",
+    "IIIIZYXIYI",
+    "ZIXIIIIYIY"
+  ],
+  "witnesses": [
+    "ZXIXIIXIII",
+    "YIXXIIIIIX"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "upstream_base": "553a18260e3a833a0c9adfabdca7b77e9d9c7402",
+  "native_submission": {
+    "exit_code": 0,
+    "canonical_duplicate": false,
+    "board_advancing": true,
+    "n": 10,
+    "k": 1,
+    "distance_witness": 4,
+    "maximum_generator_weight": 4,
+    "ris_trials": 20000,
+    "accelerator_trials": 2000000
+  },
+  "native_refutation_gate": {
+    "exit_code": 0,
+    "seed": 1064627478,
+    "orbit_fold_count": 12,
+    "orbit_fold_trials_each": 50000,
+    "python_ris_seeds": 1,
+    "python_ris_trials": 26200,
+    "fast_trials": 3930000,
+    "result": "no logical lighter than 4"
+  },
+  "native_certificate": {
+    "status": "exact",
+    "distance": 4,
+    "verification_level": "solver",
+    "solver": "QEDist 0.1",
+    "solver_commit": "aeb7006147b777c121fd3ab8c6841da99238a84e",
+    "schema_and_evidence_checks": "PASS"
+  }
+}
