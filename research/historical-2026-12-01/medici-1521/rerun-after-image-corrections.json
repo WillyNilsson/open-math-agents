@@ -1,0 +1,36 @@
+{
+  "score": -342.91095971309085,
+  "per_character_score": -1.8436073102854347,
+  "key": {
+    "A": "n",
+    "B": "i",
+    "C": "c",
+    "D": "o",
+    "E": "e",
+    "F": "m",
+    "G": "a",
+    "H": "r",
+    "I": "t",
+    "J": "l",
+    "K": "p",
+    "L": "g",
+    "Q": "d",
+    "T": "q",
+    "U": "u",
+    "V": "f",
+    "W": "s",
+    "X": "h",
+    "Y": "b"
+  },
+  "plaintext": "nicolomartelliperletteresueinterceptenonepartitodicostimeteteliqualchecompagniapressocomesefussisuoamicoperhauerloinlemaniadoperandomessereaugustinomesserhieronimoquandofussipossibilechelsi",
+  "seed": 118,
+  "restarts": 150,
+  "steps_per_restart": 15000,
+  "expected_plaintext": "nicolomartelliperletteresueinterceptenonepartitodicostimeteteliqualchecompagniapressocomesefussisuoamicoperhauerloinlemaniadoperandomessereaugustinomesserhieronimoquandofussipossibilechelsi",
+  "accuracy": 1.0,
+  "post_discovery_holdout_output": [
+    "gnoreascanioinductoda",
+    "dongiouannilofacessi",
+    "pigliare"
+  ]
+}

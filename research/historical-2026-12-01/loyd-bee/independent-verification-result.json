@@ -1,0 +1,14 @@
+{
+  "independent_witness_check": {
+    "centres": 45,
+    "turns": 9,
+    "visits_each_once": true
+  },
+  "pair_determined_lines": 459,
+  "boundary_peeling_states": 84,
+  "nine_line_covers": 1037,
+  "forward_route_states": 223837,
+  "eight_turn_routes_found": 0,
+  "scope": "Any segment slope; turns at centres; repeats permitted; base to apex",
+  "seconds": 2.843756160000339
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "historical-research/machiavelli-1510/tmp/pdfs/Lettere_Tomo-1.txt",
+    "longest_contiguous_match": 15,
+    "example": "ofussipossibile",
+    "whole_plaintext_present": false
+  },
+  {
+    "path": "historical-research/machiavelli-1510/tmp/pdfs/Lettere_Tomo-2.txt",
+    "longest_contiguous_match": 23,
+    "example": "quandofussipossibileche",
+    "whole_plaintext_present": false
+  },
+  {
+    "path": "historical-research/machiavelli-1510/tmp/pdfs/Legazioni-Scritti-di-governo_Tomo-6.txt",
+    "longest_contiguous_match": 14,
+    "example": "fussipossibile",
+    "whole_plaintext_present": false
+  },
+  {
+    "path": "historical-research/machiavelli-1510/tmp/pdfs/Lettere_Tomo-3.txt",
+    "longest_contiguous_match": 14,
+    "example": "nicolomartelli",
+    "whole_plaintext_present": false
+  }
+]

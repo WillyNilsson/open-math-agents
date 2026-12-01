@@ -1,0 +1,178 @@
+{
+  "created_utc": "2026-12-01T17:35:25.012290+00:00",
+  "document": "ASF Mediceo avanti il Principato, filza 137, document 734, c. 742r, 15 May 1521",
+  "status": "near-complete candidate decipherment; external review pending",
+  "contents": "Text, original research code and saved 4-gram table. No image, crop, PDF or full book text.",
+  "files": [
+    {
+      "path": "READING.md",
+      "bytes": 6199,
+      "sha256": "b3be2e6d0923f40f64bc5283dc3d158ba2f20549edd9a68d74db606614611630"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 10495,
+      "sha256": "cde9c0a129b6cc5499c0ef9418b702e517366cc225ffa789b81786a7e49c7b2c"
+    },
+    {
+      "path": "WORKLOG.md",
+      "bytes": 2516,
+      "sha256": "bbd732fd6e0b981ac6be3dc41c1ae09dc4d2b1cb0d21a4b7a949d3aa30898622"
+    },
+    {
+      "path": "PRIOR_ART_REVIEW.md",
+      "bytes": 4260,
+      "sha256": "d7092330c0f1a84c13aca7e2ae3d55f7d8bd31fde7b08c70dd9cbfbc518007a8"
+    },
+    {
+      "path": "IMAGE-USE.md",
+      "bytes": 1147,
+      "sha256": "59b372096e876cdf52817fd1365516d1dd6473a92987e2d97f4e49397e4af1c0"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 4405,
+      "sha256": "26ebf92f6710b6b195163f2c48739e76f0c5fc378db1c7982046d03b11923183"
+    },
+    {
+      "path": "UPSTREAM-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "275c19ba4f4ff53ce2a1b3c0928b6c8aec03256eef2b00ce5afc4bbb19544cd5"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 27,
+      "sha256": "84c9b3785d538b581c34127c22957721ed70fdb8d161389aa803a4f5f6177fff"
+    },
+    {
+      "path": "KEY.tsv",
+      "bytes": 3540,
+      "sha256": "a043dcdfd7d719455cf3d86c6e7b770ff7f090ba0fb5f4c124b970adcf65d70e"
+    },
+    {
+      "path": "key-provisional.json",
+      "bytes": 670,
+      "sha256": "b6bba5a6219337b6298741d86532bbdf2ef465d3a861b996117baf0cc0d88888"
+    },
+    {
+      "path": "transcription-initial.txt",
+      "bytes": 811,
+      "sha256": "fb72651f9717fccc0dd600c190865489b4ffc7323891952c3310d9531621822c"
+    },
+    {
+      "path": "transcription-revised.txt",
+      "bytes": 1051,
+      "sha256": "579a477ec18d5ad1c7c51047277910e208182fd7e06308a77c6f1800485c5cd3"
+    },
+    {
+      "path": "signs-initial.tsv",
+      "bytes": 1270,
+      "sha256": "47e5a3c02247008bc25b31c2c41188fba26b611ad71f3b352eac51f45b28559e"
+    },
+    {
+      "path": "decode.py",
+      "bytes": 1670,
+      "sha256": "fb133506495928a70f16cb98a21d8b43b4ee24fc494ca3a22147cddd220078e5"
+    },
+    {
+      "path": "decryption.txt",
+      "bytes": 286,
+      "sha256": "df77513d489d88b1377b5c2b65599694c10bb1493f6bf12b9bfa9f54a47ddebc"
+    },
+    {
+      "path": "decryption-tokens.tsv",
+      "bytes": 4413,
+      "sha256": "37d542ab9173b276e1ea93cd8b18124807bc32341e8ede533fd084d1d48437fe"
+    },
+    {
+      "path": "excluded-events.json",
+      "bytes": 314,
+      "sha256": "4454c245c91c92fddbb0e1aa880fb4afc3f12e395b5e65758ef860ab47af4a11"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 2653,
+      "sha256": "0e38b8f64ea057c60248405cfc03d86b23fb617e81af945610dcef2c414750c4"
+    },
+    {
+      "path": "verification-result.json",
+      "bytes": 543,
+      "sha256": "f9f0075d33843dff1dd46c1b4b23e646873f4a67180753663185eaabe24c4f77"
+    },
+    {
+      "path": "independent_decode_verify.py",
+      "bytes": 5517,
+      "sha256": "14e5dc4cf1258b2d6b5d3a327b8e1c95f0d0496d7d078738345c426a6f0cab8a"
+    },
+    {
+      "path": "independent-decode-verification.json",
+      "bytes": 2158,
+      "sha256": "2802e6e1ff62dde77b24eba91a4978936e3c27cb86627f3acbdeab092df134a7"
+    },
+    {
+      "path": "INDEPENDENT_DECODE_REVIEW.md",
+      "bytes": 8545,
+      "sha256": "0cc313e660e27f2586d837dde8e40a3d197645564d80a21802172c8c622f1731"
+    },
+    {
+      "path": "independent-image-review.md",
+      "bytes": 2487,
+      "sha256": "eeec69b957294a833ec63aa3bb3adcc60a7f2a8b824dcaa9c02c61c9c04de99d"
+    },
+    {
+      "path": "matched_control.py",
+      "bytes": 4589,
+      "sha256": "bcc45e458a91d402d49402aa5a7e15ab47d0ac21943fe0c0a4471fe4cbfc0a25"
+    },
+    {
+      "path": "control-ciphertext.txt",
+      "bytes": 535,
+      "sha256": "551b3b98fcc6fd2609ef10ad1737889e2594764258bf129823de8134f5a0f3bb"
+    },
+    {
+      "path": "control-result.json",
+      "bytes": 1428,
+      "sha256": "d2bea918cccaf3c6de4f2d9c16d5f810a30ffa32699573eb9941918267142db9"
+    },
+    {
+      "path": "rerun-after-image-corrections.json",
+      "bytes": 984,
+      "sha256": "36198a13d7e72075bfebbb3fc17b1571a6e1d4414f86be2f170912c401fd8eb7"
+    },
+    {
+      "path": "solve.py",
+      "bytes": 3953,
+      "sha256": "f58e1c68d5c6fb5701b69c05eca9702964aad4c092e1b4181b09e94b53f3ca01"
+    },
+    {
+      "path": "candidate-4-1.json",
+      "bytes": 458,
+      "sha256": "c9594b0ceabc979124f503a4b4fd229e2d50558f07a7f20d7d708b74b6a3c26b"
+    },
+    {
+      "path": "candidate-4-2.json",
+      "bytes": 358,
+      "sha256": "f2a7b2e2ec77ecbc2f4c00c936a471eda1fcdc0e93adb0a095c70c871ddd421b"
+    },
+    {
+      "path": "model-machiavelli-4.npy",
+      "bytes": 1828032,
+      "sha256": "2f5339b9af9884f42bbf878cce959bd907242418efc9a1d3d2142031b77d64f0"
+    },
+    {
+      "path": "model-machiavelli-4.json",
+      "bytes": 557,
+      "sha256": "aaa80f6449672edea0730059a367f6d060eb5bd8840ac0b4fa7e7d2fc0e5bb00"
+    },
+    {
+      "path": "corpus-overlap-check.json",
+      "bytes": 814,
+      "sha256": "e5de65e490c148fd11776a815bc577369e2da98383e5a41de17f391b0c480a84"
+    },
+    {
+      "path": "checkpoint-sha256.json",
+      "bytes": 1021,
+      "sha256": "b38862d678d86caede1df70d9a7b770e447444b34a0486ce22a8aac6cc81e799"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "status": "working key; AD is a one-occurrence reading inferred from context; AC unresolved boundary sign",
+  "date": "2026-12-01",
+  "basis": "Ciphertext-only four-gram search on lines01-09; manual refinement from Italian and image rechecks. Lines10-12 were excluded from computer recovery, then read as a consistency check. No sealed preregistered validation is claimed.",
+  "key": {
+    "A":"n", "B":"i", "C":"c", "D":"o", "E":"e", "F":"m", "G":"a", "H":"r", "I":"t", "J":"l", "K":"p", "L":"g", "M":"n", "N":"", "O":"", "P":"t", "Q":"d", "R":"c", "S":"", "T":"q", "U":"u", "V":"f", "W":"s", "X":"h", "Y":"b", "Z":"n", "AA":"s", "AB":"?", "AC":"?", "AD":"r"
+  }
+}

@@ -1,0 +1,1234 @@
+line	group_index	written_group	doubtful	fixed_key_value	reference_start	reference_end	aligned_reference_characters	exact_aligned_letters
+101R.01	1	4	False					0
+101R.01	2	83	False		1	2	o	0
+101R.01	3	445	False	n	2	3	n	1
+101R.01	4	196	False	che	3	6	che	3
+101R.01	5	552	False	r	6	7	r	1
+101R.01	6	185	False	comte	7	14	comtede	5
+101R.01	7	7	False					0
+101R.01	8	8	False					0
+101R.01	9	721	False		16	17	j	0
+101R.01	10	368	False	o	17	18	o	1
+101R.01	11	649	False	ur	18	20	ur	2
+101R.01	12	578	False	s	20	21	s	1
+101R.01	13	107	False	a	21	22	a	1
+101R.01	14	664	False	va	22	24	va	2
+101R.01	15	473	False	nt	24	26	nt	2
+101R.01	16	213	False	d	26	27	d	1
+101R.01	17	138	False	avoi	27	31	avoi	4
+101R.01	18	552	False	r	31	32	r	1
+101R.01	19	555?	True	re	32	34	re	2
+101R.01	20	177'	False	cu	34	36	cu	2
+101R.02	1	9	False		44	45	t	0
+101R.02	2	676	False		45	46	r	0
+101R.02	3	413	False		46	47	e	0
+101R.02	4	221	False	du	47	49	du	2
+101R.02	5	726	False		53	54	m	0
+101R.02	6	709	False		54	55	o	0
+101R.02	7	445	False	n	55	56	n	1
+101R.02	8	598	False	si	56	58	si	2
+101R.02	9	271	False	eu	58	60	eu	2
+101R.02	10	552	False	r	60	61	r	1
+101R.02	11	536	False	panin	61	66	panin	5
+101R.02	12	418	False	m	66	67	m	1
+101R.02	13	7	False					0
+101R.02	14	107	False	a	67	68	a	1
+101R.02	15	526	False	pre	68	71	pre	3
+101R.02	16	665	False	ve	71	73	ve	2
+101R.02	17	455	False	nu	73	75	nu	2
+101R.02	18	598	False	si	75	78	sur	1
+101R.02	19	170	False	ce	78	80	ce	2
+101R.02	20	542	False	qui	80	83	qui	3
+101R.03	1	257	False	en	83	85	en	2
+101R.03	2	284	False		89	90	o	0
+101R.03	3	592	False		90	91	i	0
+101R.03	4	608	False	t	91	92	t	1
+101R.03	5	396	False	l	92	93	l	1
+101R.03	6	477	False	ob	93	95	ob	2
+101R.03	7	351	False	je	95	97	je	2
+101R.03	8	608	False	t	97	98	t	1
+101R.03	9	7	False					0
+101R.03	10	36	False					0
+101R.03	11	357	False	il	98	100	il	2
+101R.03	12	418	False	m	100	101	m	1
+101R.03	13	7	False					0
+101R.03	14	138	False	avoi	101	105	avoi	4
+101R.03	15	609	False	t	105	106	t	1
+101R.03	16	128	False	ap	106	108	ap	2
+101R.03	17	505	False	pe	108	110	pe	2
+101R.03	18	396	False	l	110	111	l	1
+101R.03	19	402	False	le	111	113	le	2
+101R.03	20	244	False	e	113	114	e	1
+101R.03	21	690	False	x	114	115	x	1
+101R.04	1	526	False	pre	115	118	pre	3
+101R.04	2	578	False	s	118	119	s	1
+101R.04	3	265	False	et	119	121	et	2
+101R.04	4	183	False	com	121	124	com	3
+101R.04	5	430	False	men	124	127	men	3
+101R.04	6	169	False	ca	127	129	ca	2
+101R.04	7	608	False	t	129	130	t	1
+101R.04	8	503	False	par	130	133	par	3
+101R.04	9	423	False	me	133	135	me	2
+101R.04	10	219?	True	di	135	137	di	2
+101R.04	11	653?	True		138	139	e	0
+101R.04	12	538	False	qu	139	141	qu	2
+101R.04	13	544	False		142	143	n	0
+101R.04	14	408	False	lu	143	145	lu	2
+101R.04	15	344	False	i	145	146	i	1
+101R.04	16	138	False	avoi	146	150	avoi	4
+101R.04	17	608	False	t	150	151	t	1
+101R.04	18	421	False	ma	151	153	ma	2
+101R.04	19	552	False	r	153	154	r	1
+101R.05	1	540	False	que	154	157	que	3
+101R.05	2	647	False	une	157	160	une	3
+101R.05	3	470	False	nouv	160	164	nouv	4
+101R.05	4	218	False	de	168	170	de	2
+101R.05	5	605	False		178	179	m	0
+101R.05	6	542	False	qui	179	182	qui	3
+101R.05	7	408	False	lu	182	184	lu	2
+101R.05	8	344	False	i	184	185	i	1
+101R.05	9	278	False	fa	185	187	fa	2
+101R.05	10	373	False	is	187	189	is	2
+101R.05	11	435?	True	mi	189	191	oi	1
+101R.05	12	218?	True	de	192	194	de	2
+101R.05	13	399	False	la	194	196	la	2
+101R.05	14	505	False	pe	196	198	pe	2
+101R.05	15	361	False	in	198	200	in	2
+101R.05	16	242	False	e	200	201	e	1
+101R.05	17	265	False	et	201	203	et	2
+101R.05	18	595	False	sur	203	206	sur	3
+101R.05	19	400	False	la	206	208	la	2
+101R.05	20	545	False	quel	208	212	quel	4
+101R.06	1	401	False	le	212	214	le	2
+101R.06	2	357	False	il	214	216	il	2
+101R.06	3	667	False	vo	216	218	vo	2
+101R.06	4	635	False	u	218	219	u	1
+101R.06	5	407	False	l	219	220	l	1
+101R.06	6	374	False	it	221	223	it	2
+101R.06	7	418	False	m	223	224	m	1
+101R.06	8	8	False					0
+101R.06	9	259	False	ond	224	226	en	1
+101R.06	10	674	False					0
+101R.06	11	372	False	ir	226	228	tr	1
+101R.06	12	573?	True	russie	228	235	etenird	1
+101R.06	13	7	False					0
+101R.06	14	107	False	a	235	236	a	1
+101R.06	15	664	False	va	236	238	va	2
+101R.06	16	449	False	n	239	240	n	1
+101R.06	17	170	False	ce	240	242	ce	2
+101R.06	18	581	False	sa	242	244	sa	2
+101R.06	19	174?	True	con	244	247	cha	1
+101R.06	20	472?	True	nt	247	249	nt	2
+101R.06	21	538	False	qu	249	251	qu	2
+101R.07	1	7	False					0
+101R.07	2	254	False	elle	251	255	elle	4
+101R.07	3	452	False	ne	255	257	ne	2
+101R.07	4	425	False	man	257	260	man	3
+101R.07	5	546	False		263	264	r	0
+101R.07	6	485	False	oit	264	267	oit	3
+101R.07	7	499	False	pa	267	269	pa	2
+101R.07	8	578	False	s	269	270	s	1
+101R.07	9	218	False	de	270	272	de	2
+101R.07	10	503	False	par	272	275	par	3
+101R.07	11	665	False	ve	275	277	ve	2
+101R.07	12	461	False		279	280	r	0
+101R.07	13	107	False	a	280	281	a	1
+101R.07	14	421	False	ma	281	283	ma	2
+101R.07	15	184	False	con	283	286	con	3
+101R.07	16	454	False	no	286	288	no	2
+101R.07	17	373?	True	is	288	290	is	2
+101R.07	18	391?	True	ko	290	291	a	0
+101R.07	19	448?	True	n	291	292	n	1
+101R.07	20	170	False	ce	292	294	ce	2
+101R.08	1	100	False					0
+101R.08	2	445	False	n	296	297	n	1
+101R.08	3	584	False	si	297	299	si	2
+101R.08	4	271	False	eu	299	301	eu	2
+101R.08	5	553	False	r	301	302	r	1
+101R.08	6	213	False	d	302	303	d	1
+101R.08	7	482	False		304	305	g	0
+101R.08	8	352	False	je	305	307	ie	1
+101R.08	9	552	False	r	307	308	r	1
+101R.08	10	7	False					0
+101R.08	11	227	False		310	311	t	0
+101R.08	12	8	False					0
+101R.08	13	357	False	il	311	313	il	2
+101R.08	14	220	False	do	313	315	do	2
+101R.08	15	374	False	it	315	317	it	2
+101R.08	16	138	False	avoi	317	321	avoi	4
+101R.08	17	552	False	r	321	322	r	1
+101R.08	18	425	False	man	322	325	man	3
+101R.08	19	218	False	de	325	327	de	2
+101R.08	20	107	False	a	327	328	a	1
+101R.09	1	158	False		335	336	l	0
+101R.09	2	540	False	que	336	339	que	3
+101R.09	3	591	False	so	339	341	so	2
+101R.09	4	121	False	am	342	344	am	2
+101R.09	5	344	False	i	344	345	i	1
+101R.09	6	436	False	mo	345	347	mo	2
+101R.09	7	396	False	l	347	348	l	1
+101R.09	8	608	False	t	348	349	t	1
+101R.09	9	389	False	ac	349	351	ke	0
+101R.09	10	396	False	l	351	352	l	1
+101R.09	11	71	False					0
+101R.09	12	138	False	avoi	352	356	avoi	4
+101R.09	13	609	False	t	356	357	t	1
+101R.09	14	107	False	a	357	358	a	1
+101R.09	15	665	False	ve	358	360	ve	2
+101R.09	16	552	False	r	360	361	r	1
+101R.09	17	619	False	ti	361	363	ti	2
+101R.09	18	213	False	d	363	364	d	1
+101R.09	19	7	False					0
+101R.09	20	646	False	un	364	366	un	2
+101R.09	21	184	False	con	366	369	con	3
+101R.10	1	170	False	ce	369	371	ce	2
+101R.10	2	553	False	r	371	372	r	1
+101R.10	3	609	False	t	372	373	t	1
+101R.10	4	265	False	et	373	375	et	2
+101R.10	5	108	False	a	375	376	a	1
+101R.10	6	406	False	li	376	378	li	2
+101R.10	7	259	False	ond	382	387	entre	1
+101R.10	8	408?	True	lu	387	389	la	1
+101R.10	9	190	False	cour	389	393	cour	4
+101R.10	10	218	False	de	393	395	de	2
+101R.10	11	216	False	dannemarc	395	404	dannemarc	9
+101R.10	12	265	False	et	404	406	et	2
+101R.10	13	099?	True		407	408	a	0
+101R.10	14	573	False	russie	408	414	russie	6
+101R.10	15	520	False	pour	414	418	pour	4
+101R.10	16	255?	True	em	418	420	em	2
+101R.10	17	505	False	pe	420	422	pe	2
+101R.10	18	196	False	che	422	425	che	3
+101R.10	19	552	False	r	425	426	r	1
+101R.10	20	620	False	to	426	428	to	2
+101R.11	1	660	False	ut	428	430	ut	2
+101R.11	2	194	False	cha	430	433	cha	3
+101R.11	3	448	False	n	433	434	n	1
+101R.11	4	305	False	ge	434	436	ge	2
+101R.11	5	431	False	ment	436	440	ment	4
+101R.11	6	215	False	dans	440	444	dans	4
+101R.11	7	399	False	la	444	446	la	2
+101R.11	8	292?	True	for	446	449	for	3
+101R.11	9	423?	True	me	449	451	me	2
+101R.11	10	218?	True	de	451	458	devotre	2
+101R.11	11	576?	True		460	461	u	0
+101R.11	12	316?	True		461	462	v	0
+101R.11	13	261	False	er	462	464	er	2
+101R.11	14	452	False	ne	464	466	ne	2
+101R.11	15	421?	True	ma	466	470	ment	1
+101R.11	16	7	False					0
+101R.11	17	470	False	nouv	470	474	nouv	4
+101R.11	18	278	False	fa	478	480	fa	2
+101R.11	19	662?	True		481	482	s	0
+101R.11	20	583	False	se	482	484	se	2
+101R.12	1	265	False	et	484	486	et	2
+101R.12	2	542	False	qui	486	489	qui	3
+101R.12	3	452	False	ne	489	491	ne	2
+101R.12	4	583	False	se	491	493	se	2
+101R.12	5	291	False		495	496	n	0
+101R.12	6	218	False	de	496	498	de	2
+101R.12	7	540	False	que	498	501	que	3
+101R.12	8	595	False	sur	501	504	sur	3
+101R.12	9	403?	True	les	504	507	les	3
+101R.12	10	175?	True	ci	507	509	ci	2
+101R.12	11	552?	True	r	509	510	r	1
+101R.12	12	184	False	con	510	513	con	3
+101R.12	13	601	False	st	513	515	st	2
+101R.12	14	448	False	n	516	517	n	1
+101R.12	15	170	False	ce	517	519	ce	2
+101R.12	16	170	False	ce	520	522	ce	2
+101R.12	17	540	False	que	522	524	qu	2
+101R.12	18	252?	True	eil	524	527	eje	1
+101R.12	19	664	False	va	527	529	va	2
+101R.12	20	373	False	is	529	531	is	2
+101R.13	1	679	False	vous	531	535	vous	4
+101R.13	2	218	False	de	535	537	de	2
+101R.13	3	610	False	ta	537	539	ta	2
+101R.13	4	357	False	il	539	541	il	2
+101R.13	5	411	False	ler	541	544	ler	3
+101R.13	6	35	False					0
+101R.13	7	357	False	il	544	546	il	2
+101R.13	8	679	False	vous	546	547	y	0
+101R.13	9	107	False	a	547	548	a	1
+101R.13	10	218	False	de	548	550	de	2
+101R.13	11	346	False	ja	550	552	ia	1
+101R.13	12	545	False	quel	552	556	quel	4
+101R.13	13	540	False	que	556	559	que	3
+101R.13	14	613	False	tem	559	562	tem	3
+101R.13	15	540	False	que	563	566	que	3
+101R.13	16	401	False	le	566	575	leministe	2
+101R.13	17	439	False	op	575	577	re	0
+101R.13	18	217	False	de	577	583	danois	1
+101R.14	1	118	False	al	583	585	al	2
+101R.14	2	130	False	ar	585	587	ar	2
+101R.14	3	424	False	me	587	589	me	2
+101R.14	4	221	False	du	589	594	desbr	1
+101R.14	5	164	False		594	595	u	0
+101R.14	6	374	False	it	595	597	it	2
+101R.14	7	541	False	qui	597	600	qui	3
+101R.14	8	190	False	cour	600	604	cour	4
+101R.14	9	485	False	oit	604	607	oit	3
+101R.14	10	213	False	d	607	608	d	1
+101R.14	11	7	False					0
+101R.14	12	647	False	une	608	611	une	3
+101R.14	13	224	False	di	611	613	di	2
+101R.14	14	243	False	e	617	618	e	1
+101R.14	15	690	False	x	618	619	x	1
+101R.14	16	627	False	tra	619	622	tra	3
+101R.14	17	490	False		623	624	r	0
+101R.14	18	219	False	di	624	626	di	2
+101R.14	19	451	False	na	626	628	na	2
+101R.15	1	372	False	ir	628	630	ir	2
+101R.15	2	242	False	e	630	631	e	1
+101R.15	3	257	False	en	631	633	en	2
+101R.15	4	590	False	svede	633	638	svede	5
+101R.15	5	579	False	s	638	639	s	1
+101R.15	6	7	False					0
+101R.15	7	110	False	ad	639	641	ad	2
+101R.15	8	664	False	va	642	644	es	0
+101R.15	9	581	False	sa	644	646	sa	2
+101R.15	10	609	False	t	646	647	t	1
+101R.15	11	107	False	a	647	648	a	1
+101R.15	12	436	False	mo	648	650	mo	2
+101R.15	13	448	False	n	650	651	n	1
+101R.15	14	584	False	si	651	653	si	2
+101R.15	15	271	False	eu	653	655	eu	2
+101R.15	16	553	False	r	655	656	r	1
+101R.15	17	218	False	de	656	658	de	2
+101R.15	18	391	False	ko	658	660	ko	2
+101R.15	19	553	False	r	660	661	r	1
+101R.15	20	277	False		661	662	f	0
+101R.16	1	276	False	ff	662	670	facopenh	1
+101R.16	2	107	False	a	670	671	a	1
+101R.16	3	189	False		673	674	e	0
+101R.16	4	508	False	pour	674	678	pour	4
+101R.16	5	408	False	lu	678	680	lu	2
+101R.16	6	344	False	i	680	681	i	1
+101R.16	7	285	False	faire	681	686	faire	5
+101R.16	8	184	False	con	686	689	con	3
+101R.16	9	454	False	no	689	691	no	2
+101R.16	10	374	False	it	691	693	it	2
+101R.16	11	585	False	so	693	695	re	0
+101R.16	12	538	False	qu	695	697	qu	2
+101R.16	13	357	False	il	697	699	il	2
+101R.16	14	583	False	se	699	701	se	2
+101R.16	15	557	False	ro	701	703	ro	2
+101R.16	16	374	False	it	703	705	it	2
+101R.16	17	618	False	te	705	707	te	2
+101R.16	18	340?	True	honneur	707	713	msquel	1
+101R.16	19	599?	True		713	714	a	0
+101R.16	20	573	False	russie	714	720	russie	6
+102L.01	1	282	False	fu	720	722	fu	2
+102L.01	2	609	False	t	722	723	t	1
+102L.01	3	134	False	att	723	726	att	3
+102L.01	4	258	False	ent	726	729	ent	3
+102L.01	5	344	False	i	729	730	i	1
+102L.01	6	665	False	ve	730	732	ve	2
+102L.01	7	141	False	aux	732	735	aux	3
+102L.01	8	114	False	affaire	735	742	affaire	7
+102L.01	9	578	False	s	742	743	s	1
+102L.01	10	218	False	de	743	745	de	2
+102L.01	11	170	False	ce	745	746	c	1
+102L.01	12	569	False	roi				0
+102L.01	13	135	False	au				0
+102L.01	14	424	False	me	746	747	e	1
+102L.01	15	569	False	roi	747	750	roy	2
+102L.01	16	135	False	au	750	752	au	2
+102L.01	17	423	False	me	752	754	me	2
+102L.01	18	494	False	ou	754	756	ou	2
+102L.01	19	415	False	lon	756	759	lon	3
+102L.02	1	265	False	et	759	761	et	2
+102L.02	2	485	False	oit	761	764	oit	3
+102L.02	3	107	False	a	764	765	a	1
+102L.02	4	399	False	la	765	767	la	2
+102L.02	5	665	False	ve	767	769	ve	2
+102L.02	6	357	False	il	769	771	il	2
+102L.02	7	401	False	le	771	773	le	2
+102L.02	8	213	False	d	773	774	d	1
+102L.02	9	7	False					0
+102L.02	10	647	False	une	774	777	une	3
+102L.02	11	555	False	re	777	779	re	2
+102L.02	12	667	False	vo	779	781	vo	2
+102L.02	13	408	False	lu	781	783	lu	2
+102L.02	14	622	False	tion	783	787	tion	4
+102L.02	15	620	False	to	787	789	to	2
+102L.02	16	610	False	ta	789	791	ta	2
+102L.02	17	402	False	le	791	793	le	2
+102L.02	18	548	False	quil	793	797	quil	4
+102L.02	19	278	False	fa	797	799	fa	2
+102L.03	1	639	False		800	801	d	0
+102L.03	2	557?	True	ro	801	803	ro	2
+102L.03	3	374	False	it	803	805	it	2
+102L.03	4	526	False	pre	805	808	pre	3
+102L.03	5	670	False	ven	808	811	ven	3
+102L.03	6	372	False	ir	811	813	ir	2
+102L.03	7	448	False	n	813	814	n	1
+102L.03	8	7	False					0
+102L.03	9	265	False	et	814	816	et	2
+102L.03	10	127	False	ant	816	819	ant	3
+102L.03	11	499	False	pa	819	821	pa	2
+102L.03	12	579	False	s	821	822	s	1
+102L.03	13	436	False	mo	822	824	mo	2
+102L.03	14	361	False	in	824	826	in	2
+102L.03	15	579	False	s	826	827	s	1
+102L.03	16	218	False	de	827	829	de	2
+102L.03	17	397	False	l	829	830	l	1
+102L.03	18	8	False					0
+102L.03	19	367	False	rets	834	837	ret	3
+102L.04	1	218	False	de	837	839	de	2
+102L.04	2	400	False	la	839	841	la	2
+102L.04	3	573	False	russie	841	847	russie	6
+102L.04	4	540	False	que	847	850	que	3
+102L.04	5	218	False	de	850	852	de	2
+102L.04	6	170	False	ce	852	854	ce	2
+102L.04	7	408	False	lu	855	857	le	1
+102L.04	8	345	False	i	857	858	i	1
+102L.04	9	221	False	du	858	860	du	2
+102L.04	10	216	False	dannemarc	860	869	dannemarc	9
+102L.04	11	213	False	d	869	870	d	1
+102L.04	12	255	False	em	870	872	em	2
+102L.04	13	505	False	pe	872	874	pe	2
+102L.04	14	196	False	che	874	877	che	3
+102L.04	15	553	False	r	877	878	r	1
+102L.04	16	397	False	l	878	879	l	1
+102L.04	17	365	False	int	879	882	int	3
+102L.04	18	557	False	ro	882	884	ro	2
+102L.04	19	221	False	du	884	886	du	2
+102L.05	1	168	False	c	886	887	c	1
+102L.05	2	622	False	tion	887	891	tion	4
+102L.05	3	218	False	de	891	893	de	2
+102L.05	4	399	False	la	893	895	la	2
+102L.05	5	585	False	so	895	897	so	2
+102L.05	6	636	False	u	897	898	u	1
+102L.05	7	665	False	ve	898	900	ve	2
+102L.05	8	554?	True	ra	900	902	ra	2
+102L.05	9	361	False	in	902	904	in	2
+102L.05	10	243	False	e	904	905	e	1
+102L.05	11	618	False	te	905	907	te	2
+102L.05	12	257	False	en	907	909	en	2
+102L.05	13	590	False	svede	909	914	svede	5
+102L.05	14	10	False					0
+102L.05	15	1	False					0
+102L.05	16	34	False					0
+102L.05	17	7	False					0
+102L.05	18	595	False	sur	914	917	sur	3
+102L.05	19	179	False	cette	917	922	cette	5
+102L.05	20	361	False	in	922	924	in	2
+102L.05	21	584	False	si	924	926	si	2
+102L.06	1	455?	True	nu	926	928	nu	2
+102L.06	2	107	False	a	928	929	a	1
+102L.06	3	622	False	tion	929	933	tion	4
+102L.06	4	403	False	les	933	936	les	3
+102L.06	5	491	False	ordre	936	941	ordre	5
+102L.06	6	138	False	avoi	942	947	auroi	3
+102L.06	7	258?	True	ent	947	950	ent	3
+102L.06	8	265	False	et	950	952	et	2
+102L.06	9	242	False	e	952	953	e	1
+102L.06	10	220	False	do	953	955	do	2
+102L.06	11	449	False	n	955	956	n	1
+102L.06	12	452	False	ne	956	958	ne	2
+102L.06	13	579	False	s	958	959	s	1
+102L.06	14	107	False	a	959	960	a	1
+102L.06	15	445	False	n	962	963	n	1
+102L.06	16	584	False	si	963	965	si	2
+102L.06	17	242	False	e	965	966	e	1
+102L.06	18	649	False	ur	966	968	ur	2
+102L.07	1	248?	True	ed	968	970	de	0
+102L.07	2	391	False	ko	970	972	ko	2
+102L.07	3	553	False	r	972	973	r	1
+102L.07	4	277	False					0
+102L.07	5	276	False	ff	973	975	ff	2
+102L.07	6	107	False	a				0
+102L.07	7	218	False	de	975	977	de	2
+102L.07	8	555	False	re	977	979	re	2
+102L.07	9	507?	True	po	979	981	po	2
+102L.07	10	449	False	n	981	982	n	1
+102L.07	11	233	False	dre	982	985	dre	3
+102L.07	12	538	False	qu	985	987	qu	2
+102L.07	13	7	False					0
+102L.07	14	544	False		988	989	n	0
+102L.07	15	138	False	avoi	989	993	avoi	4
+102L.07	16	609	False	t	993	994	t	1
+102L.07	17	350	False	ici	994	997	ici	3
+102L.07	18	218	False	de	997	999	de	2
+102L.07	19	620	False	to	999	1001	to	2
+102L.08	1	66?	True		1002	1003	t	0
+102L.08	2	616?	True	es	1003	1005	es	2
+102L.08	3	127?	True	ant	1005	1008	aut	2
+102L.08	4	262	False	es	1009	1011	es	2
+102L.08	5	454	False	no	1011	1013	no	2
+102L.08	6	622	False	tion	1013	1017	tion	4
+102L.08	7	579	False	s	1017	1018	s	1
+102L.08	8	595	False	sur	1018	1021	sur	3
+102L.08	9	403	False	les	1021	1024	les	3
+102L.08	10	114	False	affaire	1024	1031	affaire	7
+102L.08	11	578	False	s	1031	1032	s	1
+102L.08	12	218	False	de	1032	1034	de	2
+102L.08	13	590	False	svede	1036	1041	svede	5
+102L.08	14	7	False					0
+102L.08	15	264	False	et	1041	1043	et	2
+102L.08	16	540	False	que	1043	1046	que	3
+102L.08	17	183	False	com	1046	1049	com	3
+102L.08	18	424	False	me	1049	1051	me	2
+102L.09	1	357	False	il	1051	1053	il	2
+102L.09	2	499	False	pa	1053	1055	pa	2
+102L.09	3	557	False	ro	1055	1057	ro	2
+102L.09	4	373	False	is	1057	1060	iss	2
+102L.09	5	592	False		1061	1062	i	0
+102L.09	6	609	False	t	1062	1063	t	1
+102L.09	7	538	False	qu	1063	1065	qu	2
+102L.09	8	9	False					0
+102L.09	9	257	False	en	1065	1067	en	2
+102L.09	10	216	False	dannemarc	1067	1076	dannemarc	9
+102L.09	11	488'	False	ont	1076	1078	on	2
+102L.09	12	403	False	les	1078	1081	les	3
+102L.09	13	257	False	en	1081	1083	en	2
+102L.09	14	666	False	vi	1083	1085	vi	2
+102L.09	15	581	False	sa	1085	1087	sa	2
+102L.09	16	305	False	ge	1087	1089	ge	2
+102L.09	17	485	False	oit	1089	1092	ait	2
+102L.09	18	585	False	so	1092	1094	so	2
+102L.09	19	650	False	us	1094	1096	us	2
+102L.10	1	646	False	un	1096	1098	un	2
+102L.10	2	135	False	au	1098	1100	au	2
+102L.10	3	628	False	tre	1100	1103	tre	3
+102L.10	4	507	False	po	1103	1105	po	2
+102L.10	5	365	False	int	1105	1108	int	3
+102L.10	6	218	False	de	1108	1110	de	2
+102L.10	7	668	False	vu	1110	1112	vu	2
+102L.10	8	242	False	e	1112	1113	e	1
+102L.10	9	581	False	sa	1113	1115	sa	2
+102L.10	10	190	False	cour	1115	1119	cour	4
+102L.10	11	218	False	de	1119	1121	de	2
+102L.10	12	584	False	si	1121	1123	si	2
+102L.10	13	555	False	re	1123	1125	re	2
+102L.10	14	557	False	ro	1125	1127	ro	2
+102L.10	15	374	False	it	1127	1129	it	2
+102L.10	16	292	False	for	1129	1132	for	3
+102L.10	17	609	False	t	1132	1133	t	1
+102L.10	18	544	False		1136	1137	n	0
+102L.10	19	579	False	s	1137	1138	s	1
+102L.10	20	8	False					0
+102L.11	1	271	False	eu	1138	1140	en	1
+102L.11	2	494	False	ou	1140	1142	ou	2
+102L.11	3	682?	True		1144	1145	i	0
+102L.11	4	609	False	t	1145	1146	t	1
+102L.11	5	184	False	con	1146	1149	con	3
+102L.11	6	280?	True	fi	1149	1151	fi	2
+102L.11	7	218	False	de	1151	1153	de	2
+102L.11	8	418?	True	m	1153	1154	m	1
+102L.11	9	431	False	ment	1154	1158	ment	4
+102L.11	10	107	False	a	1158	1159	a	1
+102L.11	11	254	False	elle	1159	1163	elle	4
+102L.11	12	408	False	lu	1163	1165	lu	2
+102L.11	13	344	False	i	1165	1166	i	1
+102L.11	14	391	False	ko	1166	1168	ko	2
+102L.11	15	553	False	r	1168	1169	r	1
+102L.11	16	277	False					0
+102L.11	17	276	False	ff	1169	1171	ff	2
+102L.11	18	542	False	qui				0
+102L.11	19	583	False	se	1171	1173	se	2
+102L.12	1	527?	True	pri	1173	1175	ro	1
+102L.12	2	374	False	it	1175	1177	it	2
+102L.12	3	257	False	en	1177	1179	en	2
+102L.12	4	269	False	etat	1179	1183	etat	4
+102L.12	5	219	False	di	1183	1185	de	1
+102L.12	6	228	False	donn	1185	1189	donn	4
+102L.12	7	456?	True	er	1189	1191	er	2
+102L.12	8	418?	True	m	1194	1195	e	0
+102L.12	9	623?	True		1195	1196	s	0
+102L.12	10	596?	True	su	1196	1198	su	2
+102L.12	11	403	False	les	1199	1202	les	3
+102L.12	12	247	False	ec	1202	1204	ec	2
+102L.12	13	399	False	la	1204	1206	la	2
+102L.12	14	372	False	ir	1206	1208	ir	2
+102L.12	15	175	False	ci	1208	1210	ci	2
+102L.12	16	579	False	s	1210	1211	s	1
+102L.12	17	583	False	se	1211	1213	se	2
+102L.12	18	431	False	ment	1213	1217	ment	4
+102L.13	1	579	False	s	1217	1218	s	1
+102L.13	2	452	False	ne	1218	1220	ne	2
+102L.13	3	170	False	ce	1220	1222	ce	2
+102L.13	4	579	False	s	1222	1223	s	1
+102L.13	5	581	False	sa	1223	1225	sa	2
+102L.13	6	372	False	ir	1225	1227	ir	2
+102L.13	7	262?	True	es	1227	1229	es	2
+102L.13	8	216?	True	dannemarc				0
+102L.13	9	100	False					0
+102L.13	10	667	False	vo	1229	1231	vo	2
+102L.13	11	345	False	i	1231	1232	i	1
+102L.13	12	399	False	la	1232	1234	la	2
+102L.13	13	647	False	une	1234	1237	une	3
+102L.13	14	218	False	de	1237	1239	de	2
+102L.13	15	421	False	ma	1239	1241	ma	2
+102L.13	16	532?	True		1241	1242	r	0
+102L.13	17	196	False	che	1242	1245	che	3
+102L.13	18	292	False	for	1245	1248	for	3
+102L.13	19	609	False	t	1248	1249	t	1
+102L.14	1	361	False	in	1249	1251	in	2
+102L.14	2	454	False	no	1251	1253	no	2
+102L.14	3	170	False	ce	1253	1255	ce	2
+102L.14	4	472	False	nt	1255	1257	nt	2
+102L.14	5	242	False	e	1257	1258	e	1
+102L.14	6	107	False	a	1258	1259	a	1
+102L.14	7	368	False	o	1260	1261	o	1
+102L.14	8	660	False	ut	1261	1263	ut	2
+102L.14	9	132	False	at	1263	1265	at	2
+102L.14	10	445	False	n	1267	1268	n	1
+102L.14	11	584	False	si	1268	1270	si	2
+102L.14	12	271	False	eu	1270	1272	eu	2
+102L.14	13	553	False	r	1272	1273	r	1
+102L.14	14	219	False	di	1273	1275	de	1
+102L.14	15	536	False	panin	1275	1280	panin	5
+102L.14	16	107	False	a	1280	1281	a	1
+102L.14	17	400	False	la	1281	1283	la	2
+102L.14	18	545	False	quel	1283	1287	quel	4
+102L.15	1	401	False	le	1287	1289	le	2
+102L.15	2	415	False	lon	1289	1292	lon	3
+102L.15	3	520	False	pour	1292	1296	pour	4
+102L.15	4	554	False	ra	1296	1298	ra	2
+102L.15	5	228	False	donn	1298	1302	donn	4
+102L.15	6	456	False	er	1302	1304	er	2
+102L.15	7	647	False	une	1304	1307	une	3
+102L.15	8	365	False	int	1307	1310	int	3
+102L.15	9	261	False	er	1310	1312	er	2
+102L.15	10	526	False	pre	1312	1315	pre	3
+102L.15	11	610	False	ta	1315	1317	ta	2
+102L.15	12	622	False	tion	1317	1321	tion	4
+102L.15	13	223	False	s	1323	1324	s	1
+102L.15	14	107	False	a	1324	1325	a	1
+102L.15	15	664	False	va	1325	1327	va	2
+102L.15	16	449	False	n	1327	1328	n	1
+102L.15	17	610	False	ta	1328	1330	ta	2
+102L.15	18	305	False	ge	1330	1332	ge	2
+102L.16	1	650	False	us	1332	1334	us	2
+102L.16	2	242	False	e	1334	1335	e	1
+102L.16	3	107	False	a	1335	1336	a	1
+102L.16	4	436	False	mo	1336	1338	mo	2
+102L.16	5	361	False	in	1338	1340	in	2
+102L.16	6	579	False	s	1340	1341	s	1
+102L.16	7	540	False	que	1341	1344	que	3
+102L.16	8	402	False	le	1344	1346	le	2
+102L.16	9	569	False	roi	1346	1349	roy	2
+102L.16	10	452	False	ne	1349	1351	ne	2
+102L.16	11	585	False	so	1351	1353	so	2
+102L.16	12	374	False	it	1353	1355	it	2
+102L.16	13	361	False	in	1355	1357	in	2
+102L.16	14	600	False	stru	1357	1361	stru	4
+102L.16	15	558	False					0
+102L.16	16	374	False	it	1361	1363	it	2
+102L.16	17	135	False	au	1363	1365	au	2
+102L.16	18	680	False	vra	1365	1368	vra	3
+102L.17	1	344?	True	i	1368	1369	i	1
+102L.17	2	183?	True	com	1369	1372	com	3
+102L.17	3	431	False	ment	1372	1376	ment	4
+102L.17	4	399	False	la	1376	1378	la	2
+102L.17	5	199	False		1380	1381	o	0
+102L.17	6	583	False	se	1381	1383	se	2
+102L.17	7	578	False	s	1383	1384	s	1
+102L.17	8	7	False					0
+102L.17	9	263	False	est	1384	1387	est	3
+102L.17	10	499	False	pa	1387	1389	pa	2
+102L.17	11	578	False	s	1389	1390	s	1
+102L.17	12	583	False	se	1390	1392	se	2
+102L.17	13	8	False					0
+102L.17	14	96	False					0
+102L.17	15	10	False					0
+102L.17	16	357	False	il	1392	1394	il	2
+102L.17	17	555	False	re	1394	1396	re	2
+102L.17	18	374	False	it	1396	1398	it	2
+102L.17	19	261	False	er	1398	1400	er	2
+102L.17	20	107	False	a	1400	1401	a	1
+102L.17	21	106	False	a	1401	1402	a	1
+104R.01	1	179	False	cette	1402	1409	cetocas	3
+104R.01	2	479	False	cca	1409	1412	ion	0
+104R.01	3	409	False	les	1412	1415	les	3
+104R.01	4	131	False	s	1416	1417	s	1
+104R.01	5	595	False	sur	1417	1420	sur	3
+104R.01	6	124	False	ce	1422	1424	se	1
+104R.01	7	579	False	s	1424	1425	s	1
+104R.01	8	409	False	les	1425	1428	les	3
+104R.01	9	512	False	plus	1428	1432	plus	4
+104R.01	10	392?	True		1434	1435	r	0
+104R.01	11	618	False	te	1435	1437	te	2
+104R.01	12	579	False	s	1437	1438	s	1
+104R.01	13	595	False	sur	1438	1441	sur	3
+104R.01	14	397	False	l	1441	1442	l	1
+104R.01	15	8	False					0
+104R.01	16	366	False		1450	1451	n	0
+104R.01	17	494	False	ou	1451	1453	ou	2
+104R.01	18	278?	True	fa	1456	1458	it	0
+104R.01	19	395?	True	l	1458	1459	l	1
+104R.02	1	8	False					0
+104R.02	2	362	False	imperatrice	1459	1470	imperatrice	11
+104R.02	3	218	False	de	1470	1472	de	2
+104R.02	4	184	False	con	1472	1475	con	3
+104R.02	5	190	False	cour	1475	1479	cour	4
+104R.02	6	556	False	ri	1479	1481	ri	2
+104R.02	7	553	False	r	1481	1482	r	1
+104R.02	8	136	False	ec	1484	1486	ec	2
+104R.02	9	401	False	le	1486	1488	le	2
+104R.02	10	569	False	roi	1488	1491	roi	3
+104R.02	11	257	False	en	1491	1493	en	2
+104R.02	12	620	False	to	1493	1495	to	2
+104R.02	13	660	False	ut	1495	1497	ut	2
+104R.02	14	170	False	ce	1497	1499	ce	2
+104R.02	15	542	False	qui	1499	1502	qui	3
+104R.02	16	508	False	pour	1502	1507	pourr	4
+104R.02	17	534	False	si	1507	1509	ai	1
+104R.02	18	562?	True		1512	1513	n	0
+104R.02	19	233?	True	dre	1513	1516	dre	3
+104R.03	1	581	False	sa	1516	1518	sa	2
+104R.03	2	584	False	si	1518	1520	si	2
+104R.03	3	621	False	tu	1520	1522	tu	2
+104R.03	4	107	False	a	1522	1523	a	1
+104R.03	5	622	False	tion	1523	1527	tion	4
+104R.03	6	512	False	plus	1527	1531	plus	4
+104R.03	7	278	False	fa	1531	1533	fa	2
+104R.03	8	667	False	vo	1533	1535	vo	2
+104R.03	9	534	False	si	1535	1537	ra	0
+104R.03	10	143	False	b	1537	1538	b	1
+104R.03	11	401	False	le	1538	1541	lee	2
+104R.03	12	265	False	et	1543	1546	ett	2
+104R.03	13	434	False		1547	1548	e	0
+104R.03	14	467	False	no	1548	1550	no	2
+104R.03	15	114	False	affaire	1551	1558	affaire	7
+104R.03	16	578	False	s	1558	1559	s	1
+104R.03	17	595	False	sur	1559	1562	sur	3
+104R.03	18	646	False	un	1562	1564	un	2
+104R.03	19	506	False		1565	1566	i	0
+104R.04	1	248	False	ed	1566	1568	ed	2
+104R.04	2	585	False	so	1568	1570	so	2
+104R.04	3	406	False	li	1570	1572	li	2
+104R.04	4	218	False	de	1572	1574	de	2
+104R.04	5	265	False	et	1574	1576	et	2
+104R.04	6	221	False	du	1576	1578	du	2
+104R.04	7	554	False	ra	1578	1580	ra	2
+104R.04	8	144	False	b	1580	1581	b	1
+104R.04	9	402	False	le	1581	1583	le	2
+104R.04	10	8	False					0
+104R.04	11	23	False					0
+104R.04	12	351	False	je	1583	1585	je	2
+104R.04	13	401	False	le	1585	1587	le	2
+104R.04	14	555?	True	re	1587	1589	re	2
+104R.04	15	432	False	mer	1589	1592	mer	3
+104R.04	16	175	False	ci	1592	1594	ci	2
+104R.04	17	485?	True	oit	1594	1597	ois	2
+104R.04	18	148	False	be	1597	1599	be	2
+104R.04	19	135	False	au	1599	1601	au	2
+104R.05	1	176	False	co	1601	1603	co	2
+104R.05	2	648	False	up	1603	1605	up	2
+104R.05	3	218	False	de	1605	1607	de	2
+104R.05	4	399	False	la	1607	1609	la	2
+104R.05	5	184?	True	con	1609	1612	con	3
+104R.05	6	280	False	fi	1612	1614	fi	2
+104R.05	7	218	False	de	1614	1616	de	2
+104R.05	8	449	False	n	1616	1617	n	1
+104R.05	9	170	False	ce	1617	1619	ce	2
+104R.05	10	538?	True	qu	1619	1621	qu	2
+104R.05	11	557?	True	ro	1621	1623	il	0
+104R.05	12	418	False	m	1623	1624	m	1
+104R.05	13	7	False					0
+104R.05	14	138	False	avoi	1624	1628	avoi	4
+104R.05	15	609	False	t	1628	1629	t	1
+104R.05	16	283	False	fait	1629	1633	fait	4
+104R.05	17	242	False	e	1633	1634	e	1
+104R.05	18	228	False	donn	1634	1637	don	3
+104R.05	19	608	False	t	1637	1638	t	1
+104R.05	20	357	False	il	1638	1640	je	0
+104R.06	1	528	False	pro	1640	1643	pro	3
+104R.06	2	435	False	mi	1643	1645	mi	2
+104R.06	3	578	False	s	1645	1646	s	1
+104R.06	4	218	False	de	1646	1648	de	2
+104R.06	5	285	False	faire	1648	1653	faire	5
+104R.06	6	650	False	us	1653	1655	us	2
+104R.06	7	115	False	ag	1655	1657	ag	2
+104R.06	8	242	False	e	1657	1658	e	1
+104R.06	9	107	False	a	1658	1659	a	1
+104R.06	10	368	False	o	1660	1661	o	1
+104R.06	11	636?	True	u	1661	1662	u	1
+104R.06	12	610	False	ta	1662	1664	ta	2
+104R.06	13	472	False	nt	1664	1666	nt	2
+104R.06	14	135	False	au	1666	1668	au	2
+104R.06	15	555	False	re	1668	1670	re	2
+104R.06	16	602	False	ste	1670	1673	ste	3
+104R.06	17	540	False	que	1673	1676	que	3
+104R.06	18	183?	True	com	1676	1679	com	3
+104R.06	19	423	False	me	1679	1681	me	2
+104R.07	1	401	False	le	1681	1683	le	2
+104R.07	2	569	False	roi	1683	1686	roi	3
+104R.07	3	257	False	en	1686	1688	en	2
+104R.07	4	138	False	avoi	1688	1692	avoi	4
+104R.07	5	608	False	t	1692	1693	t	1
+104R.07	6	115	False	ag	1693	1695	ag	2
+104R.07	7	344	False	i	1695	1696	i	1
+104R.07	8	584	False	si	1696	1698	si	2
+104R.07	9	557	False	ro	1698	1700	ro	2
+104R.07	10	448?	True	n	1700	1701	n	1
+104R.07	11	218?	True	de	1701	1703	de	2
+104R.07	12	431	False	ment	1703	1707	ment	4
+104R.07	13	257	False	en	1707	1709	en	2
+104R.07	14	183?	True	com	1709	1711	co	2
+104R.07	15	437	False	mmu	1711	1714	mmu	3
+104R.07	16	453	False	ni	1714	1716	ni	2
+104R.07	17	539	False		1718	1719	a	0
+104R.07	18	473?	True	nt	1719	1721	nt	2
+104R.07	19	599	False		1722	1723	e	0
+104R.08	1	578	False	s	1723	1724	s	1
+104R.08	2	665	False	ve	1724	1726	ve	2
+104R.08	3	556	False	ri	1726	1728	ri	2
+104R.08	4	610	False	ta	1728	1730	ta	2
+104R.08	5	144	False	b	1730	1731	b	1
+104R.08	6	409	False	les	1731	1734	les	3
+104R.08	7	663	False		1735	1736	u	0
+104R.08	8	262	False	es	1736	1738	es	2
+104R.08	9	409	False	les	1738	1741	les	3
+104R.08	10	545	False	quel	1741	1745	quel	4
+104R.08	11	403	False	les	1745	1748	les	3
+104R.08	12	397	False	l	1748	1749	l	1
+104R.08	13	362	False	imperatrice	1749	1760	imperatrice	11
+104R.08	14	424	False	me	1760	1762	me	2
+104R.08	15	423?	True	me	1762	1764	me	2
+104R.08	16	138	False	avoi	1764	1768	avoi	4
+104R.08	17	609	False	t	1768	1769	t	1
+104R.08	18	630	False	tro	1769	1772	tro	3
+104R.08	19	636	False	u	1772	1773	u	1
+104R.09	1	665	False	ve	1773	1775	ve	2
+104R.09	2	262	False	es	1775	1777	es	2
+104R.09	3	135	False	au	1777	1779	au	2
+104R.09	4	578	False	s	1779	1780	s	1
+104R.09	5	584	False	si	1780	1782	si	2
+104R.09	6	375	False	ju	1782	1784	ju	2
+104R.09	7	602	False	ste	1784	1787	ste	3
+104R.09	8	579	False	s				0
+104R.09	9	540	False	que	1787	1790	que	3
+104R.09	10	436	False	mo	1790	1792	mo	2
+104R.09	11	218	False	de	1792	1794	de	2
+104R.09	12	555	False	re	1794	1796	re	2
+104R.09	13	262	False	es	1796	1798	es	2
+104R.09	14	357	False	il	1798	1800	il	2
+104R.09	15	262	False	es	1800	1802	es	2
+104R.09	16	505	False	pe	1802	1804	pe	2
+104R.09	17	557	False	ro	1804	1806	ro	2
+104R.09	18	374	False	it	1806	1808	it	2
+104R.10	1	219	False	di	1808	1810	de	1
+104R.10	2	591	False	so	1810	1812	so	2
+104R.10	3	176	False	co	1813	1815	co	2
+104R.10	4	618	False	te	1815	1817	te	2
+104R.10	5	540	False	que	1817	1820	que	3
+104R.10	6	179	False	cette	1820	1825	cette	5
+104R.10	7	533	False	princesse	1825	1834	princesse	9
+104R.10	8	257	False	en	1834	1836	en	2
+104R.10	9	115	False	ag	1836	1838	ag	2
+104R.10	10	372	False	ir	1838	1840	ir	2
+104R.10	11	485	False	oit	1840	1843	oit	3
+104R.10	12	136	False	ec	1845	1847	ec	2
+104R.10	13	399	False	la	1847	1849	la	2
+104R.10	14	429	False		1852	1853	e	0
+104R.10	15	598?	True	si	1853	1855	si	2
+104R.10	16	448	False	n	1855	1856	n	1
+104R.10	17	170	False	ce	1856	1858	ce	2
+104R.10	18	556	False	ri	1858	1860	ri	2
+104R.10	19	618	False	te	1860	1862	te	2
+104R.11	1	264	False	et	1862	1864	et	2
+104R.11	2	581	False	sa	1864	1866	sa	2
+104R.11	3	449	False	n	1866	1867	n	1
+104R.11	4	578	False	s	1867	1868	s	1
+104R.11	5	135	False	au	1868	1870	au	2
+104R.11	6	177	False	cu	1870	1872	cu	2
+104R.11	7	449	False	n	1872	1873	n	1
+104R.11	8	218?	True	de	1873	1875	de	2
+104R.11	9	620	False	to	1875	1877	to	2
+104R.11	10	649?	True	ur	1877	1879	ur	2
+104R.11	11	541	False	qui	1879	1882	qui	3
+104R.11	12	452	False	ne	1882	1884	ne	2
+104R.11	13	520	False	pour	1884	1888	pour	4
+104R.11	14	557	False	ro	1888	1890	ro	2
+104R.11	15	374	False	it	1890	1892	it	2
+104R.11	16	540	False	que	1892	1895	que	3
+104R.11	17	285	False	faire	1895	1900	faire	5
+104R.11	18	402	False	le	1900	1902	le	2
+104R.12	1	512	False	plus	1902	1906	plus	4
+104R.12	2	421	False	ma	1906	1908	ma	2
+104R.12	3	636	False	u	1908	1909	u	1
+104R.12	4	664	False	va	1909	1911	va	2
+104R.12	5	373?	True	is	1911	1913	is	2
+104R.12	6	249	False	ef	1913	1916	eff	2
+104R.12	7	279	False	e	1916	1917	e	1
+104R.12	8	609	False	t	1917	1918	t	1
+104R.12	9	10	False					0
+104R.12	10	34	False		1919	1920	o	0
+104R.12	11	445	False	n	1920	1921	n	1
+104R.12	12	584	False	si	1921	1923	si	2
+104R.12	13	271	False	eu	1923	1925	eu	2
+104R.12	14	553	False	r	1925	1926	r	1
+104R.12	15	536	False	panin	1926	1931	panin	5
+104R.12	16	528	False	pro	1931	1934	pro	3
+104R.12	17	616	False	es	1935	1937	es	2
+104R.12	18	610	False	ta	1937	1939	ta	2
+104R.12	19	540	False	que	1939	1942	que	3
+104R.13	1	556	False	ri	1942	1944	ri	2
+104R.13	2	271	False	eu	1944	1946	en	1
+104R.13	3	448	False	n	1946	1947	n	1
+104R.13	4	7	False					0
+104R.13	5	270	False		1951	1952	t	0
+104R.13	6	512	False	plus	1952	1956	plus	4
+104R.13	7	555	False	re	1956	1958	re	2
+104R.13	8	253	False	el	1958	1960	el	2
+104R.13	9	540	False	que	1960	1963	que	3
+104R.13	10	396	False	l	1963	1964	l	1
+104R.13	11	7	False					0
+104R.13	12	366	False		1972	1973	n	0
+104R.13	13	494	False	ou	1973	1975	ou	2
+104R.13	14	270	False		1979	1980	t	0
+104R.13	15	397	False	l	1980	1981	l	1
+104R.13	16	7	False					0
+104R.13	17	362	False	imperatrice	1981	1992	imperatrice	11
+104R.13	18	218	False	de	1992	1996	dere	2
+104R.13	19	565	False		1996	1997	t	0
+104R.13	20	108	False	a	1997	1998	a	1
+104R.14	1	406	False	li	1999	2001	li	2
+104R.14	2	553	False	r	2001	2002	r	1
+104R.14	3	396	False	l	2002	2003	l	1
+104R.14	4	7	False					0
+104R.14	5	135	False	au	2003	2005	au	2
+104R.14	6	620	False	to	2005	2007	to	2
+104R.14	7	556	False	ri	2007	2009	ri	2
+104R.14	8	618	False	te	2009	2011	te	2
+104R.14	9	221	False	du	2011	2013	du	2
+104R.14	10	569	False	roi	2013	2016	roi	3
+104R.14	11	265	False	et	2016	2018	et	2
+104R.14	12	219	False	di	2018	2020	de	1
+104R.14	13	555	False	re	2020	2022	re	2
+104R.14	14	424	False	me	2022	2024	me	2
+104R.14	15	219	False	di	2024	2026	di	2
+104R.14	16	261?	True	er	2026	2028	er	2
+104R.14	17	135?	True	au	2028	2030	au	2
+104R.14	18	690	False	x	2030	2031	x	1
+104R.14	19	361	False	in	2031	2033	in	2
+104R.15	1	184	False	con	2033	2036	con	3
+104R.15	2	670	False	ven	2036	2039	ven	3
+104R.15	3	357	False	il	2039	2041	ie	1
+104R.15	4	448	False	n	2041	2042	n	1
+104R.15	5	579	False	s	2042	2043	s	1
+104R.15	6	218	False	de	2043	2045	de	2
+104R.15	7	468	False	notre	2045	2050	notre	5
+104R.15	8	184	False	con	2050	2053	con	3
+104R.15	9	603	False		2055	2056	i	0
+104R.15	10	621	False	tu	2056	2058	tu	2
+104R.15	11	622	False	tion	2058	2062	tion	4
+104R.15	12	7	False					0
+104R.15	13	548	False	quil	2062	2066	quil	4
+104R.15	14	184	False	con	2066	2069	con	3
+104R.15	15	666	False	vi	2069	2071	vi	2
+104R.15	16	473	False	nt	2072	2074	nt	2
+104R.15	17	265	False	et	2074	2076	et	2
+104R.15	18	555	False	re	2076	2078	re	2
+104R.15	19	666	False	vi	2078	2080	vi	2
+104R.16	1	175	False	ci	2080	2082	ci	2
+104R.16	2	271	False	eu	2082	2084	eu	2
+104R.16	3	583	False	se	2084	2086	se	2
+104R.16	4	218	False	de	2086	2088	de	2
+104R.16	5	620	False	to	2088	2090	to	2
+104R.16	6	660	False	ut	2090	2092	ut	2
+104R.16	7	278	False	fa	2092	2094	fa	2
+104R.16	8	184	False	con	2094	2097	con	3
+104R.16	9	7	False					0
+104R.16	10	135	False	au	2097	2099	au	2
+104R.16	11	564	False	res	2099	2102	res	3
+104R.16	12	618	False	te	2102	2104	te	2
+104R.16	13	627	False	tra	2106	2109	tra	3
+104R.16	14	665	False	ve	2109	2111	ve	2
+104R.16	15	552	False	r	2111	2112	r	1
+104R.16	16	579	False	s	2112	2113	s	1
+104R.16	17	218	False	de	2113	2115	de	2
+104R.16	18	170	False	ce	2115	2117	ce	2
+104R.16	19	578	False	s	2117	2118	s	1
+104R.16	20	131	False	s	2119	2120	s	1
+104R.17	1	595	False	sur	2120	2123	sur	3
+104R.17	2	124	False	ce	2125	2127	se	1
+104R.17	3	578	False	s	2127	2128	s	1
+104R.17	4	351	False	je	2128	2130	je	2
+104R.17	5	218	False	de	2130	2132	de	2
+104R.17	6	423	False	me	2132	2134	me	2
+104R.17	7	400	False	la	2134	2136	la	2
+104R.17	8	344	False	i	2136	2137	i	1
+104R.17	9	520	False	pour	2138	2142	pour	4
+104R.17	10	610	False	ta	2142	2144	ta	2
+104R.17	11	473	False	nt	2144	2146	nt	2
+104R.17	12	545	False	quel	2146	2150	quel	4
+104R.17	13	540	False	que	2150	2153	que	3
+104R.17	14	201?	True		2155	2156	a	0
+104R.17	15	365	False	int	2156	2159	int	3
+104R.17	16	242	False	e	2159	2160	e	1
+104R.17	17	213?	True	d	2160	2161	d	1
+104R.17	18	647	False	une	2161	2164	une	3
+104R.17	19	555	False	re	2164	2166	re	2
+105L.01	1	557?	True	ro	2166	2168	vo	1
+105L.01	2	408	False	lu	2168	2170	lu	2
+105L.01	3	622	False	tion	2170	2174	tion	4
+105L.01	4	620	False	to	2174	2176	to	2
+105L.01	5	610	False	ta	2176	2178	ta	2
+105L.01	6	401	False	le	2178	2180	le	2
+105L.01	7	196	False	che	2180	2183	che	3
+105L.01	8	701	False	z	2183	2184	z	1
+105L.01	9	469	False		2187	2188	s	0
+105L.01	10	8	False					0
+105L.01	11	128	False	ap	2188	2190	ap	2
+105L.01	12	526	False	pre	2190	2193	pre	3
+105L.01	13	331	False	he	2193	2195	he	2
+105L.01	14	449	False	n	2195	2196	n	1
+105L.01	15	584	False	si	2196	2198	si	2
+105L.01	16	488	False	ont	2198	2200	on	2
+105L.01	17	540	False	que	2200	2203	que	3
+105L.01	18	352	False	je	2203	2205	je	2
+105L.01	19	610	False	ta	2205	2207	ta	2
+105L.01	20	196	False	che	2207	2211	chay	2
+105L.02	1	218	False	de	2211	2213	de	2
+105L.02	2	226	False	dis	2215	2218	dis	3
+105L.02	3	584?	True	si	2218	2220	si	2
+105L.02	4	505	False	pe	2220	2222	pe	2
+105L.02	5	553	False	r	2222	2223	r	1
+105L.02	6	135	False	au	2223	2225	au	2
+105L.02	7	610	False	ta	2225	2227	ta	2
+105L.02	8	473	False	nt	2227	2229	nt	2
+105L.02	9	538	False	qu	2229	2231	qu	2
+105L.02	10	7	False					0
+105L.02	11	357	False	il	2231	2233	il	2
+105L.02	12	419	False	m	2233	2234	m	1
+105L.02	13	74	False		2235	2236	t	0
+105L.02	14	263	False	est	2236	2239	oit	1
+105L.02	15	507	False	po	2239	2241	po	2
+105L.02	16	579	False	s	2241	2242	s	1
+105L.02	17	584	False	si	2242	2244	si	2
+105L.02	18	143	False	b	2244	2245	b	1
+105L.02	19	401	False	le	2245	2247	le	2
+105L.03	1	219	False	di	2247	2249	di	2
+105L.03	2	581	False	sa	2249	2251	sa	2
+105L.03	3	473	False	nt	2251	2253	nt	2
+105L.03	4	429	False		2256	2257	e	0
+105L.03	5	540	False	que	2257	2260	que	3
+105L.03	6	400	False	la	2260	2262	la	2
+105L.03	7	190	False	cour	2262	2266	cour	4
+105L.03	8	505	False	pe	2266	2268	pe	2
+105L.03	9	553	False	r	2268	2269	r	1
+105L.03	10	212	False	d	2269	2270	d	1
+105L.03	11	218?	True	de	2270	2272	de	2
+105L.03	12	512	False	plus	2272	2276	plus	4
+105L.03	13	257	False	en	2276	2278	en	2
+105L.03	14	512	False	plus	2278	2282	plus	4
+105L.03	15	396	False	l	2282	2283	l	1
+105L.03	16	262	False	es	2283	2285	es	2
+105L.03	17	505	False	pe	2285	2287	pe	2
+105L.03	18	554	False	ra	2287	2289	ra	2
+105L.03	19	449	False	n	2289	2290	n	1
+105L.04	1	170	False	ce	2290	2292	ce	2
+105L.04	2	538	False	qu	2292	2294	qu	2
+105L.04	3	254	False	elle	2294	2298	elle	4
+105L.04	4	138	False	avoi	2298	2302	avoi	4
+105L.04	5	609	False	t	2302	2303	t	1
+105L.04	6	184	False	con	2303	2306	con	3
+105L.04	7	177	False	cu	2306	2308	cu	2
+105L.04	8	218	False	de	2308	2310	de	2
+105L.04	9	554	False	ra	2310	2312	ra	2
+105L.04	10	430?	True	men	2312	2315	men	3
+105L.04	11	261	False	er	2315	2317	er	2
+105L.04	12	505	False	pe	2317	2319	pe	2
+105L.04	13	636	False	u	2319	2320	u	1
+105L.04	14	505	False	pe	2321	2327	peuque	2
+105L.04	15	636	False	u	2329	2330	u	1
+105L.04	16	550	False		2331	2332	s	0
+105L.04	17	418	False	m	2332	2333	m	1
+105L.04	18	255	False	em	2333	2335	em	2
+105L.04	19	161	False		2337	2338	e	0
+105L.04	20	578	False	s	2338	2339	s	1
+105L.05	1	224?	True	di	2339	2345	dusena	1
+105L.05	2	529?	True		2345	2346	t	0
+105L.05	3	264	False	et	2346	2348	et	2
+105L.05	4	221	False	du	2348	2350	du	2
+105L.05	5	345	False	i	2354	2355	i	1
+105L.05	6	287?	True		2358	2359	n	0
+105L.05	7	213	False	d	2359	2360	c	0
+105L.05	8	7	False					0
+105L.05	9	259	False	ond	2360	2368	oisafind	3
+105L.05	10	614	False	ten	2373	2376	ten	3
+105L.05	11	372	False	ir	2376	2378	ir	2
+105L.05	12	401	False	le	2378	2387	laministe	2
+105L.05	13	439	False	op	2387	2389	re	0
+105L.05	14	213	False	d	2389	2390	d	1
+105L.05	15	7	False					0
+105L.05	16	350	False	ici	2390	2393	ici	3
+105L.05	17	215	False	dans	2393	2397	dans	4
+105L.06	1	397	False	l	2397	2398	l	1
+105L.06	2	345	False	i	2398	2399	i	1
+105L.06	3	218	False	de	2399	2401	de	2
+105L.06	4	242	False	e	2401	2402	e	1
+105L.06	5	540	False	que	2402	2405	que	3
+105L.06	6	401	False	le	2405	2407	le	2
+105L.06	7	569	False	roi	2407	2410	roi	3
+105L.06	8	452?	True	ne	2410	2412	ne	2
+105L.06	9	196?	True	che	2412	2415	che	3
+105L.06	10	553	False	r	2415	2416	r	1
+105L.06	11	196	False	che	2416	2419	che	3
+105L.06	12	264	False	et	2419	2421	et	2
+105L.06	13	452	False	ne	2421	2423	ne	2
+105L.06	14	579	False	s	2423	2424	s	1
+105L.06	15	7	False					0
+105L.06	16	134	False	att	2424	2427	att	3
+105L.06	17	257	False	en	2427	2429	en	2
+105L.06	18	212	False	d	2429	2430	d	1
+105L.06	19	107	False	a	2430	2431	a	1
+105L.07	1	213?	True	d	2431	2432	d	1
+105L.07	2	74?	True					0
+105L.07	3	135	False	au	2432	2434	au	2
+105L.07	4	628	False	tre	2434	2437	tre	3
+105L.07	5	585?	True	so	2437	2439	so	2
+105L.07	6	660?	True	ut	2439	2441	ut	2
+105L.07	7	357?	True	il	2441	2443	ie	1
+105L.07	8	448?	True	n	2443	2444	n	1
+105L.07	9	583?	True	se	2444	2446	qu	0
+105L.07	10	7	False					0
+105L.07	11	107	False	a	2446	2447	a	1
+105L.07	12	170	False	ce	2447	2449	ce	2
+105L.07	13	408	False	lu	2449	2451	lu	2
+105L.07	14	345	False	i	2451	2452	i	1
+105L.07	15	218	False	de	2452	2454	de	2
+105L.07	16	399	False	la	2454	2456	la	2
+105L.07	17	573	False	russie	2456	2462	russie	6
+105L.07	18	7	False					0
+105L.07	19	83	False		2463	2464	v	0
+105L.07	20	136	False	ec	2464	2466	ec	2
+105L.08	1	646	False	un	2466	2468	un	2
+105L.08	2	505	False	pe	2468	2470	pe	2
+105L.08	3	636	False	u	2470	2471	u	1
+105L.08	4	218	False	de	2471	2473	de	2
+105L.08	5	499	False	pa	2473	2475	pa	2
+105L.08	6	619	False	ti	2475	2477	ti	2
+105L.08	7	257	False	en	2477	2479	en	2
+105L.08	8	170	False	ce	2479	2481	ce	2
+105L.08	9	396	False	l				0
+105L.08	10	7	False					0
+105L.08	11	415	False	lon	2481	2484	lon	3
+105L.08	12	581	False	sa	2484	2486	sa	2
+105L.08	13	649	False	ur	2486	2488	ur	2
+105L.08	14	107	False	a	2488	2489	a	1
+105L.08	15	106	False	a	2489	2490	a	1
+105L.08	16	543	False		2492	2493	o	0
+105L.08	17	344	False	i	2493	2494	i	1
+105L.08	18	578	False	s	2494	2495	s	1
+105L.08	19	7	False					0
+105L.08	20	257	False	en	2495	2497	en	2
+105L.09	1	614	False	ten	2497	2500	ten	3
+105L.09	2	372	False	ir	2500	2502	ir	2
+105L.09	3	7	False					0
+105L.09	4	100?	True					0
+105L.09	5	265	False	et	2502	2504	et	2
+105L.09	6	352	False	je	2504	2506	je	2
+105L.09	7	679	False	vous	2506	2510	vous	4
+105L.09	8	528	False	pro	2510	2513	pro	3
+105L.09	9	433	False	met	2513	2516	met	3
+105L.09	10	579	False	s	2516	2517	s	1
+105L.09	11	218	False	de	2517	2519	de	2
+105L.09	12	452	False	ne	2519	2521	ne	2
+105L.09	13	499	False	pa	2521	2523	pa	2
+105L.09	14	579	False	s	2523	2524	s	1
+105L.09	15	423	False	me	2524	2526	me	2
+105L.09	16	400	False	la	2526	2528	la	2
+105L.09	17	373	False	is	2528	2530	is	2
+105L.09	18	583	False	se	2530	2532	se	2
+105L.09	19	553	False	r	2532	2533	r	1
+105L.09	20	121	False	am	2533	2535	am	2
+105L.10	1	650	False	us	2535	2537	us	2
+105L.10	2	261	False	er	2537	2539	er	2
+105L.10	3	407	False	l	2539	2540	l	1
+105L.10	4	448	False	n	2541	2542	n	1
+105L.10	5	303	False		2542	2543	g	0
+105L.10	6	613	False	tem	2543	2546	tem	3
+105L.10	7	503	False	par	2547	2550	par	3
+105L.10	8	218	False	de	2550	2552	de	2
+105L.10	9	578	False	s	2552	2553	s	1
+105L.10	10	148	False	be	2553	2555	be	2
+105L.10	11	396	False	l	2555	2556	l	1
+105L.10	12	409	False	les	2556	2559	les	3
+105L.10	13	499	False	pa	2561	2563	pa	2
+105L.10	14	557	False	ro	2563	2565	ro	2
+105L.10	15	409	False	les	2566	2569	les	3
+105L.10	16	8	False					0
+105L.10	17	63	False					0
+105L.10	18	357	False	il	2569	2571	il	2
+105L.10	19	278	False	fa	2571	2573	fa	2
+105L.11	1	660	False	ut	2573	2575	ut	2
+105L.11	2	526	False	pre	2575	2578	pre	3
+105L.11	3	449	False	n	2578	2579	n	1
+105L.11	4	233	False	dre	2579	2582	dre	3
+105L.11	5	646	False	un	2582	2584	un	2
+105L.11	6	505	False	pe	2584	2588	part	1
+105L.11	7	345	False	i	2588	2589	i	1
+105L.11	8	7	False					0
+105L.11	9	265	False	et	2589	2591	et	2
+105L.11	10	170	False	ce	2591	2593	ce	2
+105L.11	11	408	False	lu	2593	2595	lu	2
+105L.11	12	345	False	i	2595	2596	i	1
+105L.11	13	494	False	ou	2596	2598	ou	2
+105L.11	14	401	False	le	2598	2600	le	2
+105L.11	15	569	False	roi	2600	2603	roi	3
+105L.11	16	630	False	tro	2603	2606	tro	3
+105L.11	17	636	False	u	2606	2607	u	1
+105L.11	18	665	False	ve	2607	2609	ve	2
+105L.11	19	554	False	ra	2609	2611	ra	2
+105L.12	1	581	False	sa	2611	2613	sa	2
+105L.12	2	512	False	plus	2613	2617	plus	4
+105L.12	3	321	False	gra	2617	2620	gra	3
+105L.12	4	449	False	n	2620	2621	n	1
+105L.12	5	218	False	de	2621	2623	de	2
+105L.12	6	595	False	sur	2623	2626	sur	3
+105L.12	7	242	False	e	2626	2627	e	1
+105L.12	8	618?	True	te	2627	2629	te	2
+105L.12	9	220	False	do	2629	2631	do	2
+105L.12	10	374	False	it	2631	2633	it	2
+105L.12	11	265	False	et	2633	2635	et	2
+105L.12	12	555	False	re	2635	2637	re	2
+105L.12	13	526	False	pre	2637	2640	pre	3
+105L.12	14	279	False	e	2641	2642	e	1
+105L.12	15	555	False	re	2642	2646	reme	2
+105L.12	16	429	False		2647	2648	e	0
+105L.12	17	107?	True	a	2648	2649	a	1
+105L.12	18	397	False	l	2649	2650	l	1
+105L.12	19	8	False					0
+105L.13	1	121	False	am	2650	2652	am	2
+105L.13	2	344	False	i	2652	2653	i	1
+105L.13	3	619	False	ti	2653	2655	ti	2
+105L.13	4	242	False	e	2657	2658	e	1
+105L.13	5	397	False	l	2658	2659	l	1
+105L.13	6	362	False	imperatrice	2659	2670	imperatrice	11
+105L.13	7	541	False	qui	2670	2673	qui	3
+105L.13	8	218	False	de	2673	2675	de	2
+105L.13	9	666	False	vi	2675	2677	vi	2
+105L.13	10	258	False	ent	2677	2680	ent	3
+105L.13	11	361	False	in	2680	2682	in	2
+105L.13	12	660	False	ut	2682	2684	ut	2
+105L.13	13	357	False	il	2684	2686	il	2
+105L.13	14	243	False	e	2686	2687	e	1
+105L.13	15	584	False	si	2687	2689	si	2
+105L.13	16	179	False	cette	2689	2694	cette	5
+105L.13	17	533	False	princesse	2694	2703	princesse	9
+105L.13	18	610	False	ta	2703	2705	ta	2
+105L.13	19	552	False	r	2705	2706	r	1
+105L.14	1	218	False	de	2706	2708	de	2
+105L.14	2	630	False	tro	2708	2711	tro	3
+105L.14	3	497	False	p	2711	2712	p	1
+105L.14	4	107	False	a	2712	2713	a	1
+105L.14	5	555	False	re	2713	2715	re	2
+105L.14	6	118	False	al	2715	2717	al	2
+105L.14	7	373	False	is	2717	2719	is	2
+105L.14	8	261	False	er	2719	2721	er	2
+105L.14	9	587	False	ses	2721	2724	ses	3
+105L.14	10	528	False	pro	2724	2727	pro	3
+105L.14	11	424	False	me	2727	2729	me	2
+105L.14	12	587	False	ses	2729	2731	ss	2
+105L.14	13	100	False					0
+105L.14	14	9	False					0
+105L.14	15	12	False					0
+105L.14	16	24	False		2731	2732	e	0
+105L.14	17	100	False					0
+105L.14	18	97	False		2732	2733	s	0

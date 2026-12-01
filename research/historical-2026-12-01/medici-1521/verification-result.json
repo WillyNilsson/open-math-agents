@@ -1,0 +1,17 @@
+{
+  "mechanical_consistency": "pass",
+  "visible_positions_including_deletion_and_AC": 264,
+  "active_body_signs": 259,
+  "proposed_letter_values": 238,
+  "nulls": 21,
+  "distinct_active_signs": 28,
+  "plaintext_alphabet_size": 19,
+  "cipher_words": 44,
+  "marked_uncertain_word": "pe[?r]",
+  "unresolved_boundary_sign": "AC",
+  "crossed_out_signs": 4,
+  "training_lines": "01-09",
+  "training_plaintext_letters": 189,
+  "last_three_plaintext_letters": 49,
+  "classification": "near-complete candidate decipherment; external review pending"
+}

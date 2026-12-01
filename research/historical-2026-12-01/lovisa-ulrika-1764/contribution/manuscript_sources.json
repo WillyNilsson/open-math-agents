@@ -1,0 +1,49 @@
+{
+  "archive": "Riksarkivet",
+  "shelfmark": "SE/RA/710003/02/008/b/K 259",
+  "manifest_url": "https://lbiiif.riksarkivet.se/arkis!A0073297/manifest",
+  "retrieved": "2026-12-01",
+  "images": [
+    {
+      "image": "A0073297_00101",
+      "viewer_url": "https://sok.riksarkivet.se/bildvisning/A0073297_00101",
+      "original_url": "https://lbiiif.riksarkivet.se/arkis!A0073297_00101/full/max/0/default.jpg",
+      "sha256_research_download": "07ba4e687b9cf8c31f762417f44c93e5e31883341f01a366006d9d1428ece3a7",
+      "included_in_packet": false
+    },
+    {
+      "image": "A0073297_00102",
+      "viewer_url": "https://sok.riksarkivet.se/bildvisning/A0073297_00102",
+      "original_url": "https://lbiiif.riksarkivet.se/arkis!A0073297_00102/full/max/0/default.jpg",
+      "sha256_research_download": "2ce877df438c71ca169c342a6724369ce1ba2b3a817b320c09f0264271f2fd24",
+      "included_in_packet": false
+    },
+    {
+      "image": "A0073297_00103",
+      "viewer_url": "https://sok.riksarkivet.se/bildvisning/A0073297_00103",
+      "original_url": "https://lbiiif.riksarkivet.se/arkis!A0073297_00103/full/max/0/default.jpg",
+      "sha256_research_download": "02b32ff89ac7b2cbc6f9c9018f80793ad4964545bf58c7256669a361384eb929",
+      "included_in_packet": false
+    },
+    {
+      "image": "A0073297_00104",
+      "viewer_url": "https://sok.riksarkivet.se/bildvisning/A0073297_00104",
+      "original_url": "https://lbiiif.riksarkivet.se/arkis!A0073297_00104/full/max/0/default.jpg",
+      "sha256_research_download": "1f0be6a65fb7358302f4aaf765c2ff65cdc9008e5bc9844495e6df05e7674ea5",
+      "included_in_packet": false
+    },
+    {
+      "image": "A0073297_00105",
+      "viewer_url": "https://sok.riksarkivet.se/bildvisning/A0073297_00105",
+      "original_url": "https://lbiiif.riksarkivet.se/arkis!A0073297_00105/full/max/0/default.jpg",
+      "sha256_research_download": "817afa64e8ea36373dadd775ef3cd9770b5fbedd492680addf44b7b13594e895",
+      "included_in_packet": false
+    }
+  ],
+  "rights_metadata": {
+    "label_sv": "Rättigheter för digital reproduktion",
+    "label_en": "Rights",
+    "value": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "checked": "2026-12-01"
+  }
+}

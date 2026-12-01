@@ -1,0 +1,51 @@
+{
+  "score": -481.4193714873072,
+  "per_character_score": -2.0485930701587542,
+  "key": {
+    "A": "n",
+    "B": "i",
+    "C": "c",
+    "D": "o",
+    "E": "e",
+    "F": "m",
+    "G": "a",
+    "H": "r",
+    "I": "t",
+    "J": "l",
+    "K": "p",
+    "L": "g",
+    "Q": "d",
+    "T": "q",
+    "U": "u",
+    "V": "f",
+    "W": "s",
+    "X": "h",
+    "Y": "b"
+  },
+  "plaintext": "lerobenostrecostietcheleimpegninettrouuindenarietcosianchoraacceptinoleielpartitoueneadoperretefacendoliintenderelespesenostrepassateetpresentietquellohabiamopersoetinquantibisognicitrouiamocomedoueteesserassaibeninformatoetperocifaretesa",
+  "seed": 117,
+  "restarts": 150,
+  "steps_per_restart": 15000,
+  "accuracy": 1.0,
+  "expected_plaintext": "lerobenostrecostietcheleimpegninettrouuindenarietcosianchoraacceptinoleielpartitoueneadoperretefacendoliintenderelespesenostrepassateetpresentietquellohabiamopersoetinquantibisognicitrouiamocomedoueteesserassaibeninformatoetperocifaretesa",
+  "active_cipher_tokens": 259,
+  "null_count": 21,
+  "plaintext_characters": 238,
+  "design_assumptions": {
+    "nulls": [
+      "N",
+      "O",
+      "S"
+    ],
+    "homophone_aliases": {
+      "M": "A",
+      "Z": "A",
+      "AD": "H",
+      "P": "I",
+      "R": "C",
+      "AA": "W"
+    },
+    "alphabet": "abcdefghilmnopqrstu"
+  },
+  "scope": "Positive control of search given inferred null and equivalence hypotheses; not validation of these hypotheses."
+}

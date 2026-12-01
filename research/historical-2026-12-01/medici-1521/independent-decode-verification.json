@@ -1,0 +1,69 @@
+{
+  "status": "PASS conditional on proposed key, including AD=r and null assignments",
+  "document": "ASF MAP137 document734 only",
+  "visible_transcribed_positions": 264,
+  "active_positions": 259,
+  "proposed_plaintext_letters": 238,
+  "nulls": 21,
+  "null_counts": {
+    "N": 11,
+    "O": 5,
+    "S": 5
+  },
+  "active_distinct_signs": 28,
+  "distinct_plaintext_letters": 19,
+  "crossed_out_positions": 4,
+  "unclassified_boundary_positions": 1,
+  "editorial_body_whitespace_words": 44,
+  "editorial_marked_letter_words": 1,
+  "transcription_edits": [
+    {
+      "line": "02",
+      "physical_position": 6,
+      "before": "L",
+      "after": "AD"
+    },
+    {
+      "line": "03",
+      "physical_position": 10,
+      "before": "Y",
+      "after": "I"
+    },
+    {
+      "line": "06",
+      "physical_position": 6,
+      "before": "F",
+      "after": "N"
+    },
+    {
+      "line": "08",
+      "physical_position": 22,
+      "before": "B",
+      "after": "T"
+    }
+  ],
+  "independently_reproduced_raw_lines": [
+    "01 nicolomarte",
+    "02 lliperletteresueintercepte",
+    "03 nonepartitodicosti",
+    "04 meteteliqualchecompagni",
+    "05 apressocomesefussisuo",
+    "06 amicoperhauerloinlemani",
+    "07 adoperandomessereaugusti",
+    "08 nomesserhieronimoquan",
+    "09 dofussipossibilechelsi",
+    "10 gnoreascanioinductoda",
+    "11 dongiouannilofacessi",
+    "12 pigliare"
+  ],
+  "sha256": {
+    "transcription-initial.txt": "fb72651f9717fccc0dd600c190865489b4ffc7323891952c3310d9531621822c",
+    "transcription-revised.txt": "579a477ec18d5ad1c7c51047277910e208182fd7e06308a77c6f1800485c5cd3",
+    "key-provisional.json": "b6bba5a6219337b6298741d86532bbdf2ef465d3a861b996117baf0cc0d88888",
+    "KEY.tsv": "a043dcdfd7d719455cf3d86c6e7b770ff7f090ba0fb5f4c124b970adcf65d70e",
+    "decryption.txt": "df77513d489d88b1377b5c2b65599694c10bb1493f6bf12b9bfa9f54a47ddebc",
+    "decryption-tokens.tsv": "37d542ab9173b276e1ea93cd8b18124807bc32341e8ede533fd084d1d48437fe",
+    "excluded-events.json": "4454c245c91c92fddbb0e1aa880fb4afc3f12e395b5e65758ef860ab47af4a11",
+    "READING.md": "b3be2e6d0923f40f64bc5283dc3d158ba2f20549edd9a68d74db606614611630"
+  }
+}

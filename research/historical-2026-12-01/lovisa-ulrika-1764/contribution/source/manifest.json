@@ -1,0 +1,41 @@
+{
+  "upstream_commit": "fe75348de89e83b6425cb081862afeaa7b45979e",
+  "files": [
+    {
+      "file": "cipher_101R-102L.txt",
+      "sha256": "09bc80b0b49b005e15f469e39d7b3aca090925a4c11b5b5e985723c5f0a16464",
+      "upstream_path": "targets/duben1764/tx/c1764-03-06.txt",
+      "upstream_url": "https://github.com/dbourdeau/cyphersolver/blob/fe75348de89e83b6425cb081862afeaa7b45979e/targets/duben1764/tx/c1764-03-06.txt"
+    },
+    {
+      "file": "cipher_104R-105L.txt",
+      "sha256": "677cb14125c69dcd227225da8cbbdc020586cedf0fc1f54e38bf18b3e0a7d2e1",
+      "upstream_path": "targets/duben1764/sysA_1616/letter104/c104R-105L_merged.txt",
+      "upstream_url": "https://github.com/dbourdeau/cyphersolver/blob/fe75348de89e83b6425cb081862afeaa7b45979e/targets/duben1764/sysA_1616/letter104/c104R-105L_merged.txt"
+    },
+    {
+      "file": "period_clear_102R-103R.txt",
+      "sha256": "988254b3f22904a3574e45b12862ef7b9a7db946bc6622bfb18a30d92f649ade",
+      "upstream_path": "targets/duben1764/tx/p1764-03-06.txt",
+      "upstream_url": "https://github.com/dbourdeau/cyphersolver/blob/fe75348de89e83b6425cb081862afeaa7b45979e/targets/duben1764/tx/p1764-03-06.txt"
+    },
+    {
+      "file": "key_c02.json",
+      "sha256": "1813621c87e836f3b20610b544239e892726b419ea5a02fc9ff71fa768b87285",
+      "upstream_path": "targets/duben1764/sysA_1616/keyc02/key_c02.json",
+      "upstream_url": "https://github.com/dbourdeau/cyphersolver/blob/fe75348de89e83b6425cb081862afeaa7b45979e/targets/duben1764/sysA_1616/keyc02/key_c02.json"
+    },
+    {
+      "file": "prior_reading_6March.md",
+      "sha256": "14401b72006a58b5b1a95bbd79cd47d9c59a44bdee5de950d65f2c773093de80",
+      "upstream_path": "targets/duben1764/sysA_1616/reading_1764-03-06.md",
+      "upstream_url": "https://github.com/dbourdeau/cyphersolver/blob/fe75348de89e83b6425cb081862afeaa7b45979e/targets/duben1764/sysA_1616/reading_1764-03-06.md"
+    },
+    {
+      "file": "prior_reading_104R-105L.txt",
+      "sha256": "b8be6eb8df66c90f50872da51607593546cd3de47d8b727fb2e496eab75f9ff1",
+      "upstream_path": "targets/duben1764/sysA_1616/letter104/reading_104R-105L_key_c02_tagged_clears2711.txt",
+      "upstream_url": "https://github.com/dbourdeau/cyphersolver/blob/fe75348de89e83b6425cb081862afeaa7b45979e/targets/duben1764/sysA_1616/letter104/reading_104R-105L_key_c02_tagged_clears2711.txt"
+    }
+  ]
+}

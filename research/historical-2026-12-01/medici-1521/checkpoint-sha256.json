@@ -1,0 +1,13 @@
+{
+  "734-recto.jpg": "a8594f9f301bc81d04617e78d125eb56ce7a1011767e301f6f7402b4c34459a9",
+  "transcription-initial.txt": "fb72651f9717fccc0dd600c190865489b4ffc7323891952c3310d9531621822c",
+  "transcription-revised.txt": "579a477ec18d5ad1c7c51047277910e208182fd7e06308a77c6f1800485c5cd3",
+  "key-provisional.json": "b6bba5a6219337b6298741d86532bbdf2ef465d3a861b996117baf0cc0d88888",
+  "candidate-4-2.json": "f2a7b2e2ec77ecbc2f4c00c936a471eda1fcdc0e93adb0a095c70c871ddd421b",
+  "decryption.txt": "df77513d489d88b1377b5c2b65599694c10bb1493f6bf12b9bfa9f54a47ddebc",
+  "decode.py": "fb133506495928a70f16cb98a21d8b43b4ee24fc494ca3a22147cddd220078e5",
+  "solve.py": "f58e1c68d5c6fb5701b69c05eca9702964aad4c092e1b4181b09e94b53f3ca01",
+  "model-machiavelli-4.npy": "2f5339b9af9884f42bbf878cce959bd907242418efc9a1d3d2142031b77d64f0",
+  "model-machiavelli-4.json": "aaa80f6449672edea0730059a367f6d060eb5bd8840ac0b4fa7e7d2fc0e5bb00",
+  "corpus-overlap-check.json": "e5de65e490c148fd11776a815bc577369e2da98383e5a41de17f391b0c480a84"
+}

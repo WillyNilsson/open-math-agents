@@ -1,0 +1,60 @@
+{
+  "input_manifest_commit": "fe75348de89e83b6425cb081862afeaa7b45979e",
+  "fixed_key_sha256": "1813621c87e836f3b20610b544239e892726b419ea5a02fc9ff71fa768b87285",
+  "cipher_main_lines": 64,
+  "interlinear_rows_separately_retained": [
+    "104R.04G",
+    "104R.12G",
+    "104R.14G",
+    "105L.04G"
+  ],
+  "cipher_groups_including_interlinear": 1237,
+  "doubtful_transcribed_groups_retained": 94,
+  "groups_absent_from_frozen_key": 78,
+  "continuation_cipher_inventory": {
+    "main_lines": 31,
+    "active_groups_including_interlinear": 596,
+    "active_doubtful_groups": 45,
+    "active_groups_absent_from_frozen_key": 33,
+    "struck_groups_retained_only_in_source": 5,
+    "note": "Counts exclude struck numerals, include explicit nulls and interlinear rows; older counts used other conventions."
+  },
+  "global_fixed_key_edit_distance": 481,
+  "decoded_characters_including_unknown_placeholders": 2498,
+  "reference_characters": 2733,
+  "continuation_reference_start": 1402,
+  "continuation_fixed_key_agreement": {
+    "matching_reference_characters_in_runs_ge_4": 1076,
+    "reference_characters": 1331,
+    "share": 0.8084147257700977
+  },
+  "continuation_doubtful_groups_masked_agreement": {
+    "matching_reference_characters_in_runs_ge_4": 1012,
+    "reference_characters": 1331,
+    "share": 0.7603305785123967
+  },
+  "shuffled_controls": {
+    "n": 200,
+    "seed": 17640306,
+    "maximum": 0.09241172051089407,
+    "mean": 0.050916604057099926
+  },
+  "complete_period_clear_reading": {
+    "clear_word_tokens": 622,
+    "doubtful_clear_words": 1,
+    "unmarked_clear_words": 621,
+    "unmarked_clear_share": 0.9983922829581994,
+    "basis": "complete combined March letter: existing contemporary-clear witness, not key output or a cipher-word read score"
+  },
+  "continuation_period_clear_reading": {
+    "clear_word_tokens": 303,
+    "doubtful_clear_words": 1,
+    "unmarked_clear_words": 302,
+    "unmarked_clear_share": 0.9966996699669967,
+    "basis": "104R-105L passage: existing contemporary-clear witness, not key output or a cipher-word read score"
+  },
+  "scope_limit": "Swedish plaintext passage below 105L.14 (apparently part of the correspondence), and its margin, are not part of this encrypted French-body claim",
+  "no_key_value_changed": true,
+  "no_cipher_group_changed": true,
+  "diagnostic_not_preregistered_test": true
+}

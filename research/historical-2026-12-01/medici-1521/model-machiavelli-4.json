@@ -1,0 +1,13 @@
+{
+ "corpora": [
+  "/workspace/scratch/e4f232a36b44/historical-research/machiavelli-1510/tmp/pdfs/Legazioni-Scritti-di-governo_Tomo-6.txt",
+  "/workspace/scratch/e4f232a36b44/historical-research/machiavelli-1510/tmp/pdfs/Lettere_Tomo-1.txt",
+  "/workspace/scratch/e4f232a36b44/historical-research/machiavelli-1510/tmp/pdfs/Lettere_Tomo-2.txt",
+  "/workspace/scratch/e4f232a36b44/historical-research/machiavelli-1510/tmp/pdfs/Lettere_Tomo-3.txt"
+ ],
+ "norm": "early",
+ "spaces": false,
+ "order": 4,
+ "alpha": "abcdefghijklmnopqrstuvwxyz",
+ "engine": "dense"
+}
