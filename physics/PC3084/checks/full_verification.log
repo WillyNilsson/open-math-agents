@@ -1,0 +1,124 @@
+
+=== Pinned compiler ===
+command: ["lake", "env", "lean", "--version"]
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+execution: {"label": "Pinned compiler", "command": ["lake", "env", "lean", "--version"], "exit_code": 0, "elapsed_seconds": 4.548}
+
+=== Dependency revision: mathlib ===
+command: ["git", "-C", ".lake/packages/mathlib", "rev-parse", "HEAD"]
+56a005855ea17e0b0958f73ec801ae140b0a1679
+execution: {"label": "Dependency revision: mathlib", "command": ["git", "-C", ".lake/packages/mathlib", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.005}
+
+=== Tracked dependency files: mathlib ===
+command: ["git", "-C", ".lake/packages/mathlib", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: mathlib", "command": ["git", "-C", ".lake/packages/mathlib", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.02}
+
+=== Dependency revision: plausible ===
+command: ["git", "-C", ".lake/packages/plausible", "rev-parse", "HEAD"]
+dfa4f38190d07c37e315953e08b90fe2d95b3c24
+execution: {"label": "Dependency revision: plausible", "command": ["git", "-C", ".lake/packages/plausible", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.003}
+
+=== Tracked dependency files: plausible ===
+command: ["git", "-C", ".lake/packages/plausible", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: plausible", "command": ["git", "-C", ".lake/packages/plausible", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.004}
+
+=== Dependency revision: LeanSearchClient ===
+command: ["git", "-C", ".lake/packages/LeanSearchClient", "rev-parse", "HEAD"]
+d6b4c7be5be75ec4917c873ac50c756dc1436372
+execution: {"label": "Dependency revision: LeanSearchClient", "command": ["git", "-C", ".lake/packages/LeanSearchClient", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.002}
+
+=== Tracked dependency files: LeanSearchClient ===
+command: ["git", "-C", ".lake/packages/LeanSearchClient", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: LeanSearchClient", "command": ["git", "-C", ".lake/packages/LeanSearchClient", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.003}
+
+=== Dependency revision: importGraph ===
+command: ["git", "-C", ".lake/packages/importGraph", "rev-parse", "HEAD"]
+a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93
+execution: {"label": "Dependency revision: importGraph", "command": ["git", "-C", ".lake/packages/importGraph", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.002}
+
+=== Tracked dependency files: importGraph ===
+command: ["git", "-C", ".lake/packages/importGraph", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: importGraph", "command": ["git", "-C", ".lake/packages/importGraph", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.006}
+
+=== Dependency revision: proofwidgets ===
+command: ["git", "-C", ".lake/packages/proofwidgets", "rev-parse", "HEAD"]
+df72b022e558978a1c50264cfc4d7fec86fa8e04
+execution: {"label": "Dependency revision: proofwidgets", "command": ["git", "-C", ".lake/packages/proofwidgets", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.002}
+
+=== Tracked dependency files: proofwidgets ===
+command: ["git", "-C", ".lake/packages/proofwidgets", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: proofwidgets", "command": ["git", "-C", ".lake/packages/proofwidgets", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.033}
+
+=== Dependency revision: aesop ===
+command: ["git", "-C", ".lake/packages/aesop", "rev-parse", "HEAD"]
+4a174c490d8707121c4a9290800489f105d85e07
+execution: {"label": "Dependency revision: aesop", "command": ["git", "-C", ".lake/packages/aesop", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.002}
+
+=== Tracked dependency files: aesop ===
+command: ["git", "-C", ".lake/packages/aesop", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: aesop", "command": ["git", "-C", ".lake/packages/aesop", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.007}
+
+=== Dependency revision: Qq ===
+command: ["git", "-C", ".lake/packages/Qq", "rev-parse", "HEAD"]
+dce0ad79c486cb1fb504af04f953c3466b0c6db8
+execution: {"label": "Dependency revision: Qq", "command": ["git", "-C", ".lake/packages/Qq", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.002}
+
+=== Tracked dependency files: Qq ===
+command: ["git", "-C", ".lake/packages/Qq", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: Qq", "command": ["git", "-C", ".lake/packages/Qq", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.003}
+
+=== Dependency revision: batteries ===
+command: ["git", "-C", ".lake/packages/batteries", "rev-parse", "HEAD"]
+66e469188fe07963e5cf666c7d4433f45b8131c5
+execution: {"label": "Dependency revision: batteries", "command": ["git", "-C", ".lake/packages/batteries", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.002}
+
+=== Tracked dependency files: batteries ===
+command: ["git", "-C", ".lake/packages/batteries", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: batteries", "command": ["git", "-C", ".lake/packages/batteries", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.008}
+
+=== Dependency revision: Cli ===
+command: ["git", "-C", ".lake/packages/Cli", "rev-parse", "HEAD"]
+c24fe6078c630e89b489bffe59b3e20ac30d12c8
+execution: {"label": "Dependency revision: Cli", "command": ["git", "-C", ".lake/packages/Cli", "rev-parse", "HEAD"], "exit_code": 0, "elapsed_seconds": 0.002}
+
+=== Tracked dependency files: Cli ===
+command: ["git", "-C", ".lake/packages/Cli", "diff", "--quiet", "HEAD", "--"]
+execution: {"label": "Tracked dependency files: Cli", "command": ["git", "-C", ".lake/packages/Cli", "diff", "--quiet", "HEAD", "--"], "exit_code": 0, "elapsed_seconds": 0.003}
+
+=== Standalone full proof ===
+command: ["lake", "env", "lean", "-j1", "-o", ".lake/build/lib/lean/submission/Solution.olean", "submission/Solution.lean"]
+submission/Solution.lean:2749:14: warning: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+submission/Solution.lean:2750:44: warning: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hb, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+submission/Solution.lean:2757:10: warning: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+submission/Solution.lean:2757:36: warning: This simp argument is unused:
+  Ne.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_apply, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC003084.thermalChaosCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+execution: {"label": "Standalone full proof", "command": ["lake", "env", "lean", "-j1", "-o", ".lake/build/lib/lean/submission/Solution.olean", "submission/Solution.lean"], "exit_code": 0, "elapsed_seconds": 97.452}
+
+=== Exact target axiom dependencies ===
+command: ["lake", "env", "lean", "-j1", ".lake/full-axiom-audit-q6edkdgm/Audit.lean"]
+'PC003084.thermalChaosCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+execution: {"label": "Exact target axiom dependencies", "command": ["lake", "env", "lean", "-j1", ".lake/full-axiom-audit-q6edkdgm/Audit.lean"], "exit_code": 0, "elapsed_seconds": 43.061}

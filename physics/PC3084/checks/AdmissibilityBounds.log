@@ -1,0 +1,7 @@
+'PC3084.AdmissibilityBounds.norm_onSite_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.AdmissibilityBounds.chainHamiltonian_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.AdmissibilityBounds.chainHamiltonian_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.AdmissibilityBounds.incidentEdges_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.AdmissibilityBounds.chain_local_commutator_le_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+'PC3084.Dynamics.exp_conj_eq_exp_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Dynamics.exp_conj_family_of_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Dynamics.matrix_exp_conj_family_of_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Dynamics.heisenberg_of_negative_commutator_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Dynamics.matrix_exp_conj_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Dynamics.heisenberg_probe_of_negative_commutator_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

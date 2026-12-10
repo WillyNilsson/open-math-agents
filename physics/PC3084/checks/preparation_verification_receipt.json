@@ -1,0 +1,14 @@
+{
+  "scope": "Private same-source usability check of public local preparation helper",
+  "command_template": "python3 tools/prepare_submission.py --challenge <authorized original Challenge.lean>",
+  "exit_code": 0,
+  "generator_sha256": "2b2de3a10d868a0247bc0e25fecd0edc84e4eefdcc577da625656c7eb52b8ee4",
+  "challenge_sha256": "662ddb6ba53852c920451ce0edf77e4868065f08fdd241845d5595357255dd73",
+  "generated_solution_sha256": "b8f7b863d0917b8917ba3ba0bcfc7a848d4a3f7264568ce3f11844145049c38a",
+  "generated_solution_bytes": 136086,
+  "generated_source_distributed": false,
+  "original_source_distributed": false,
+  "module_count": 20,
+  "proof_compiler_invoked_by_generator": false,
+  "recorded_at_utc": "2026-12-10T23:42:16.583624+00:00"
+}

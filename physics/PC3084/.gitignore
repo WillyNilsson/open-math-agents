@@ -4,3 +4,4 @@
 *.olean.server
 *.olean.private
 __pycache__/
+submission/Solution.lean

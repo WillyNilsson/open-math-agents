@@ -1,0 +1,15 @@
+{
+  "module": "OfficialLocality",
+  "exit_code": 0,
+  "source_sha256": "ee2184b83eb0a804d285285f1fc0c5e9fa88af7f1ca581a09030d5722decf03c",
+  "compiler": "Lean 4.35.0",
+  "official_source": "Supplied task Challenge.lean, unchanged; external dependency not redistributed",
+  "official_source_sha256": "662ddb6ba53852c920451ce0edf77e4868065f08fdd241845d5595357255dd73",
+  "printed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "uses_official_target_placeholders": false,
+  "official_target_checked": false
+}

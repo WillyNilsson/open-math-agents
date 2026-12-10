@@ -1,0 +1,14 @@
+[
+  {
+    "module": "QubitTensor",
+    "exit_code": 0,
+    "seconds": 2.362,
+    "source_sha256": "aedac66d13d057df8a82f029128f0f2512fae83b3dc8b6d0b5ddb5006314b47b"
+  },
+  {
+    "module": "JordanWigner",
+    "exit_code": 0,
+    "seconds": 6.742,
+    "source_sha256": "ed7c459d6df7199f212976e5027c2fb2803b5be83c53ee345326d72ceb3bbdf4"
+  }
+]

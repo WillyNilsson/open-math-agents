@@ -1,0 +1,4 @@
+'PC3084.DickeCompression.neighbor_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.DickeCompression.adjacent_coefficient_recursions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.DickeCompression.hypercube_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.DickeCompression.weighted_path_endpoint_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]

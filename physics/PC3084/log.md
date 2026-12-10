@@ -47,3 +47,21 @@ The original checker is run separately on the actual partial submission. Its lit
 The project director supplied a ChatGPT conversation share link for the required research trajectory. This working environment's browser policy prevented opening that domain, so its completeness and redaction could not be checked by the agent. The link and that limitation are recorded in trace/README.md.
 
 The proposed Physics Commons issue describes the work as a partial formal result and a written candidate counterexample. It requests review of the construction and of the interpretation of the registered early-window conditions. Publication status is recorded separately in SUBMISSION_STATUS.md.
+
+## Completion of the registered counterexample
+
+Following explicit authorization to publish and extend the partial result, the seven-module snapshot was published at commit f0d30754b1aa2fcff68374e89679e7d9293b0619 in WillyNilsson/open-math-agents. Its immutable materials link was added to existing Physics Commons issue 483 through the signed-in browser after the GitHub connector could not edit that external-repository issue. No duplicate issue was created.
+
+Parallel proof development then closed the concrete qubit tensor algebra, Jordan–Wigner CAR and nearest-neighbor Pauli identity, exponential dynamics, exact Gibbs normalization, operator norm and local commutator bounds, literal registered two-locality, product-spin exponential, Dicke compression, and spectator inclusion. The logarithmic index was shown to fit every system size, eliminating the earlier finite small-N modification.
+
+The full explicit Family now meets the actual registered IsAdmissible predicate, and its registered correlator equals the complete scalar profile for all experiment indices and real times. FullCounterexample.counterexample compiles with witnesses T=1 and rate=8; its entire axiom closure contains only propext, Classical.choice and Quot.sound. A separately generated single-file Solution reproduces the required functional definitions, removes the original unfinished targets, and proves the registered counterexample declaration. That standalone source also compiles with the same standard axiom closure.
+
+The final comparator execution is recorded separately in CHECKER_STATUS.md and its execution receipt. A local checker outcome, a posted submission and independent scientific review are distinct statuses. This is a curated work record rather than a full original conversation export.
+
+## Successful full original-checker run
+
+The unchanged supplied checker and original wrapper completed locally with exit code 0 after 820.245 seconds. They accepted the exact registered counterexample, returning valid true, level A, milestone L3 and score 1. The input was 136,086 bytes with SHA-256 b8f7b863d0917b8917ba3ba0bcfc7a848d4a3f7264568ce3f11844145049c38a. The unused universal-bound alternative was deliberately absent. Literal output and execution evidence are under checks/full_original_checker_*. The earlier stopped partial run remains historical. This successful local verification does not claim a hosted Judge run or independent human review.
+
+## Public reproduction helper validation
+
+The public UTF-8 generator reproduced the exact canonical source in a private validation project. The public verify_full.py helper passed the exact compiler pin, all nine dependency revision and tracked-source checks, ordinary full compilation (exit 0, 97.452 seconds), and a fresh-object exact-target axiom audit (exit 0, 43.061 seconds). The recorded axiom set contains only propext, Classical.choice and Quot.sound. The resulting report and literal log are checks/full_verification_report.json and checks/full_verification.log. Generated task-interface source and compiled objects remain excluded from public files.

@@ -1,0 +1,3 @@
+'PC3084.QubitTensor.tensor_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.QubitTensor.onSite_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.QubitTensor.onSite_commute_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,275 @@
+{
+  "scope": "Ordinary Lean compilation of dynamics, endpoint transfer, engineered weights and finite thermal identity",
+  "compiler_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "command_template": "python3 run_lean.py -o MODULE.olean MODULE.lean",
+  "modules": [
+    {
+      "module": "DynamicsBridge",
+      "exit_code": 0,
+      "source_sha256": "ebf576b1529812bd884647ca68c85fa9b10abadc76c475ac28ab99417a871d7b",
+      "compiler_output": "DynamicsBridge.check_output.txt",
+      "printed_theorems": [
+        {
+          "name": "PC3084.Dynamics.exp_conj_eq_exp_mul",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.Dynamics.exp_conj_family_of_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.Dynamics.matrix_exp_conj_family_of_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.Dynamics.heisenberg_of_negative_commutator_closure",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.Dynamics.matrix_exp_conj_adjoint",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.Dynamics.heisenberg_probe_of_negative_commutator_closure",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "PerfectTransfer",
+      "exit_code": 0,
+      "source_sha256": "b7723bea9f38b07f7770d14eacb9352df3bac41a0aecec558ae04febb21cd27c",
+      "compiler_output": "PerfectTransfer.check_output.txt",
+      "printed_theorems": [
+        {
+          "name": "PC3084.PerfectTransfer.exp_pauliX",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.exp_neg_I_pauliX",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.exp_onSite",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.exp_sum_onSite",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.hypercube_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.scaled_hypercube_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.exp_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.exp_smul_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.endpoint_amplitude_of_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.endpoint_amplitude_from_scaled_hypercube",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.PerfectTransfer.compressed_hypercube_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "EngineeredWeights",
+      "exit_code": 0,
+      "source_sha256": "35b3626f54cfed61971faf702fc8b5295e10504f274e28109c6d067c8093bc33",
+      "compiler_output": "EngineeredWeights.check_output.txt",
+      "printed_theorems": [
+        {
+          "name": "PC3084.EngineeredWeights.weights_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EngineeredWeights.weights_support_endpoint",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EngineeredWeights.coefficient_apply_nat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EngineeredWeights.coefficient_weights_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "EndpointScalar",
+      "exit_code": 0,
+      "source_sha256": "6ec0ed553a92ff86c76d15b69476be52af7ecfa67252f4224fa40bfda02b1462",
+      "compiler_output": "EndpointScalar.check_output.txt",
+      "printed_theorems": [
+        {
+          "name": "PC3084.EndpointScalar.amplitude_normSq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EndpointScalar.amplitude_star_of_odd",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EndpointScalar.odd_commutator_normSq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "EngineeredTransfer",
+      "exit_code": 0,
+      "source_sha256": "ce319e2c598c15410a6618a52097fd95cb362eb03df4a2ff2afba1823e256f16",
+      "compiler_output": "EngineeredTransfer.check_output.txt",
+      "printed_theorems": [
+        {
+          "name": "PC3084.EngineeredTransfer.inclusion_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EngineeredTransfer.global_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EngineeredTransfer.engineered_propagator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PC3084.EngineeredTransfer.engineered_chain_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    }
+  ],
+  "official_checker_run": false,
+  "full_family_target_scope": "The concrete family, asymptotic window, and official target assembly are owned by separate modules; this report covers the listed five modules only.",
+  "recorded_at_utc": "2026-12-10T23:19:36.032986+00:00"
+}

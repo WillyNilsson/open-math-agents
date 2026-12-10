@@ -1,0 +1,4 @@
+Solution.lean
+assembly_manifest.json
+*.olean
+*.ilean

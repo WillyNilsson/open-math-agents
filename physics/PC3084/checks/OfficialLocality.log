@@ -1,0 +1,3 @@
+'PC3084.OfficialLocality.official_onSite_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.official_embed_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.chainHamiltonian_isTwoLocal' depends on axioms: [propext, Classical.choice, Quot.sound]

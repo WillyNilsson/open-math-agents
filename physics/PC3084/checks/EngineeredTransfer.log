@@ -1,0 +1,4 @@
+'PC3084.EngineeredTransfer.inclusion_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredTransfer.global_endpoint_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredTransfer.engineered_propagator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredTransfer.engineered_chain_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]

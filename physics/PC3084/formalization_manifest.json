@@ -1,0 +1,1323 @@
+{
+  "scope": "Public owned-source inventory, prior modular compilation evidence, and completed private generated-proof portability replay.",
+  "recorded_at_utc": "2026-12-10T23:42:16.585399+00:00",
+  "pins": {
+    "lean": "4.35.0",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "baseline_publication": {
+    "repository": "WillyNilsson/open-math-agents",
+    "branch": "research/pc3084-lean-verification",
+    "path": "physics/PC3084",
+    "commit": "f0d30754b1aa2fcff68374e89679e7d9293b0619",
+    "tree": "7d513dea3f9fa95796fe1b0ad2030326f56f9c02",
+    "meaning": "Previously published seven-support-module baseline; this packaging step creates no new commit."
+  },
+  "standalone": {
+    "source": "submission/Solution.lean",
+    "source_sha256": "b8f7b863d0917b8917ba3ba0bcfc7a848d4a3f7264568ce3f11844145049c38a",
+    "target": "PC003084.thermalChaosCounterexample",
+    "imports": [
+      "Mathlib"
+    ],
+    "ordinary_compilation_exit_code": 0,
+    "ordinary_compile_evidence": "checks/full_solution_ordinary_compile.json",
+    "target_axioms_evidence": "checks/full_target_axioms.txt",
+    "assembly_manifest": "checks/full_solution_assembly_manifest.json",
+    "full_verifier_helper_run_by_packaging_step": true,
+    "distributed": false,
+    "preparation_required": "Run tools/prepare_submission.py using an authorized original Challenge.lean; the gated definitions are not distributed.",
+    "ordinary_compile_evidence_scope": "Existing private generated candidate with the recorded hash; the file itself is excluded from publication.",
+    "preparation_usability_receipt": "checks/preparation_verification_receipt.json",
+    "availability": "Generated locally from an authorized original task file; excluded from distribution.",
+    "portable_verification_passed": true,
+    "portable_verification_report": "checks/full_verification_report.json",
+    "portable_verification_log": "checks/full_verification.log",
+    "portable_verification_context": "checks/full_verification_context.json"
+  },
+  "sources": [
+    {
+      "module": "MatrixCore",
+      "source": "MatrixCore.lean",
+      "source_sha256": "4d0ce6e236b42081032fd5e64d65979fdf89aca9915969c461e08e0f970be55f",
+      "imports": [
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Data.Finset.Max",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": false,
+      "compiler_log": "checks/MatrixCore.log",
+      "compiler_log_sha256": "f6342be33e70c09d7fdd441d4f7a4ecad8df2d43bfd2f91dfc1b90ac25ac08ea",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.MatrixCore.exists_nested_layers",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.MatrixCore.rectangle_to_quadratic",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.MatrixCore.deterministic_response_bilinear",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.MatrixCore.thermal_constant_response_bilinear",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/verification_report.json"
+    },
+    {
+      "module": "SpectralGram",
+      "source": "SpectralGram.lean",
+      "source_sha256": "75b41cf903dd5633aec5599798ba306caa54dc191dae42462d83d9a70edd1ad2",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Ring"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": false,
+      "compiler_log": "checks/SpectralGram.log",
+      "compiler_log_sha256": "1c3547dd4911c47165fa6facb79880f2612e64f71462dc27541d2366f07e2fd1",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.SpectralGram.complexGram_identity",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.SpectralGram.thermal_spectralGram_nonnegative",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/verification_report.json"
+    },
+    {
+      "module": "GrowthWindow",
+      "source": "GrowthWindow.lean",
+      "source_sha256": "74446f267764d8bc60b55ac13c8b19493f96ad189d635f9c0bee6590752b55a6",
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Tactic.FunProp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": false,
+      "compiler_log": "checks/GrowthWindow.log",
+      "compiler_log_sha256": "e1a93eaaba9ea3a8703fc4e866284fbee869a8eef8820a53536b47d1a3c6a856",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.GrowthWindow.thermalWeight_lower",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GrowthWindow.fixed_rate_lt_of_diverging_windows",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GrowthWindow.finite_window_deficit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GrowthWindow.observable_to_exponential_budget",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GrowthWindow.collective_rate_strict",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GrowthWindow.interval_budget_of_global",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GrowthWindow.collective_rate_of_uniform_relative_fit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/verification_report.json"
+    },
+    {
+      "module": "TransferWindow",
+      "source": "TransferWindow.lean",
+      "source_sha256": "5b52b8c87c47b5cf1860c35a06f894a7bfffa6092f337f5e1c14812b22a4fa00",
+      "imports": [
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/TransferWindow.log",
+      "compiler_log_sha256": "cd02893b371429ad4d5bd8ca2a0514dacf86d1d57be223646f61377f451c83ee",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.TransferWindow.logSin_tangent_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.TransferWindow.sin_power_exponential_fit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.TransferWindow.sin_power_uniform_fit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.TransferWindow.sin_power_uniform_relative_limit",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/verification_report.json"
+    },
+    {
+      "module": "GibbsParity",
+      "source": "GibbsParity.lean",
+      "source_sha256": "140887a47e96538da113bf0870d2430dfb936ad54c8203badf93805ec8e479fc",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.Basic.Complex.Basic",
+        "Mathlib.Tactic.NoncommRing"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/GibbsParity.log",
+      "compiler_log_sha256": "6f47797152509f6051c862b8c784e47313c9966788f74d4a54a49519e31e6da5",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.GibbsParity.conserved_unitary_trace",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GibbsParity.conserved_unitary_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/verification_report.json"
+    },
+    {
+      "module": "TransferIndex",
+      "source": "TransferIndex.lean",
+      "source_sha256": "98421811fff2f69ad5e00f97c2f1e2793035d30bd6a52e846de7cdf51eaf6e55",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Algebra.Order.Floor.Semiring",
+        "Mathlib.Order.Filter.AtTopBot.Field",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/TransferIndex.log",
+      "compiler_log_sha256": "0b8b8b82938a6a69d37cac550698ca0e740ec92a8c2160b694ddfcc8c009d066",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.TransferIndex.oddRound_error",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.TransferIndex.inverse_size_prefactor",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.TransferIndex.oddRound_tendsto",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.TransferIndex.odd_log_index_tendsto",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/verification_report.json"
+    },
+    {
+      "module": "ScalarWindow",
+      "source": "ScalarWindow.lean",
+      "source_sha256": "fb0350cf0c8e02742de1dd9e5ac87874ce2464834d26ab9860ee531c3cf4b9d0",
+      "imports": [
+        "TransferWindow",
+        "TransferIndex",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+        "Mathlib.Analysis.SpecificLimits.Basic"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/ScalarWindow.log",
+      "compiler_log_sha256": "7e9b0c4fc904110413dcd71f478d13ae5bb5fba0fe41f1068ea10b8b364b11b2",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.ScalarWindow.complete_scalar_window",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/verification_report.json"
+    },
+    {
+      "module": "QubitTensor",
+      "source": "QubitTensor.lean",
+      "source_sha256": "aedac66d13d057df8a82f029128f0f2512fae83b3dc8b6d0b5ddb5006314b47b",
+      "imports": [
+        "Mathlib.Data.Matrix.Basic",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.BigOperators.GroupWithZero.Finset",
+        "Mathlib.Basic.Complex.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/QubitTensor.log",
+      "compiler_log_sha256": "9187bac79138fb1f4847a9e3759e313760baeb227da25af779d2b6188da6ec06",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.QubitTensor.tensor_mul",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.QubitTensor.onSite_apply",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.QubitTensor.onSite_commute_of_ne",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/JordanWigner.validation.json"
+    },
+    {
+      "module": "JordanWigner",
+      "source": "JordanWigner.lean",
+      "source_sha256": "ed7c459d6df7199f212976e5027c2fb2803b5be83c53ee345326d72ceb3bbdf4",
+      "imports": [
+        "QubitTensor",
+        "Mathlib.LinearAlgebra.Matrix.Hermitian",
+        "Mathlib.Tactic.NoncommRing"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/JordanWigner.log",
+      "compiler_log_sha256": "dae5336f2ca9e5a5a1f745e2e3b2069f8ef79861a03ef7dda1fa45468c13bbf0",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.JordanWigner.canonical_anticommutation",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.quadratic_commutator_closure",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.quadratic_isHermitian",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.parity_unitary",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.quadratic_commutes_parity",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.endpoint_annihilate_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.endpoint_create_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.probe_endpoint_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.imaginary_probe_endpoint_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.first_probe_eq_onSite",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.JordanWigner.fin_neighbor_hopping_eq_pauli",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/JordanWigner.validation.json"
+    },
+    {
+      "module": "AdmissibilityBounds",
+      "source": "AdmissibilityBounds.lean",
+      "source_sha256": "82a21dd2a708e35af627fc89f41aef47bd21b4216fcb855cef4db58dec81455a",
+      "imports": [
+        "JordanWigner",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.CStarAlgebra.Spectrum",
+        "Mathlib.LinearAlgebra.Matrix.Hermitian",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/AdmissibilityBounds.log",
+      "compiler_log_sha256": "cb2af95357f974f85db781bdef4642baea71d302ace3a70f7c0ff15a7ca716e8",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.AdmissibilityBounds.norm_onSite_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.AdmissibilityBounds.chainHamiltonian_isHermitian",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.AdmissibilityBounds.chainHamiltonian_norm_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.AdmissibilityBounds.incidentEdges_card_le_two",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.AdmissibilityBounds.chain_local_commutator_le_sixteen",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    },
+    {
+      "module": "OfficialLocality",
+      "source": "OfficialLocality.lean",
+      "source_sha256": "ee2184b83eb0a804d285285f1fc0c5e9fa88af7f1ca581a09030d5722decf03c",
+      "imports": [
+        "Challenge",
+        "AdmissibilityBounds"
+      ],
+      "modular_build_requires_original_Challenge": true,
+      "included_in_standalone": true,
+      "compiler_log": "checks/OfficialLocality.log",
+      "compiler_log_sha256": "386d4d604ded53a07ca10355782de7bc58c23d4c7036574d31461d6d87139efb",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.OfficialLocality.official_onSite_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.OfficialLocality.official_embed_tensor",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.OfficialLocality.chainHamiltonian_isTwoLocal",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/OfficialLocality.validation.json"
+    },
+    {
+      "module": "DynamicsBridge",
+      "source": "DynamicsBridge.lean",
+      "source_sha256": "ebf576b1529812bd884647ca68c85fa9b10abadc76c475ac28ab99417a871d7b",
+      "imports": [
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.Topology.UniformSpace.Matrix",
+        "Mathlib.Tactic.NoncommRing"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/DynamicsBridge.log",
+      "compiler_log_sha256": "0f0b0aa8672d31e38a3238dad645e957f70b6168ca069623f8f9dae6d56643bb",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.Dynamics.exp_conj_eq_exp_mul",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.Dynamics.exp_conj_family_of_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.Dynamics.matrix_exp_conj_family_of_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.Dynamics.heisenberg_of_negative_commutator_closure",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.Dynamics.matrix_exp_conj_adjoint",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.Dynamics.heisenberg_probe_of_negative_commutator_closure",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/Dynamics_Transfer_Weights.validation.json"
+    },
+    {
+      "module": "GibbsThermal",
+      "source": "GibbsThermal.lean",
+      "source_sha256": "acea416136ac5a40bb0e80e6d123c7726e90eae29bfdd207e9217e37c578ef41",
+      "imports": [
+        "GibbsParity",
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.LinearAlgebra.Matrix.PosDef",
+        "Mathlib.Analysis.Complex.Order",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/GibbsThermal.log",
+      "compiler_log_sha256": "8fd774d685c850f22e8fb341dd403d85d0823e709cdd6057e74abc12c0e9b091",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.GibbsThermal.halfGibbs_mul_self",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GibbsThermal.commute_halfGibbs",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GibbsThermal.partition_pos",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GibbsThermal.conserved_unitary_gibbs_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.GibbsThermal.normalized_correlator_of_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    },
+    {
+      "module": "ChainThermal",
+      "source": "ChainThermal.lean",
+      "source_sha256": "14e8cbd558e452def310246fbabe14e3ba2b1968630ce8e24f1ab4ab315d6b7a",
+      "imports": [
+        "JordanWigner",
+        "DynamicsBridge",
+        "GibbsThermal",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/ChainThermal.log",
+      "compiler_log_sha256": "a23628a5e7f2b241dc9e4238e33d24ce55dec4217e989dfdf2e4e462e168414b",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.ChainThermal.propagator_zero_after",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainThermal.initial_probe_evolution",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainThermal.endpoint_commutator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainThermal.exact_endpoint_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainThermal.imaginary_endpoint_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    },
+    {
+      "module": "ChainMatrix",
+      "source": "ChainMatrix.lean",
+      "source_sha256": "d4b1ea818985c99337d30d16523f2dc885ad5f27d184a419e1b5e160f24b3d9d",
+      "imports": [
+        "AdmissibilityBounds",
+        "ChainThermal"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/ChainMatrix.log",
+      "compiler_log_sha256": "c9f25a27007edb1da574c09b0957c306df0f8751b305f3377baa3a39a3c2b5a8",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.ChainMatrix.coefficient_isHermitian",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainMatrix.quadratic_coefficient",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainMatrix.coefficient_support",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainMatrix.chain_endpoint_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    },
+    {
+      "module": "ChainIndexFit",
+      "source": "ChainIndexFit.lean",
+      "source_sha256": "7fc628ebe247c3530640d87f77560a2043e9931aefbe3e32836a23b115041117",
+      "imports": [
+        "ScalarWindow",
+        "Mathlib.Analysis.Real.Pi.Bounds"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/ChainIndexFit.log",
+      "compiler_log_sha256": "9f35d4ef88d93e821ad0dcdbd4f39b4621567a46e9639db76b45d1823d979d7d",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.ChainIndexFit.chain_le_available_edges",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.ChainIndexFit.endpoint_ne_zero",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    },
+    {
+      "module": "OfficialFamily",
+      "source": "OfficialFamily.lean",
+      "source_sha256": "d384c56dfc52f177f2c33a78465254d10eb96d3dc52a3095b374570ac1e45094",
+      "imports": [
+        "OfficialLocality",
+        "ChainMatrix",
+        "ChainIndexFit"
+      ],
+      "modular_build_requires_original_Challenge": true,
+      "included_in_standalone": true,
+      "compiler_log": "checks/OfficialFamily.log",
+      "compiler_log_sha256": "aeb032a89390232da22d098d2ac07a1cbac9f600596883bdb5efc09038ffa2bf",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.OfficialFamily.weightedChainFamily_admissible",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.OfficialFamily.registered_correlator_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.OfficialFamily.chosen_endpoint_admissible",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    },
+    {
+      "module": "PerfectTransfer",
+      "source": "PerfectTransfer.lean",
+      "source_sha256": "b7723bea9f38b07f7770d14eacb9352df3bac41a0aecec558ae04febb21cd27c",
+      "imports": [
+        "JordanWigner",
+        "DynamicsBridge",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.Analysis.Complex.Trigonometric"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/PerfectTransfer.log",
+      "compiler_log_sha256": "ad998712f7ae8c9afa85465d4b6b473746bd083b7a033169706718e393b18d5b",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.PerfectTransfer.exp_pauliX",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.exp_neg_I_pauliX",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.exp_onSite",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.exp_sum_onSite",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.hypercube_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.scaled_hypercube_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.exp_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.exp_smul_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.endpoint_amplitude_of_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.endpoint_amplitude_from_scaled_hypercube",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.PerfectTransfer.compressed_hypercube_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/Dynamics_Transfer_Weights.validation.json"
+    },
+    {
+      "module": "EngineeredWeights",
+      "source": "EngineeredWeights.lean",
+      "source_sha256": "35b3626f54cfed61971faf702fc8b5295e10504f274e28109c6d067c8093bc33",
+      "imports": [
+        "ChainMatrix",
+        "PerfectTransfer",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Algebra.Ring.Parity"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/EngineeredWeights.log",
+      "compiler_log_sha256": "071e1c41bd4ec87780652b3a302205e9b96d17a712ac1b656968c0779da4ddd8",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.EngineeredWeights.weights_bound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EngineeredWeights.weights_support_endpoint",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EngineeredWeights.coefficient_apply_nat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EngineeredWeights.coefficient_weights_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/Dynamics_Transfer_Weights.validation.json"
+    },
+    {
+      "module": "DickeCompression",
+      "source": "DickeCompression.lean",
+      "source_sha256": "71d1c0336d623a1412c5bb0f1ac360d8bd23cb8440b7ace6952fe20f4fe1a92d",
+      "imports": [
+        "PerfectTransfer",
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/DickeCompression.log",
+      "compiler_log_sha256": "1da32d385f598d7bb9a6f9a26516ab134733ff54818ba436cb22a533a925ff97",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.DickeCompression.neighbor_weight_sum",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.DickeCompression.adjacent_coefficient_recursions",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.DickeCompression.hypercube_compression",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.DickeCompression.weighted_path_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    },
+    {
+      "module": "EndpointScalar",
+      "source": "EndpointScalar.lean",
+      "source_sha256": "6ec0ed553a92ff86c76d15b69476be52af7ecfa67252f4224fa40bfda02b1462",
+      "imports": [
+        "PerfectTransfer",
+        "Mathlib.Algebra.Ring.Parity"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/EndpointScalar.log",
+      "compiler_log_sha256": "1bff857999870be5846453af284ec6ea1146fb8b58e9d54c0f3c61401a0a626e",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.EndpointScalar.amplitude_normSq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EndpointScalar.amplitude_star_of_odd",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EndpointScalar.odd_commutator_normSq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/Dynamics_Transfer_Weights.validation.json"
+    },
+    {
+      "module": "EngineeredTransfer",
+      "source": "EngineeredTransfer.lean",
+      "source_sha256": "ce319e2c598c15410a6618a52097fd95cb362eb03df4a2ff2afba1823e256f16",
+      "imports": [
+        "EngineeredWeights",
+        "DickeCompression",
+        "EndpointScalar"
+      ],
+      "modular_build_requires_original_Challenge": false,
+      "included_in_standalone": true,
+      "compiler_log": "checks/EngineeredTransfer.log",
+      "compiler_log_sha256": "0fd307bc464435c5ba9afff79fc2b7b1175a40804a2bb0ef73fa42d47d74bf54",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.EngineeredTransfer.inclusion_intertwining",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EngineeredTransfer.global_endpoint_amplitude",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EngineeredTransfer.engineered_propagator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.EngineeredTransfer.engineered_chain_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": 0,
+      "exit_code_evidence": "checks/Dynamics_Transfer_Weights.validation.json"
+    },
+    {
+      "module": "FullCounterexample",
+      "source": "FullCounterexample.lean",
+      "source_sha256": "281287d186d9a6bf9ebb3e530406dce98f473f6905eab381095d67c0171830fa",
+      "imports": [
+        "OfficialFamily",
+        "EngineeredTransfer"
+      ],
+      "modular_build_requires_original_Challenge": true,
+      "included_in_standalone": true,
+      "compiler_log": "checks/FullCounterexample.log",
+      "compiler_log_sha256": "50fd6823e7773a1dbc302c7f595a74421d964b0b7276b3948e9a0057bab2d24c",
+      "printed_axiom_reports": [
+        {
+          "theorem": "PC3084.FullCounterexample.family_admissible",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.FullCounterexample.family_correlator",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.FullCounterexample.family_thermal_growth",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PC3084.FullCounterexample.counterexample",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "historical_modular_exit_code": null,
+      "exit_code_evidence": null,
+      "exit_code_note": "The copied raw compiler output does not record a numeric process exit code. None is inferred from silence or printed axioms."
+    }
+  ],
+  "commands": {
+    "cache": "lake exe cache get",
+    "full_verification": "python3 verify_full.py",
+    "default_build": "lake build",
+    "explicit_full_build": "lake build PC3084Full",
+    "historical_support_checks": "python3 run_checks.py",
+    "preparation": "python3 tools/prepare_submission.py --challenge /path/to/authorized/Challenge.lean"
+  },
+  "excluded_original_task_files": [
+    "Challenge.lean",
+    "Challenge.olean",
+    "original verifier package",
+    "Generated submission/Solution.lean containing original task definitions"
+  ],
+  "official_checker_status_record": "CHECKER_STATUS.md"
+}

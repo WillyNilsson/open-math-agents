@@ -1,6 +1,6 @@
 name = "pc3084support"
 version = "0.1.0"
-defaultTargets = ["MatrixCore", "SpectralGram", "GrowthWindow", "TransferWindow", "GibbsParity", "TransferIndex", "ScalarWindow"]
+defaultTargets = ["PC3084Full"]
 enableArtifactCache = false
 restoreAllArtifacts = false
 
@@ -29,3 +29,7 @@ name = "TransferIndex"
 
 [[lean_lib]]
 name = "ScalarWindow"
+
+[[lean_lib]]
+name = "PC3084Full"
+roots = ["submission.Solution"]

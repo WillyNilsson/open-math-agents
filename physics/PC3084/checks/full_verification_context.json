@@ -1,0 +1,30 @@
+{
+  "scope": "Completed public-helper usability replay in a private local project",
+  "command": [
+    "python3",
+    "verify_full.py"
+  ],
+  "exit_code": 0,
+  "verifier_sha256": "231984b64df583db1c444bd78de0aad1d2acb02ca0eedefb3b170bf5041fa91a",
+  "lakefile_sha256": "4a5b5adb87f4520e3f9a72ed51a9327cc1bf7d3788bd8d8784c0c71a7aa95eb8",
+  "lake_manifest_sha256": "66ec12430805de2d98b85b901662a693cacf5973128585a5dc4c549c5c5604a9",
+  "source_sha256": "b8f7b863d0917b8917ba3ba0bcfc7a848d4a3f7264568ce3f11844145049c38a",
+  "generated_source_distributed": false,
+  "original_source_distributed": false,
+  "dependency_cache": "Existing local cache reused; all nine Git revisions and tracked-source cleanliness checked by the verifier.",
+  "environment_setup": "Installed exact Lean/Lake toolchain made available on PATH before invocation.",
+  "compiler_exit_code": 0,
+  "compiler_elapsed_seconds": 97.452,
+  "fresh_object_axiom_audit_exit_code": 0,
+  "fresh_object_axiom_audit_elapsed_seconds": 43.061,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "raw_report": "checks/full_verification_report.json",
+  "raw_log": "checks/full_verification.log",
+  "timeout_cleanup_validation": "A separate owned parent/child process test confirmed both stop after process-group signal delivery. No Lean process was used for this cleanup test.",
+  "official_comparator_run_by_helper": false,
+  "recorded_at_utc": "2026-12-10T23:42:16.584429+00:00"
+}

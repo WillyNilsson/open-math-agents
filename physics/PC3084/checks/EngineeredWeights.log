@@ -1,0 +1,32 @@
+EngineeredWeights.lean:100:14: warning: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EngineeredWeights.lean:101:44: warning: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hb, k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EngineeredWeights.lean:108:10: warning: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne, Ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EngineeredWeights.lean:108:36: warning: This simp argument is unused:
+  Ne.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.single_apply, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3084.EngineeredWeights.weights_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredWeights.weights_support_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredWeights.coefficient_apply_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredWeights.coefficient_weights_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'PC3084.FullCounterexample.family_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.FullCounterexample.family_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.FullCounterexample.family_thermal_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.FullCounterexample.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

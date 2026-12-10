@@ -1,96 +1,49 @@
-# PC-003084: formal coverage audit
+# Formal coverage: completed registered counterexample
 
-Reviewed 10 December 2026 against the actual source of the seven support modules and `REGISTERED_SCOPE_COUNTEREXAMPLE.md`, together with the retrieved official `Challenge.lean`. This document audits what the statements prove; compiler acceptance and the official challenge verdict are separate checks.
+## Main conclusion
 
-## Finding
+PC3084.FullCounterexample.counterexample proves the exact proposition
 
-The seven support modules prove substantive finite matrix algebra, spectral positivity, scalar growth consequences, a complete explicit scalar early window, and a conditional Gibbs trace identity. **Every quantitative condition of the registered early-window predicate is now proved for the explicit sine-power response. The modules do not define the proposed `PC003084.Family` or identify its actual thermal correlator with that response.** They also do not prove either official target. All seven compile successfully on the exact official Lean 4.35.0/mathlib pins. This is partial formal verification of the full physical claim, not a pass of `PC003084.thermalChaosCounterexample`.
+~~~lean
+∃ (F : PC003084.Family) (T rate : ℝ),
+  F.HasThermalGrowth T rate ∧ 2 * Real.pi * T < rate
+~~~
 
-## Coverage and explicit hypotheses
+The modular proof has compiled using the actual supplied Challenge definitions. Its complete axiom closure is propext, Classical.choice and Quot.sound; it does not depend on either original unfinished target. The standalone submission reproduces the required functional definitions and exposes this proof under the registered name PC003084.thermalChaosCounterexample.
 
-### MatrixCore.lean
+The earlier gap list is preserved in [historical/seven_module_COVERAGE.md](historical/seven_module_COVERAGE.md). All physical-family obligations listed there for the simplified registered counterexample have now been discharged. The official comparator's separate outcome is in [CHECKER_STATUS.md](CHECKER_STATUS.md).
 
-- `exists_nested_layers`: every nonnegative vector on a finite index type has a nonnegative finite linear combination of nested indicator vectors. The decomposition is constructed; it is not assumed.
-- `rectangle_to_quadratic`: for real matrices S, nonnegative weights J, and a real constant c, assumes **every** rectangular subset sum of S is at most c times the minimum of the two J-masses. It proves `xᵀSx ≤ c Σ Jᵢxᵢ²` for every nonnegative x. The conversion of the minimum to intersection mass is justified by the proved nested decomposition.
-- `deterministic_response_bilinear`: assumes J≥0, α≥0, M entrywise nonnegative and symmetric, `Mᵢⱼ ≤ α(Sᵢⱼ−Kᵢⱼ)`, the rectangular subset bound on S, and `xᵀKx≥0` for every real x. It proves the weighted bilinear bound for all x,z, including zero-weight/zero-energy cases.
-- `thermal_constant_response_bilinear`: specializes α to β²/(2π) and c to 2k, proving the exact coefficient kβ²/π. It retains the explicit matrix hypotheses above. `deterministic_response_sum` gives the corresponding total-response bound.
+## Completed statement mapping
 
-**Unformalized physical connection:** define M,S,K from the Hamiltonian and Gibbs state; prove the exact strip/Fourier sum rule yielding entrywise domination; prove symmetry and nonnegativity for the actual M; and derive the rectangular bound from k-locality via the conditioned trace formula and Bernstein inequality. No theorem in this module establishes those premises from `Family.IsAdmissible`.
+| Obligation | Verified result |
+|---|---|
+| Actual product basis | QubitTensor uses configurations Fin N → Fin 2, identical to constant local dimension two in the task. Tensor multiplication and on-site formulas are proved. |
+| Correct embeddings and locality | OfficialLocality identifies the concrete matrices with the actual onSite and embed definitions, and proves literal IsKLocal 2 with its finite-subset sum witness. |
+| Hermiticity and norms | AdmissibilityBounds uses the registered L2 operator norm. It proves probe norm one, Hamiltonian norm ≤4N, and local commutator norm ≤16 for every local contraction. |
+| Couplings and spectators | EngineeredWeights proves all couplings bounded by four and exactly zero after the active segment. |
+| Concrete fermionic algebra | JordanWigner derives anticommutation, quadratic closure, conserved unitary parity, endpoint commutators and the nearest-neighbor Pauli identity from explicit matrices. |
+| Exact dynamics | DynamicsBridge derives exponential conjugation from finite commutator closure; no ODE or dynamical evolution identity is assumed. |
+| Gibbs normalization | GibbsThermal proves half-factor multiplication, conservation under exponentiation, positive/nonzero partition trace, and exact cancellation. |
+| Transfer amplitude | PerfectTransfer proves the product-spin amplitude; DickeCompression proves the normalized layer intertwiner and endpoint conditions; EngineeredTransfer proves spectator inclusion. No transfer or compression identity remains a hypothesis. |
+| Physical correlator | EngineeredTransfer proves the actual finite-chain correlator equals the sine-power profile for every real time and every positive temperature. |
+| All system sizes | ChainIndexFit proves the positive odd logarithmic separation is ≤m+1 for every m. Selected sites are distinct, with no small-system modification. |
+| Growth quantifiers | ScalarWindow supplies the exact inverse-system-size prefactor, positive microscopic cutoff, diverging duration, uniform relative fit, and simultaneous uniform smallness. |
+| Official family and conclusion | OfficialFamily proves literal IsAdmissible. FullCounterexample identifies the registered correlator with the scalar response and supplies F, T=1, rate=8 with 2π<8. |
 
-### SpectralGram.lean
+The standalone dependency closure contains 20 local source modules. The three additional baseline collective-response modules below are not needed for this target.
 
-- `complexGram_identity`: for arbitrary finite complex features v and real weights w, expresses the quadratic form of `Kᵢⱼ=Σᵣwᵣ Re(conj(vᵢᵣ)vⱼᵣ)` as a sum of squares of weighted real/imaginary feature sums. No positivity is needed for this identity.
-- `complexGram_nonnegative`: assumes w≥0 and proves PSD of that explicit Gram matrix.
-- `thermal_spectralGram_nonnegative`: assumes h≥0 and uses a proved scalar inequality `ω tanh(hω)≥0` to obtain PSD for those specific spectral weights, for arbitrary real gaps and complex features.
+## Broader manuscript results remain separate
 
-**Unformalized physical connection:** identify the paper's spectral covariance with this Gram matrix using an energy eigenbasis, the conjugated Gibbs square roots, and the commutator superoperator. In particular, PSD of the explicit Gram construction does not prove its equality to a strip-boundary derivative.
+MatrixCore proves the weighted finite response-matrix estimate, including construction of its nested-vector decomposition, from its stated matrix hypotheses. The Hamiltonian derivation of the strip sum rule and rectangular bounds is separate.
 
-### GrowthWindow.lean
+SpectralGram proves the explicit thermal spectral Gram matrix is positive semidefinite. Identifying that matrix with the broader manuscript's boundary derivative remains separate.
 
-- `fixed_rate_lt_of_diverging_windows`: assumes eventually nonnegative ordered time intervals, diverging lengths, and a uniform upper bound B on `∫exp((rate−Λ)t)dt` over each interval. It concludes the strict inequality `rate<Λ`, including exclusion of equality.
-- `finite_window_deficit`: assumes `0≤s<t`, `0<B<t−s`, and the same exponential integral bound. It proves `log((t−s)/B)/t ≤ Λ−rate`.
-- `observable_to_exponential_budget`: assumes a continuous real observable, Λ≥0, positive size N and lower-envelope coefficient a, a lower envelope `(a/N)exp(rate*t)` on a nonnegative interval, and a weighted-integral budget K/N. It derives the bound K/a for the transformed exponential integral.
-- `collective_rate_strict`: applies that result to a sequence with diverging intervals and a fixed positive inverse-size lower-envelope coefficient.
-- `collective_rate_of_uniform_relative_fit`: assumes each observable is continuous and nonnegative; Λ≥0; a fixed positive lower bound a/(n+2) on the fitted prefactor; eventually nonnegative intervals with diverging lengths; uniform relative-fit error tending to zero; weighted integrability; and an eventual **global** weighted integral budget K/(n+2). It derives `rate<Λ`. `interval_budget_of_global` proves the restriction from the global budget to the window.
+GrowthWindow proves a strict rate bound and finite-window deficit from a global thermal integral budget. The registered selected-pair hypotheses do not supply that budget, and the proof never silently assumes that they do. This conditional collective statement is consistent with the exceptional selected pair in the completed counterexample.
 
-**Unformalized physical connection:** establish the global integral budget for the actual system-wide averaged thermal commutator. It is an explicit hypothesis, not a consequence of the registered selected-pair assumptions proved here. The result cannot be presented as a proof of the official general selected-pair chaos-bound alternative. The final full-fit corollary is included in the successful reproduced build and axiom report.
+Thus a complete registered counterexample is not a claim that every broader manuscript theorem or its stronger complete-graph construction has been formalized. The amended manuscript's all-probe commutator-constant correction remains in force.
 
-### TransferWindow.lean
+## Validation and interpretation
 
-- `logSin_tangent_bound`: on `[π/6,π/3]`, proves the quadratic remainder bound for log(sin x) about π/4.
-- `sin_power_exponential_fit`: assumes a positive integer chain length n and that the shifted angle is in that interval; proves the quantitative relative-fit bound for the scalar sine-power profile.
-- `sin_power_uniform_fit`: assumes nonnegative width w and `|g|w/n≤π/12`; proves a single bound simultaneously for all displacements `|u|≤w`.
-- `sin_power_uniform_relative_limit`: assumes eventually positive chain lengths, nonnegative widths, the eventual phase bound, and `w²/n→0`; proves uniformly vanishing relative fit error for the scalar profile.
+The final theorem is a fully quantified physical-family counterexample. Local kernel verification, standalone compilation, official comparison and hosted human review are recorded as distinct steps.
 
-**Physical connection:** prove that the proposed Hamiltonian's actual thermal correlator equals the sine-power profile. The generic relative-limit theorem itself assumes the relevant width and phase limits; `ScalarWindow.lean` now proves those limits for the specific chosen width and assembles all scalar window conditions.
-
-### TransferIndex.lean
-
-- `oddRound_positive` and `oddRound_odd` prove positivity and oddness of `2 floor(x/2)+1` using the natural floor.
-- `oddRound_error` assumes x≥0 and proves a rounding error of at most one.
-- `inverse_size_prefactor` assumes real N≥1 and c>0 and proves the precise bounds `4exp(−c)/N ≤ 4exp(−c*oddRound(log N/c)) ≤ 4exp(c)/N`.
-- `odd_log_index_tendsto` assumes c>0 and proves divergence of the odd rounded logarithmic index for the experiment size N=m+2.
-
-**Instantiation:** `ScalarWindow.lean` now chooses c=log2+π/2 and combines the index with the chosen time windows. Establishing that the chain fits inside N sites eventually and defining the small-N fallback physical family remain part of the unformalized physical construction.
-
-### ScalarWindow.lean
-
-This module has no unproved hypotheses for its final theorem. It defines, for experiment index m and N=m+2:
-
-- `cost = log 2 + π/2` and positive odd `chain m = oddRound(log(N)/cost)`;
-- `size m = (chain m : ℝ)`, `center m = size m * π/16`, and `width m = (size m)^(1/4)/4`;
-- `left = center − width`, `right = center + width`, `prefactor = 4 exp(−cost * size)`;
-- `response m t = 4 sin(4t/size m)^(2 * chain m)`.
-
-`complete_scalar_window` proves a positive rate of 8, positive constant upper and lower inverse-N bounds on the prefactor, an eventual microscopic cutoff of 1, eventual ordered endpoints, diverging interval length, and—for every ε>0—eventually the relative exponential-fit inequality and absolute smallness bound simultaneously for every t in the interval. Its ingredients include `prefactor_bounds`, `window_length_tendsto`, `microscopic_cutoff`, `relative_fit`, and `uniformly_small`; the width and phase limits are proved rather than assumed.
-
-**Exact predicate comparison:** the theorem's conjunction is precisely the body of official `PC003084.HasEarlyScramblingWindow response 8` after supplying the explicit prefactor, left, and right witnesses. Both use the same eventual quantifiers, denominator m+2, and a single ε for the fit and smallness conditions. No scalar quantitative gap remains. The support module does not import the official definition, so its theorem is stated as the fully expanded conditions rather than under that registered name.
-
-**Remaining physical connection:** show the proposed admissible family's `Family.correlator 1` eventually equals this response, for every time, after the finite small-N modification. Eventual equality suffices for transferring all the window conditions. The source does not prove this equality or construct the family.
-
-### GibbsParity.lean
-
-- `conserved_unitary_trace`: for arbitrary finite complex matrices K,P and scalar z, assumes `P†P=I` and `KP=PK`. It proves `tr(K(zP)†K(zP))=|z|² tr(K²)`.
-- `conserved_unitary_correlator`: additionally assumes `tr(K²)≠0` and proves the exactly normalized real correlator is |z|².
-
-**Unformalized physical connection:** prove the commutator actually has the form `zP` with `z=−2u(t)`; prove the parity identities for the embedded qubit chain; set `K=exp(−H/(2T))`; identify `K²=exp(−H/T)`; and establish the partition function is nonzero. The lemma does not construct H, derive its dynamics, or prove these assumptions for it.
-
-## Written supplement versus Lean claims
-
-The current supplement correctly labels itself a written candidate without a completed official Lean proof or passing verdict. Its final coverage paragraph now identifies `ScalarWindow.complete_scalar_window` as proving every quantitative window condition for the explicit scalar response. This agrees with the actual theorem. Its claims about the rounding, transfer estimates, and conditional Gibbs trace reduction also match their sources and successful build reports. No substantive overstatement of Lean coverage was found.
-
-The supplement still explicitly leaves the Hamiltonian family, operator embeddings, locality and norms, Jordan–Wigner evolution, transfer amplitude, physical correlator identification, and finite small-N patch unformalized. These disclosures remain necessary. The packaged supplement's opening status sentence has also been updated to describe the complete scalar coverage.
-
-## Source integrity and validation boundary
-
-A token scan after stripping nested block comments and line comments found **no `sorry`, `admit`, `axiom` declarations, `unsafe`, `native_decide`, or `run_tac` in any of the seven modules**. None declares `PC003084.thermalChaosBound` or `PC003084.thermalChaosCounterexample`. This scan supplements compiler/axiom checks; it is not a substitute for them.
-
-The portable validation report at `checks/verification_report.json` records seven exit codes of 0 on Lean 4.35.0, with the exact official mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`. Every module's recorded source hash matches the current delivered source and its portable copy. The report includes both the final `GrowthWindow.collective_rate_of_uniform_relative_fit` and `ScalarWindow.complete_scalar_window`; their logs were inspected directly. All printed axiom closures contain only `propext`, `Classical.choice`, and `Quot.sound`, with no unexpected axiom or `sorry` warning. The report explicitly states that no official PC-003084 target and no hosted Physics Commons verdict has been checked.
-
-These are ordinary kernel-checked support-module builds. The recorded `#print axioms` output covers the listed declarations and does not replace the official comparator's environment audit. Keep the report and source hashes with the delivered files.
-
-## Feasibility of completing the registered target
-
-The existing work does not leave only a short assembly proof. The main missing part is the construction and exact dynamics of a finite qubit chain in the official dependent product basis: support embeddings and norms, Jordan–Wigner/CAR algebra, closure of Heisenberg evolution, the finite-spin/Krawtchouk transfer amplitude, and the connection to the Gibbs-normalized trace. The installed Physlib/QuantumInfo source contains useful Pauli, Kronecker, Hermitian-matrix, exponential, and Schatten machinery, but the library survey found no prebuilt Jordan–Wigner or perfect-transfer theorem that closes these steps. The scalar final assembly is now complete. It does not remove the missing quantum-operator formalization or establish admissibility of the physical family.
-
-A defensible submission description is: **written candidate counterexample to the registered quantitative formulation, with a kernel-checked complete scalar early window and supporting matrix results; the physical-family construction and full official target formalization remain pending.** A complete official Lean counterexample claim requires the remaining bridges and an actual passing official checker verdict.
+The statement concerns one selected pair and permits spectator qubits. It does not certify extensive chaotic scrambling, establish priority, or invalidate stronger chaos-bound formulations with further assumptions. See [SEMANTIC_STATEMENT_AUDIT.md](SEMANTIC_STATEMENT_AUDIT.md).

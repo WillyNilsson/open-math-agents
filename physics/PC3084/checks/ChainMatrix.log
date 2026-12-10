@@ -1,0 +1,4 @@
+'PC3084.ChainMatrix.coefficient_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ChainMatrix.quadratic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ChainMatrix.coefficient_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ChainMatrix.chain_endpoint_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,32 @@
+{
+  "source_sha256": "b8f7b863d0917b8917ba3ba0bcfc7a848d4a3f7264568ce3f11844145049c38a",
+  "imports": [
+    "Mathlib"
+  ],
+  "forbidden_tokens": [],
+  "counterexample_target_declaration_count": 1,
+  "unproved_bound_declaration_count": 0,
+  "official_namespaces": 2,
+  "isolated_helper_modules": [
+    "QubitTensor.lean",
+    "JordanWigner.lean",
+    "AdmissibilityBounds.lean",
+    "OfficialLocality.lean",
+    "DynamicsBridge.lean",
+    "GibbsParity.lean",
+    "GibbsThermal.lean",
+    "ChainThermal.lean",
+    "ChainMatrix.lean",
+    "TransferWindow.lean",
+    "TransferIndex.lean",
+    "ScalarWindow.lean",
+    "ChainIndexFit.lean",
+    "OfficialFamily.lean",
+    "PerfectTransfer.lean",
+    "EngineeredWeights.lean",
+    "DickeCompression.lean",
+    "EndpointScalar.lean",
+    "EngineeredTransfer.lean",
+    "FullCounterexample.lean"
+  ]
+}

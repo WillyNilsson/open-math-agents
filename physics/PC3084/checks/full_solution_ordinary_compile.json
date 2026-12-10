@@ -1,0 +1,32 @@
+{
+  "scope": "Ordinary exact Lean 4.35.0 compilation of complete standalone Solution.lean",
+  "exit_code": 0,
+  "official_target": "PC003084.thermalChaosCounterexample",
+  "source_sha256": "b8f7b863d0917b8917ba3ba0bcfc7a848d4a3f7264568ce3f11844145049c38a",
+  "source_bytes": 136086,
+  "printed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorry_warning": false,
+  "warnings": [
+    "Four unused simp-argument lint warnings in the coefficient-entry helper"
+  ],
+  "standalone_imports": [
+    "Mathlib"
+  ],
+  "compiled_original_target_placeholders": false,
+  "official_comparator_checked": false,
+  "hosted_judge_run": false,
+  "command": [
+    "python3",
+    "PC3084_extension/run_lean.py",
+    "-R",
+    "PC3084_submission_candidate",
+    "-o",
+    "PC3084_submission_candidate/Solution.olean",
+    "PC3084_submission_candidate/Solution.lean"
+  ],
+  "observation": "Direct compiler stream completed with exit 0 and the printed exact registered-target axiom closure."
+}

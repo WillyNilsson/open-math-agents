@@ -1,0 +1,15 @@
+'PC3084.PerfectTransfer.exp_pauliX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.exp_neg_I_pauliX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.exp_onSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.exp_sum_onSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.hypercube_endpoint_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.scaled_hypercube_endpoint_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.exp_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.exp_smul_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.endpoint_amplitude_of_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.PerfectTransfer.endpoint_amplitude_from_scaled_hypercube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.PerfectTransfer.compressed_hypercube_endpoint_amplitude' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

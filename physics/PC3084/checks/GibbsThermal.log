@@ -1,0 +1,5 @@
+'PC3084.GibbsThermal.halfGibbs_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GibbsThermal.commute_halfGibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GibbsThermal.partition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GibbsThermal.conserved_unitary_gibbs_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GibbsThermal.normalized_correlator_of_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]

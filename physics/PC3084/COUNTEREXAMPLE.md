@@ -1,6 +1,6 @@
 # PC-003084: a simpler counterexample to the registered quantitative scope
 
-**Status:** written mathematical candidate, prepared after reading the official task package on 10 December 2026. This is not a completed Lean proof of `PC003084.thermalChaosCounterexample`, and it has no passing official checker verdict. The complete scalar window is checked in `ScalarWindow.lean`, using `TransferWindow.lean` and `TransferIndex.lean`; the conditional thermal trace cancellation is checked in `GibbsParity.lean`. Their build reports and the detailed coverage audit specify what has been formalized.
+**Status:** the complete registered counterexample has now been proved in Lean 4.35.0. The explicit family, its actual Gibbs correlator, all quantitative growth conditions, and the strict violation at T=1 are assembled in FullCounterexample.lean. The standalone registered theorem in submission/Solution.lean also compiles, with axiom closure containing only propext, Classical.choice and Quot.sound. The separate official comparator outcome is recorded in CHECKER_STATUS.md.
 
 ## Why the official formulation permits this simplification
 
@@ -23,9 +23,9 @@ Thus `n_N` is a positive odd integer and
 \left|n_N-\frac{\log N}{c}\right|\le 1.
 \]
 
-In particular `m_N = O(log N)` and `m_N ≤ N` for all sufficiently large N. Choose a fixed integer `N₀ ≥ 2` after which this holds. The finitely many cases `2 ≤ N < N₀` are defined instead by `H_N = 0`, with the first two Pauli-X probes. This finite modification has no effect on any eventual or asymptotic window condition.
+In particular `m_N = O(log N)`. ChainIndexFit.lean proves the stronger bound `m_N ≤ N` for every N≥2, including N=2. Thus no exceptional small-system definition or finite modification is needed.
 
-For `N ≥ N₀`, take N qubits. On the first `m=m_N` sites define Jordan–Wigner operators
+For every N≥2, take N qubits. On the first `m=m_N` sites define Jordan–Wigner operators
 
 \[
 c_\ell=\left(\prod_{r<\ell}Z_r\right)\frac{X_\ell-iY_\ell}{2},\qquad
@@ -52,7 +52,7 @@ Every norm-at-most-one operator `O_i` on one site intersects at most two edges, 
 \le 4g.
 \]
 
-This proves fixed locality `k=2`, the extensive upper bound with `c_E=g`, and the required uniform single-site commutator bound with `c_J=4g`. The small-N zero-Hamiltonian cases satisfy the same constants. All local dimensions equal 2. Choose `A_N=X_1` and `B_N=X_m`, which have norm one and act on distinct sites. The official `Family` allows the specified target site to depend on N; it could also be relabeled to a fixed target label by a permutation of the sites.
+This proves fixed locality `k=2`, the extensive upper bound with `c_E=g`, and the required uniform single-site commutator bound with `c_J=4g`. All local dimensions equal 2. Choose `A_N=X_1` and `B_N=X_m`, which have norm one and act on distinct sites. The official `Family` allows the specified target site to depend on N; it could also be relabeled to a fixed target label by a permutation of the sites.
 
 ## Exact thermal correlator
 
@@ -146,12 +146,14 @@ Finally, throughout the same interval,
 
 This establishes both uniform conditions in `HasEarlyScramblingWindow`, together with a positive fixed exponent, the inverse-N prefactors and the diverging positive-time windows. At `T=1`, the exponent is `8>2π`, using `π<4`.
 
-## Relation to the official target and remaining formal work
+## Relation to the completed formal target
 
-The construction above supplies a written candidate for the entire registered counterexample alternative. It does not demonstrate extensive many-body scrambling, and it does not contradict the original MSS theorem under its factorization assumptions. Its relevance is that the registered hypotheses admit this engineered transfer window.
+The construction is now formalized as the entire registered counterexample alternative. FullCounterexample.family_admissible proves the actual task's microscopic hypotheses; FullCounterexample.family_correlator identifies its registered thermal correlator with the explicit scalar response for every experiment and real time; and FullCounterexample.counterexample supplies the witnesses F, T=1, and rate=8. The standalone submission exposes this proof as PC003084.thermalChaosCounterexample.
 
-The scalar part is now assembled in `ScalarWindow.lean`: `PC3084.ScalarWindow.complete_scalar_window` proves all quantitative window conditions for the explicit function `4 sin(4t/n)^(2n)`. Its explicit choices use the odd logarithmic index, the inverse-N prefactor, a fixed positive microscopic cutoff, diverging duration, uniform relative approximation, and uniform smallness. `TransferIndex.lean` proves the rounding bound and its inverse-N and divergence consequences. `TransferWindow.lean` proves the finite relative error estimate and its uniform limit. `GibbsParity.lean` proves the finite-matrix trace reduction conditional on a conserved unitary parity and a scalar-times-parity commutator. These files compile under the official Lean 4.35.0/mathlib pins; the recorded axiom audit contains only `propext`, `Classical.choice`, and `Quot.sound`.
+The proof includes the concrete product-basis embeddings and L2 norms, actual finite-subset two-locality, Jordan–Wigner anticommutation and dynamics, explicit Pauli-X exponentiation, normalized Dicke-layer compression, transfer through spectator inclusion, conserved parity, positive Gibbs partition function, and exact trace cancellation. None of those physical identities is left as an assumption equivalent to the conclusion. The odd logarithmic index fits every system size, so there is no remaining finite small-N patch.
 
-This does not close `PC003084.thermalChaosCounterexample`. A complete formal submission still needs to define the family in the official tensor-product basis; prove the operator embeddings, locality and norm bounds; establish the Jordan–Wigner evolution and spin-representation transition amplitude; identify the actual family correlator with the formalized scalar response, including the finite small-N patch; and apply the exact official checker to the resulting target proof. These bridges must be proved, not introduced as new axioms or bundled into an assumption equivalent to the target.
+The quantitative window is proved by ScalarWindow, TransferIndex, TransferWindow and ChainIndexFit. The finite physical identity is assembled by EngineeredTransfer from the concrete operator and transfer modules. COVERAGE.md and SEMANTIC_STATEMENT_AUDIT.md map each remaining named module to its role. The final registered theorem's complete axiom closure contains only the ordinary standard Lean foundations.
 
-The original consolidated manuscript's complete-graph, energy-lower-bound and interacting-Gibbs construction is stronger in those microscopic respects. This supplement uses only the requirements actually present in the official registered formulation and is intended to make independent verification and future formalization smaller.
+The standalone proof and its axiom audit are distinct from the original task comparator and hosted scientific review. See CHECKER_STATUS.md for the literal external-verifier result.
+
+This is a counterexample to the registered selected-pair formulation. It does not demonstrate extensive many-body scrambling or contradict the original MSS theorem under its factorization assumptions. The broader manuscript's complete-graph and interacting-Gibbs construction has additional microscopic features that are separate from this formally completed simplified construction.

@@ -1,0 +1,3 @@
+'PC3084.EndpointScalar.amplitude_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EndpointScalar.amplitude_star_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EndpointScalar.odd_commutator_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]

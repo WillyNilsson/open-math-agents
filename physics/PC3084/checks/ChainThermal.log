@@ -1,0 +1,5 @@
+'PC3084.ChainThermal.propagator_zero_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ChainThermal.initial_probe_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ChainThermal.endpoint_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ChainThermal.exact_endpoint_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ChainThermal.imaginary_endpoint_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]

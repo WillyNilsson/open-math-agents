@@ -1,0 +1,3 @@
+'PC3084.OfficialFamily.weightedChainFamily_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialFamily.registered_correlator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialFamily.chosen_endpoint_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
