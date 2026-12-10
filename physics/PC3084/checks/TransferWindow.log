@@ -1,0 +1,4 @@
+'PC3084.TransferWindow.logSin_tangent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TransferWindow.sin_power_exponential_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TransferWindow.sin_power_uniform_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TransferWindow.sin_power_uniform_relative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+{
+  "check": "ordinary Lean elaboration of self-contained supporting-theorem assembly",
+  "exit_code": 0,
+  "elapsed_seconds": 11.764,
+  "source_sha256": "29d479cdb170398a132d5f71bcaf97b165517484824bb0b97953f48be4abd585",
+  "official_target_check": false
+}

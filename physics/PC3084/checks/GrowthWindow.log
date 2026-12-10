@@ -1,0 +1,7 @@
+'PC3084.GrowthWindow.thermalWeight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GrowthWindow.fixed_rate_lt_of_diverging_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GrowthWindow.finite_window_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GrowthWindow.observable_to_exponential_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GrowthWindow.collective_rate_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GrowthWindow.interval_budget_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GrowthWindow.collective_rate_of_uniform_relative_fit' depends on axioms: [propext, Classical.choice, Quot.sound]

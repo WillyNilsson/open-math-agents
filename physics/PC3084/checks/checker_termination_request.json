@@ -1,0 +1,7 @@
+{
+  "termination_requested_at_unix": 1796942017.2186835,
+  "stdout_file_created_at_unix": 1796941623.368021,
+  "elapsed_at_termination_request_seconds": 393.851,
+  "stdout_bytes_before_termination": 0,
+  "termination_request": "Interrupt only owned exec session 97661 at parent request after local checker failed to return verdict within budget."
+}

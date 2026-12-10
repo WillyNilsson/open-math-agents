@@ -1,0 +1,11 @@
+{
+  "scope": "All named theorem and lemma declarations in the seven support modules",
+  "count": 106,
+  "printed_count": 106,
+  "compiler_exit_code": 0,
+  "missing_declarations": [],
+  "unexpected_axioms": {},
+  "elapsed_seconds": 11.278,
+  "passed": true,
+  "official_target_verification": false
+}

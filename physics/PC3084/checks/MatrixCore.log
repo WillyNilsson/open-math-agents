@@ -1,0 +1,4 @@
+'PC3084.MatrixCore.exists_nested_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.MatrixCore.rectangle_to_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.MatrixCore.deterministic_response_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.MatrixCore.thermal_constant_response_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]

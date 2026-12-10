@@ -1,0 +1,11 @@
+Independent thermal comparison audit
+short_modular_norm                    72 max positive excess: 0
+ordinary_vs_regularized              216 max positive excess: 0
+energy_moment                        216 max positive excess: 0
+power_comparison                     216 max positive excess: 0
+energy_tail                          648 max positive excess: 0
+fractional_Gibbs_comparison          216 max positive excess: 0
+abstract_interpolation               216 max positive excess: 0
+Gibbs_perturbation                   216 max positive excess: 0
+TOTAL: 2016
+PASS; floating-point diagnostics only.

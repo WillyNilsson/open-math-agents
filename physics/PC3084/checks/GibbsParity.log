@@ -1,0 +1,2 @@
+'PC3084.GibbsParity.conserved_unitary_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.GibbsParity.conserved_unitary_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]

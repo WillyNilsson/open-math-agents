@@ -1,0 +1,13 @@
+{
+  "modules": [
+    "MatrixCore",
+    "SpectralGram",
+    "GrowthWindow",
+    "TransferWindow",
+    "GibbsParity",
+    "TransferIndex",
+    "ScalarWindow"
+  ],
+  "optional_modules": [],
+  "scope": "Support lemmas only; not either full PC-003084 target"
+}

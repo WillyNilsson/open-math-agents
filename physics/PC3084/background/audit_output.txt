@@ -1,0 +1,20 @@
+Independent direct-Fourier and physical-matrix audit
+zero_at_t0                           747 max error or positive excess: 3.31644e-14
+Fourier_boundary_sum_rule             72 max error or positive excess: 1.95399e-14
+M_symmetry                            72 max error or positive excess: 5.55112e-17
+covariance_PSD                        72 max error or positive excess: 0
+entry_nonnegative                     72 max error or positive excess: 7.46658e-17
+singular_kernel_dominance             72 max error or positive excess: 1.24289e-16
+uniform_average_budget                72 max error or positive excess: 0
+matrix_norm                           72 max error or positive excess: 0
+weighted_matrix_norm                  72 max error or positive excess: 0
+weighted_bilinear                    288 max error or positive excess: 0
+charge_variance                       16 max error or positive excess: 0
+exact_transfer                        24 max error or positive excess: 6.05072e-15
+full_Gibbs_transfer_remainder         24 max error or positive excess: 0
+sech_transform                        12 max error or positive excess: 5.32907e-15
+singular_transform                    12 max error or positive excess: 4.44089e-16
+TOTAL: 1699
+Most negative off-diagonal covariance: -0.3716512416858979
+Example: {'n': 4, 'k': 3, 'beta': 2.4, 'K': [[2.4156963507991165, -0.1620953266433084, -0.3716512416858979, -0.16930273166808216], [-0.16209532664330834, 1.928264206654055, 0.3254162017258171, -0.11587827664582129], [-0.37165124168589786, 0.3254162017258171, 2.5703065385892225, -0.22971243361624594], [-0.16930273166808213, -0.11587827664582129, -0.22971243361624596, 1.8007300213937423]]}
+PASS; floating-point diagnostics, not interval certificates or official checker.

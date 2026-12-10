@@ -1,0 +1,31 @@
+name = "pc3084support"
+version = "0.1.0"
+defaultTargets = ["MatrixCore", "SpectralGram", "GrowthWindow", "TransferWindow", "GibbsParity", "TransferIndex", "ScalarWindow"]
+enableArtifactCache = false
+restoreAllArtifacts = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "MatrixCore"
+
+[[lean_lib]]
+name = "SpectralGram"
+
+[[lean_lib]]
+name = "GrowthWindow"
+
+[[lean_lib]]
+name = "TransferWindow"
+
+[[lean_lib]]
+name = "GibbsParity"
+
+[[lean_lib]]
+name = "TransferIndex"
+
+[[lean_lib]]
+name = "ScalarWindow"

@@ -1,0 +1,2 @@
+'PC3084.SpectralGram.complexGram_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpectralGram.thermal_spectralGram_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]

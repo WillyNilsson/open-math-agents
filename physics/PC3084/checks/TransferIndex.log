@@ -1,0 +1,4 @@
+'PC3084.TransferIndex.oddRound_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TransferIndex.inverse_size_prefactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TransferIndex.oddRound_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TransferIndex.odd_log_index_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
