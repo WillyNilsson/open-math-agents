@@ -1,0 +1,6 @@
+official_interface/OfficialDefinitions.lean
+*.olean
+*.ilean
+.lake/
+private_submission/
+PC3084Extension/all_verification_build/

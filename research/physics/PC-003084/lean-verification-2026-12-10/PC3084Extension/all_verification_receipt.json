@@ -1,0 +1,3551 @@
+{
+  "schema_version": 1,
+  "scope": "All named source lemmas/theorems in the public baseline and extension modules",
+  "official_task_package_included": false,
+  "official_comparator": false,
+  "started_at_utc": "2026-12-10T22:51:47.797690+00:00",
+  "threads": 1,
+  "runner_sha256": "3375fc84dd6b36e9ef49ea80d6e22dc823cfb85b47f2a81e6481845370d62134",
+  "passed": true,
+  "status": "passed",
+  "modules": [
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 6.36,
+      "log_sha256": "b6f3af411d682aef4f8b8dc8f80c8239a4bfab00f4dd2565b85da0f8c39137f0",
+      "olean_sha256": "b25b713b39f9b87368a81fcc28ba0c1b1949ed0e24aac369742670896f7bf613",
+      "module": "MatrixCore",
+      "scope": "baseline",
+      "source_sha256": "d5267569e37192ce380649b4a35fd06b0e336f21b2c3fff48faee4fac2d9a754",
+      "named_declarations": 37,
+      "log": "<build>/logs/MatrixCore.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 9.764,
+      "log_sha256": "f59f5ca18a4a5328b0ea1e9ab8b507bb9671a150dbef7b4d368a21a6bf3f215c",
+      "olean_sha256": "b26af56dd8532236c06fed81321797bedfcf4b1c0cff45a8345229dd53ac7e40",
+      "module": "GrowthWindow",
+      "scope": "baseline",
+      "source_sha256": "d7c0c33b13fd5c92ce667c7e8673cb5b1ab2e3795a7bdafff877f13c6f79fd84",
+      "named_declarations": 11,
+      "log": "<build>/logs/GrowthWindow.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 16.072,
+      "log_sha256": "e9d2795bcbd226101c8a8b4df7bf8386cbf1042209d0c73f167537b465678bb8",
+      "olean_sha256": "166a1e1561281a8dd0af26fa28e078c4c0601a142ab584afe82ea695ddfb6169",
+      "module": "TransferWindow",
+      "scope": "baseline",
+      "source_sha256": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4",
+      "named_declarations": 18,
+      "log": "<build>/logs/TransferWindow.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 9.11,
+      "log_sha256": "155876de578544a5831f9f545c43a4d52c932d8844558fa68f48192456beb157",
+      "olean_sha256": "d661697b3e995409ea0b94422edaefef27a8621b49a3e4da1454fc130fee5742",
+      "module": "ScalarWindow",
+      "scope": "baseline",
+      "source_sha256": "2d706619deffaf852391784f343801604111335212d6d008cefc0c423b7bb307",
+      "named_declarations": 9,
+      "log": "<build>/logs/ScalarWindow.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 7.66,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "a8e59a50d8fbcec5144b848645849b4140db88151c028fba95963920f1b38dda",
+      "module": "ExplicitWindow",
+      "scope": "extension",
+      "source_sha256": "15cde149585206fe39ce1d1650aa4e23a80a00b0602f70a58cb13390ae6c64fc",
+      "named_declarations": 18,
+      "log": "<build>/logs/ExplicitWindow.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 7.396,
+      "log_sha256": "c626a87b97afc69eeec9e92fdf65800fa08ca57e65026fb8c364fea790145996",
+      "olean_sha256": "4a577109ebc5f76e0d917b37cfe54c87fc7c3316e438c4f076a32e75f0f26b3e",
+      "module": "ParityGibbs",
+      "scope": "extension",
+      "source_sha256": "fbd13ed7b1388caf40393a5dffc0f38267ae472a4d4f7379101cf3326a3fb4db",
+      "named_declarations": 11,
+      "log": "<build>/logs/ParityGibbs.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 7.56,
+      "log_sha256": "1bdf0fd435265bddbbf5951021b34ee66b105c4473711889f485c63bbaa0cee2",
+      "olean_sha256": "8f4d5e91bd4194e984c9f94d9b9a63bc19bec4a94a818b1f87f7be3d57ead145",
+      "module": "SpinTransfer",
+      "scope": "extension",
+      "source_sha256": "65bbbbb7deb7e1fe03e1802a3057bd3c3b0570b1944556196db91e4008d25583",
+      "named_declarations": 55,
+      "log": "<build>/logs/SpinTransfer.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 8.71,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "55f71d3dc2f6e8e09d6136c6fd7fcbafb0807455fc27ddd578f57dd7198f312d",
+      "module": "SpinNorms",
+      "scope": "extension",
+      "source_sha256": "90c2155775f83da6c300a8fd2c941964b9edcb0c6989ddff45c4f5bab1e1aa2f",
+      "named_declarations": 20,
+      "log": "<build>/logs/SpinNorms.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 10.765,
+      "log_sha256": "f8a6a645013484948fea1ed63e5cac50073e64d9b2401de0909869d259f72d6c",
+      "olean_sha256": "7d09ee3f67a98d8805adccea25a43e4216f7cc88a22c293561872f73071120d8",
+      "module": "OneParticleTransfer",
+      "scope": "extension",
+      "source_sha256": "cb9f6daabfe0ba64b7d53e73c44540b1138913b91f1fc25b34d777072c5e7fde",
+      "named_declarations": 18,
+      "log": "<build>/logs/OneParticleTransfer.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 8.209,
+      "log_sha256": "dda5134e72e8aef8fd7a29374cf92a4524e6a8cfe35ce6f30d62ecbba12d2a23",
+      "olean_sha256": "372dcc77025a8964d0b62c5def12ab89b8fe75d76e8025a1e086e22444ca3340",
+      "module": "WeightedTransferODE",
+      "scope": "extension",
+      "source_sha256": "62c21d42b690f9fda4ab0805ae2e4a330ecb3b16209dc676e69002004b99316b",
+      "named_declarations": 22,
+      "log": "<build>/logs/WeightedTransferODE.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 6.414,
+      "log_sha256": "a015ec2b4d85f9deb9b271e118284f2704d707986eda2d247c973502ad443fdc",
+      "olean_sha256": "99496e6d36a859f6c2d108f25059fbea30a67ce2639ca25e836fe0cd6e08e8df",
+      "module": "SpinDynamics",
+      "scope": "extension",
+      "source_sha256": "a7c0dfe594b9c92d6016555548857b4144340061ab28bcc04b7e6a1404fb0270",
+      "named_declarations": 23,
+      "log": "<build>/logs/SpinDynamics.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 10.942,
+      "log_sha256": "6cda73f704d20222c27076b616777915d79d3711afa07297c1cfd4ff3a068f54",
+      "olean_sha256": "aeef6e8659feab2b1986a53e7afa08167d7b3e034a63654149233f84aead60c0",
+      "module": "EngineeredChain",
+      "scope": "extension",
+      "source_sha256": "25159f60de20067c0fc6dc5e3f7029958644d38999884145b51480ffadb7ff36",
+      "named_declarations": 9,
+      "log": "<build>/logs/EngineeredChain.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 20.672,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "e7f743c616bd351767716e6223dcb6235652c55a7f9a79a2545ead116606ed12",
+      "module": "AssemblyBridge",
+      "scope": "extension",
+      "source_sha256": "586b87bcb3266fb51bf739b5ba5c56ec49b89ca874ef6cbec40524489620f803",
+      "named_declarations": 21,
+      "log": "<build>/logs/AssemblyBridge.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 5.523,
+      "log_sha256": "255826b20eb5a3c8192073aef9e16219395f7a00ddc6bea50bce5d47f91e3e8f",
+      "olean_sha256": "344c3dba54460af1beb31508a4ea49159598485f32c69252c4f02b6435a3cebb",
+      "module": "QubitConfiguration",
+      "scope": "extension",
+      "source_sha256": "9a9648656ee8edf768d5d21f8fc5f7cfb555cdd7ac97331c91321e8cda03730e",
+      "named_declarations": 6,
+      "log": "<build>/logs/QubitConfiguration.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 6.3,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "b68d9b2c644da51bbef4c0845799358f2ae5b8a2b279fb325e4f9ab9934c257f",
+      "module": "ReindexGibbs",
+      "scope": "extension",
+      "source_sha256": "ce48fcee4e325ecaac3d06eae7a547a99d31ad86b80848cee53960c4e685e278",
+      "named_declarations": 14,
+      "log": "<build>/logs/ReindexGibbs.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 3.782,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "85b5d1df5d16baea6eb0ae15c4730e91c72e037a93e3ae46b240065d48a91a3f",
+      "module": "ChainPadding",
+      "scope": "extension",
+      "source_sha256": "bbb685d813d9dc513cabbc365c6778bf9339b009c731368271f6e41e37d79d07",
+      "named_declarations": 10,
+      "log": "<build>/logs/ChainPadding.log"
+    },
+    {
+      "exit_code": 0,
+      "elapsed_seconds": 3.365,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "c5db2554f53436bf0e76c49149eb8351018c4833ecd7bca951a8a570c0e1e483",
+      "module": "FullChainWindow",
+      "scope": "extension",
+      "source_sha256": "24315948e171f705858043f6c5b90a36d6d28e2b0f643ed37a5bfa6de32eb3a4",
+      "named_declarations": 5,
+      "log": "<build>/logs/FullChainWindow.log"
+    }
+  ],
+  "compilation_order": [
+    "MatrixCore",
+    "GrowthWindow",
+    "TransferWindow",
+    "ScalarWindow",
+    "ExplicitWindow",
+    "ParityGibbs",
+    "SpinTransfer",
+    "SpinNorms",
+    "OneParticleTransfer",
+    "WeightedTransferODE",
+    "SpinDynamics",
+    "EngineeredChain",
+    "AssemblyBridge",
+    "QubitConfiguration",
+    "ReindexGibbs",
+    "ChainPadding",
+    "FullChainWindow"
+  ],
+  "source_snapshot": {
+    "MatrixCore": {
+      "scope": "baseline",
+      "source_sha256": "d5267569e37192ce380649b4a35fd06b0e336f21b2c3fff48faee4fac2d9a754",
+      "declarations": [
+        {
+          "name": "PC3084.MatrixCore.form_sum_left",
+          "kind": "lemma",
+          "line": 40
+        },
+        {
+          "name": "PC3084.MatrixCore.form_sum_right",
+          "kind": "lemma",
+          "line": 52
+        },
+        {
+          "name": "PC3084.MatrixCore.form_scale",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.MatrixCore.form_ind",
+          "kind": "lemma",
+          "line": 74
+        },
+        {
+          "name": "PC3084.MatrixCore.form_layers",
+          "kind": "lemma",
+          "line": 78
+        },
+        {
+          "name": "PC3084.MatrixCore.form_diag",
+          "kind": "lemma",
+          "line": 90
+        },
+        {
+          "name": "PC3084.MatrixCore.rectangle_diag",
+          "kind": "lemma",
+          "line": 97
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_layers",
+          "kind": "lemma",
+          "line": 102
+        },
+        {
+          "name": "PC3084.MatrixCore.layers_quadratic_bound",
+          "kind": "theorem",
+          "line": 113
+        },
+        {
+          "name": "PC3084.MatrixCore.mass_mono",
+          "kind": "lemma",
+          "line": 131
+        },
+        {
+          "name": "PC3084.MatrixCore.nested_min_mass",
+          "kind": "lemma",
+          "line": 138
+        },
+        {
+          "name": "PC3084.MatrixCore.rectangle_to_layers",
+          "kind": "theorem",
+          "line": 147
+        },
+        {
+          "name": "PC3084.MatrixCore.form_matrix_sub",
+          "kind": "lemma",
+          "line": 158
+        },
+        {
+          "name": "PC3084.MatrixCore.gram_subtraction",
+          "kind": "theorem",
+          "line": 164
+        },
+        {
+          "name": "PC3084.MatrixCore.form_nonnegative",
+          "kind": "lemma",
+          "line": 171
+        },
+        {
+          "name": "PC3084.MatrixCore.abs_form_le",
+          "kind": "lemma",
+          "line": 180
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_abs",
+          "kind": "lemma",
+          "line": 193
+        },
+        {
+          "name": "PC3084.MatrixCore.response_quadratic",
+          "kind": "theorem",
+          "line": 198
+        },
+        {
+          "name": "PC3084.MatrixCore.form_add_left",
+          "kind": "lemma",
+          "line": 228
+        },
+        {
+          "name": "PC3084.MatrixCore.form_add_right",
+          "kind": "lemma",
+          "line": 232
+        },
+        {
+          "name": "PC3084.MatrixCore.form_sub_left",
+          "kind": "lemma",
+          "line": 236
+        },
+        {
+          "name": "PC3084.MatrixCore.form_sub_right",
+          "kind": "lemma",
+          "line": 240
+        },
+        {
+          "name": "PC3084.MatrixCore.form_symm",
+          "kind": "lemma",
+          "line": 244
+        },
+        {
+          "name": "PC3084.MatrixCore.polarization",
+          "kind": "lemma",
+          "line": 255
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_parallelogram",
+          "kind": "lemma",
+          "line": 262
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_scale",
+          "kind": "lemma",
+          "line": 271
+        },
+        {
+          "name": "PC3084.MatrixCore.quadratic_to_bilinear_sum",
+          "kind": "lemma",
+          "line": 279
+        },
+        {
+          "name": "PC3084.MatrixCore.quadratic_to_weighted_bilinear",
+          "kind": "theorem",
+          "line": 294
+        },
+        {
+          "name": "PC3084.MatrixCore.exists_nested_layers",
+          "kind": "theorem",
+          "line": 330
+        },
+        {
+          "name": "PC3084.MatrixCore.rectangle_to_quadratic",
+          "kind": "theorem",
+          "line": 420
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_nonnegative",
+          "kind": "lemma",
+          "line": 431
+        },
+        {
+          "name": "PC3084.MatrixCore.form_scale_left",
+          "kind": "lemma",
+          "line": 437
+        },
+        {
+          "name": "PC3084.MatrixCore.zero_energy_form",
+          "kind": "lemma",
+          "line": 442
+        },
+        {
+          "name": "PC3084.MatrixCore.quadratic_to_weighted_bilinear_all",
+          "kind": "theorem",
+          "line": 461
+        },
+        {
+          "name": "PC3084.MatrixCore.deterministic_response_bilinear",
+          "kind": "theorem",
+          "line": 485
+        },
+        {
+          "name": "PC3084.MatrixCore.deterministic_response_sum",
+          "kind": "theorem",
+          "line": 501
+        },
+        {
+          "name": "PC3084.MatrixCore.thermal_constant_response_bilinear",
+          "kind": "theorem",
+          "line": 518
+        }
+      ],
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Fin.Tuple.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FieldSimp"
+      ]
+    },
+    "GrowthWindow": {
+      "scope": "baseline",
+      "source_sha256": "d7c0c33b13fd5c92ce667c7e8673cb5b1ab2e3795a7bdafff877f13c6f79fd84",
+      "declarations": [
+        {
+          "name": "PC3084.GrowthWindow.thermalWeight_pos",
+          "kind": "lemma",
+          "line": 26
+        },
+        {
+          "name": "PC3084.GrowthWindow.thermalWeight_continuous",
+          "kind": "lemma",
+          "line": 29
+        },
+        {
+          "name": "PC3084.GrowthWindow.thermalWeight_lower",
+          "kind": "theorem",
+          "line": 35
+        },
+        {
+          "name": "PC3084.GrowthWindow.exp_integrable",
+          "kind": "lemma",
+          "line": 46
+        },
+        {
+          "name": "PC3084.GrowthWindow.length_le_exponential_integral",
+          "kind": "theorem",
+          "line": 52
+        },
+        {
+          "name": "PC3084.GrowthWindow.rate_lt_of_long_window",
+          "kind": "theorem",
+          "line": 64
+        },
+        {
+          "name": "PC3084.GrowthWindow.fixed_rate_lt_of_diverging_windows",
+          "kind": "theorem",
+          "line": 73
+        },
+        {
+          "name": "PC3084.GrowthWindow.finite_window_deficit",
+          "kind": "theorem",
+          "line": 89
+        },
+        {
+          "name": "PC3084.GrowthWindow.relative_fit_lower",
+          "kind": "theorem",
+          "line": 114
+        },
+        {
+          "name": "PC3084.GrowthWindow.observable_to_exponential_budget",
+          "kind": "theorem",
+          "line": 123
+        },
+        {
+          "name": "PC3084.GrowthWindow.collective_rate_strict",
+          "kind": "theorem",
+          "line": 159
+        }
+      ],
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FunProp"
+      ]
+    },
+    "TransferWindow": {
+      "scope": "baseline",
+      "source_sha256": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4",
+      "declarations": [
+        {
+          "name": "PC3084.TransferWindow.sin_lower",
+          "kind": "lemma",
+          "line": 33
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_ne_zero",
+          "kind": "lemma",
+          "line": 40
+        },
+        {
+          "name": "PC3084.TransferWindow.hasDerivAt_logSin",
+          "kind": "lemma",
+          "line": 44
+        },
+        {
+          "name": "PC3084.TransferWindow.hasDerivAt_cot",
+          "kind": "lemma",
+          "line": 49
+        },
+        {
+          "name": "PC3084.TransferWindow.cot_derivative_norm",
+          "kind": "lemma",
+          "line": 56
+        },
+        {
+          "name": "PC3084.TransferWindow.cot_lipschitz",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.TransferWindow.center_mem",
+          "kind": "lemma",
+          "line": 71
+        },
+        {
+          "name": "PC3084.TransferWindow.cot_center",
+          "kind": "lemma",
+          "line": 74
+        },
+        {
+          "name": "PC3084.TransferWindow.logSin_tangent_bound",
+          "kind": "theorem",
+          "line": 81
+        },
+        {
+          "name": "PC3084.TransferWindow.scaled_log_profile_bound",
+          "kind": "theorem",
+          "line": 104
+        },
+        {
+          "name": "PC3084.TransferWindow.abs_exp_sub_one",
+          "kind": "lemma",
+          "line": 124
+        },
+        {
+          "name": "PC3084.TransferWindow.exp_profile_relative_error",
+          "kind": "theorem",
+          "line": 135
+        },
+        {
+          "name": "PC3084.TransferWindow.exp_logSin_mul_nat",
+          "kind": "lemma",
+          "line": 149
+        },
+        {
+          "name": "PC3084.TransferWindow.exp_logSin_center",
+          "kind": "lemma",
+          "line": 155
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_power_exponential_fit",
+          "kind": "theorem",
+          "line": 167
+        },
+        {
+          "name": "PC3084.TransferWindow.angle_mem_of_small_shift",
+          "kind": "lemma",
+          "line": 176
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_power_uniform_fit",
+          "kind": "theorem",
+          "line": 182
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_power_uniform_relative_limit",
+          "kind": "theorem",
+          "line": 205
+        }
+      ],
+      "imports": [
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.FunProp",
+        "Mathlib.Tactic.Push"
+      ]
+    },
+    "ScalarWindow": {
+      "scope": "baseline",
+      "source_sha256": "2d706619deffaf852391784f343801604111335212d6d008cefc0c423b7bb307",
+      "declarations": [
+        {
+          "name": "PC3084.ScalarWindow.prefactor_positive",
+          "kind": "lemma",
+          "line": 28
+        },
+        {
+          "name": "PC3084.ScalarWindow.prefactor_bounds_of_rounding",
+          "kind": "theorem",
+          "line": 34
+        },
+        {
+          "name": "PC3084.ScalarWindow.half_pow",
+          "kind": "lemma",
+          "line": 54
+        },
+        {
+          "name": "PC3084.ScalarWindow.prefactor_time_identity",
+          "kind": "lemma",
+          "line": 60
+        },
+        {
+          "name": "PC3084.ScalarWindow.phase_time_identity",
+          "kind": "lemma",
+          "line": 69
+        },
+        {
+          "name": "PC3084.ScalarWindow.profile_uniform_fit",
+          "kind": "theorem",
+          "line": 78
+        },
+        {
+          "name": "PC3084.ScalarWindow.absolute_small_of_relative_fit",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.ScalarWindow.profile_uniform_relative_limit",
+          "kind": "theorem",
+          "line": 106
+        },
+        {
+          "name": "PC3084.ScalarWindow.scalar_window_from_sequences",
+          "kind": "theorem",
+          "line": 130
+        }
+      ],
+      "imports": [
+        "TransferWindow",
+        "Mathlib.Tactic.GCongr"
+      ]
+    },
+    "ExplicitWindow": {
+      "scope": "extension",
+      "source_sha256": "15cde149585206fe39ce1d1650aa4e23a80a00b0602f70a58cb13390ae6c64fc",
+      "declarations": [
+        {
+          "name": "PC3084.ExplicitWindow.coefficient_pos",
+          "kind": "lemma",
+          "line": 32
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_pos",
+          "kind": "lemma",
+          "line": 38
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_odd",
+          "kind": "lemma",
+          "line": 42
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_rounding",
+          "kind": "lemma",
+          "line": 47
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_tendsto",
+          "kind": "lemma",
+          "line": 63
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_ge_one",
+          "kind": "lemma",
+          "line": 75
+        },
+        {
+          "name": "PC3084.ExplicitWindow.windowWidth_nonneg",
+          "kind": "lemma",
+          "line": 78
+        },
+        {
+          "name": "PC3084.ExplicitWindow.windowWidth_tendsto",
+          "kind": "lemma",
+          "line": 82
+        },
+        {
+          "name": "PC3084.ExplicitWindow.width_square_ratio",
+          "kind": "lemma",
+          "line": 88
+        },
+        {
+          "name": "PC3084.ExplicitWindow.width_square_ratio_tendsto",
+          "kind": "lemma",
+          "line": 97
+        },
+        {
+          "name": "PC3084.ExplicitWindow.fourthRoot_le_sqrt",
+          "kind": "lemma",
+          "line": 103
+        },
+        {
+          "name": "PC3084.ExplicitWindow.width_ratio_tendsto",
+          "kind": "lemma",
+          "line": 109
+        },
+        {
+          "name": "PC3084.ExplicitWindow.window_phase_eventually",
+          "kind": "lemma",
+          "line": 123
+        },
+        {
+          "name": "PC3084.ExplicitWindow.window_start_eventually",
+          "kind": "lemma",
+          "line": 132
+        },
+        {
+          "name": "PC3084.ExplicitWindow.window_envelope_tendsto",
+          "kind": "lemma",
+          "line": 144
+        },
+        {
+          "name": "PC3084.ExplicitWindow.explicit_scalar_window",
+          "kind": "theorem",
+          "line": 177
+        },
+        {
+          "name": "PC3084.ExplicitWindow.explicit_scalar_rate_exceeds_thermal_coefficient",
+          "kind": "theorem",
+          "line": 188
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_fits_eventually",
+          "kind": "theorem",
+          "line": 195
+        }
+      ],
+      "imports": [
+        "ScalarWindow",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Algebra.Order.Floor.Semiring",
+        "Mathlib.Analysis.Real.Pi.Bounds"
+      ]
+    },
+    "ParityGibbs": {
+      "scope": "extension",
+      "source_sha256": "fbd13ed7b1388caf40393a5dffc0f38267ae472a4d4f7379101cf3326a3fb4db",
+      "declarations": [
+        {
+          "name": "PC3084.ParityGibbs.halfGibbs_isHermitian",
+          "kind": "theorem",
+          "line": 36
+        },
+        {
+          "name": "PC3084.ParityGibbs.halfGibbs_mul_self",
+          "kind": "theorem",
+          "line": 41
+        },
+        {
+          "name": "PC3084.ParityGibbs.halfGibbs_commutes",
+          "kind": "theorem",
+          "line": 51
+        },
+        {
+          "name": "PC3084.ParityGibbs.partition_eq_trace_square",
+          "kind": "theorem",
+          "line": 55
+        },
+        {
+          "name": "PC3084.ParityGibbs.partition_ne_zero",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.ParityGibbs.partition_re_pos",
+          "kind": "theorem",
+          "line": 69
+        },
+        {
+          "name": "PC3084.ParityGibbs.unitary_channel_matrix_identity",
+          "kind": "theorem",
+          "line": 80
+        },
+        {
+          "name": "PC3084.ParityGibbs.normalizedGibbsTrace_smul_unitary",
+          "kind": "theorem",
+          "line": 101
+        },
+        {
+          "name": "PC3084.ParityGibbs.exact_half_density_trace",
+          "kind": "theorem",
+          "line": 114
+        },
+        {
+          "name": "PC3084.ParityGibbs.normalizedGibbsTrace_imaginary_amplitude",
+          "kind": "theorem",
+          "line": 126
+        },
+        {
+          "name": "PC3084.ParityGibbs.normalizedGibbsTrace_sine_power",
+          "kind": "theorem",
+          "line": 138
+        }
+      ],
+      "imports": [
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.LinearAlgebra.Matrix.PosDef",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "SpinTransfer": {
+      "scope": "extension",
+      "source_sha256": "65bbbbb7deb7e1fe03e1802a3057bd3c3b0570b1944556196db91e4008d25583",
+      "declarations": [
+        {
+          "name": "PC3084.SpinTransfer.lower_star",
+          "kind": "lemma",
+          "line": 58
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliX_star",
+          "kind": "lemma",
+          "line": 62
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliZ_star",
+          "kind": "lemma",
+          "line": 66
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliX_sq",
+          "kind": "lemma",
+          "line": 70
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliZ_sq",
+          "kind": "lemma",
+          "line": 75
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_pauliX_comm",
+          "kind": "lemma",
+          "line": 80
+        },
+        {
+          "name": "PC3084.SpinTransfer.upper_pauliX_comm",
+          "kind": "lemma",
+          "line": 85
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_parity_anti",
+          "kind": "lemma",
+          "line": 90
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_sq",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_upper_car",
+          "kind": "lemma",
+          "line": 100
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_add_upper",
+          "kind": "lemma",
+          "line": 105
+        },
+        {
+          "name": "PC3084.SpinTransfer.upper_mul_pauliZ",
+          "kind": "lemma",
+          "line": 109
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliZ_mul_lower",
+          "kind": "lemma",
+          "line": 114
+        },
+        {
+          "name": "PC3084.SpinTransfer.tensor_sub_right",
+          "kind": "lemma",
+          "line": 119
+        },
+        {
+          "name": "PC3084.SpinTransfer.tensor_neg_right",
+          "kind": "lemma",
+          "line": 124
+        },
+        {
+          "name": "PC3084.SpinTransfer.tensor_neg_left",
+          "kind": "lemma",
+          "line": 129
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_last",
+          "kind": "lemma",
+          "line": 147
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_castSucc",
+          "kind": "lemma",
+          "line": 151
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_one",
+          "kind": "theorem",
+          "line": 155
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_mul",
+          "kind": "theorem",
+          "line": 163
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_star",
+          "kind": "theorem",
+          "line": 172
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_commutes_of_ne",
+          "kind": "theorem",
+          "line": 182
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_last",
+          "kind": "lemma",
+          "line": 213
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_castSucc",
+          "kind": "lemma",
+          "line": 217
+        },
+        {
+          "name": "PC3084.SpinTransfer.parity_star",
+          "kind": "lemma",
+          "line": 221
+        },
+        {
+          "name": "PC3084.SpinTransfer.parity_sq",
+          "kind": "lemma",
+          "line": 226
+        },
+        {
+          "name": "PC3084.SpinTransfer.endpointX_star",
+          "kind": "lemma",
+          "line": 233
+        },
+        {
+          "name": "PC3084.SpinTransfer.endpointX_sq",
+          "kind": "lemma",
+          "line": 236
+        },
+        {
+          "name": "PC3084.SpinTransfer.earlier_endpoint_commutes",
+          "kind": "theorem",
+          "line": 243
+        },
+        {
+          "name": "PC3084.SpinTransfer.last_endpoint_commutator",
+          "kind": "theorem",
+          "line": 249
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_endpoint_commutator",
+          "kind": "theorem",
+          "line": 256
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_star",
+          "kind": "lemma",
+          "line": 265
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_endpoint_commutator",
+          "kind": "theorem",
+          "line": 270
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_parity_anticommute",
+          "kind": "theorem",
+          "line": 284
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_parity_anticommute",
+          "kind": "theorem",
+          "line": 301
+        },
+        {
+          "name": "PC3084.SpinTransfer.product_commutes_of_anticommute",
+          "kind": "lemma",
+          "line": 307
+        },
+        {
+          "name": "PC3084.SpinTransfer.hopping_parity_commutes",
+          "kind": "theorem",
+          "line": 316
+        },
+        {
+          "name": "PC3084.SpinTransfer.hopping_hermitian",
+          "kind": "theorem",
+          "line": 325
+        },
+        {
+          "name": "PC3084.SpinTransfer.chainHamiltonian_hermitian",
+          "kind": "theorem",
+          "line": 336
+        },
+        {
+          "name": "PC3084.SpinTransfer.chainHamiltonian_parity_commutes",
+          "kind": "theorem",
+          "line": 345
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_last",
+          "kind": "lemma",
+          "line": 353
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_castSucc",
+          "kind": "lemma",
+          "line": 358
+        },
+        {
+          "name": "PC3084.SpinTransfer.nearest_hopping_is_two_site",
+          "kind": "theorem",
+          "line": 365
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_car",
+          "kind": "theorem",
+          "line": 390
+        },
+        {
+          "name": "PC3084.SpinTransfer.mixed_car",
+          "kind": "theorem",
+          "line": 414
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_add_left",
+          "kind": "lemma",
+          "line": 444
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_smul_left",
+          "kind": "lemma",
+          "line": 449
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_sum_left",
+          "kind": "lemma",
+          "line": 453
+        },
+        {
+          "name": "PC3084.SpinTransfer.quadratic_commutator",
+          "kind": "theorem",
+          "line": 459
+        },
+        {
+          "name": "PC3084.SpinTransfer.secondQuantized_commutator",
+          "kind": "theorem",
+          "line": 475
+        },
+        {
+          "name": "PC3084.SpinTransfer.hopping_commutator",
+          "kind": "theorem",
+          "line": 487
+        },
+        {
+          "name": "PC3084.SpinTransfer.chainHamiltonian_commutator",
+          "kind": "theorem",
+          "line": 496
+        },
+        {
+          "name": "PC3084.SpinTransfer.source_pauli_field",
+          "kind": "theorem",
+          "line": 507
+        },
+        {
+          "name": "PC3084.SpinTransfer.field_endpoint_commutator",
+          "kind": "theorem",
+          "line": 528
+        },
+        {
+          "name": "PC3084.SpinTransfer.field_endpoint_commutator_of_imaginary",
+          "kind": "theorem",
+          "line": 544
+        }
+      ],
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.Kronecker",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Basic.Complex.Basic",
+        "Mathlib.Data.Fin.Tuple.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.NoncommRing"
+      ]
+    },
+    "SpinNorms": {
+      "scope": "extension",
+      "source_sha256": "90c2155775f83da6c300a8fd2c941964b9edcb0c6989ddff45c4f5bab1e1aa2f",
+      "declarations": [
+        {
+          "name": "PC3084.SpinNorms.onSite_zero",
+          "kind": "lemma",
+          "line": 17
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_add",
+          "kind": "lemma",
+          "line": 25
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_smul",
+          "kind": "lemma",
+          "line": 34
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_norm_le",
+          "kind": "theorem",
+          "line": 51
+        },
+        {
+          "name": "PC3084.SpinNorms.hermitian_involution_norm",
+          "kind": "theorem",
+          "line": 55
+        },
+        {
+          "name": "PC3084.SpinNorms.parity_norm",
+          "kind": "theorem",
+          "line": 62
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_pauliX_norm",
+          "kind": "theorem",
+          "line": 65
+        },
+        {
+          "name": "PC3084.SpinNorms.lower_norm_le",
+          "kind": "theorem",
+          "line": 70
+        },
+        {
+          "name": "PC3084.SpinNorms.upper_norm_le",
+          "kind": "theorem",
+          "line": 82
+        },
+        {
+          "name": "PC3084.SpinNorms.nearest_hopping_norm_le",
+          "kind": "theorem",
+          "line": 86
+        },
+        {
+          "name": "PC3084.SpinNorms.chainHamiltonian_norm_le",
+          "kind": "theorem",
+          "line": 101
+        },
+        {
+          "name": "PC3084.SpinNorms.product_commutes",
+          "kind": "lemma",
+          "line": 112
+        },
+        {
+          "name": "PC3084.SpinNorms.nearest_hopping_comm_zero",
+          "kind": "theorem",
+          "line": 117
+        },
+        {
+          "name": "PC3084.SpinNorms.comm_norm_le",
+          "kind": "theorem",
+          "line": 132
+        },
+        {
+          "name": "PC3084.SpinNorms.weighted_hopping_comm_norm_le",
+          "kind": "theorem",
+          "line": 139
+        },
+        {
+          "name": "PC3084.SpinNorms.incident_edges_card_le_two",
+          "kind": "theorem",
+          "line": 157
+        },
+        {
+          "name": "PC3084.SpinNorms.chainHamiltonian_local_commutator_bound",
+          "kind": "theorem",
+          "line": 179
+        },
+        {
+          "name": "PC3084.SpinNorms.engineeredWeight_abs_le",
+          "kind": "theorem",
+          "line": 213
+        },
+        {
+          "name": "PC3084.SpinNorms.engineered_chain_global_bound",
+          "kind": "theorem",
+          "line": 236
+        },
+        {
+          "name": "PC3084.SpinNorms.engineered_chain_local_bound",
+          "kind": "theorem",
+          "line": 240
+        }
+      ],
+      "imports": [
+        "SpinTransfer",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.CStarAlgebra.Spectrum",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "OneParticleTransfer": {
+      "scope": "extension",
+      "source_sha256": "cb9f6daabfe0ba64b7d53e73c44540b1138913b91f1fc25b34d777072c5e7fde",
+      "declarations": [
+        {
+          "name": "PC3084.OneParticleTransfer.tensorRightHom_continuous",
+          "kind": "lemma",
+          "line": 44
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.tensorLeftHom_continuous",
+          "kind": "lemma",
+          "line": 49
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_kronecker_one",
+          "kind": "theorem",
+          "line": 54
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_one_kronecker",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.tensor_factors_commute",
+          "kind": "theorem",
+          "line": 66
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_kronecker_sum",
+          "kind": "theorem",
+          "line": 72
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.pauliX_diagonalization",
+          "kind": "lemma",
+          "line": 93
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_pauliX_corner",
+          "kind": "theorem",
+          "line": 100
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_pauliX_rotation_corner",
+          "kind": "theorem",
+          "line": 108
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_sumCopies",
+          "kind": "theorem",
+          "line": 133
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.tensorPower_corner",
+          "kind": "theorem",
+          "line": 142
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.sumCopies_smul",
+          "kind": "theorem",
+          "line": 150
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercube_rotation_corner",
+          "kind": "theorem",
+          "line": 158
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.scaled_hypercube_transfer",
+          "kind": "theorem",
+          "line": 166
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.sumCopies_isHermitian",
+          "kind": "theorem",
+          "line": 172
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercubeHamiltonian_isHermitian",
+          "kind": "theorem",
+          "line": 184
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercube_evolution_corner",
+          "kind": "theorem",
+          "line": 191
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercube_transition_probability",
+          "kind": "theorem",
+          "line": 205
+        }
+      ],
+      "imports": [
+        "SpinTransfer",
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.Tactic.FunProp",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FieldSimp"
+      ]
+    },
+    "WeightedTransferODE": {
+      "scope": "extension",
+      "source_sha256": "62c21d42b690f9fda4ab0805ae2e4a330ecb3b16209dc676e69002004b99316b",
+      "declarations": [
+        {
+          "name": "PC3084.WeightedTransferODE.matrix_exp_column_hasDerivAt",
+          "kind": "theorem",
+          "line": 30
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.eq_matrix_exp_column",
+          "kind": "theorem",
+          "line": 38
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.binomialAmplitude_nonneg",
+          "kind": "lemma",
+          "line": 61
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.binomialAmplitude_sq",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_nonneg",
+          "kind": "lemma",
+          "line": 67
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_sq",
+          "kind": "lemma",
+          "line": 69
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_binomial_succ",
+          "kind": "theorem",
+          "line": 73
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_binomial_self",
+          "kind": "theorem",
+          "line": 87
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_zero",
+          "kind": "theorem",
+          "line": 105
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_last",
+          "kind": "theorem",
+          "line": 111
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_hasDerivAt",
+          "kind": "theorem",
+          "line": 121
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.phase_step_two",
+          "kind": "lemma",
+          "line": 134
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.upper_flux",
+          "kind": "theorem",
+          "line": 142
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.lower_flux",
+          "kind": "theorem",
+          "line": 159
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidateDerivative_recurrence",
+          "kind": "theorem",
+          "line": 177
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.fin_sum_nat_eq",
+          "kind": "lemma",
+          "line": 199
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.fin_sum_succ_eq",
+          "kind": "lemma",
+          "line": 215
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.pathMatrix_mulVec_entry",
+          "kind": "theorem",
+          "line": 222
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.weightedPath_mulVec_entry",
+          "kind": "theorem",
+          "line": 231
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_vector_hasDerivAt",
+          "kind": "theorem",
+          "line": 253
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.weighted_path_column",
+          "kind": "theorem",
+          "line": 265
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.weighted_path_endpoint",
+          "kind": "theorem",
+          "line": 274
+        }
+      ],
+      "imports": [
+        "OneParticleTransfer",
+        "Mathlib.Analysis.ODE.ExistUnique",
+        "Mathlib.Analysis.Complex.RealDeriv",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "SpinDynamics": {
+      "scope": "extension",
+      "source_sha256": "a7c0dfe594b9c92d6016555548857b4144340061ab28bcc04b7e6a1404fb0270",
+      "declarations": [
+        {
+          "name": "PC3084.SpinDynamics.rectangular_exp_intertwine",
+          "kind": "theorem",
+          "line": 30
+        },
+        {
+          "name": "PC3084.SpinDynamics.stack_add",
+          "kind": "lemma",
+          "line": 70
+        },
+        {
+          "name": "PC3084.SpinDynamics.stack_right_mul",
+          "kind": "lemma",
+          "line": 73
+        },
+        {
+          "name": "PC3084.SpinDynamics.tensor_mul_stack",
+          "kind": "lemma",
+          "line": 76
+        },
+        {
+          "name": "PC3084.SpinDynamics.left_tensor_stack",
+          "kind": "lemma",
+          "line": 83
+        },
+        {
+          "name": "PC3084.SpinDynamics.right_tensor_stack",
+          "kind": "lemma",
+          "line": 90
+        },
+        {
+          "name": "PC3084.SpinDynamics.closure_intertwiner",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.SpinDynamics.exp_neg_smul_mul",
+          "kind": "lemma",
+          "line": 106
+        },
+        {
+          "name": "PC3084.SpinDynamics.exp_smul_mul_neg",
+          "kind": "lemma",
+          "line": 111
+        },
+        {
+          "name": "PC3084.SpinDynamics.heisenberg_of_closed_commutator",
+          "kind": "theorem",
+          "line": 118
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_add",
+          "kind": "theorem",
+          "line": 158
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_smul",
+          "kind": "theorem",
+          "line": 162
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_sum",
+          "kind": "theorem",
+          "line": 167
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_single",
+          "kind": "theorem",
+          "line": 179
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_secondQuantization",
+          "kind": "theorem",
+          "line": 186
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_evolution",
+          "kind": "theorem",
+          "line": 197
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_annihilator_evolution",
+          "kind": "theorem",
+          "line": 206
+        },
+        {
+          "name": "PC3084.SpinDynamics.exp_time_star",
+          "kind": "lemma",
+          "line": 223
+        },
+        {
+          "name": "PC3084.SpinDynamics.timeEvolution_star",
+          "kind": "lemma",
+          "line": 231
+        },
+        {
+          "name": "PC3084.SpinDynamics.timeEvolution_add",
+          "kind": "lemma",
+          "line": 241
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_source_evolution",
+          "kind": "theorem",
+          "line": 246
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_endpoint_commutator",
+          "kind": "theorem",
+          "line": 265
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_gibbs_correlator",
+          "kind": "theorem",
+          "line": 274
+        }
+      ],
+      "imports": [
+        "SpinTransfer",
+        "OneParticleTransfer",
+        "ParityGibbs",
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.Topology.Algebra.InfiniteSum.Module",
+        "Mathlib.Tactic.FunProp",
+        "Mathlib.Tactic.Abel"
+      ]
+    },
+    "EngineeredChain": {
+      "scope": "extension",
+      "source_sha256": "25159f60de20067c0fc6dc5e3f7029958644d38999884145b51480ffadb7ff36",
+      "declarations": [
+        {
+          "name": "PC3084.EngineeredChain.engineeredWeight_eq_scaled_hopping",
+          "kind": "theorem",
+          "line": 18
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_oneParticle",
+          "kind": "theorem",
+          "line": 25
+        },
+        {
+          "name": "PC3084.EngineeredChain.chainOneParticle_transpose",
+          "kind": "theorem",
+          "line": 35
+        },
+        {
+          "name": "PC3084.EngineeredChain.chainPropagator_transpose",
+          "kind": "theorem",
+          "line": 41
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_generator_scale",
+          "kind": "theorem",
+          "line": 46
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_chain_endpoint",
+          "kind": "theorem",
+          "line": 57
+        },
+        {
+          "name": "PC3084.EngineeredChain.odd_phase_star",
+          "kind": "theorem",
+          "line": 69
+        },
+        {
+          "name": "PC3084.EngineeredChain.odd_phase_channel",
+          "kind": "theorem",
+          "line": 77
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_chain_gibbs_exact",
+          "kind": "theorem",
+          "line": 93
+        }
+      ],
+      "imports": [
+        "SpinDynamics",
+        "SpinNorms",
+        "WeightedTransferODE",
+        "Mathlib.Algebra.Ring.Parity"
+      ]
+    },
+    "AssemblyBridge": {
+      "scope": "extension",
+      "source_sha256": "586b87bcb3266fb51bf739b5ba5c56ec49b89ca874ef6cbec40524489620f803",
+      "declarations": [
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_positive",
+          "kind": "lemma",
+          "line": 28
+        },
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_odd",
+          "kind": "lemma",
+          "line": 34
+        },
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_fits",
+          "kind": "lemma",
+          "line": 40
+        },
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_eventually",
+          "kind": "lemma",
+          "line": 46
+        },
+        {
+          "name": "PC3084.AssemblyBridge.endpoint_sites_distinct",
+          "kind": "lemma",
+          "line": 55
+        },
+        {
+          "name": "PC3084.AssemblyBridge.total_site_count",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.AssemblyBridge.growthWindow_of_eventual_equality",
+          "kind": "theorem",
+          "line": 68
+        },
+        {
+          "name": "PC3084.AssemblyBridge.fallback_scalar_window",
+          "kind": "theorem",
+          "line": 81
+        },
+        {
+          "name": "PC3084.AssemblyBridge.growthWindow_of_eventual_profile",
+          "kind": "theorem",
+          "line": 90
+        },
+        {
+          "name": "PC3084.AssemblyBridge.padHom_continuous",
+          "kind": "lemma",
+          "line": 110
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_smul",
+          "kind": "lemma",
+          "line": 115
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_star",
+          "kind": "lemma",
+          "line": 119
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_exp",
+          "kind": "lemma",
+          "line": 124
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_hermitian",
+          "kind": "lemma",
+          "line": 128
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_trace",
+          "kind": "lemma",
+          "line": 133
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_halfGibbs",
+          "kind": "lemma",
+          "line": 138
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_partition",
+          "kind": "lemma",
+          "line": 143
+        },
+        {
+          "name": "PC3084.AssemblyBridge.normalizedGibbsTrace_pad",
+          "kind": "theorem",
+          "line": 150
+        },
+        {
+          "name": "PC3084.AssemblyBridge.spectator_commutes",
+          "kind": "theorem",
+          "line": 161
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_heisenberg",
+          "kind": "lemma",
+          "line": 171
+        },
+        {
+          "name": "PC3084.AssemblyBridge.padded_correlator_identity",
+          "kind": "theorem",
+          "line": 179
+        }
+      ],
+      "imports": [
+        "ExplicitWindow",
+        "ParityGibbs",
+        "Mathlib.LinearAlgebra.Matrix.Kronecker",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.Tactic.FunProp"
+      ]
+    },
+    "QubitConfiguration": {
+      "scope": "extension",
+      "source_sha256": "9a9648656ee8edf768d5d21f8fc5f7cfb555cdd7ac97331c91321e8cda03730e",
+      "declarations": [
+        {
+          "name": "PC3084.QubitConfiguration.configEquiv_last",
+          "kind": "lemma",
+          "line": 19
+        },
+        {
+          "name": "PC3084.QubitConfiguration.configEquiv_castSucc",
+          "kind": "lemma",
+          "line": 23
+        },
+        {
+          "name": "PC3084.QubitConfiguration.offEqual_last_iff",
+          "kind": "lemma",
+          "line": 30
+        },
+        {
+          "name": "PC3084.QubitConfiguration.offEqual_castSucc_iff",
+          "kind": "lemma",
+          "line": 46
+        },
+        {
+          "name": "PC3084.QubitConfiguration.onSite_entry",
+          "kind": "theorem",
+          "line": 53
+        },
+        {
+          "name": "PC3084.QubitConfiguration.configOperator_onSite",
+          "kind": "theorem",
+          "line": 87
+        }
+      ],
+      "imports": [
+        "SpinTransfer",
+        "Mathlib.Data.Fin.Tuple.Basic"
+      ]
+    },
+    "ReindexGibbs": {
+      "scope": "extension",
+      "source_sha256": "ce48fcee4e325ecaac3d06eae7a547a99d31ad86b80848cee53960c4e685e278",
+      "declarations": [
+        {
+          "name": "PC3084.ReindexGibbs.relabel_injective",
+          "kind": "lemma",
+          "line": 23
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_norm",
+          "kind": "lemma",
+          "line": 26
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_continuous",
+          "kind": "lemma",
+          "line": 29
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_exp",
+          "kind": "lemma",
+          "line": 33
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_trace",
+          "kind": "lemma",
+          "line": 37
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_star",
+          "kind": "lemma",
+          "line": 42
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_hermitian",
+          "kind": "lemma",
+          "line": 45
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_halfGibbs",
+          "kind": "lemma",
+          "line": 50
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_partition",
+          "kind": "lemma",
+          "line": 55
+        },
+        {
+          "name": "PC3084.ReindexGibbs.normalizedGibbsTrace_relabel",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_heisenberg",
+          "kind": "lemma",
+          "line": 66
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabeled_correlator_identity",
+          "kind": "theorem",
+          "line": 72
+        },
+        {
+          "name": "PC3084.ReindexGibbs.pad_injective",
+          "kind": "lemma",
+          "line": 89
+        },
+        {
+          "name": "PC3084.ReindexGibbs.pad_norm",
+          "kind": "theorem",
+          "line": 98
+        }
+      ],
+      "imports": [
+        "AssemblyBridge",
+        "QubitConfiguration",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.Analysis.CStarAlgebra.Hom",
+        "Mathlib.LinearAlgebra.Matrix.Reindex"
+      ]
+    },
+    "ChainPadding": {
+      "scope": "extension",
+      "source_sha256": "bbb685d813d9dc513cabbc365c6778bf9339b009c731368271f6e41e37d79d07",
+      "declarations": [
+        {
+          "name": "PC3084.ChainPadding.extendWeights_bound",
+          "kind": "lemma",
+          "line": 18
+        },
+        {
+          "name": "PC3084.ChainPadding.paddedWeights_zero",
+          "kind": "lemma",
+          "line": 26
+        },
+        {
+          "name": "PC3084.ChainPadding.paddedWeights_succ",
+          "kind": "lemma",
+          "line": 30
+        },
+        {
+          "name": "PC3084.ChainPadding.hopping_castSucc",
+          "kind": "lemma",
+          "line": 37
+        },
+        {
+          "name": "PC3084.ChainPadding.chainHamiltonian_zero_last",
+          "kind": "lemma",
+          "line": 42
+        },
+        {
+          "name": "PC3084.ChainPadding.chainHamiltonian_padded",
+          "kind": "lemma",
+          "line": 61
+        },
+        {
+          "name": "PC3084.ChainPadding.onSite_padded",
+          "kind": "lemma",
+          "line": 76
+        },
+        {
+          "name": "PC3084.ChainPadding.spinCorrelator_pad",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.ChainPadding.appendSpectators_correlator",
+          "kind": "lemma",
+          "line": 100
+        },
+        {
+          "name": "PC3084.ChainPadding.extended_chain_correlator",
+          "kind": "theorem",
+          "line": 112
+        }
+      ],
+      "imports": [
+        "ReindexGibbs"
+      ]
+    },
+    "FullChainWindow": {
+      "scope": "extension",
+      "source_sha256": "24315948e171f705858043f6c5b90a36d6d28e2b0f643ed37a5bfa6de32eb3a4",
+      "declarations": [
+        {
+          "name": "PC3084.FullChainWindow.extended_engineered_chain_gibbs_exact",
+          "kind": "theorem",
+          "line": 18
+        },
+        {
+          "name": "PC3084.FullChainWindow.full_chain_profile",
+          "kind": "theorem",
+          "line": 34
+        },
+        {
+          "name": "PC3084.FullChainWindow.fullSpinCorrelator_profile",
+          "kind": "theorem",
+          "line": 55
+        },
+        {
+          "name": "PC3084.FullChainWindow.fullSpinCorrelator_window",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.FullChainWindow.fullSpinCorrelator_rate_exceeds_thermal_coefficient",
+          "kind": "theorem",
+          "line": 64
+        }
+      ],
+      "imports": [
+        "ChainPadding",
+        "EngineeredChain"
+      ]
+    }
+  },
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axiom_audit": {
+    "exit_code": 0,
+    "elapsed_seconds": 3.889,
+    "log_sha256": "657b032cfdfe8f34adc62bcf984bdcbdc6626a89f2edc404f22e4da532300421",
+    "olean_sha256": "78be94e0eb4066e6949cba85d3c9cec155d4e6fda6a4e7c6bd77690402160647",
+    "source_sha256": "58ee6ae9363bf8b8d89ac16f12bffb64a6caedaeee9992dc8ef82e261cbf0d14",
+    "log": "AllAxiomAudit.log",
+    "requested_declarations": 307,
+    "audited_declarations": 307,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "PC3084.MatrixCore.form_sum_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_sum_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_ind": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_diag": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.rectangle_diag": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.layers_quadratic_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.mass_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.nested_min_mass": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.rectangle_to_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_matrix_sub": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.gram_subtraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_nonnegative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.abs_form_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_abs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.response_quadratic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_add_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_add_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_sub_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_sub_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.polarization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_parallelogram": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.quadratic_to_bilinear_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.quadratic_to_weighted_bilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.exists_nested_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.rectangle_to_quadratic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_nonnegative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_scale_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.zero_energy_form": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.quadratic_to_weighted_bilinear_all": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.deterministic_response_bilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.deterministic_response_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.thermal_constant_response_bilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.thermalWeight_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.thermalWeight_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.thermalWeight_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.exp_integrable": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.length_le_exponential_integral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.rate_lt_of_long_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.fixed_rate_lt_of_diverging_windows": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.finite_window_deficit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.relative_fit_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.observable_to_exponential_budget": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.collective_rate_strict": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_ne_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.hasDerivAt_logSin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.hasDerivAt_cot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.cot_derivative_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.cot_lipschitz": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.center_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.cot_center": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.logSin_tangent_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.scaled_log_profile_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.abs_exp_sub_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.exp_profile_relative_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.exp_logSin_mul_nat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.exp_logSin_center": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_power_exponential_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.angle_mem_of_small_shift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_power_uniform_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_power_uniform_relative_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.prefactor_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.prefactor_bounds_of_rounding": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.half_pow": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.prefactor_time_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.phase_time_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.profile_uniform_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.absolute_small_of_relative_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.profile_uniform_relative_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.scalar_window_from_sequences": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.coefficient_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_rounding": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_ge_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.windowWidth_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.windowWidth_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.width_square_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.width_square_ratio_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.fourthRoot_le_sqrt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.width_ratio_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.window_phase_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.window_start_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.window_envelope_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.explicit_scalar_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.explicit_scalar_rate_exceeds_thermal_coefficient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_fits_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.halfGibbs_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.halfGibbs_mul_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.halfGibbs_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.partition_eq_trace_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.partition_ne_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.partition_re_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.unitary_channel_matrix_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.normalizedGibbsTrace_smul_unitary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.exact_half_density_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.normalizedGibbsTrace_imaginary_amplitude": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.normalizedGibbsTrace_sine_power": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliX_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliZ_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliX_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliZ_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_pauliX_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.upper_pauliX_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_parity_anti": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_upper_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_add_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.upper_mul_pauliZ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliZ_mul_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.tensor_sub_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.tensor_neg_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.tensor_neg_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_commutes_of_ne": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.parity_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.parity_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.endpointX_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.endpointX_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.earlier_endpoint_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.last_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_parity_anticommute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_parity_anticommute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.product_commutes_of_anticommute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.hopping_parity_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.hopping_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.chainHamiltonian_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.chainHamiltonian_parity_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.nearest_hopping_is_two_site": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.mixed_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_add_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_smul_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_sum_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.quadratic_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.secondQuantized_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.hopping_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.chainHamiltonian_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.source_pauli_field": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.field_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.field_endpoint_commutator_of_imaginary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.hermitian_involution_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.parity_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_pauliX_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.lower_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.upper_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.nearest_hopping_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.chainHamiltonian_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.product_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.nearest_hopping_comm_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.comm_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.weighted_hopping_comm_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.incident_edges_card_le_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.chainHamiltonian_local_commutator_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.engineeredWeight_abs_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.engineered_chain_global_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.engineered_chain_local_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensorRightHom_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensorLeftHom_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_kronecker_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_one_kronecker": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensor_factors_commute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_kronecker_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.pauliX_diagonalization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_pauliX_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_pauliX_rotation_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_sumCopies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensorPower_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.sumCopies_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercube_rotation_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.scaled_hypercube_transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.sumCopies_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercubeHamiltonian_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercube_evolution_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercube_transition_probability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.matrix_exp_column_hasDerivAt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.eq_matrix_exp_column": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.binomialAmplitude_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.binomialAmplitude_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_binomial_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_binomial_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_hasDerivAt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.phase_step_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.upper_flux": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.lower_flux": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidateDerivative_recurrence": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.fin_sum_nat_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.fin_sum_succ_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.pathMatrix_mulVec_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.weightedPath_mulVec_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_vector_hasDerivAt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.weighted_path_column": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.weighted_path_endpoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.rectangular_exp_intertwine": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.stack_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.stack_right_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.tensor_mul_stack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.left_tensor_stack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.right_tensor_stack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.closure_intertwiner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.exp_neg_smul_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.exp_smul_mul_neg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.heisenberg_of_closed_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_single": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_secondQuantization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_annihilator_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.exp_time_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.timeEvolution_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.timeEvolution_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_source_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_gibbs_correlator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineeredWeight_eq_scaled_hopping": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_oneParticle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.chainOneParticle_transpose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.chainPropagator_transpose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_generator_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_chain_endpoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.odd_phase_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.odd_phase_channel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_chain_gibbs_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_fits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.endpoint_sites_distinct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.total_site_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.growthWindow_of_eventual_equality": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.fallback_scalar_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.growthWindow_of_eventual_profile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.padHom_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_exp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_halfGibbs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_partition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.normalizedGibbsTrace_pad": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.spectator_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_heisenberg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.padded_correlator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.configEquiv_last": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.configEquiv_castSucc": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.offEqual_last_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.offEqual_castSucc_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.onSite_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.configOperator_onSite": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_exp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_halfGibbs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_partition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.normalizedGibbsTrace_relabel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_heisenberg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabeled_correlator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.pad_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.pad_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.extendWeights_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.paddedWeights_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.paddedWeights_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.hopping_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.chainHamiltonian_zero_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.chainHamiltonian_padded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.onSite_padded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.spinCorrelator_pad": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.appendSpectators_correlator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.extended_chain_correlator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.extended_engineered_chain_gibbs_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.full_chain_profile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.fullSpinCorrelator_profile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.fullSpinCorrelator_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.fullSpinCorrelator_rate_exceeds_thermal_coefficient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "forbidden_dependencies": {},
+    "missing_declarations": [],
+    "unexpected_declarations": []
+  },
+  "source_drift": [],
+  "counts": {
+    "baseline": {
+      "modules": 4,
+      "named_declarations": 75
+    },
+    "extension": {
+      "modules": 13,
+      "named_declarations": 232
+    }
+  },
+  "finished_at_utc": "2026-12-10T22:54:20.525135+00:00"
+}

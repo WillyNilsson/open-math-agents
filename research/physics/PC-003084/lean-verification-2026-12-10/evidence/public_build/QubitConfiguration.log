@@ -1,0 +1,21 @@
+/workspace/scratch/08c677675b19/PC3084Extension/QubitConfiguration.lean:67:16: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/PC3084Extension/QubitConfiguration.lean:68:16: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/PC3084Extension/QubitConfiguration.lean:74:28: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxy, hbd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

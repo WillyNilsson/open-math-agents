@@ -1,0 +1,13 @@
+{
+  "kind": "Direct Lean compilation, exact complete combined target",
+  "command": [
+    "<LEAN_ENV>/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+    "-j1",
+    "-o",
+    "<WORKSPACE>/official_check_private/complete_submission/Solution.olean",
+    "<WORKSPACE>/official_check_private/complete_submission/Solution.lean"
+  ],
+  "exit_code": 0,
+  "seconds": 49.19253459099855,
+  "input_sha256": "59c609fedb0b12ab7fc67c66ddc633ecacd9976e005a5ec497c0cda7103de3d1"
+}

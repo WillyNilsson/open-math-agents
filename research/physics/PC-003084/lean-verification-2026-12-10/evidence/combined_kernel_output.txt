@@ -1,0 +1,261 @@
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:239:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:239:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:307:5: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:422:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:422:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:429:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:429:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:446:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:446:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:446:20: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:446:35: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:446:39: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:515:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:515:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:515:22: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:515:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PC3084.ParityGibbs.halfGibbs_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.halfGibbs_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.halfGibbs_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.partition_eq_trace_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.partition_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.partition_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.unitary_channel_matrix_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.normalizedGibbsTrace_smul_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.exact_half_density_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.normalizedGibbsTrace_imaginary_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.ParityGibbs.normalizedGibbsTrace_sine_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1151:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1364:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1366:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1380:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1380:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1383:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1383:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1545:21: warning: This simp argument is unused:
+  Matrix.one_kronecker_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1546:21: warning: This simp argument is unused:
+  Matrix.zero_kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3084.SpinTransfer.field_endpoint_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.field_endpoint_commutator_of_imaginary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.hopping_parity_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.parity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.nearest_hopping_is_two_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.annihilator_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.mixed_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.secondQuantized_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.chainHamiltonian_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.source_pauli_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1738:16: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1739:16: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:1745:28: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxy, hbd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3084.OfficialAssemblyBridge.official_onSite_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialAssemblyBridge.recursive_onSite_matches_official' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.OfficialAssemblyBridge.official_correlator_expression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.OfficialAssemblyBridge.official_window_of_eventual_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.OfficialAssemblyBridge.counterexample_of_microscopic_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.OneParticleTransfer.tensorRightHom_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.tensorLeftHom_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.exp_kronecker_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.exp_one_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.tensor_factors_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.exp_kronecker_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.pauliX_diagonalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.exp_pauliX_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.exp_pauliX_rotation_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.exp_sumCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.tensorPower_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.sumCopies_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.hypercube_rotation_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.scaled_hypercube_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.sumCopies_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.hypercubeHamiltonian_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.hypercube_evolution_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OneParticleTransfer.hypercube_transition_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:2631:0: warning: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.stack_add`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:2634:0: warning: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.stack_right_mul`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:2637:0: warning: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.tensor_mul_stack`:
+  [DecidableEq ι]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:2731:30: warning: This simp argument is unused:
+  Matrix.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [secondQuantized, Finset.sum_apply, Finset.sum_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/official_check_private/complete_submission/Solution.lean:2742:76: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [secondQuantized, Matrix.single, Matrix.of_apply, ite_smul, ite_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3084.SpinDynamics.heisenberg_of_closed_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinDynamics.chain_annihilator_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinDynamics.chain_source_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinDynamics.chain_gibbs_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.matrix_exp_column_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.eq_matrix_exp_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.binomialAmplitude_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.binomialAmplitude_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.hopping_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.hopping_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.hopping_binomial_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.hopping_binomial_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.candidate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.candidate_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.candidate_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.phase_step_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.upper_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.lower_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.candidateDerivative_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.fin_sum_nat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.fin_sum_succ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.pathMatrix_mulVec_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.weightedPath_mulVec_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.candidate_vector_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.weighted_path_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.WeightedTransferODE.weighted_path_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.engineeredWeight_eq_scaled_hopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.engineered_oneParticle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.chainOneParticle_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.chainPropagator_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.engineered_generator_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.engineered_chain_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.odd_phase_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.odd_phase_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.EngineeredChain.engineered_chain_gibbs_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.embed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.embed_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.embed_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.isKLocal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.isKLocal_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.isKLocal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.isKLocal_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.isKLocal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.isKLocal_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.official_onSite_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.official_onSite_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.official_onSite_product_isKLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialLocality.chainHamiltonian_isKLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialFamily.family_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialFamily.family_correlator_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialFamily.family_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialFamily.complete_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC003084.thermalChaosCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

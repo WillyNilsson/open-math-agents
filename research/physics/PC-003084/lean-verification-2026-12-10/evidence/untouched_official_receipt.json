@@ -1,0 +1,14 @@
+{
+  "execution_kind": "Untouched official checker",
+  "exit_code": 0,
+  "seconds": 0.06798386500304332,
+  "checker_sha256": "203a650d9769a1409f988d8babdddd53c13fd5748556b1c91ed8ccd48446e787",
+  "input_sha256": "59c609fedb0b12ab7fc67c66ddc633ecacd9976e005a5ec497c0cda7103de3d1",
+  "verdict": {
+    "valid": false,
+    "level": null,
+    "milestone": null,
+    "score": null,
+    "message": "Lean environment not found at /opt/lean-env"
+  }
+}

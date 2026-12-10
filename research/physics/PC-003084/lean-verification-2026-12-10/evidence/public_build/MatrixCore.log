@@ -1,0 +1,21 @@
+/workspace/scratch/08c677675b19/PC3084Lean/MatrixCore.lean:356:26: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/PC3084Lean/MatrixCore.lean:398:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/PC3084Lean/MatrixCore.lean:531:33: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/PC3084Lean/MatrixCore.lean:531:37: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/PC3084Lean/MatrixCore.lean:531:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'PC3084.MatrixCore.exists_nested_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.MatrixCore.rectangle_to_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.MatrixCore.deterministic_response_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.MatrixCore.thermal_constant_response_bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]

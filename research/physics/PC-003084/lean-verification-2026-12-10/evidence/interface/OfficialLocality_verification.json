@@ -1,0 +1,119 @@
+{
+  "module": "OfficialLocality",
+  "visibility": "private official-definition bridge",
+  "lean_version": "4.35.0",
+  "compile_command": "python compile_private_temp.py OfficialLocality",
+  "compile_exit_code": 0,
+  "source_sha256": "55e026d67a2adda867f9294549228f3d9302079be243f2f6fd5f624116383486",
+  "olean_sha256": "2aa73fcd9e168062f439119fcd82790975ecdfb4cd2ed89f02ed41ffa0b9bbb3",
+  "log_sha256": "abfc128b886d63cc7111acca727a89641c93aea4df197d9d0cb03976a0274848",
+  "declaration_count": 13,
+  "axiom_audit": [
+    {
+      "declaration": "PC3084.OfficialLocality.embed_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.embed_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.embed_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.isKLocal_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.isKLocal_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.isKLocal_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.isKLocal_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.isKLocal_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.isKLocal_embed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.official_onSite_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.official_onSite_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.official_onSite_product_isKLocal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "PC3084.OfficialLocality.chainHamiltonian_isKLocal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "main_theorem": "PC3084.OfficialLocality.chainHamiltonian_isKLocal",
+  "scope": "Arbitrary n and arbitrary real edge weights; exact registered IsKLocal 2 after coordinate reindexing."
+}

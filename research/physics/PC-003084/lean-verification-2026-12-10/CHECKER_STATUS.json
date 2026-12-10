@@ -1,0 +1,16 @@
+{
+  "mathematical_target": "PC003084.thermalChaosCounterexample",
+  "combined_target_compilation": "passed",
+  "combined_source_sha256": "59c609fedb0b12ab7fc67c66ddc633ecacd9976e005a5ec497c0cda7103de3d1",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "public_rebuild": "17 modules; 307 named declarations audited; passed",
+  "untouched_official_checker": "environment failure: /opt/lean-env unavailable",
+  "local_path_thread_adapted_comparator": "running; no acceptance claimed in this snapshot",
+  "physics_commons_issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
+  "external_review_status": "not yet accepted by maintainers or external reviewers",
+  "repository_destination_authorized": true
+}

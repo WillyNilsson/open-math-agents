@@ -1,0 +1,5 @@
+Exact registered counterexample: direct Lean compilation PASS; allowed axioms only.
+Public rebuild: 17 modules PASS; complete audit 307/307 PASS.
+Untouched official check.py: Lean environment not found at /opt/lean-env.
+Local path/thread-adapted comparator: running at preparation time; no comparator acceptance claimed here.
+See CHECKER_STATUS.json and evidence/.

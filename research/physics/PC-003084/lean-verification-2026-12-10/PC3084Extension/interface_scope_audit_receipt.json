@@ -1,0 +1,63 @@
+{
+  "official_prefix_exact": true,
+  "closure_only": true,
+  "prefix_sha256": "8d3b3585e61a3dda807c010f2b81222443421a7072d849517dd14aafbeb9aac6",
+  "original_challenge_sha256": "662ddb6ba53852c920451ce0edf77e4868065f08fdd241845d5595357255dd73",
+  "private_definitions_sha256": "99d129e58c3604272622c71d1433ee19f09e093d912495ad098de313e5b17e88",
+  "target_statement_exact_modulo_whitespace": true,
+  "target_statement_sha256": "49e8f2defce370541f02f07d9ab788ee57dadff91fd0fe905155312a9331708e",
+  "proof_source_files_scanned": 20,
+  "proof_source_sha256": {
+    "PC3084Lean/ScalarWindow.lean": "2d706619deffaf852391784f343801604111335212d6d008cefc0c423b7bb307",
+    "PC3084Lean/MatrixCore.lean": "d5267569e37192ce380649b4a35fd06b0e336f21b2c3fff48faee4fac2d9a754",
+    "PC3084Lean/TransferWindow.lean": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4",
+    "PC3084Lean/GrowthWindow.lean": "d7c0c33b13fd5c92ce667c7e8673cb5b1ab2e3795a7bdafff877f13c6f79fd84",
+    "PC3084Extension/SpinTransfer.lean": "65bbbbb7deb7e1fe03e1802a3057bd3c3b0570b1944556196db91e4008d25583",
+    "PC3084Extension/ExplicitWindow.lean": "15cde149585206fe39ce1d1650aa4e23a80a00b0602f70a58cb13390ae6c64fc",
+    "PC3084Extension/SpinNorms.lean": "90c2155775f83da6c300a8fd2c941964b9edcb0c6989ddff45c4f5bab1e1aa2f",
+    "PC3084Extension/SpinDynamics.lean": "a7c0dfe594b9c92d6016555548857b4144340061ab28bcc04b7e6a1404fb0270",
+    "PC3084Extension/ChainPadding.lean": "bbb685d813d9dc513cabbc365c6778bf9339b009c731368271f6e41e37d79d07",
+    "PC3084Extension/OneParticleTransfer.lean": "cb9f6daabfe0ba64b7d53e73c44540b1138913b91f1fc25b34d777072c5e7fde",
+    "PC3084Extension/FullChainWindow.lean": "24315948e171f705858043f6c5b90a36d6d28e2b0f643ed37a5bfa6de32eb3a4",
+    "PC3084Extension/QubitConfiguration.lean": "9a9648656ee8edf768d5d21f8fc5f7cfb555cdd7ac97331c91321e8cda03730e",
+    "PC3084Extension/AssemblyBridge.lean": "586b87bcb3266fb51bf739b5ba5c56ec49b89ca874ef6cbec40524489620f803",
+    "PC3084Extension/ReindexGibbs.lean": "ce48fcee4e325ecaac3d06eae7a547a99d31ad86b80848cee53960c4e685e278",
+    "PC3084Extension/WeightedTransferODE.lean": "62c21d42b690f9fda4ab0805ae2e4a330ecb3b16209dc676e69002004b99316b",
+    "PC3084Extension/ParityGibbs.lean": "fbd13ed7b1388caf40393a5dffc0f38267ae472a4d4f7379101cf3326a3fb4db",
+    "PC3084Extension/EngineeredChain.lean": "25159f60de20067c0fc6dc5e3f7029958644d38999884145b51480ffadb7ff36",
+    "official_bridge_private/OfficialAssemblyBridge.lean": "78846403bf0b2be974b3a7e2324178c375ba973336eebf8429d8964efff7d112",
+    "official_bridge_private/OfficialLocality.lean": "55e026d67a2adda867f9294549228f3d9302079be243f2f6fd5f624116383486",
+    "official_bridge_private/OfficialFamily.lean": "fef623b01b8b8c2ac87549ad9b10841f6867512eb11c8c67a9d0759f3f45bacf"
+  },
+  "prohibited_proof_tokens_found": [],
+  "nondefault_options": [
+    {
+      "file": "PC3084Lean/MatrixCore.lean",
+      "name": "linter.unusedSectionVars",
+      "value": "false"
+    },
+    {
+      "file": "PC3084Extension/SpinDynamics.lean",
+      "name": "backward.isDefEq.respectTransparency",
+      "value": "false"
+    },
+    {
+      "file": "PC3084Extension/SpinDynamics.lean",
+      "name": "backward.isDefEq.respectTransparency",
+      "value": "false"
+    }
+  ],
+  "source_scan_passed": true,
+  "registered_wrapper": {
+    "source_sha256": "59c609fedb0b12ab7fc67c66ddc633ecacd9976e005a5ec497c0cda7103de3d1",
+    "counterexample_target_present": true,
+    "unselected_bound_target_omitted": true,
+    "proof_placeholder_tokens_absent": true
+  },
+  "final_declarations_standard_axioms_observed": [
+    "PC3084.OfficialFamily.family_admissible",
+    "PC3084.OfficialFamily.family_correlator_profile",
+    "PC3084.OfficialFamily.family_growth",
+    "PC3084.OfficialFamily.complete_counterexample"
+  ]
+}

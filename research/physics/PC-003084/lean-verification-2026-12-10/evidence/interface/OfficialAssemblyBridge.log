@@ -1,0 +1,13 @@
+'PC3084.OfficialAssemblyBridge.official_onSite_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.OfficialAssemblyBridge.recursive_onSite_matches_official' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.OfficialAssemblyBridge.official_correlator_expression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.OfficialAssemblyBridge.official_window_of_eventual_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.OfficialAssemblyBridge.counterexample_of_microscopic_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
