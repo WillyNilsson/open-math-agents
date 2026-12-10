@@ -1,0 +1,88 @@
+{
+  "module": "UniformTemperature",
+  "scope": "Direct corollaries for the same fixed official concreteFamily at all positive temperatures; arbitrary dimensionless rate/(2*pi*T) by varying only T.",
+  "classification": "Low-temperature ratio corollary, not a new chaos result or a new Hamiltonian construction.",
+  "lean_version": "4.35.0",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "compiler_exit_code": 0,
+  "compile_seconds": 117.492,
+  "compiler_command": [
+    "lean",
+    "-j1",
+    "-o",
+    "UniformTemperature.olean",
+    "UniformTemperature.lean"
+  ],
+  "source_sha256": "9950e59e77e3ef6be45dede9d60a369174155606fc34706806775ad95a715cab",
+  "log_sha256": "74cf1101b2937761d8d2393ff3fc98508da89a74d72cfea6272015f879c4a26b",
+  "olean_sha256": "9fa24bd57f950905deacb5a1a799b3d2f405ba66b19413d705a7946d209b014f",
+  "frozen_dependency_sha256": {
+    "official_bridge_private/OfficialFamily.lean": "fef623b01b8b8c2ac87549ad9b10841f6867512eb11c8c67a9d0759f3f45bacf",
+    "official_bridge_private/OfficialFamily.olean": "ea17f8b8fbc36bc5aa80ece7951fad89e7df6a153a63b41b5983fe6891964191",
+    "PC3084Extension/all_verification_receipt.json": "3326e873c505cae9dce61be24684e99411622e0923cb5b3e7522acd19abd1808"
+  },
+  "named_theorem_count": 8,
+  "axiom_audit": {
+    "PC3084.UniformTemperature.correlator_temperature_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.UniformTemperature.family_growth_at_temperature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.UniformTemperature.one_family_all_positive_temperatures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.UniformTemperature.temperatureForRatio_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.UniformTemperature.temperatureForRatio_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.UniformTemperature.family_growth_at_exact_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.UniformTemperature.unbounded_dimensionless_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.UniformTemperature.counterexample_below_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_audit_passed": true,
+  "compiler_warnings": "Two formatting/tactic linter warnings from <;>; no proof errors.",
+  "official_comparator_run_for_new_module": false,
+  "public_submission_made": false,
+  "physical_family_changed": false,
+  "temperature_quantifier": "The same concreteFamily is selected before forall T > 0.",
+  "admissibility_constants": {
+    "site_dimension": 2,
+    "locality_k": 2,
+    "energy_bound_coefficient": 8,
+    "one_site_commutator_bound": 32
+  },
+  "exact_ratio_temperature": "T(R) = 4 / (pi * R), R > 0",
+  "bound_violation_interval": "0 < T < 4 / pi"
+}

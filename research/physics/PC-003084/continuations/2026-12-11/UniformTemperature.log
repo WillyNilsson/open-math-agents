@@ -1,0 +1,18 @@
+UniformTemperature.lean:48:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+UniformTemperature.lean:48:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PC3084.UniformTemperature.correlator_temperature_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.UniformTemperature.family_growth_at_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.UniformTemperature.one_family_all_positive_temperatures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.UniformTemperature.temperatureForRatio_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.UniformTemperature.temperatureForRatio_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.UniformTemperature.family_growth_at_exact_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.UniformTemperature.unbounded_dimensionless_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.UniformTemperature.counterexample_below_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
