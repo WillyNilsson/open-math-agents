@@ -1,0 +1,14 @@
+{
+  "execution_kind": "Local path-rebased and thread-capped checker",
+  "command": [
+    "/usr/bin/python3",
+    "/workspace/scratch/08c677675b19/official_check_logs/run_thread_capped_path_checker.py",
+    "/workspace/scratch/69142ed16207/official_task/tests/verifier/check.py",
+    "/workspace/scratch/69142ed16207/official_runtime/lean-env",
+    "/workspace/scratch/08c677675b19/official_check_private/complete_project",
+    "/workspace/scratch/08c677675b19/official_check_private/complete_submission",
+    "/workspace/scratch/08c677675b19/official_check_logs/complete_submission/local_adapter"
+  ],
+  "exit_code": 0,
+  "seconds": 802.6749676509935
+}

@@ -1,0 +1,322 @@
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Resolving dependencies
+Building Challenge
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+⚠ [9047/9048] Replayed Challenge
+warning: Challenge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean:86:8: declaration uses `sorry`
+warning: Challenge.lean:90:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PC003084.thermalChaosCounterexample, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+⚠ [9047/9048] Replayed Solution
+warning: Solution.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.Normed.Algebra.MatrixExponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.LinearAlgebra.Matrix.ConjTranspose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.LinearAlgebra.Matrix.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Data.Fin.Tuple.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.NoncommRing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.CStarAlgebra.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.CStarAlgebra.Hom` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.LinearAlgebra.Matrix.Reindex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.ODE.ExistUnique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean: imports `Mathlib.Algebra.Ring.Parity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Solution.lean:239:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Solution.lean:239:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:307:5: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Solution.lean:422:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Solution.lean:422:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:429:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Solution.lean:429:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:446:39: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Solution.lean:446:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Solution.lean:446:20: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:446:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:446:39: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:515:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Solution.lean:515:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Solution.lean:515:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:515:32: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Solution.lean:903:0: 'PC3084.ParityGibbs.halfGibbs_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:904:0: 'PC3084.ParityGibbs.halfGibbs_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:905:0: 'PC3084.ParityGibbs.halfGibbs_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:906:0: 'PC3084.ParityGibbs.partition_eq_trace_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:907:0: 'PC3084.ParityGibbs.partition_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:908:0: 'PC3084.ParityGibbs.partition_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:909:0: 'PC3084.ParityGibbs.unitary_channel_matrix_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:910:0: 'PC3084.ParityGibbs.normalizedGibbsTrace_smul_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:911:0: 'PC3084.ParityGibbs.exact_half_density_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:912:0: 'PC3084.ParityGibbs.normalizedGibbsTrace_imaginary_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:913:0: 'PC3084.ParityGibbs.normalizedGibbsTrace_sine_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Solution.lean:1151:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Solution.lean:1364:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Solution.lean:1366:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Solution.lean:1380:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Solution.lean:1380:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Solution.lean:1383:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Solution.lean:1383:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Solution.lean:1545:21: This simp argument is unused:
+  Matrix.one_kronecker_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Solution.lean:1546:21: This simp argument is unused:
+  Matrix.zero_kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Solution.lean:1656:0: 'PC3084.SpinTransfer.field_endpoint_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1657:0: 'PC3084.SpinTransfer.field_endpoint_commutator_of_imaginary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1658:0: 'PC3084.SpinTransfer.hopping_parity_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1659:0: 'PC3084.SpinTransfer.parity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1660:0: 'PC3084.SpinTransfer.nearest_hopping_is_two_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1661:0: 'PC3084.SpinTransfer.annihilator_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1662:0: 'PC3084.SpinTransfer.mixed_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1663:0: 'PC3084.SpinTransfer.secondQuantized_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1664:0: 'PC3084.SpinTransfer.chainHamiltonian_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1665:0: 'PC3084.SpinTransfer.source_pauli_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Solution.lean:1738:16: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Solution.lean:1739:16: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Solution.lean:1745:28: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxy, hbd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Solution.lean:1842:0: 'PC3084.OfficialAssemblyBridge.official_onSite_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1843:0: 'PC3084.OfficialAssemblyBridge.recursive_onSite_matches_official' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Solution.lean:1845:0: 'PC3084.OfficialAssemblyBridge.official_correlator_expression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Solution.lean:1846:0: 'PC3084.OfficialAssemblyBridge.official_window_of_eventual_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Solution.lean:1847:0: 'PC3084.OfficialAssemblyBridge.counterexample_of_microscopic_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Solution.lean:2543:0: 'PC3084.OneParticleTransfer.tensorRightHom_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2544:0: 'PC3084.OneParticleTransfer.tensorLeftHom_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2545:0: 'PC3084.OneParticleTransfer.exp_kronecker_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2546:0: 'PC3084.OneParticleTransfer.exp_one_kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2547:0: 'PC3084.OneParticleTransfer.tensor_factors_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2548:0: 'PC3084.OneParticleTransfer.exp_kronecker_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2549:0: 'PC3084.OneParticleTransfer.pauliX_diagonalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2550:0: 'PC3084.OneParticleTransfer.exp_pauliX_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2551:0: 'PC3084.OneParticleTransfer.exp_pauliX_rotation_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2552:0: 'PC3084.OneParticleTransfer.exp_sumCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2553:0: 'PC3084.OneParticleTransfer.tensorPower_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2554:0: 'PC3084.OneParticleTransfer.sumCopies_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2555:0: 'PC3084.OneParticleTransfer.hypercube_rotation_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2556:0: 'PC3084.OneParticleTransfer.scaled_hypercube_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2557:0: 'PC3084.OneParticleTransfer.sumCopies_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2558:0: 'PC3084.OneParticleTransfer.hypercubeHamiltonian_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2559:0: 'PC3084.OneParticleTransfer.hypercube_evolution_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2560:0: 'PC3084.OneParticleTransfer.hypercube_transition_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Solution.lean:2631:0: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.stack_add`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Solution.lean:2634:0: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.stack_right_mul`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Solution.lean:2637:0: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.tensor_mul_stack`:
+  [DecidableEq ι]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Solution.lean:2731:30: This simp argument is unused:
+  Matrix.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [secondQuantized, Finset.sum_apply, Finset.sum_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Solution.lean:2742:76: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [secondQuantized, Matrix.single, Matrix.of_apply, ite_smul, ite_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Solution.lean:2847:0: 'PC3084.SpinDynamics.heisenberg_of_closed_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2848:0: 'PC3084.SpinDynamics.chain_annihilator_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2849:0: 'PC3084.SpinDynamics.chain_source_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2850:0: 'PC3084.SpinDynamics.chain_gibbs_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3131:0: 'PC3084.WeightedTransferODE.matrix_exp_column_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3132:0: 'PC3084.WeightedTransferODE.eq_matrix_exp_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3133:0: 'PC3084.WeightedTransferODE.binomialAmplitude_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3134:0: 'PC3084.WeightedTransferODE.binomialAmplitude_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3135:0: 'PC3084.WeightedTransferODE.hopping_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3136:0: 'PC3084.WeightedTransferODE.hopping_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3137:0: 'PC3084.WeightedTransferODE.hopping_binomial_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3138:0: 'PC3084.WeightedTransferODE.hopping_binomial_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3139:0: 'PC3084.WeightedTransferODE.candidate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3140:0: 'PC3084.WeightedTransferODE.candidate_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3141:0: 'PC3084.WeightedTransferODE.candidate_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3142:0: 'PC3084.WeightedTransferODE.phase_step_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3143:0: 'PC3084.WeightedTransferODE.upper_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3144:0: 'PC3084.WeightedTransferODE.lower_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3145:0: 'PC3084.WeightedTransferODE.candidateDerivative_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3146:0: 'PC3084.WeightedTransferODE.fin_sum_nat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3147:0: 'PC3084.WeightedTransferODE.fin_sum_succ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3148:0: 'PC3084.WeightedTransferODE.pathMatrix_mulVec_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3149:0: 'PC3084.WeightedTransferODE.weightedPath_mulVec_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3150:0: 'PC3084.WeightedTransferODE.candidate_vector_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3151:0: 'PC3084.WeightedTransferODE.weighted_path_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3152:0: 'PC3084.WeightedTransferODE.weighted_path_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3258:0: 'PC3084.EngineeredChain.engineeredWeight_eq_scaled_hopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3259:0: 'PC3084.EngineeredChain.engineered_oneParticle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3260:0: 'PC3084.EngineeredChain.chainOneParticle_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3261:0: 'PC3084.EngineeredChain.chainPropagator_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3262:0: 'PC3084.EngineeredChain.engineered_generator_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3263:0: 'PC3084.EngineeredChain.engineered_chain_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3264:0: 'PC3084.EngineeredChain.odd_phase_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3265:0: 'PC3084.EngineeredChain.odd_phase_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3266:0: 'PC3084.EngineeredChain.engineered_chain_gibbs_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3528:0: 'PC3084.OfficialLocality.embed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3529:0: 'PC3084.OfficialLocality.embed_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3530:0: 'PC3084.OfficialLocality.embed_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3531:0: 'PC3084.OfficialLocality.isKLocal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3532:0: 'PC3084.OfficialLocality.isKLocal_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3533:0: 'PC3084.OfficialLocality.isKLocal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3534:0: 'PC3084.OfficialLocality.isKLocal_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3535:0: 'PC3084.OfficialLocality.isKLocal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3536:0: 'PC3084.OfficialLocality.isKLocal_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3537:0: 'PC3084.OfficialLocality.official_onSite_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3538:0: 'PC3084.OfficialLocality.official_onSite_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3539:0: 'PC3084.OfficialLocality.official_onSite_product_isKLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3540:0: 'PC3084.OfficialLocality.chainHamiltonian_isKLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3662:0: 'PC3084.OfficialFamily.family_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3663:0: 'PC3084.OfficialFamily.family_correlator_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3664:0: 'PC3084.OfficialFamily.family_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3665:0: 'PC3084.OfficialFamily.complete_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3680:0: 'PC003084.thermalChaosCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9048 jobs).
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PC003084.thermalChaosCounterexample, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+Lean default kernel accepts the solution
+Your solution is okay!

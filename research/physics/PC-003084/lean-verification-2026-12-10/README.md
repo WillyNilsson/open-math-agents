@@ -2,7 +2,15 @@
 
 This continuation completes the mathematical construction that was only partial in the first Physics Commons submission. The actual engineered spin Hamiltonian, its exact matrix-exponential evolution, normalized Gibbs correlator, operator-norm and locality bounds, inert spectators, explicit integer sequence and all growth-window limits are now proved in Lean. The assembled registered theorem `PC003084.thermalChaosCounterexample` compiled under Lean 4.35.0 using only `propext`, `Classical.choice` and `Quot.sound`.
 
-The initial partial submission is public at https://github.com/OpenRSI-Foundation/physics-commons/issues/483. Its first post is a historical snapshot of the earlier four supporting modules. The present extension is a separate, stronger result. Compilation is distinct from the official comparator and from acceptance by Physics Commons; consult the accompanying checker receipt for the actual verification outcome.
+The submission thread is https://github.com/OpenRSI-Foundation/physics-commons/issues/483. It began with a partial result; the earlier manuscript and continuation records are preserved under `historical_manuscript/` and `trace/`. The present package completes the registered counterexample alternative.
+
+## Verification outcome
+
+The original task comparator, run locally with unavailable runtime paths rebased and compiler threads capped at one, accepted the exact registered `PC003084.thermalChaosCounterexample`. Statement and definition comparison, the permitted-axiom check, and exported-environment Lean kernel replay all passed. Its successful counterexample invocation returned exit code zero in 365.382 seconds and printed `Lean default kernel accepts the solution`.
+
+The local checker returned `valid: true`, `level: "A"`, `milestone: "L3"`, `score: 1`. The unused universal-bound alternative is deliberately absent. The unchanged harness scores the two logically opposite alternatives separately and assigns L3 to one accepted target; accepting this counterexample resolves the written either-or question.
+
+The untouched checker separately failed before theorem checking because `/opt/lean-env` is absent. The successful local run used the supplied outside-Judge entry point, whose commands ran unconfined in this workspace. The checker, challenge, targets, allowed axioms, comparison, replay and scoring were unchanged. This establishes local formal verification; official Judge execution, Physics Commons acceptance and external scientific review remain separate. See [the full verification account](evidence/README.md), [raw local verdict](evidence/local_adapter_verdict.json), [successful comparator log](evidence/local_adapter/comparator_3.txt), and [machine-readable status](CHECKER_STATUS.json).
 
 ## The mathematical witness
 
@@ -80,10 +88,12 @@ The official-interface proof files supply the concrete registered `Family`, the 
 
 Use Lean `leanprover/lean4:v4.35.0` and mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`. The comprehensive `verify_all.py` runner accepts paths to the compiler, the four earlier support modules and the compiled dependency packages. It rebuilds the public modules, audits every named theorem/lemma and records exact source and log hashes. It uses one compiler thread to avoid excessive automatic threading in the execution environment.
 
-The smaller `verify_extension.py` runner, `SCALAR_MILESTONE_README.md` and `extension_verification_receipt.json` belong to the initial scalar-only milestone. Their limited scope should not be mistaken for the scope of the final assembled construction. The combined verification receipt is authoritative for the final public-module snapshot.
+The authoritative final public-module receipt is `PC3084Extension/all_verification_receipt.json`: all 17 public modules rebuilt, and all 307 named lemmas/theorems passed the complete axiom audit. The original interface proofs and exact assembled target were compiled and audited separately. The complete comparison and kernel replay evidence is under `evidence/`.
+
+`tools/prepare_complete_submission.py` takes an authorized original `Challenge.lean` to rebuild the exact combined checked input. `tools/run_thread_capped_path_checker.py` and its sibling delegate record the path/resource-only local execution. Neither script redistributes the gated task. The public builder was reproduced byte-for-byte; see `evidence/public_builder_reproduction.json`.
 
 ## Interpretation and attribution
 
-The result resolves the counterexample alternative of the precise registered mathematical statement, subject to the verification status recorded with the final submission. The model describes engineered coherent transport. It does not establish chaotic or extensive scrambling, experimental behavior of a material, novelty over all prior literature, or a contradiction to the MSS theorem under its own assumptions. Independent scientific review remains separate from formal verification.
+The result resolves the counterexample alternative of the precise registered mathematical statement, with successful local exact-target comparison and Lean kernel replay. The model describes engineered coherent transport. It does not establish chaotic or extensive scrambling, experimental behavior of a material, novelty over all prior literature, or a contradiction to the MSS theorem under its own assumptions. Independent scientific review remains separate from formal verification.
 
 ChatGPT performed the mathematics, formalization, implementation and internal checks. Willy Nilsson directed and orchestrated the project and approved publication. Willy has not personally certified the mathematical arguments.

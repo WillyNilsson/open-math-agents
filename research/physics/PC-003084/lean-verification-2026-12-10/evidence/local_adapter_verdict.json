@@ -1,0 +1,7 @@
+{
+  "valid": true,
+  "level": "A",
+  "milestone": "L3",
+  "score": 1,
+  "message": "accepted 1/2: ['PC003084.thermalChaosCounterexample']; time all:282s PC003084.thermalChaosBound:155s PC003084.thermalChaosCounterexample:365s; rejected ['PC003084.thermalChaosBound']; first rejection [PC003084.thermalChaosBound]: olchains/leanprover--lean4---v4.35.0/bin/../lib/lean/libleanshared.so(+0x9616367) [0x7f6b3c816367]\n/workspace/scratch/69142ed16207/official_runtime/lean-env/elan/toolchains/leanprover--lean4---v4.35.0/bin/../lib/lean/libleanshared.so(+0x96169da) [0x7f6b3c8169da]\n/lib/x86_64-linux-gnu/libc.so.6(+0x928bb) [0x7f6b3309e8bb]\n/lib/x86_64-linux-gnu/libc.so.6(+0x110778) [0x7f6b3311c778]\nerror: Child exited with 134\nExporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PC003084.thermalChaosBound, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution"
+}

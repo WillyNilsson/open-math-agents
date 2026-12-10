@@ -1,0 +1,61 @@
+{
+  "execution_kind": "LOCAL PATH-REBASED AND THREAD-CAPPED CHECKER; NOT OFFICIAL ACCEPTANCE",
+  "started_at_utc": "2026-12-10T22:51:18.676294+00:00",
+  "unchanged_checker_sha256": "203a650d9769a1409f988d8babdddd53c13fd5748556b1c91ed8ccd48446e787",
+  "input_sha256": "59c609fedb0b12ab7fc67c66ddc633ecacd9976e005a5ec497c0cda7103de3d1",
+  "source_project_files": {
+    "lakefile.toml": {
+      "original_sha256": "94d0debebe0922bc72bb1ab8e8dd4297a380523407e3e08638d04d0d45fd0bc3",
+      "adapted_sha256": "aaec07ece01b22bb260081ad1be33dccf65f644431906cc4472cad7955567c4c",
+      "runtime_prefix_replacements": 2
+    },
+    "lake-manifest.json": {
+      "original_sha256": "4e88972d6f4c8e5ef52814dddf343fd292cde3146be9e635d9820074cc44eaa3",
+      "adapted_sha256": "687ac1f2cb06f0f412276b791158c1ed19b137b5c7db2a81f4d70bda61cbd1fb",
+      "runtime_prefix_replacements": 2
+    },
+    "lean-toolchain": {
+      "original_sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "adapted_sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "runtime_prefix_replacements": 0
+    },
+    "Challenge.lean": {
+      "original_sha256": "662ddb6ba53852c920451ce0edf77e4868065f08fdd241845d5595357255dd73",
+      "adapted_sha256": "662ddb6ba53852c920451ce0edf77e4868065f08fdd241845d5595357255dd73",
+      "runtime_prefix_replacements": 0
+    }
+  },
+  "targets": {
+    "PC003084.thermalChaosBound": 1,
+    "PC003084.thermalChaosCounterexample": 1
+  },
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "milestones": [
+    [
+      2,
+      "L4"
+    ],
+    [
+      1,
+      "L3"
+    ]
+  ],
+  "runtime": "/workspace/scratch/69142ed16207/official_runtime/lean-env",
+  "unchanged_official_sandbox_entrypoint": "/workspace/scratch/69142ed16207/official_runtime/lean-env/bin/opb-bwrap",
+  "unchanged_official_sandbox_sha256": "f06d8a9f09383b6d91191da7644c3284a17f0ddd3aeff79da0ef6a67781a26f5",
+  "resource_delegate_sha256": "a90bc6c664d59b9bdb25d8cb5771c822287d07a04c71ba3fc9583d451b2a16bb",
+  "resource_adjustment": "LEAN_NUM_THREADS=1; sandbox options and child command otherwise unchanged",
+  "timeout_first": 600,
+  "timeout_each": 900
+}
+{"event": "comparator_start", "index": 1, "command": ["lake", "comparator", "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_all.json"], "config": {"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["PC003084.thermalChaosBound", "PC003084.thermalChaosCounterexample"], "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]}, "timeout_seconds": 600}
+{"event": "comparator_finished", "index": 1, "command": ["lake", "comparator", "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_all.json"], "config": {"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["PC003084.thermalChaosBound", "PC003084.thermalChaosCounterexample"], "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]}, "timeout_seconds": 600, "returncode": 1, "seconds": 282.2345349788666, "output_file": "comparator_1.txt", "output_sha256": "624b92187f2def2ef494d4ef8ba8bf7e86a92cec74618ca047625ce17fcf87ac"}
+{"event": "comparator_start", "index": 2, "command": ["lake", "comparator", "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_PC003084.thermalChaosBound.json"], "config": {"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["PC003084.thermalChaosBound"], "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]}, "timeout_seconds": 900}
+{"event": "comparator_finished", "index": 2, "command": ["lake", "comparator", "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_PC003084.thermalChaosBound.json"], "config": {"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["PC003084.thermalChaosBound"], "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]}, "timeout_seconds": 900, "returncode": 1, "seconds": 154.87787199020386, "output_file": "comparator_2.txt", "output_sha256": "a9f3fd4dbc9f4062ab56bdd7a5ff59134193f82ac4829cc82738aa21caf2d0a1"}
+{"event": "comparator_start", "index": 3, "command": ["lake", "comparator", "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_PC003084.thermalChaosCounterexample.json"], "config": {"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["PC003084.thermalChaosCounterexample"], "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]}, "timeout_seconds": 900}
+{"event": "comparator_finished", "index": 3, "command": ["lake", "comparator", "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_PC003084.thermalChaosCounterexample.json"], "config": {"challenge_module": "Challenge", "solution_module": "Solution", "theorem_names": ["PC003084.thermalChaosCounterexample"], "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]}, "timeout_seconds": 900, "returncode": 0, "seconds": 365.3821029663086, "output_file": "comparator_3.txt", "output_sha256": "f967bfc0f17d5fabecbd9acc9f3991125af9a1aff674eae430744790dbd2fd85"}
+{"valid": true, "level": "A", "milestone": "L3", "score": 1, "message": "accepted 1/2: ['PC003084.thermalChaosCounterexample']; time all:282s PC003084.thermalChaosBound:155s PC003084.thermalChaosCounterexample:365s; rejected ['PC003084.thermalChaosBound']; first rejection [PC003084.thermalChaosBound]: olchains/leanprover--lean4---v4.35.0/bin/../lib/lean/libleanshared.so(+0x9616367) [0x7f6b3c816367]\n/workspace/scratch/69142ed16207/official_runtime/lean-env/elan/toolchains/leanprover--lean4---v4.35.0/bin/../lib/lean/libleanshared.so(+0x96169da) [0x7f6b3c8169da]\n/lib/x86_64-linux-gnu/libc.so.6(+0x928bb) [0x7f6b3309e8bb]\n/lib/x86_64-linux-gnu/libc.so.6(+0x110778) [0x7f6b3311c778]\nerror: Child exited with 134\nExporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PC003084.thermalChaosBound, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution"}

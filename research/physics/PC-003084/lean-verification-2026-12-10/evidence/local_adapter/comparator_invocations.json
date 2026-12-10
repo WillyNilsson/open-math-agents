@@ -1,0 +1,78 @@
+[
+  {
+    "index": 1,
+    "command": [
+      "lake",
+      "comparator",
+      "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_all.json"
+    ],
+    "config": {
+      "challenge_module": "Challenge",
+      "solution_module": "Solution",
+      "theorem_names": [
+        "PC003084.thermalChaosBound",
+        "PC003084.thermalChaosCounterexample"
+      ],
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "timeout_seconds": 600,
+    "returncode": 1,
+    "seconds": 282.2345349788666,
+    "output_file": "comparator_1.txt",
+    "output_sha256": "624b92187f2def2ef494d4ef8ba8bf7e86a92cec74618ca047625ce17fcf87ac"
+  },
+  {
+    "index": 2,
+    "command": [
+      "lake",
+      "comparator",
+      "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_PC003084.thermalChaosBound.json"
+    ],
+    "config": {
+      "challenge_module": "Challenge",
+      "solution_module": "Solution",
+      "theorem_names": [
+        "PC003084.thermalChaosBound"
+      ],
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "timeout_seconds": 900,
+    "returncode": 1,
+    "seconds": 154.87787199020386,
+    "output_file": "comparator_2.txt",
+    "output_sha256": "a9f3fd4dbc9f4062ab56bdd7a5ff59134193f82ac4829cc82738aa21caf2d0a1"
+  },
+  {
+    "index": 3,
+    "command": [
+      "lake",
+      "comparator",
+      "--config=/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/comparator_PC003084.thermalChaosCounterexample.json"
+    ],
+    "config": {
+      "challenge_module": "Challenge",
+      "solution_module": "Solution",
+      "theorem_names": [
+        "PC003084.thermalChaosCounterexample"
+      ],
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "timeout_seconds": 900,
+    "returncode": 0,
+    "seconds": 365.3821029663086,
+    "output_file": "comparator_3.txt",
+    "output_sha256": "f967bfc0f17d5fabecbd9acc9f3991125af9a1aff674eae430744790dbd2fd85"
+  }
+]

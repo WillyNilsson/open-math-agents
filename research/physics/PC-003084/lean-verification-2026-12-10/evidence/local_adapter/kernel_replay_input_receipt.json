@@ -1,0 +1,19 @@
+{
+  "observed_kernel_config": {
+    "export_file_path": "/workspace/scratch/08c677675b19/official_check_private/leancheck-tttxrtzk/tmp.XX8llLzt",
+    "nat_extension": true,
+    "num_threads": 4,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "string_extension": true,
+    "unpermitted_axiom_hard_error": false,
+    "use_stdin": false
+  },
+  "export_bytes": 406558445,
+  "export_sha256": "cbd66151f3eb8b8020d27ee869811d0504656955f56df5a8ac23563adf2f05b2",
+  "stage": "Completed: Lean default kernel accepts the solution; comparator exit 0",
+  "statement_and_axiom_comparison": "Passed, together with full Lean kernel replay in unchanged comparator"
+}

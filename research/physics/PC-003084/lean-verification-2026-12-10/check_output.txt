@@ -1,5 +1,10 @@
 Exact registered counterexample: direct Lean compilation PASS; allowed axioms only.
 Public rebuild: 17 modules PASS; complete audit 307/307 PASS.
 Untouched official check.py: Lean environment not found at /opt/lean-env.
-Local path/thread-adapted comparator: running at preparation time; no comparator acceptance claimed here.
-See CHECKER_STATUS.json and evidence/.
+Local path/thread-adapted original checker: PASS for PC003084.thermalChaosCounterexample.
+Local JSON: {"valid": true, "level": "A", "milestone": "L3", "score": 1}
+Exact statement/definition comparison, permitted-axiom check and exported-environment Lean kernel replay passed.
+Successful counterexample invocation: exit 0 in 365.382 seconds.
+Unused universal-bound alternative omitted; unchanged checker gives L3 to one accepted target.
+This is successful local verification, not official Judge certification or Physics Commons acceptance.
+See CHECKER_STATUS.json and evidence/README.md for the complete distinction and raw logs.

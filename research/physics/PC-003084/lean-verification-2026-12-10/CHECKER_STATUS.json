@@ -9,8 +9,23 @@
   ],
   "public_rebuild": "17 modules; 307 named declarations audited; passed",
   "untouched_official_checker": "environment failure: /opt/lean-env unavailable",
-  "local_path_thread_adapted_comparator": "running; no acceptance claimed in this snapshot",
+  "local_path_thread_adapted_comparator": "passed exact registered counterexample: statement/definition comparison, permitted-axiom check, exported-environment Lean kernel replay",
   "physics_commons_issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
   "external_review_status": "not yet accepted by maintainers or external reviewers",
-  "repository_destination_authorized": true
+  "repository_destination_authorized": true,
+  "local_checker_verdict": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L3",
+    "score": 1
+  },
+  "accepted_targets": [
+    "PC003084.thermalChaosCounterexample"
+  ],
+  "unused_target": "PC003084.thermalChaosBound is deliberately omitted; the checker scores the two logically opposite alternatives separately",
+  "local_execution_qualification": "Original checker, Challenge, targets, axioms, comparator, replay and scoring unchanged; unavailable runtime paths rebased and LEAN_NUM_THREADS=1. The supplied entry point ran outside the Judge sandbox. This is local verification, not official Judge or Commons acceptance.",
+  "counterexample_comparator_seconds": 365.3821029663086,
+  "counterexample_comparator_returncode": 0,
+  "successful_comparator_log": "evidence/local_adapter/comparator_3.txt",
+  "raw_local_verdict": "evidence/local_adapter_verdict.json"
 }
