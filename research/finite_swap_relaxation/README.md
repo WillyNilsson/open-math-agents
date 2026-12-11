@@ -1,34 +1,35 @@
-# Density–swap crossover, sharp rapid-swap error, and Lean proof components
+# Weak-swap crossover and exact finite-model correlation integrals in Lean
 
 **11 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
 literature review, formalization, code and writing: ChatGPT, GPT-6 Astra Pro.**
 
-This package gives complete written proofs for an East chain with adjacent
-exchanges of excitations. The latest continuation closes the previously open
-joint density–swap question: the rate scale needed for relaxation of order
-`1/c` is now necessary and sufficient in order. It also determines exactly
-when the rapid-swap approximation becomes uniformly accurate over all system
-sizes as the density changes.
+This package studies an East chain with adjacent exchanges of excitations.
+The latest continuation extends the matching bulk relaxation orders from
+`epsilon>=c` down to **`epsilon>=c^2`**, using a new cluster-start witness.
+It also connects two exact finite-model calculations all the way from their
+actual generators and equilibrium laws to their improper correlation
+integrals in Lean: the averaged count chain and the reservoir-plus-swaps
+configuration process.
 
-There are two distinct verification levels. The arbitrary-size model theorems
-have written proofs, separate AI-assisted mathematical audits, and exact
-finite and symbolic computational checks. **Thirty-three supporting Lean
-statements have additionally compiled and passed an exhaustive axiom audit.**
-The full stochastic-model proofs are not yet formalized in Lean. Mathematical
-priority and independent external acceptance have not been established.
-These are results for the specified kinetic model; they do not complete the
-physical glass-transition landmark PC-911.
+The full East-plus-swap crossover, boundary limits and sharp rapid-swap
+error estimates have written proofs, independent AI-assisted mathematical
+audits, and exact finite and symbolic checks. The two auxiliary-model
+correlation formulas have complete generator-semigroup Lean proofs. The
+broader crossover theorems and convergence to the averaged count chain are
+not yet fully formalized. Mathematical priority and external acceptance
+remain unestablished. These results concern the specified kinetic model;
+they do not complete the physical glass-transition landmark PC-911.
 
 The work is published in [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
-The [Lean verification receipt](verification/LEAN_ACTIONS_RECEIPT.md) identifies
-the compiled commit, toolchain, audited declarations and downloaded artifact.
-Both workflows passed at the same integrated source commit: all six research
-programs in [run 48819609226](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609226)
-and all 33 Lean declarations in [run 48819609138](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609138).
-The [integrated receipt](verification/JOINT_ACTIONS_RECEIPT.md) records the
-exact commit, downloaded artifacts, source hashes and retained CI outputs.
-The [earlier numerical receipt](verification/GITHUB_ACTIONS_RECEIPT.md)
-remains as historical evidence of the preceding five-check package.
+The current continuation contains 183 public theorem/lemma declarations in
+16 modules, all compiled locally. The current clean GitHub build and its
+exhaustive axiom audit are being prepared; the final publication receipt
+will identify the tested commit and downloaded artifacts. Earlier receipts
+under `verification/` retain the preceding 33-declaration/six-check stage.
+
+[Current exploration and review record](WEAK_SWAP_AND_FORMALIZATION_REVIEW.md),
+[precise formal coverage](lean/README.md), and
+[independent model-definition review](reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md).
 
 ## Model and observables
 
@@ -112,6 +113,43 @@ allowing the system size to grow.
 [Complete block proof](joint_limit/JOINT_CROSSOVER_BLOCK_PROOF.md) and
 [independent mathematical audit](joint_limit/INDEPENDENT_BLOCK_AUDIT.md).
 
+### New: matching bulk orders down to `epsilon=c^2`
+
+For every fixed `0<c<=1/4` and **every `epsilon>=c^2`**, the cluster-start
+witness extends the thermodynamic estimates to
+
+\[
+\boxed{\frac1{9216}\min(c,\epsilon c^2)
+\le\liminf_{N\to\infty}\gamma_N
+\le\limsup_{N\to\infty}\gamma_N
+\le128\min(c,\epsilon c^2),}
+\]
+
+\[
+\boxed{\frac1{128}\max\{c^{-1},(\epsilon c^2)^{-1}\}
+\le\liminf_{N\to\infty}\tau_N
+\le\limsup_{N\to\infty}\tau_N
+\le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
+\]
+
+These inequalities do not require existence of a thermodynamic limit.
+The volume limit is taken at each fixed density and rate. The new proof does
+not supply the earlier finite-size condition `Nc>=4` in the additional
+range `c^2<=epsilon<c`. For `c^2<=epsilon<=1`, the lower gap and upper
+correlation-time constants improve to `1/12` and `12`.
+
+The new witness marks starts of occupied clusters,
+`sigma_i=eta_i(1-eta_(i-1))`, and counts intervals without such a start.
+An enabled East flip changes it only through a `101 <-> 111` bridge/split.
+Its bulk East energy is of order c, while its unit-swap energy is of order
+`1/c`. Their balance therefore moves the controllable threshold to `c^2`.
+The complete calculation includes all four swap neighborhoods and a
+boundary argument using uniform eighth moments at fixed density.
+
+[Full cluster-start proof](weak_swap/CLUSTER_START_WEAK_SWAP.md),
+[exact verifier](weak_swap/verify_cluster_start_witness.py), and
+[independent audit](reviews/ROOT_WEAK_SWAP_AUDIT.md).
+
 ## 2. Optimal rapid-swap error uniformly in both density and size
 
 The exact infinite-swap count expression is
@@ -191,32 +229,74 @@ Its proof uses that the residual is orthogonal to the exchange kernel;
 it does not take an unrestricted inverse of a singular operator. Both
 results are proved in the [joint-error note](joint_limit/SHARP_JOINT_FAST_SWAP_ERROR.md).
 
-## 4. What Lean verifies
+## 4. What Lean now verifies
 
-The toolchain is Lean 4.35.0, with mathlib and its transitive revisions pinned.
-[Run 48819609138](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609138)
-compiled every module and audited all 33 public theorem and lemma
-declarations at commit `2fb683d23d67e87e0d50cb777c475a2c2efc9e0f`.
+The toolchain is Lean 4.35.0, with mathlib revision
+`56a005855ea17e0b0958f73ec801ae140b0a1679` and all transitive revisions pinned.
+There are 183 public theorem/lemma declarations across 16 modules.
 
-| Module | Declarations | Formal content |
+For the explicit count rates
+
+\[
+b_k=c(N-k)(k+1)/N,\qquad d_k=(1-c)k^2/N,
+\]
+
+Lean proves the binomial equilibrium law, detailed balance, actual finite
+Poisson equation, variance, symmetric positive generator conjugation,
+semigroup initial condition and generator ODE. It proves integrability and
+then the actual normalized improper correlation integral
+
+\[
+\tau_N^{\mathrm{count}}=\frac{1-(1-c)^N}{c}
+\]
+
+for every `N>=1` and `0<c<1`. The final theorem supplies no assumed target
+correlation, stationarity or Poisson identity. The singular averaging limit
+from the full East-plus-swap process remains a separate written argument.
+
+For the full binary-configuration reservoir process, Lean likewise starts
+from the actual single heat-bath reservoir and adjacent swap transitions,
+and derives its product equilibrium, exact Dirichlet form, semigroup and
+Poisson formula. For every physical size `n>=1`, `0<c<1`, `epsilon>0`,
+
+\[
+\tau_n^{\mathrm{res}}=n+\frac{(n-1)(2n-1)}{6\epsilon}.
+\]
+
+The formal configuration files use `N+1` for the physical number of sites.
+Both formulas are standard equilibrium generator-semigroup correlations;
+a separate probability measure on sample paths is not constructed.
+
+The generic spectral bridge derives its flow from the actual operator's
+spectral theorem and proves the real time integral. Zero modes are handled
+through the proved equation `Hu=f`. A separate theorem proves uniqueness
+for every globally differentiable solution of the original operator ODE.
+Generic finite reversible-rate Dirichlet, variational, comparison and
+residual identities are also formalized. The previous local comparison,
+weighted-row and killed-walk algebra are retained.
+
+| Formal layer | Declarations | Scope |
 |---|---:|---|
-| `LocalComparison` | 8 | Actual two-site quadratic forms, exact sum-of-squares identity, local comparison, square-root density bound |
-| `WeightedRow` | 7 | Weighted maximum principle for finite real matrices and the local dual row identities |
-| `CountChain` | 18 | Actual finite count generator, harmonic Poisson equation including boundaries, geometric expression, killed-walk Poisson profile and exact mean |
+| Earlier local, matrix-row and count/killed-walk modules | 33 | Concrete algebra and comparison components |
+| Explicit binomial equilibrium and finite count flow | 46 | Actual count generator to normalized time integral |
+| Full binary configuration reservoir model | 58 | Actual configuration generator to normalized time integral |
+| Weighted coordinate conjugations | 16 | Preservation of pairings, symmetry, positivity and Poisson equations |
+| Generic reversible operators | 15 | Dirichlet identity, variational formula, rate comparison, residual identity |
+| Spectral time-integral bridge and uniqueness | 15 | Constructed flow, integrability, actual integral and ODE uniqueness |
 
-The audit rejects unfinished proofs and nonstandard axioms. The resulting
-axiom lists contain only `propext`, `Classical.choice`, and `Quot.sound`.
-The artifact was downloaded, its archive SHA-256 verified, and its source
-hashes matched against this package.
+The complete full-model crossover, empty-set basis identification, weak-swap
+thermodynamic passage, uniform corrector estimates and density-supremum
+attainment remain written proofs. The exact reservoir formula is formalized;
+its role as the sharp envelope for the full East-plus-swap model is a
+separate comparison-and-limit argument.
 
-The empty-set basis/generator identification, transfer to the full graph
-spectrum, stochastic interpretation of the Poisson formula, limiting
-arguments, and the new block and joint-error theorems remain written proofs.
-There is no claim of an end-to-end Lean formalization of this model.
+The audit enumerates all public theorem and lemma declarations and rejects
+unfinished proofs or nonstandard axioms. The permitted standard axioms are
+`propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean sources and reproduction instructions](lean/README.md),
-[verified declarations and hashes](verification/lean/lean-verification.json),
-and [receipt](verification/LEAN_ACTIONS_RECEIPT.md).
+[count-flow scope](lean/FINITE_COUNT_FLOW_SCOPE.md), and
+[reservoir-flow scope](lean/CONFIGURATION_SEMIGROUP_SCOPE.md).
 
 ## 5. Reproduce the computational checks
 
@@ -227,11 +307,11 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-The runner executes six check programs and retains stdout, stderr, return
+The runner executes seven check programs and retains stdout, stderr, return
 codes, source and result hashes, elapsed times and dependency versions under
 `verification/`. The retained earlier programs cover the fast-limit Poisson
 formula, graph comparison, empty-interval witness, uniform corrector, and
-full-generator floating diagnostics. The new joint checker uses only SymPy
+full-generator floating diagnostics. The joint and cluster-start checkers use only SymPy
 and the standard library.
 
 Its exact checks cover 10 closed-block cross-matrix comparisons, 12 harmonic
@@ -245,6 +325,13 @@ examples, not an exhaustive proof for arbitrary pair coefficients.
 [Joint verifier](joint_limit/verify_joint_crossover.py),
 [exact results](joint_limit/joint_crossover_results.json), and
 [separate checker review](joint_limit/EXACT_CHECKER_REVIEW.md).
+
+The cluster-start checker additionally covers 32 exact finite expectation,
+covariance, variance and energy cases through eight sites, 4,096 birth
+increment comparisons, 3,076 exchange increment comparisons, and 24 exact
+full-model Poisson comparisons. The transition-comparison totals include
+repetitions at four rational densities. It checks symbolic geometric moments
+and the universal constant independently of finite-size extrapolation.
 
 Exact finite checks support the arbitrary-size written proofs. Floating
 spectrum and Poisson residual checks are separate diagnostics. Earlier
@@ -272,13 +359,14 @@ Relevant primary sources include
 of softness variables; this package exchanges excitations. A targeted
 comparison does not establish mathematical priority.
 
-The next substantive questions are the regime `epsilon << c`, exact
+The next substantive questions are the regime `epsilon << c^2`, exact
 crossover prefactors or scaling functions, and formalizing the remaining
-probabilistic and spectral bridges. The previously missing joint crossover
+full-model comparison, averaging and limiting arguments. The previously missing joint crossover
 order and uniform relative-error criterion have written proofs in this
 version. Their relation to molecular liquids requires additional physical
 assumptions and evidence.
 
-[Current exploration and review record](JOINT_EXPLORATION_AND_REVIEW.md).
+[Current exploration and review record](WEAK_SWAP_AND_FORMALIZATION_REVIEW.md).
+The [joint-crossover record](JOINT_EXPLORATION_AND_REVIEW.md) documents the preceding stage.
 The [earlier exploration record](EXPLORATION_AND_REVIEW.md) documents the
 previous stage and is retained as historical provenance.

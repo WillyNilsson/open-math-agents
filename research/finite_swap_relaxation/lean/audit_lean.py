@@ -85,10 +85,14 @@ report = {
     'commit': os.getenv('GITHUB_SHA', 'local'),
     'run_id': os.getenv('GITHUB_RUN_ID'),
     'status': 'compiled_and_axiom_audited',
-    'scope': ('Concrete local quadratic-form comparison, finite real-matrix '
-              'weighted eigenvalue bound, exact count-generator and killed-walk '
-              'Poisson identities. The entire graph spectral gap, stochastic '
-              'IAT identification and uniform corrector proof are not yet formalized.'),
+    'scope': ('Actual finite averaged-count and reservoir-plus-swap generator '
+              'flows and normalized improper correlation integrals, derived '
+              'through explicit equilibrium laws, Dirichlet forms, Poisson '
+              'solutions and a finite-dimensional spectral integral theorem; '
+              'also variational/comparison identities and the earlier local '
+              'and weighted-row results. The singular averaging limit, full '
+              'East-plus-swap crossover, weak-swap thermodynamic passage and '
+              'uniform corrector estimates remain written proofs.'),
     'audited_theorems': {n: sorted(a) for n, a in sorted(found.items())},
     'allowed_standard_axioms': sorted(allowed),
     'sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()

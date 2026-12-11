@@ -23,6 +23,7 @@ CHECKS = [
     ('glass_corrector/verify_uniform_corrector.py', []),
     ('glass_numerics/explore_finite_swaps.py', ['--large']),
     ('joint_limit/verify_joint_crossover.py', []),
+    ('weak_swap/verify_cluster_start_witness.py', []),
 ]
 
 
@@ -82,10 +83,12 @@ def main():
     result_files = {
         str(p.relative_to(ROOT)): sha(p)
         for folder in ('glass_fast_limit', 'glass_uniform',
-                       'glass_numerics', 'glass_corrector', 'joint_limit')
+                       'glass_numerics', 'glass_corrector', 'joint_limit', 'weak_swap')
         for p in (ROOT / folder).glob('*.json')
     }
     receipt = {
+        'commit': os.getenv('GITHUB_SHA', 'local'),
+        'run_id': os.getenv('GITHUB_RUN_ID'),
         'status': 'passed' if all(r['exit_code'] == 0 for r in rows) else 'failed',
         'generated_at_utc': datetime.now(timezone.utc).isoformat(),
         'python': sys.version, 'platform': platform.platform(),
@@ -94,20 +97,22 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Six reproducibility checks for explicit stochastic-model '
+        'scope': ('Seven reproducibility checks for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
-        'formal_proof_assistant': ('Separate Lean build and axiom audit verifies '
-                                  '33 supporting theorems; see lean/README.md '
-                                  'and verification/LEAN_ACTIONS_RECEIPT.md. '
-                                  'The complete stochastic proofs remain written proofs.'),
+        'formal_proof_assistant': ('Separate Lean build and exhaustive axiom audit '
+                                  'verifies the finite averaged-count and reservoir '
+                                  'generator-flow correlation formulas and their '
+                                  'supporting bridges; see lean/README.md. The '
+                                  'full East-plus-swap crossover and asymptotic '
+                                  'theorems remain written proofs.'),
     }
     (output / 'verification_summary.json').write_text(
         json.dumps(receipt, indent=2) + '\n'
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All six checks passed. See verification/verification_summary.json.')
+    print('All seven checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

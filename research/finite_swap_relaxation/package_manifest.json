@@ -1,5 +1,5 @@
 {
-  "scope": "Finite-swap East model: written joint crossover and error proofs, 33 compiled supporting Lean theorems, exact finite checks and separate floating diagnostics; no PC-911 or priority claim.",
+  "scope": "Finite-swap East model: written joint and weak-swap crossover proofs; complete Lean generator-semigroup correlation integrals for two finite auxiliary models; 183 supporting and final declarations; exact finite checks and separate floating diagnostics. No PC-911 or priority claim.",
   "date": "2026-12-11",
   "direction": "Willy Nilsson",
   "research_formalization_and_code": "ChatGPT, GPT-6 Astra Pro",
@@ -17,8 +17,12 @@
       "sha256": "1ae71cc3ecf16c1a3610fa39681941ab81bb8418a0a9f129383d94909a598b6e"
     },
     "README.md": {
-      "bytes": 12698,
-      "sha256": "eca1c40ac7f650712206b4a1d0d1ea52dfcdc436d8693d258ce866a655302663"
+      "bytes": 16493,
+      "sha256": "4a8ae6bebc19c1cf06dbee65bbd55f973733de6aa8567af6042fa89ddff13b3e"
+    },
+    "WEAK_SWAP_AND_FORMALIZATION_REVIEW.md": {
+      "bytes": 10305,
+      "sha256": "966b16ac7b9cfc0d4a56e5710a9870b0eccd7d93c0be68a7af1b05c642a1b857"
     },
     "glass_corrector/INDEPENDENT_CORRECTOR_AUDIT.md": {
       "bytes": 8887,
@@ -128,37 +132,101 @@
       "bytes": 12802,
       "sha256": "de4cdf073e810dd72c1da973bf4846f29c563b21cfd0d7d14119df8a4ea36463"
     },
+    "lean/BINOMIAL_EQUILIBRIUM_SCOPE.md": {
+      "bytes": 4694,
+      "sha256": "78ad79db9b5687a909e856fe58a3cc0a59a95566fd22afc26db1d27465c5f73c"
+    },
+    "lean/CONFIGURATION_SEMIGROUP_SCOPE.md": {
+      "bytes": 5782,
+      "sha256": "a5c6812b8178dc46ca5b7ef716534422f44876e0f27f8b4a3f91a1f5eaf41f2b"
+    },
     "lean/COUNT_CHAIN_SCOPE.md": {
       "bytes": 2688,
       "sha256": "4401a3a231f469549e3bac35e46cb9a7f48065313788749f003576d0ac3dcd99"
+    },
+    "lean/FINITE_COUNT_FLOW_SCOPE.md": {
+      "bytes": 5945,
+      "sha256": "487f371cd3d09723da382a45b91dc325036ac98ebba1493a58c88f10cca0d4c3"
+    },
+    "lean/FiniteSwap/BernoulliConfiguration.lean": {
+      "bytes": 7460,
+      "sha256": "c0c8c0fa3e1eaee6fb99d78dc5acd021f7f2494e6c8811d89d24ecbdacaa4452"
+    },
+    "lean/FiniteSwap/BinomialPoisson.lean": {
+      "bytes": 13403,
+      "sha256": "899a72176315433770d0c00131b9a60da37976cb059299ae568951b6f0a1ae99"
+    },
+    "lean/FiniteSwap/Configuration.lean": {
+      "bytes": 7904,
+      "sha256": "a9a2ddb838235c11ae73e045c586ba1b0e38cee59f2206a5650168119223dc7a"
+    },
+    "lean/FiniteSwap/ConfigurationEnergy.lean": {
+      "bytes": 7533,
+      "sha256": "9319d3eb0091fc6e0d093aba709c9dc7b3ba081761d784c23500c71206069b2c"
+    },
+    "lean/FiniteSwap/ConfigurationReversible.lean": {
+      "bytes": 9718,
+      "sha256": "d6c8e4bbc71b999838196c8e5e468c0035df08abf73a343b73daa3d80913e6e3"
+    },
+    "lean/FiniteSwap/ConfigurationSemigroup.lean": {
+      "bytes": 15939,
+      "sha256": "45ab6e8c893b63a198028c9debc0cdb9ef510fb087a7d32bc5a378a3f12d465e"
     },
     "lean/FiniteSwap/CountChain.lean": {
       "bytes": 10284,
       "sha256": "f39751ef986fd1aaaf2f7ddb928384b21e20cdf25e7f99d17ea89ef35c057fce"
     },
+    "lean/FiniteSwap/CountFlow.lean": {
+      "bytes": 4892,
+      "sha256": "62bd90ec0c819af259609730098ce6c1dae2d8022b939f33aa4a9a2a39d1b4dc"
+    },
+    "lean/FiniteSwap/CountHamiltonian.lean": {
+      "bytes": 10259,
+      "sha256": "e890eefac8490b1f90037930d2c40cb2e166ae662550c716e2167b4993dec0bc"
+    },
     "lean/FiniteSwap/LocalComparison.lean": {
       "bytes": 4946,
       "sha256": "2189af8450f1cdee988755c16dae535bde268a9d350335762959566cf638dede"
+    },
+    "lean/FiniteSwap/Reversible.lean": {
+      "bytes": 9385,
+      "sha256": "20f941ed09f3724fe1196fbefba7aaadca151a8e5755f206bcf37ef945be37c7"
+    },
+    "lean/FiniteSwap/SpectralPoisson.lean": {
+      "bytes": 7587,
+      "sha256": "e04abc69f7a8d01ebe265994d04e40284dabbcb57089133363596a2fabf0602b"
+    },
+    "lean/FiniteSwap/SpectralUniqueness.lean": {
+      "bytes": 2664,
+      "sha256": "0e0b1bf80517dca0f8d479899ca2501dabc502edbf0f2add89985f34b2358427"
+    },
+    "lean/FiniteSwap/WeightedJump.lean": {
+      "bytes": 6216,
+      "sha256": "b57296b0496a316943b3b12f2f51012c19c810329668d293d2e86fddf457f27e"
+    },
+    "lean/FiniteSwap/WeightedLinear.lean": {
+      "bytes": 4358,
+      "sha256": "ab79005feba032997e1f5f0239ce2c79942d5511c2b222db8607dae72700dd2d"
     },
     "lean/FiniteSwap/WeightedRow.lean": {
       "bytes": 6057,
       "sha256": "e4dd833e02fbc93e43a6b78a2c8eb8dc4c6fa0b8d0ac73911a8177e187aeb94a"
     },
     "lean/FiniteSwap.lean": {
-      "bytes": 93,
-      "sha256": "b46d45d1b8ac98b7390488864d06a9d2cb0097cc659906aade046633be17a827"
+      "bytes": 548,
+      "sha256": "17fc140d671d1eb68b389fbfcd38a5aee8143739495bebed7988eb4f88253196"
     },
     "lean/README.md": {
-      "bytes": 2679,
-      "sha256": "f1ee7c5e0da5ff969fd83f5c4c43236259c9c08f47c2a9941b6e634e2ca15a5c"
+      "bytes": 8510,
+      "sha256": "a3f75fcf347011bd4b96b002592953285ebd04035f479dc142eab5bbf35c4a0f"
     },
     "lean/WEIGHTED_ROW_SCOPE.md": {
       "bytes": 2131,
       "sha256": "ce514d0ae1ad443cd981c6d9c5687ed6b0bedf0e54a1baf0c7b103bdc1993b5a"
     },
     "lean/audit_lean.py": {
-      "bytes": 3869,
-      "sha256": "48bf2c63d228defabec2dc32d72428c83eb397fd39f2a5d4cf0364216ade539f"
+      "bytes": 4159,
+      "sha256": "5df996110089a7e4c10a3b8c8f2f301228e51b5b2b2f14acf0ac56ca8b34a9d2"
     },
     "lean/lake-manifest.json": {
       "bytes": 3560,
@@ -176,9 +244,21 @@
       "bytes": 55,
       "sha256": "68a798d14ab7ceac5f914897b07fd7053ddfd40acabcd6c79e6ba7677e874b13"
     },
+    "reviews/INDEPENDENT_FORMAL_BRIDGE_REVIEW.md": {
+      "bytes": 8201,
+      "sha256": "546363298ca9ee9fa25d289472f27ed5710692ba79efdefae07ef46246166d71"
+    },
+    "reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md": {
+      "bytes": 8142,
+      "sha256": "91ac2bb1cae2044090cd94e5f54e1748816b3c27011ee53cd43d030346dc6dd0"
+    },
+    "reviews/ROOT_WEAK_SWAP_AUDIT.md": {
+      "bytes": 5412,
+      "sha256": "3f712e75cd3f66bca157477171595809aa6a9f9eeb9f76122970278eead0fc22"
+    },
     "run_all.py": {
-      "bytes": 4613,
-      "sha256": "db3d367c1023f0c3adc9ef32c56700f476d96be0b99115cee4610fb00fca0fad"
+      "bytes": 4936,
+      "sha256": "533f67abf236d21cb7d44c48f6651dd914f12f9e9a3d9faeeb4b16bee47edb7b"
     },
     "verification/GITHUB_ACTIONS_RECEIPT.json": {
       "bytes": 1734,
@@ -255,6 +335,18 @@
     "verification/verification_summary.json": {
       "bytes": 3955,
       "sha256": "853c3ee36454f791b92eaac7186aabd9bff435aae6132a038ed4039fc45d80f7"
+    },
+    "weak_swap/CLUSTER_START_WEAK_SWAP.md": {
+      "bytes": 13800,
+      "sha256": "ccdc38226062b5c13b2fd86ec1d7f3510a5f0a46658ec9d4063d3962287c789b"
+    },
+    "weak_swap/cluster_start_results.json": {
+      "bytes": 12108,
+      "sha256": "775b5d40468f1f0df7ac0a4605c6c84b13050abda5202b8dfa6447225a692b04"
+    },
+    "weak_swap/verify_cluster_start_witness.py": {
+      "bytes": 9626,
+      "sha256": "46a41f57095c8ea88d10c6aa4f0f50c051450feef682235595022a16cb03c53f"
     }
   }
 }
