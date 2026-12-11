@@ -1,0 +1,541 @@
+{
+  "scope": "Convex thermal factor, finite Boltzmann spectral moment bound, and exact two-level saturation",
+  "actual_boltzmann_weights": true,
+  "arbitrary_nonnegative_transition_intensities": true,
+  "all_finite_real_inverse_temperatures": true,
+  "scalar_convexity_derived": true,
+  "two_level_saturation": true,
+  "matrix_change_of_basis_bridge_included": false,
+  "threads": 1,
+  "runner_sha256": "017662041cb132ceda649950dcc81e511d5f074d00a41b6c5ce6ac400aea6dec",
+  "modules": [
+    {
+      "module": "ThermalScalar",
+      "exit_code": 0,
+      "seconds": 6.087,
+      "source_sha256": "c31056545ccf60a891a975945902a9da989464b29053a9dc88bfceee60eebecd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c"
+    },
+    {
+      "module": "ThermalGibbs",
+      "exit_code": 0,
+      "seconds": 6.194,
+      "source_sha256": "a45f7ac0c724c9fa1db90d066942bb0d93ce1da9d84b7a7a4dbd47a8590691db",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612"
+    },
+    {
+      "module": "ThermalAxiomAudit",
+      "exit_code": 0,
+      "seconds": 4.587,
+      "source_sha256": "40f9de14016a158f1639c8553df4f7ac645d784989f82ba60f883e2fc1bc8f00",
+      "log_sha256": "fa9bd4ec911e48866c4c715c71578b0df01cc415922cede32962266f3467cc99",
+      "olean_sha256": "462ee271f6cca7149687d65fb7ad7a02e734789466b4be50689af144ca4ec339"
+    }
+  ],
+  "passed": true,
+  "declaration_inventory": {
+    "ThermalScalar": [
+      {
+        "name": "ThermalOverlap.thermalFactor",
+        "kind": "def",
+        "line": 19
+      },
+      {
+        "name": "ThermalOverlap.curvatureNumerator",
+        "kind": "def",
+        "line": 21
+      },
+      {
+        "name": "ThermalOverlap.hasDerivAt_curvatureNumerator",
+        "kind": "lemma",
+        "line": 24
+      },
+      {
+        "name": "ThermalOverlap.curvatureNumerator_nonneg",
+        "kind": "lemma",
+        "line": 33
+      },
+      {
+        "name": "ThermalOverlap.continuous_thermalFactor",
+        "kind": "lemma",
+        "line": 49
+      },
+      {
+        "name": "ThermalOverlap.thermalFactorDeriv",
+        "kind": "def",
+        "line": 54
+      },
+      {
+        "name": "ThermalOverlap.thermalFactorSecond",
+        "kind": "def",
+        "line": 58
+      },
+      {
+        "name": "ThermalOverlap.hasDerivAt_thermalFactor",
+        "kind": "lemma",
+        "line": 62
+      },
+      {
+        "name": "ThermalOverlap.hasDerivAt_thermalFactorDeriv",
+        "kind": "lemma",
+        "line": 71
+      },
+      {
+        "name": "ThermalOverlap.convexOn_thermalFactor",
+        "kind": "theorem",
+        "line": 84
+      },
+      {
+        "name": "ThermalOverlap.thermalFactor_sq",
+        "kind": "lemma",
+        "line": 98
+      },
+      {
+        "name": "ThermalOverlap.finite_spectral_moment_bound",
+        "kind": "theorem",
+        "line": 102
+      },
+      {
+        "name": "ThermalOverlap.finite_spectral_upper_bound",
+        "kind": "theorem",
+        "line": 119
+      },
+      {
+        "name": "ThermalOverlap.antitoneOn_thermalFactor",
+        "kind": "theorem",
+        "line": 126
+      },
+      {
+        "name": "ThermalOverlap.normalized_spectral_moment_bound",
+        "kind": "theorem",
+        "line": 133
+      },
+      {
+        "name": "ThermalOverlap.normalized_spectral_norm_bound",
+        "kind": "theorem",
+        "line": 139
+      },
+      {
+        "name": "ThermalOverlap.finite_spectral_constant_gap",
+        "kind": "theorem",
+        "line": 149
+      }
+    ],
+    "ThermalGibbs": [
+      {
+        "name": "ThermalOverlap.exp_midpoint_cosh",
+        "kind": "lemma",
+        "line": 17
+      },
+      {
+        "name": "ThermalOverlap.sqrt_exp",
+        "kind": "lemma",
+        "line": 25
+      },
+      {
+        "name": "ThermalOverlap.sqrt_boltzmann_pair",
+        "kind": "lemma",
+        "line": 31
+      },
+      {
+        "name": "ThermalOverlap.gibbs_pair_identity",
+        "kind": "lemma",
+        "line": 40
+      },
+      {
+        "name": "ThermalOverlap.partition",
+        "kind": "def",
+        "line": 50
+      },
+      {
+        "name": "ThermalOverlap.partition_pos",
+        "kind": "lemma",
+        "line": 52
+      },
+      {
+        "name": "ThermalOverlap.gibbsProbability",
+        "kind": "def",
+        "line": 58
+      },
+      {
+        "name": "ThermalOverlap.gibbsProbability_pos",
+        "kind": "lemma",
+        "line": 61
+      },
+      {
+        "name": "ThermalOverlap.sum_gibbsProbability",
+        "kind": "lemma",
+        "line": 65
+      },
+      {
+        "name": "ThermalOverlap.gap",
+        "kind": "def",
+        "line": 70
+      },
+      {
+        "name": "ThermalOverlap.gibbsWeight",
+        "kind": "def",
+        "line": 72
+      },
+      {
+        "name": "ThermalOverlap.symmetricMass",
+        "kind": "def",
+        "line": 75
+      },
+      {
+        "name": "ThermalOverlap.energyMoment",
+        "kind": "def",
+        "line": 78
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap",
+        "kind": "def",
+        "line": 81
+      },
+      {
+        "name": "ThermalOverlap.gibbsWeight_nonneg",
+        "kind": "lemma",
+        "line": 85
+      },
+      {
+        "name": "ThermalOverlap.energyMoment_nonneg",
+        "kind": "lemma",
+        "line": 92
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_spectral",
+        "kind": "theorem",
+        "line": 97
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_upper",
+        "kind": "theorem",
+        "line": 114
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_moment_lower",
+        "kind": "theorem",
+        "line": 120
+      },
+      {
+        "name": "ThermalOverlap.symmetricMass_pos_of_pos",
+        "kind": "lemma",
+        "line": 146
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_nonneg",
+        "kind": "lemma",
+        "line": 158
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_of_moment_le",
+        "kind": "theorem",
+        "line": 166
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_normalized_of_moment_le",
+        "kind": "theorem",
+        "line": 185
+      },
+      {
+        "name": "ThermalOverlap.twoLevelEnergy",
+        "kind": "def",
+        "line": 192
+      },
+      {
+        "name": "ThermalOverlap.swapIntensity",
+        "kind": "def",
+        "line": 194
+      },
+      {
+        "name": "ThermalOverlap.swapIntensity_nonneg",
+        "kind": "lemma",
+        "line": 196
+      },
+      {
+        "name": "ThermalOverlap.twoLevel_symmetricMass",
+        "kind": "theorem",
+        "line": 200
+      },
+      {
+        "name": "ThermalOverlap.twoLevel_energyMoment",
+        "kind": "theorem",
+        "line": 210
+      },
+      {
+        "name": "ThermalOverlap.twoLevel_exact_overlap",
+        "kind": "theorem",
+        "line": 226
+      },
+      {
+        "name": "ThermalOverlap.zero_intensity",
+        "kind": "theorem",
+        "line": 243
+      },
+      {
+        "name": "ThermalOverlap.symmetricMass_eq_zero_iff",
+        "kind": "theorem",
+        "line": 249
+      }
+    ]
+  },
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "axiom_audit": {
+    "requested": 48,
+    "audited": 48,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "ThermalOverlap.thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.curvatureNumerator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.hasDerivAt_curvatureNumerator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.curvatureNumerator_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.continuous_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.thermalFactorDeriv": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.thermalFactorSecond": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.hasDerivAt_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.hasDerivAt_thermalFactorDeriv": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.convexOn_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.thermalFactor_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.finite_spectral_moment_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.finite_spectral_upper_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.antitoneOn_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.normalized_spectral_moment_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.normalized_spectral_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.finite_spectral_constant_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.exp_midpoint_cosh": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.sqrt_exp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.sqrt_boltzmann_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbs_pair_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.partition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.partition_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsProbability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsProbability_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.sum_gibbsProbability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsWeight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.symmetricMass": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.energyMoment": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsWeight_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.energyMoment_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_spectral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_moment_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.symmetricMass_pos_of_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_of_moment_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_normalized_of_moment_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevelEnergy": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.swapIntensity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.swapIntensity_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevel_symmetricMass": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevel_energyMoment": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevel_exact_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.zero_intensity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.symmetricMass_eq_zero_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "forbidden_dependencies": {},
+    "missing": [],
+    "unexpected": [],
+    "source_drift": []
+  }
+}

@@ -1,29 +1,26 @@
-# Physics Commons submission drafts
+# Physics Commons submission records
 
-Status recorded 11 December 2026.
+Status recorded 11 December 2026. The original draft files in this directory are retained as preparation history; the live posts linked below are authoritative.
 
-The five completed research results and their verification records are public in immutable commit `26cd23c222606ae68afb5b78646bdc6247ab1734`. The two Commons posts below have **not** been submitted.
+## Submitted
 
-- [PC253 issue draft](PC253_issue.md): exact minimum finite syndrome height 4 for the specified 15-qubit code. The unchanged released checker passed locally; an independent Lean proof establishes the all-finite-path minimum. This completes the finite milestone and leaves the parent thermal-memory question open.
-- [PC3084 comment draft](PC3084_completion_comment.md): four completed supporting continuations, to be posted on [issue #483](https://github.com/OpenRSI-Foundation/physics-commons/issues/483).
+- **PC-253:** [issue 501](https://github.com/OpenRSI-Foundation/physics-commons/issues/501), the exact finite syndrome-barrier result. The released checker passes locally at A/L3 with enclosure [4,4], and the independent Lean proof covers every finite path. The Commons intake has acknowledged the submission and queued its own check. This solves the registered finite milestone and leaves the parent thermal-memory question open.
+- **PC-3084:** [completion comment on issue 483](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7615261557). Following the maintainer's clarification, the all-size proof at commit `e4ee7ef9499085cac56f6cb5eaff0f0af7210df6` is the primary registered submission. Earlier and later research packages remain supporting evidence. The maintainer will assemble the private input; no `/recheck` request was needed. Earlier HTTP 429 download failures occurred before proof evaluation and were on their side.
 
-## Publication and review status
+The signed-in browser connection allowed both posts to be completed. The earlier connector error and browser unavailability described in the original drafts are historical, resolved submission blockers. No new publication permission was required.
 
-The research publication contains 84 new files, all verified by Git blob hash after upload. The two new formal packages contain 96 audited named declarations (including definitions), and all audited proofs use only standard Lean axioms. The three written-result diagnostic suites pass 5,909 finite assertions; diagnostics are separate from mathematical proofs.
+## Additional completed research
 
-PC253 has a passing local registered-checker result, not a hosted Commons verdict or expert acceptance. The earlier PC3084 issue is open with `needs-review` and `checker-error`. Its first two hosted attempts stopped on HTTP 429 while downloading, before evaluating the proof. Its private input-preparation question still needs a maintainer decision. The comment draft does not request another unprepared run.
+- [PC-252 spectral certificate](../PC-000252/spectral-barrier-2026-12-11/README.md): a primary rigorous enclosure [0.327593J,0.328861J] for the registered open 27-qubit spectral barrier, with an additional deterministic integer certificate. Both pass the unchanged released checker locally at A/L3. Publication includes the exact primary certificate and its reconstruction data.
+- [Three formal theorem families](../PC-003084/continuations/2026-12-11-formal-completions/README.md): a sharp Gibbs matrix-overlap theorem, an actual interacting quench exceeding the quadratic response budget, and a response-continuity/distance theorem. Ten new source modules contain 200 distinct audited declarations, with standard Lean axioms only.
 
-## Why these posts are pending
+These are mathematical verification and submission statuses. Hosted checker success, expert review, acceptance, and publication priority are distinct outcomes; none is inferred from a local check alone.
 
-The GitHub connector can publish to WillyNilsson/open-math-agents but returned HTTP 403, “Resource not accessible by integration,” for both external Commons writes. The connected user browser then became unavailable, and the cloud fallback was signed out. Neither attempted connector write succeeded. These are access and connectivity blockers; the user has already authorized publication and submission.
+## Earlier research packages
 
-After a usable authenticated browser connection returns, inspect the current Commons threads for duplicates, submit the prepared PC253 issue and PC3084 comment, verify their resulting URLs and contents, and record the outcomes. No fresh publication permission is needed.
-
-## Research packages
-
-- [PC253 complete finite milestone](../PC-000253/finite-barrier-2026-12-11/README.md)
-- [PC3084 four completed continuations](../PC-003084/continuations/2026-12-11-multiple-completions/README.md)
+- [PC-253 complete finite milestone](../PC-000253/finite-barrier-2026-12-11/README.md)
+- [PC-3084 four completed continuations](../PC-003084/continuations/2026-12-11-multiple-completions/README.md)
 - [Screened portfolio](../portfolio-exploration-2026-12-11/README.md)
-- [Broad next target: uniform Rényi entanglement bounds](../portfolio-exploration-2026-12-11/NEXT_BROAD_TARGET.md)
+- [Broad exploratory target: uniform Renyi entanglement bounds](../portfolio-exploration-2026-12-11/NEXT_BROAD_TARGET.md)
 
 Willy Nilsson directed the research and authorized publication. ChatGPT performed the mathematics, code, formalization and internal reviews.

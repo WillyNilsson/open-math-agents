@@ -1,0 +1,40 @@
+{
+  "states_per_sector": 4194304,
+  "sector_order": [
+    0,
+    1
+  ],
+  "floating_point_role": "candidate search only",
+  "source_sha256": "b40c78889c4506e15e7a522d383058212f4d1bf6bbf5a7c9d79ab8feae328d9c",
+  "sectors": [
+    {
+      "sector": 0,
+      "ritz_value": 77.90012671828691,
+      "energy_over_J": -41.90012671828691,
+      "initial_min_component": 4.360838026472629e-06,
+      "max_min_ratio": 89004.03621464076,
+      "float_ratio_min": 77.900126718285,
+      "float_ratio_max": 77.90012671828892,
+      "quantized_min": 48256,
+      "quantized_max": 4294967295,
+      "matvecs": 102,
+      "seconds": 17.20254934700006
+    },
+    {
+      "sector": 1,
+      "ritz_value": 77.57187826945992,
+      "energy_over_J": -41.571878269459916,
+      "initial_min_component": 5.657965785990593e-06,
+      "max_min_ratio": 18842.675349390807,
+      "float_ratio_min": 77.5718782694598,
+      "float_ratio_max": 77.57187826946006,
+      "quantized_min": 227938,
+      "quantized_max": 4294967295,
+      "matvecs": 112,
+      "seconds": 18.147556113999826
+    }
+  ],
+  "certificate_sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55",
+  "vectors_sha256": "0fdfe329d905f2ad9cc24c8dd7d6174a78e421ed11f7463f7f4217bf7c295cd9",
+  "vectors_bytes": 33554432
+}

@@ -1,0 +1,2327 @@
+{
+  "repository_head": "e37859bb0b79f24ba76deb69a873a139cc9e6732",
+  "modules": [
+    {
+      "name": "MatrixCore",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/MatrixCore.lean",
+      "source_sha256": "d5267569e37192ce380649b4a35fd06b0e336f21b2c3fff48faee4fac2d9a754",
+      "declarations": [
+        {
+          "name": "PC3084.MatrixCore.form_sum_left",
+          "kind": "lemma",
+          "line": 40
+        },
+        {
+          "name": "PC3084.MatrixCore.form_sum_right",
+          "kind": "lemma",
+          "line": 52
+        },
+        {
+          "name": "PC3084.MatrixCore.form_scale",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.MatrixCore.form_ind",
+          "kind": "lemma",
+          "line": 74
+        },
+        {
+          "name": "PC3084.MatrixCore.form_layers",
+          "kind": "lemma",
+          "line": 78
+        },
+        {
+          "name": "PC3084.MatrixCore.form_diag",
+          "kind": "lemma",
+          "line": 90
+        },
+        {
+          "name": "PC3084.MatrixCore.rectangle_diag",
+          "kind": "lemma",
+          "line": 97
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_layers",
+          "kind": "lemma",
+          "line": 102
+        },
+        {
+          "name": "PC3084.MatrixCore.layers_quadratic_bound",
+          "kind": "theorem",
+          "line": 113
+        },
+        {
+          "name": "PC3084.MatrixCore.mass_mono",
+          "kind": "lemma",
+          "line": 131
+        },
+        {
+          "name": "PC3084.MatrixCore.nested_min_mass",
+          "kind": "lemma",
+          "line": 138
+        },
+        {
+          "name": "PC3084.MatrixCore.rectangle_to_layers",
+          "kind": "theorem",
+          "line": 147
+        },
+        {
+          "name": "PC3084.MatrixCore.form_matrix_sub",
+          "kind": "lemma",
+          "line": 158
+        },
+        {
+          "name": "PC3084.MatrixCore.gram_subtraction",
+          "kind": "theorem",
+          "line": 164
+        },
+        {
+          "name": "PC3084.MatrixCore.form_nonnegative",
+          "kind": "lemma",
+          "line": 171
+        },
+        {
+          "name": "PC3084.MatrixCore.abs_form_le",
+          "kind": "lemma",
+          "line": 180
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_abs",
+          "kind": "lemma",
+          "line": 193
+        },
+        {
+          "name": "PC3084.MatrixCore.response_quadratic",
+          "kind": "theorem",
+          "line": 198
+        },
+        {
+          "name": "PC3084.MatrixCore.form_add_left",
+          "kind": "lemma",
+          "line": 228
+        },
+        {
+          "name": "PC3084.MatrixCore.form_add_right",
+          "kind": "lemma",
+          "line": 232
+        },
+        {
+          "name": "PC3084.MatrixCore.form_sub_left",
+          "kind": "lemma",
+          "line": 236
+        },
+        {
+          "name": "PC3084.MatrixCore.form_sub_right",
+          "kind": "lemma",
+          "line": 240
+        },
+        {
+          "name": "PC3084.MatrixCore.form_symm",
+          "kind": "lemma",
+          "line": 244
+        },
+        {
+          "name": "PC3084.MatrixCore.polarization",
+          "kind": "lemma",
+          "line": 255
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_parallelogram",
+          "kind": "lemma",
+          "line": 262
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_scale",
+          "kind": "lemma",
+          "line": 271
+        },
+        {
+          "name": "PC3084.MatrixCore.quadratic_to_bilinear_sum",
+          "kind": "lemma",
+          "line": 279
+        },
+        {
+          "name": "PC3084.MatrixCore.quadratic_to_weighted_bilinear",
+          "kind": "theorem",
+          "line": 294
+        },
+        {
+          "name": "PC3084.MatrixCore.exists_nested_layers",
+          "kind": "theorem",
+          "line": 330
+        },
+        {
+          "name": "PC3084.MatrixCore.rectangle_to_quadratic",
+          "kind": "theorem",
+          "line": 420
+        },
+        {
+          "name": "PC3084.MatrixCore.energy_nonnegative",
+          "kind": "lemma",
+          "line": 431
+        },
+        {
+          "name": "PC3084.MatrixCore.form_scale_left",
+          "kind": "lemma",
+          "line": 437
+        },
+        {
+          "name": "PC3084.MatrixCore.zero_energy_form",
+          "kind": "lemma",
+          "line": 442
+        },
+        {
+          "name": "PC3084.MatrixCore.quadratic_to_weighted_bilinear_all",
+          "kind": "theorem",
+          "line": 461
+        },
+        {
+          "name": "PC3084.MatrixCore.deterministic_response_bilinear",
+          "kind": "theorem",
+          "line": 485
+        },
+        {
+          "name": "PC3084.MatrixCore.deterministic_response_sum",
+          "kind": "theorem",
+          "line": 501
+        },
+        {
+          "name": "PC3084.MatrixCore.thermal_constant_response_bilinear",
+          "kind": "theorem",
+          "line": 518
+        }
+      ]
+    },
+    {
+      "name": "GrowthWindow",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/GrowthWindow.lean",
+      "source_sha256": "d7c0c33b13fd5c92ce667c7e8673cb5b1ab2e3795a7bdafff877f13c6f79fd84",
+      "declarations": [
+        {
+          "name": "PC3084.GrowthWindow.thermalWeight_pos",
+          "kind": "lemma",
+          "line": 26
+        },
+        {
+          "name": "PC3084.GrowthWindow.thermalWeight_continuous",
+          "kind": "lemma",
+          "line": 29
+        },
+        {
+          "name": "PC3084.GrowthWindow.thermalWeight_lower",
+          "kind": "theorem",
+          "line": 35
+        },
+        {
+          "name": "PC3084.GrowthWindow.exp_integrable",
+          "kind": "lemma",
+          "line": 46
+        },
+        {
+          "name": "PC3084.GrowthWindow.length_le_exponential_integral",
+          "kind": "theorem",
+          "line": 52
+        },
+        {
+          "name": "PC3084.GrowthWindow.rate_lt_of_long_window",
+          "kind": "theorem",
+          "line": 64
+        },
+        {
+          "name": "PC3084.GrowthWindow.fixed_rate_lt_of_diverging_windows",
+          "kind": "theorem",
+          "line": 73
+        },
+        {
+          "name": "PC3084.GrowthWindow.finite_window_deficit",
+          "kind": "theorem",
+          "line": 89
+        },
+        {
+          "name": "PC3084.GrowthWindow.relative_fit_lower",
+          "kind": "theorem",
+          "line": 114
+        },
+        {
+          "name": "PC3084.GrowthWindow.observable_to_exponential_budget",
+          "kind": "theorem",
+          "line": 123
+        },
+        {
+          "name": "PC3084.GrowthWindow.collective_rate_strict",
+          "kind": "theorem",
+          "line": 159
+        }
+      ]
+    },
+    {
+      "name": "TransferWindow",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/TransferWindow.lean",
+      "source_sha256": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4",
+      "declarations": [
+        {
+          "name": "PC3084.TransferWindow.sin_lower",
+          "kind": "lemma",
+          "line": 33
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_ne_zero",
+          "kind": "lemma",
+          "line": 40
+        },
+        {
+          "name": "PC3084.TransferWindow.hasDerivAt_logSin",
+          "kind": "lemma",
+          "line": 44
+        },
+        {
+          "name": "PC3084.TransferWindow.hasDerivAt_cot",
+          "kind": "lemma",
+          "line": 49
+        },
+        {
+          "name": "PC3084.TransferWindow.cot_derivative_norm",
+          "kind": "lemma",
+          "line": 56
+        },
+        {
+          "name": "PC3084.TransferWindow.cot_lipschitz",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.TransferWindow.center_mem",
+          "kind": "lemma",
+          "line": 71
+        },
+        {
+          "name": "PC3084.TransferWindow.cot_center",
+          "kind": "lemma",
+          "line": 74
+        },
+        {
+          "name": "PC3084.TransferWindow.logSin_tangent_bound",
+          "kind": "theorem",
+          "line": 81
+        },
+        {
+          "name": "PC3084.TransferWindow.scaled_log_profile_bound",
+          "kind": "theorem",
+          "line": 104
+        },
+        {
+          "name": "PC3084.TransferWindow.abs_exp_sub_one",
+          "kind": "lemma",
+          "line": 124
+        },
+        {
+          "name": "PC3084.TransferWindow.exp_profile_relative_error",
+          "kind": "theorem",
+          "line": 135
+        },
+        {
+          "name": "PC3084.TransferWindow.exp_logSin_mul_nat",
+          "kind": "lemma",
+          "line": 149
+        },
+        {
+          "name": "PC3084.TransferWindow.exp_logSin_center",
+          "kind": "lemma",
+          "line": 155
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_power_exponential_fit",
+          "kind": "theorem",
+          "line": 167
+        },
+        {
+          "name": "PC3084.TransferWindow.angle_mem_of_small_shift",
+          "kind": "lemma",
+          "line": 176
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_power_uniform_fit",
+          "kind": "theorem",
+          "line": 182
+        },
+        {
+          "name": "PC3084.TransferWindow.sin_power_uniform_relative_limit",
+          "kind": "theorem",
+          "line": 205
+        }
+      ]
+    },
+    {
+      "name": "ScalarWindow",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean",
+      "source_sha256": "2d706619deffaf852391784f343801604111335212d6d008cefc0c423b7bb307",
+      "declarations": [
+        {
+          "name": "PC3084.ScalarWindow.prefactor_positive",
+          "kind": "lemma",
+          "line": 28
+        },
+        {
+          "name": "PC3084.ScalarWindow.prefactor_bounds_of_rounding",
+          "kind": "theorem",
+          "line": 34
+        },
+        {
+          "name": "PC3084.ScalarWindow.half_pow",
+          "kind": "lemma",
+          "line": 54
+        },
+        {
+          "name": "PC3084.ScalarWindow.prefactor_time_identity",
+          "kind": "lemma",
+          "line": 60
+        },
+        {
+          "name": "PC3084.ScalarWindow.phase_time_identity",
+          "kind": "lemma",
+          "line": 69
+        },
+        {
+          "name": "PC3084.ScalarWindow.profile_uniform_fit",
+          "kind": "theorem",
+          "line": 78
+        },
+        {
+          "name": "PC3084.ScalarWindow.absolute_small_of_relative_fit",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.ScalarWindow.profile_uniform_relative_limit",
+          "kind": "theorem",
+          "line": 106
+        },
+        {
+          "name": "PC3084.ScalarWindow.scalar_window_from_sequences",
+          "kind": "theorem",
+          "line": 130
+        }
+      ]
+    },
+    {
+      "name": "ExplicitWindow",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ExplicitWindow.lean",
+      "source_sha256": "15cde149585206fe39ce1d1650aa4e23a80a00b0602f70a58cb13390ae6c64fc",
+      "declarations": [
+        {
+          "name": "PC3084.ExplicitWindow.coefficient_pos",
+          "kind": "lemma",
+          "line": 32
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_pos",
+          "kind": "lemma",
+          "line": 38
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_odd",
+          "kind": "lemma",
+          "line": 42
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_rounding",
+          "kind": "lemma",
+          "line": 47
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_tendsto",
+          "kind": "lemma",
+          "line": 63
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_ge_one",
+          "kind": "lemma",
+          "line": 75
+        },
+        {
+          "name": "PC3084.ExplicitWindow.windowWidth_nonneg",
+          "kind": "lemma",
+          "line": 78
+        },
+        {
+          "name": "PC3084.ExplicitWindow.windowWidth_tendsto",
+          "kind": "lemma",
+          "line": 82
+        },
+        {
+          "name": "PC3084.ExplicitWindow.width_square_ratio",
+          "kind": "lemma",
+          "line": 88
+        },
+        {
+          "name": "PC3084.ExplicitWindow.width_square_ratio_tendsto",
+          "kind": "lemma",
+          "line": 97
+        },
+        {
+          "name": "PC3084.ExplicitWindow.fourthRoot_le_sqrt",
+          "kind": "lemma",
+          "line": 103
+        },
+        {
+          "name": "PC3084.ExplicitWindow.width_ratio_tendsto",
+          "kind": "lemma",
+          "line": 109
+        },
+        {
+          "name": "PC3084.ExplicitWindow.window_phase_eventually",
+          "kind": "lemma",
+          "line": 123
+        },
+        {
+          "name": "PC3084.ExplicitWindow.window_start_eventually",
+          "kind": "lemma",
+          "line": 132
+        },
+        {
+          "name": "PC3084.ExplicitWindow.window_envelope_tendsto",
+          "kind": "lemma",
+          "line": 144
+        },
+        {
+          "name": "PC3084.ExplicitWindow.explicit_scalar_window",
+          "kind": "theorem",
+          "line": 177
+        },
+        {
+          "name": "PC3084.ExplicitWindow.explicit_scalar_rate_exceeds_thermal_coefficient",
+          "kind": "theorem",
+          "line": 188
+        },
+        {
+          "name": "PC3084.ExplicitWindow.chainLength_fits_eventually",
+          "kind": "theorem",
+          "line": 195
+        }
+      ]
+    },
+    {
+      "name": "ParityGibbs",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ParityGibbs.lean",
+      "source_sha256": "fbd13ed7b1388caf40393a5dffc0f38267ae472a4d4f7379101cf3326a3fb4db",
+      "declarations": [
+        {
+          "name": "PC3084.ParityGibbs.halfGibbs_isHermitian",
+          "kind": "theorem",
+          "line": 36
+        },
+        {
+          "name": "PC3084.ParityGibbs.halfGibbs_mul_self",
+          "kind": "theorem",
+          "line": 41
+        },
+        {
+          "name": "PC3084.ParityGibbs.halfGibbs_commutes",
+          "kind": "theorem",
+          "line": 51
+        },
+        {
+          "name": "PC3084.ParityGibbs.partition_eq_trace_square",
+          "kind": "theorem",
+          "line": 55
+        },
+        {
+          "name": "PC3084.ParityGibbs.partition_ne_zero",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.ParityGibbs.partition_re_pos",
+          "kind": "theorem",
+          "line": 69
+        },
+        {
+          "name": "PC3084.ParityGibbs.unitary_channel_matrix_identity",
+          "kind": "theorem",
+          "line": 80
+        },
+        {
+          "name": "PC3084.ParityGibbs.normalizedGibbsTrace_smul_unitary",
+          "kind": "theorem",
+          "line": 101
+        },
+        {
+          "name": "PC3084.ParityGibbs.exact_half_density_trace",
+          "kind": "theorem",
+          "line": 114
+        },
+        {
+          "name": "PC3084.ParityGibbs.normalizedGibbsTrace_imaginary_amplitude",
+          "kind": "theorem",
+          "line": 126
+        },
+        {
+          "name": "PC3084.ParityGibbs.normalizedGibbsTrace_sine_power",
+          "kind": "theorem",
+          "line": 138
+        }
+      ]
+    },
+    {
+      "name": "SpinTransfer",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean",
+      "source_sha256": "65bbbbb7deb7e1fe03e1802a3057bd3c3b0570b1944556196db91e4008d25583",
+      "declarations": [
+        {
+          "name": "PC3084.SpinTransfer.lower_star",
+          "kind": "lemma",
+          "line": 58
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliX_star",
+          "kind": "lemma",
+          "line": 62
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliZ_star",
+          "kind": "lemma",
+          "line": 66
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliX_sq",
+          "kind": "lemma",
+          "line": 70
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliZ_sq",
+          "kind": "lemma",
+          "line": 75
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_pauliX_comm",
+          "kind": "lemma",
+          "line": 80
+        },
+        {
+          "name": "PC3084.SpinTransfer.upper_pauliX_comm",
+          "kind": "lemma",
+          "line": 85
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_parity_anti",
+          "kind": "lemma",
+          "line": 90
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_sq",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_upper_car",
+          "kind": "lemma",
+          "line": 100
+        },
+        {
+          "name": "PC3084.SpinTransfer.lower_add_upper",
+          "kind": "lemma",
+          "line": 105
+        },
+        {
+          "name": "PC3084.SpinTransfer.upper_mul_pauliZ",
+          "kind": "lemma",
+          "line": 109
+        },
+        {
+          "name": "PC3084.SpinTransfer.pauliZ_mul_lower",
+          "kind": "lemma",
+          "line": 114
+        },
+        {
+          "name": "PC3084.SpinTransfer.tensor_sub_right",
+          "kind": "lemma",
+          "line": 119
+        },
+        {
+          "name": "PC3084.SpinTransfer.tensor_neg_right",
+          "kind": "lemma",
+          "line": 124
+        },
+        {
+          "name": "PC3084.SpinTransfer.tensor_neg_left",
+          "kind": "lemma",
+          "line": 129
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_last",
+          "kind": "lemma",
+          "line": 147
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_castSucc",
+          "kind": "lemma",
+          "line": 151
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_one",
+          "kind": "theorem",
+          "line": 155
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_mul",
+          "kind": "theorem",
+          "line": 163
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_star",
+          "kind": "theorem",
+          "line": 172
+        },
+        {
+          "name": "PC3084.SpinTransfer.onSite_commutes_of_ne",
+          "kind": "theorem",
+          "line": 182
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_last",
+          "kind": "lemma",
+          "line": 213
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_castSucc",
+          "kind": "lemma",
+          "line": 217
+        },
+        {
+          "name": "PC3084.SpinTransfer.parity_star",
+          "kind": "lemma",
+          "line": 221
+        },
+        {
+          "name": "PC3084.SpinTransfer.parity_sq",
+          "kind": "lemma",
+          "line": 226
+        },
+        {
+          "name": "PC3084.SpinTransfer.endpointX_star",
+          "kind": "lemma",
+          "line": 233
+        },
+        {
+          "name": "PC3084.SpinTransfer.endpointX_sq",
+          "kind": "lemma",
+          "line": 236
+        },
+        {
+          "name": "PC3084.SpinTransfer.earlier_endpoint_commutes",
+          "kind": "theorem",
+          "line": 243
+        },
+        {
+          "name": "PC3084.SpinTransfer.last_endpoint_commutator",
+          "kind": "theorem",
+          "line": 249
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_endpoint_commutator",
+          "kind": "theorem",
+          "line": 256
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_star",
+          "kind": "lemma",
+          "line": 265
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_endpoint_commutator",
+          "kind": "theorem",
+          "line": 270
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_parity_anticommute",
+          "kind": "theorem",
+          "line": 284
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_parity_anticommute",
+          "kind": "theorem",
+          "line": 301
+        },
+        {
+          "name": "PC3084.SpinTransfer.product_commutes_of_anticommute",
+          "kind": "lemma",
+          "line": 307
+        },
+        {
+          "name": "PC3084.SpinTransfer.hopping_parity_commutes",
+          "kind": "theorem",
+          "line": 316
+        },
+        {
+          "name": "PC3084.SpinTransfer.hopping_hermitian",
+          "kind": "theorem",
+          "line": 325
+        },
+        {
+          "name": "PC3084.SpinTransfer.chainHamiltonian_hermitian",
+          "kind": "theorem",
+          "line": 336
+        },
+        {
+          "name": "PC3084.SpinTransfer.chainHamiltonian_parity_commutes",
+          "kind": "theorem",
+          "line": 345
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_last",
+          "kind": "lemma",
+          "line": 353
+        },
+        {
+          "name": "PC3084.SpinTransfer.creator_castSucc",
+          "kind": "lemma",
+          "line": 358
+        },
+        {
+          "name": "PC3084.SpinTransfer.nearest_hopping_is_two_site",
+          "kind": "theorem",
+          "line": 365
+        },
+        {
+          "name": "PC3084.SpinTransfer.annihilator_car",
+          "kind": "theorem",
+          "line": 390
+        },
+        {
+          "name": "PC3084.SpinTransfer.mixed_car",
+          "kind": "theorem",
+          "line": 414
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_add_left",
+          "kind": "lemma",
+          "line": 444
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_smul_left",
+          "kind": "lemma",
+          "line": 449
+        },
+        {
+          "name": "PC3084.SpinTransfer.comm_sum_left",
+          "kind": "lemma",
+          "line": 453
+        },
+        {
+          "name": "PC3084.SpinTransfer.quadratic_commutator",
+          "kind": "theorem",
+          "line": 459
+        },
+        {
+          "name": "PC3084.SpinTransfer.secondQuantized_commutator",
+          "kind": "theorem",
+          "line": 475
+        },
+        {
+          "name": "PC3084.SpinTransfer.hopping_commutator",
+          "kind": "theorem",
+          "line": 487
+        },
+        {
+          "name": "PC3084.SpinTransfer.chainHamiltonian_commutator",
+          "kind": "theorem",
+          "line": 496
+        },
+        {
+          "name": "PC3084.SpinTransfer.source_pauli_field",
+          "kind": "theorem",
+          "line": 507
+        },
+        {
+          "name": "PC3084.SpinTransfer.field_endpoint_commutator",
+          "kind": "theorem",
+          "line": 528
+        },
+        {
+          "name": "PC3084.SpinTransfer.field_endpoint_commutator_of_imaginary",
+          "kind": "theorem",
+          "line": 544
+        }
+      ]
+    },
+    {
+      "name": "SpinNorms",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinNorms.lean",
+      "source_sha256": "90c2155775f83da6c300a8fd2c941964b9edcb0c6989ddff45c4f5bab1e1aa2f",
+      "declarations": [
+        {
+          "name": "PC3084.SpinNorms.onSite_zero",
+          "kind": "lemma",
+          "line": 17
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_add",
+          "kind": "lemma",
+          "line": 25
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_smul",
+          "kind": "lemma",
+          "line": 34
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_norm_le",
+          "kind": "theorem",
+          "line": 51
+        },
+        {
+          "name": "PC3084.SpinNorms.hermitian_involution_norm",
+          "kind": "theorem",
+          "line": 55
+        },
+        {
+          "name": "PC3084.SpinNorms.parity_norm",
+          "kind": "theorem",
+          "line": 62
+        },
+        {
+          "name": "PC3084.SpinNorms.onSite_pauliX_norm",
+          "kind": "theorem",
+          "line": 65
+        },
+        {
+          "name": "PC3084.SpinNorms.lower_norm_le",
+          "kind": "theorem",
+          "line": 70
+        },
+        {
+          "name": "PC3084.SpinNorms.upper_norm_le",
+          "kind": "theorem",
+          "line": 82
+        },
+        {
+          "name": "PC3084.SpinNorms.nearest_hopping_norm_le",
+          "kind": "theorem",
+          "line": 86
+        },
+        {
+          "name": "PC3084.SpinNorms.chainHamiltonian_norm_le",
+          "kind": "theorem",
+          "line": 101
+        },
+        {
+          "name": "PC3084.SpinNorms.product_commutes",
+          "kind": "lemma",
+          "line": 112
+        },
+        {
+          "name": "PC3084.SpinNorms.nearest_hopping_comm_zero",
+          "kind": "theorem",
+          "line": 117
+        },
+        {
+          "name": "PC3084.SpinNorms.comm_norm_le",
+          "kind": "theorem",
+          "line": 132
+        },
+        {
+          "name": "PC3084.SpinNorms.weighted_hopping_comm_norm_le",
+          "kind": "theorem",
+          "line": 139
+        },
+        {
+          "name": "PC3084.SpinNorms.incident_edges_card_le_two",
+          "kind": "theorem",
+          "line": 157
+        },
+        {
+          "name": "PC3084.SpinNorms.chainHamiltonian_local_commutator_bound",
+          "kind": "theorem",
+          "line": 179
+        },
+        {
+          "name": "PC3084.SpinNorms.engineeredWeight_abs_le",
+          "kind": "theorem",
+          "line": 213
+        },
+        {
+          "name": "PC3084.SpinNorms.engineered_chain_global_bound",
+          "kind": "theorem",
+          "line": 236
+        },
+        {
+          "name": "PC3084.SpinNorms.engineered_chain_local_bound",
+          "kind": "theorem",
+          "line": 240
+        }
+      ]
+    },
+    {
+      "name": "OneParticleTransfer",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/OneParticleTransfer.lean",
+      "source_sha256": "cb9f6daabfe0ba64b7d53e73c44540b1138913b91f1fc25b34d777072c5e7fde",
+      "declarations": [
+        {
+          "name": "PC3084.OneParticleTransfer.tensorRightHom_continuous",
+          "kind": "lemma",
+          "line": 44
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.tensorLeftHom_continuous",
+          "kind": "lemma",
+          "line": 49
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_kronecker_one",
+          "kind": "theorem",
+          "line": 54
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_one_kronecker",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.tensor_factors_commute",
+          "kind": "theorem",
+          "line": 66
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_kronecker_sum",
+          "kind": "theorem",
+          "line": 72
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.pauliX_diagonalization",
+          "kind": "lemma",
+          "line": 93
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_pauliX_corner",
+          "kind": "theorem",
+          "line": 100
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_pauliX_rotation_corner",
+          "kind": "theorem",
+          "line": 108
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.exp_sumCopies",
+          "kind": "theorem",
+          "line": 133
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.tensorPower_corner",
+          "kind": "theorem",
+          "line": 142
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.sumCopies_smul",
+          "kind": "theorem",
+          "line": 150
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercube_rotation_corner",
+          "kind": "theorem",
+          "line": 158
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.scaled_hypercube_transfer",
+          "kind": "theorem",
+          "line": 166
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.sumCopies_isHermitian",
+          "kind": "theorem",
+          "line": 172
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercubeHamiltonian_isHermitian",
+          "kind": "theorem",
+          "line": 184
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercube_evolution_corner",
+          "kind": "theorem",
+          "line": 191
+        },
+        {
+          "name": "PC3084.OneParticleTransfer.hypercube_transition_probability",
+          "kind": "theorem",
+          "line": 205
+        }
+      ]
+    },
+    {
+      "name": "WeightedTransferODE",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/WeightedTransferODE.lean",
+      "source_sha256": "62c21d42b690f9fda4ab0805ae2e4a330ecb3b16209dc676e69002004b99316b",
+      "declarations": [
+        {
+          "name": "PC3084.WeightedTransferODE.matrix_exp_column_hasDerivAt",
+          "kind": "theorem",
+          "line": 30
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.eq_matrix_exp_column",
+          "kind": "theorem",
+          "line": 38
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.binomialAmplitude_nonneg",
+          "kind": "lemma",
+          "line": 61
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.binomialAmplitude_sq",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_nonneg",
+          "kind": "lemma",
+          "line": 67
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_sq",
+          "kind": "lemma",
+          "line": 69
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_binomial_succ",
+          "kind": "theorem",
+          "line": 73
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.hopping_binomial_self",
+          "kind": "theorem",
+          "line": 87
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_zero",
+          "kind": "theorem",
+          "line": 105
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_last",
+          "kind": "theorem",
+          "line": 111
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_hasDerivAt",
+          "kind": "theorem",
+          "line": 121
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.phase_step_two",
+          "kind": "lemma",
+          "line": 134
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.upper_flux",
+          "kind": "theorem",
+          "line": 142
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.lower_flux",
+          "kind": "theorem",
+          "line": 159
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidateDerivative_recurrence",
+          "kind": "theorem",
+          "line": 177
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.fin_sum_nat_eq",
+          "kind": "lemma",
+          "line": 199
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.fin_sum_succ_eq",
+          "kind": "lemma",
+          "line": 215
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.pathMatrix_mulVec_entry",
+          "kind": "theorem",
+          "line": 222
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.weightedPath_mulVec_entry",
+          "kind": "theorem",
+          "line": 231
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.candidate_vector_hasDerivAt",
+          "kind": "theorem",
+          "line": 253
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.weighted_path_column",
+          "kind": "theorem",
+          "line": 265
+        },
+        {
+          "name": "PC3084.WeightedTransferODE.weighted_path_endpoint",
+          "kind": "theorem",
+          "line": 274
+        }
+      ]
+    },
+    {
+      "name": "SpinDynamics",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean",
+      "source_sha256": "a7c0dfe594b9c92d6016555548857b4144340061ab28bcc04b7e6a1404fb0270",
+      "declarations": [
+        {
+          "name": "PC3084.SpinDynamics.rectangular_exp_intertwine",
+          "kind": "theorem",
+          "line": 30
+        },
+        {
+          "name": "PC3084.SpinDynamics.stack_add",
+          "kind": "lemma",
+          "line": 70
+        },
+        {
+          "name": "PC3084.SpinDynamics.stack_right_mul",
+          "kind": "lemma",
+          "line": 73
+        },
+        {
+          "name": "PC3084.SpinDynamics.tensor_mul_stack",
+          "kind": "lemma",
+          "line": 76
+        },
+        {
+          "name": "PC3084.SpinDynamics.left_tensor_stack",
+          "kind": "lemma",
+          "line": 83
+        },
+        {
+          "name": "PC3084.SpinDynamics.right_tensor_stack",
+          "kind": "lemma",
+          "line": 90
+        },
+        {
+          "name": "PC3084.SpinDynamics.closure_intertwiner",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.SpinDynamics.exp_neg_smul_mul",
+          "kind": "lemma",
+          "line": 106
+        },
+        {
+          "name": "PC3084.SpinDynamics.exp_smul_mul_neg",
+          "kind": "lemma",
+          "line": 111
+        },
+        {
+          "name": "PC3084.SpinDynamics.heisenberg_of_closed_commutator",
+          "kind": "theorem",
+          "line": 118
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_add",
+          "kind": "theorem",
+          "line": 158
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_smul",
+          "kind": "theorem",
+          "line": 162
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_sum",
+          "kind": "theorem",
+          "line": 167
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_single",
+          "kind": "theorem",
+          "line": 179
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_secondQuantization",
+          "kind": "theorem",
+          "line": 186
+        },
+        {
+          "name": "PC3084.SpinDynamics.secondQuantized_evolution",
+          "kind": "theorem",
+          "line": 197
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_annihilator_evolution",
+          "kind": "theorem",
+          "line": 206
+        },
+        {
+          "name": "PC3084.SpinDynamics.exp_time_star",
+          "kind": "lemma",
+          "line": 223
+        },
+        {
+          "name": "PC3084.SpinDynamics.timeEvolution_star",
+          "kind": "lemma",
+          "line": 231
+        },
+        {
+          "name": "PC3084.SpinDynamics.timeEvolution_add",
+          "kind": "lemma",
+          "line": 241
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_source_evolution",
+          "kind": "theorem",
+          "line": 246
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_endpoint_commutator",
+          "kind": "theorem",
+          "line": 265
+        },
+        {
+          "name": "PC3084.SpinDynamics.chain_gibbs_correlator",
+          "kind": "theorem",
+          "line": 274
+        }
+      ]
+    },
+    {
+      "name": "EngineeredChain",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/EngineeredChain.lean",
+      "source_sha256": "25159f60de20067c0fc6dc5e3f7029958644d38999884145b51480ffadb7ff36",
+      "declarations": [
+        {
+          "name": "PC3084.EngineeredChain.engineeredWeight_eq_scaled_hopping",
+          "kind": "theorem",
+          "line": 18
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_oneParticle",
+          "kind": "theorem",
+          "line": 25
+        },
+        {
+          "name": "PC3084.EngineeredChain.chainOneParticle_transpose",
+          "kind": "theorem",
+          "line": 35
+        },
+        {
+          "name": "PC3084.EngineeredChain.chainPropagator_transpose",
+          "kind": "theorem",
+          "line": 41
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_generator_scale",
+          "kind": "theorem",
+          "line": 46
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_chain_endpoint",
+          "kind": "theorem",
+          "line": 57
+        },
+        {
+          "name": "PC3084.EngineeredChain.odd_phase_star",
+          "kind": "theorem",
+          "line": 69
+        },
+        {
+          "name": "PC3084.EngineeredChain.odd_phase_channel",
+          "kind": "theorem",
+          "line": 77
+        },
+        {
+          "name": "PC3084.EngineeredChain.engineered_chain_gibbs_exact",
+          "kind": "theorem",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "name": "AssemblyBridge",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/AssemblyBridge.lean",
+      "source_sha256": "586b87bcb3266fb51bf739b5ba5c56ec49b89ca874ef6cbec40524489620f803",
+      "declarations": [
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_positive",
+          "kind": "lemma",
+          "line": 28
+        },
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_odd",
+          "kind": "lemma",
+          "line": 34
+        },
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_fits",
+          "kind": "lemma",
+          "line": 40
+        },
+        {
+          "name": "PC3084.AssemblyBridge.activeLength_eventually",
+          "kind": "lemma",
+          "line": 46
+        },
+        {
+          "name": "PC3084.AssemblyBridge.endpoint_sites_distinct",
+          "kind": "lemma",
+          "line": 55
+        },
+        {
+          "name": "PC3084.AssemblyBridge.total_site_count",
+          "kind": "lemma",
+          "line": 64
+        },
+        {
+          "name": "PC3084.AssemblyBridge.growthWindow_of_eventual_equality",
+          "kind": "theorem",
+          "line": 68
+        },
+        {
+          "name": "PC3084.AssemblyBridge.fallback_scalar_window",
+          "kind": "theorem",
+          "line": 81
+        },
+        {
+          "name": "PC3084.AssemblyBridge.growthWindow_of_eventual_profile",
+          "kind": "theorem",
+          "line": 90
+        },
+        {
+          "name": "PC3084.AssemblyBridge.padHom_continuous",
+          "kind": "lemma",
+          "line": 110
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_smul",
+          "kind": "lemma",
+          "line": 115
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_star",
+          "kind": "lemma",
+          "line": 119
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_exp",
+          "kind": "lemma",
+          "line": 124
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_hermitian",
+          "kind": "lemma",
+          "line": 128
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_trace",
+          "kind": "lemma",
+          "line": 133
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_halfGibbs",
+          "kind": "lemma",
+          "line": 138
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_partition",
+          "kind": "lemma",
+          "line": 143
+        },
+        {
+          "name": "PC3084.AssemblyBridge.normalizedGibbsTrace_pad",
+          "kind": "theorem",
+          "line": 150
+        },
+        {
+          "name": "PC3084.AssemblyBridge.spectator_commutes",
+          "kind": "theorem",
+          "line": 161
+        },
+        {
+          "name": "PC3084.AssemblyBridge.pad_heisenberg",
+          "kind": "lemma",
+          "line": 171
+        },
+        {
+          "name": "PC3084.AssemblyBridge.padded_correlator_identity",
+          "kind": "theorem",
+          "line": 179
+        }
+      ]
+    },
+    {
+      "name": "QubitConfiguration",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/QubitConfiguration.lean",
+      "source_sha256": "9a9648656ee8edf768d5d21f8fc5f7cfb555cdd7ac97331c91321e8cda03730e",
+      "declarations": [
+        {
+          "name": "PC3084.QubitConfiguration.configEquiv_last",
+          "kind": "lemma",
+          "line": 19
+        },
+        {
+          "name": "PC3084.QubitConfiguration.configEquiv_castSucc",
+          "kind": "lemma",
+          "line": 23
+        },
+        {
+          "name": "PC3084.QubitConfiguration.offEqual_last_iff",
+          "kind": "lemma",
+          "line": 30
+        },
+        {
+          "name": "PC3084.QubitConfiguration.offEqual_castSucc_iff",
+          "kind": "lemma",
+          "line": 46
+        },
+        {
+          "name": "PC3084.QubitConfiguration.onSite_entry",
+          "kind": "theorem",
+          "line": 53
+        },
+        {
+          "name": "PC3084.QubitConfiguration.configOperator_onSite",
+          "kind": "theorem",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "name": "ReindexGibbs",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ReindexGibbs.lean",
+      "source_sha256": "ce48fcee4e325ecaac3d06eae7a547a99d31ad86b80848cee53960c4e685e278",
+      "declarations": [
+        {
+          "name": "PC3084.ReindexGibbs.relabel_injective",
+          "kind": "lemma",
+          "line": 23
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_norm",
+          "kind": "lemma",
+          "line": 26
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_continuous",
+          "kind": "lemma",
+          "line": 29
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_exp",
+          "kind": "lemma",
+          "line": 33
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_trace",
+          "kind": "lemma",
+          "line": 37
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_star",
+          "kind": "lemma",
+          "line": 42
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_hermitian",
+          "kind": "lemma",
+          "line": 45
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_halfGibbs",
+          "kind": "lemma",
+          "line": 50
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_partition",
+          "kind": "lemma",
+          "line": 55
+        },
+        {
+          "name": "PC3084.ReindexGibbs.normalizedGibbsTrace_relabel",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabel_heisenberg",
+          "kind": "lemma",
+          "line": 66
+        },
+        {
+          "name": "PC3084.ReindexGibbs.relabeled_correlator_identity",
+          "kind": "theorem",
+          "line": 72
+        },
+        {
+          "name": "PC3084.ReindexGibbs.pad_injective",
+          "kind": "lemma",
+          "line": 89
+        },
+        {
+          "name": "PC3084.ReindexGibbs.pad_norm",
+          "kind": "theorem",
+          "line": 98
+        }
+      ]
+    },
+    {
+      "name": "ChainPadding",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ChainPadding.lean",
+      "source_sha256": "bbb685d813d9dc513cabbc365c6778bf9339b009c731368271f6e41e37d79d07",
+      "declarations": [
+        {
+          "name": "PC3084.ChainPadding.extendWeights_bound",
+          "kind": "lemma",
+          "line": 18
+        },
+        {
+          "name": "PC3084.ChainPadding.paddedWeights_zero",
+          "kind": "lemma",
+          "line": 26
+        },
+        {
+          "name": "PC3084.ChainPadding.paddedWeights_succ",
+          "kind": "lemma",
+          "line": 30
+        },
+        {
+          "name": "PC3084.ChainPadding.hopping_castSucc",
+          "kind": "lemma",
+          "line": 37
+        },
+        {
+          "name": "PC3084.ChainPadding.chainHamiltonian_zero_last",
+          "kind": "lemma",
+          "line": 42
+        },
+        {
+          "name": "PC3084.ChainPadding.chainHamiltonian_padded",
+          "kind": "lemma",
+          "line": 61
+        },
+        {
+          "name": "PC3084.ChainPadding.onSite_padded",
+          "kind": "lemma",
+          "line": 76
+        },
+        {
+          "name": "PC3084.ChainPadding.spinCorrelator_pad",
+          "kind": "lemma",
+          "line": 95
+        },
+        {
+          "name": "PC3084.ChainPadding.appendSpectators_correlator",
+          "kind": "lemma",
+          "line": 100
+        },
+        {
+          "name": "PC3084.ChainPadding.extended_chain_correlator",
+          "kind": "theorem",
+          "line": 112
+        }
+      ]
+    },
+    {
+      "name": "FullChainWindow",
+      "source": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/FullChainWindow.lean",
+      "source_sha256": "24315948e171f705858043f6c5b90a36d6d28e2b0f643ed37a5bfa6de32eb3a4",
+      "declarations": [
+        {
+          "name": "PC3084.FullChainWindow.extended_engineered_chain_gibbs_exact",
+          "kind": "theorem",
+          "line": 18
+        },
+        {
+          "name": "PC3084.FullChainWindow.full_chain_profile",
+          "kind": "theorem",
+          "line": 34
+        },
+        {
+          "name": "PC3084.FullChainWindow.fullSpinCorrelator_profile",
+          "kind": "theorem",
+          "line": 55
+        },
+        {
+          "name": "PC3084.FullChainWindow.fullSpinCorrelator_window",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.FullChainWindow.fullSpinCorrelator_rate_exceeds_thermal_coefficient",
+          "kind": "theorem",
+          "line": 64
+        }
+      ]
+    },
+    {
+      "name": "TraceBound",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-general-response/thermal_identity/TraceBound.lean",
+      "source_sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e",
+      "declarations": [
+        {
+          "name": "PC3084.TraceBound.hsSq_nonneg",
+          "kind": "lemma",
+          "line": 25
+        },
+        {
+          "name": "PC3084.TraceBound.hsSq_eq_sum",
+          "kind": "lemma",
+          "line": 29
+        },
+        {
+          "name": "PC3084.TraceBound.hsSq_conjTranspose",
+          "kind": "lemma",
+          "line": 44
+        },
+        {
+          "name": "PC3084.TraceBound.hsSq_mul_le",
+          "kind": "lemma",
+          "line": 48
+        },
+        {
+          "name": "PC3084.TraceBound.hsSq_mul_right_le",
+          "kind": "lemma",
+          "line": 59
+        },
+        {
+          "name": "PC3084.TraceBound.re_trace_inner_le",
+          "kind": "lemma",
+          "line": 67
+        },
+        {
+          "name": "PC3084.TraceBound.regularized_trace_le",
+          "kind": "theorem",
+          "line": 84
+        },
+        {
+          "name": "PC3084.TraceBound.normalized_regularized_trace_le",
+          "kind": "theorem",
+          "line": 99
+        },
+        {
+          "name": "PC3084.TraceBound.density_regularized_trace_le",
+          "kind": "theorem",
+          "line": 106
+        }
+      ]
+    },
+    {
+      "name": "DensityCAR",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/DensityCAR.lean",
+      "source_sha256": "a8fd7e32086ca895221f73fbdde3892ccc212441bdb9937c6a387d2aada3ace2",
+      "declarations": [
+        {
+          "name": "PC3084.CollectiveDensity.linearAnnihilator_anti",
+          "kind": "lemma",
+          "line": 28
+        },
+        {
+          "name": "PC3084.CollectiveDensity.linearAnnihilator_mixed",
+          "kind": "lemma",
+          "line": 35
+        },
+        {
+          "name": "PC3084.CollectiveDensity.linearAnnihilator_star",
+          "kind": "lemma",
+          "line": 43
+        },
+        {
+          "name": "PC3084.CollectiveDensity.linearAnnihilator_car",
+          "kind": "theorem",
+          "line": 47
+        },
+        {
+          "name": "PC3084.CollectiveDensity.car_contraction",
+          "kind": "theorem",
+          "line": 57
+        },
+        {
+          "name": "PC3084.CollectiveDensity.linearAnnihilator_norm_le",
+          "kind": "theorem",
+          "line": 69
+        },
+        {
+          "name": "PC3084.CollectiveDensity.annihilator_norm_le",
+          "kind": "theorem",
+          "line": 74
+        },
+        {
+          "name": "PC3084.CollectiveDensity.occupation_comm_annihilator",
+          "kind": "lemma",
+          "line": 81
+        },
+        {
+          "name": "PC3084.CollectiveDensity.occupation_comm_creator",
+          "kind": "lemma",
+          "line": 92
+        },
+        {
+          "name": "PC3084.CollectiveDensity.occupation_commutator_identity",
+          "kind": "theorem",
+          "line": 104
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityCommutator_identity",
+          "kind": "theorem",
+          "line": 116
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityCommutator_norm_le",
+          "kind": "theorem",
+          "line": 128
+        },
+        {
+          "name": "PC3084.CollectiveDensity.sum_densityCommutator_norm_sq_le",
+          "kind": "theorem",
+          "line": 157
+        }
+      ]
+    },
+    {
+      "name": "DensityDynamics",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/DensityDynamics.lean",
+      "source_sha256": "6f1081ac8e2c35ccd94e6f91eb188c10e7c0ea692b0a688db08a9cea024b8b9e",
+      "declarations": [
+        {
+          "name": "PC3084.CollectiveDensity.occupation_onSite",
+          "kind": "lemma",
+          "line": 13
+        },
+        {
+          "name": "PC3084.CollectiveDensity.oneQubit_density",
+          "kind": "lemma",
+          "line": 24
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityOf_annihilator",
+          "kind": "theorem",
+          "line": 30
+        },
+        {
+          "name": "PC3084.CollectiveDensity.secondQuantized_isHermitian",
+          "kind": "theorem",
+          "line": 38
+        },
+        {
+          "name": "PC3084.CollectiveDensity.timeEvolution_one",
+          "kind": "lemma",
+          "line": 47
+        },
+        {
+          "name": "PC3084.CollectiveDensity.timeEvolution_mul",
+          "kind": "lemma",
+          "line": 51
+        },
+        {
+          "name": "PC3084.CollectiveDensity.timeEvolution_smul",
+          "kind": "lemma",
+          "line": 63
+        },
+        {
+          "name": "PC3084.CollectiveDensity.timeEvolution_sub",
+          "kind": "lemma",
+          "line": 68
+        },
+        {
+          "name": "PC3084.CollectiveDensity.timeEvolution_densityOf",
+          "kind": "theorem",
+          "line": 73
+        },
+        {
+          "name": "PC3084.CollectiveDensity.propagator_mul_star",
+          "kind": "theorem",
+          "line": 83
+        },
+        {
+          "name": "PC3084.CollectiveDensity.row_norm_sq_of_mul_star",
+          "kind": "lemma",
+          "line": 92
+        },
+        {
+          "name": "PC3084.CollectiveDensity.propagator_row_normalized",
+          "kind": "theorem",
+          "line": 103
+        },
+        {
+          "name": "PC3084.CollectiveDensity.quadratic_density_evolution",
+          "kind": "theorem",
+          "line": 109
+        },
+        {
+          "name": "PC3084.CollectiveDensity.physicalDensityCommutator_eq",
+          "kind": "theorem",
+          "line": 123
+        },
+        {
+          "name": "PC3084.CollectiveDensity.quadratic_density_collective_norm_bound",
+          "kind": "theorem",
+          "line": 135
+        }
+      ]
+    },
+    {
+      "name": "CollectiveDensity",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/CollectiveDensity.lean",
+      "source_sha256": "b9a9bae099b05dfa1cbc54cfaab9dc4b7b799ee82778f16567823cee33d5b031",
+      "declarations": [
+        {
+          "name": "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le",
+          "kind": "theorem",
+          "line": 21
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityResponse_le_transition_probability",
+          "kind": "theorem",
+          "line": 32
+        },
+        {
+          "name": "PC3084.CollectiveDensity.normalized_factor_collective_bound",
+          "kind": "theorem",
+          "line": 46
+        },
+        {
+          "name": "PC3084.CollectiveDensity.quadratic_density_all_targets_bound",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.CollectiveDensity.quadratic_density_average_bound",
+          "kind": "theorem",
+          "line": 72
+        }
+      ]
+    },
+    {
+      "name": "QuadratureStrengthening",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/QuadratureStrengthening.lean",
+      "source_sha256": "85e5d0f1991e4f4f6e9a2544eb16b2680c6d3c4b030a17daca197afe372b3a41",
+      "declarations": [
+        {
+          "name": "PC3084.CollectiveDensity.star_mul_eq_norm_sq",
+          "kind": "lemma",
+          "line": 17
+        },
+        {
+          "name": "PC3084.CollectiveDensity.mul_star_eq_norm_sq",
+          "kind": "lemma",
+          "line": 21
+        },
+        {
+          "name": "PC3084.CollectiveDensity.pair_quadrature_norm",
+          "kind": "lemma",
+          "line": 24
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityOf_factorization",
+          "kind": "lemma",
+          "line": 43
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityOf_isHermitian",
+          "kind": "lemma",
+          "line": 60
+        },
+        {
+          "name": "PC3084.CollectiveDensity.annihilator_density_comm",
+          "kind": "lemma",
+          "line": 65
+        },
+        {
+          "name": "PC3084.CollectiveDensity.creator_density_comm",
+          "kind": "lemma",
+          "line": 79
+        },
+        {
+          "name": "PC3084.CollectiveDensity.quadrature_density_comm_norms",
+          "kind": "lemma",
+          "line": 89
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityCommutator_norm_le_four",
+          "kind": "theorem",
+          "line": 118
+        },
+        {
+          "name": "PC3084.CollectiveDensity.annihilator_sq_zero",
+          "kind": "lemma",
+          "line": 145
+        },
+        {
+          "name": "PC3084.CollectiveDensity.linearAnnihilator_sq_zero",
+          "kind": "lemma",
+          "line": 151
+        },
+        {
+          "name": "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le_four",
+          "kind": "theorem",
+          "line": 165
+        },
+        {
+          "name": "PC3084.CollectiveDensity.densityResponse_le_sixteen_transition_probability",
+          "kind": "theorem",
+          "line": 179
+        },
+        {
+          "name": "PC3084.CollectiveDensity.quadratic_density_all_targets_bound_sixteen",
+          "kind": "theorem",
+          "line": 193
+        },
+        {
+          "name": "PC3084.CollectiveDensity.quadratic_density_average_bound_sixteen",
+          "kind": "theorem",
+          "line": 204
+        }
+      ]
+    },
+    {
+      "name": "MajoranaAlgebra",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/MajoranaAlgebra.lean",
+      "source_sha256": "dccfef530fbdb0e4b8018da153d735d8df58c7cee131e26ccb0a3ceb997366dd",
+      "declarations": [
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaField",
+          "kind": "def",
+          "line": 13
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.realPairing",
+          "kind": "def",
+          "line": 16
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaField_isHermitian",
+          "kind": "theorem",
+          "line": 19
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaField_norm",
+          "kind": "theorem",
+          "line": 24
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.linearAnnihilator_anti_pair",
+          "kind": "lemma",
+          "line": 32
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.linearAnnihilator_mixed_pair",
+          "kind": "lemma",
+          "line": 41
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.mixed_pair_real",
+          "kind": "lemma",
+          "line": 50
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaField_car",
+          "kind": "theorem",
+          "line": 64
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaField_sq",
+          "kind": "theorem",
+          "line": 89
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaBilinear",
+          "kind": "def",
+          "line": 100
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaBilinear_isHermitian",
+          "kind": "theorem",
+          "line": 103
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaBilinear_sq",
+          "kind": "theorem",
+          "line": 115
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaField_density_comm_norm",
+          "kind": "theorem",
+          "line": 136
+        }
+      ]
+    },
+    {
+      "name": "FiniteDegreeBound",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/FiniteDegreeBound.lean",
+      "source_sha256": "3cbc2560706d6dfd4116f625fa8685429b399e5d3b7c97bcfb9ef2b33675f932",
+      "declarations": [
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaProduct",
+          "kind": "def",
+          "line": 14
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.phasedMajoranaProduct",
+          "kind": "def",
+          "line": 18
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaProduct_norm_le",
+          "kind": "theorem",
+          "line": 21
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.comm_product",
+          "kind": "lemma",
+          "line": 34
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaProduct_comm_norm_le",
+          "kind": "theorem",
+          "line": 39
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaProduct_collective_norm_bound",
+          "kind": "theorem",
+          "line": 67
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.phasedMajoranaProduct_collective_norm_bound",
+          "kind": "theorem",
+          "line": 86
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.sourceDensityResponse",
+          "kind": "def",
+          "line": 95
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.finite_degree_all_state_bound",
+          "kind": "theorem",
+          "line": 101
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.finite_degree_average_bound",
+          "kind": "theorem",
+          "line": 113
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.even_degree_all_state_bound",
+          "kind": "theorem",
+          "line": 121
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaProduct_two",
+          "kind": "lemma",
+          "line": 129
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majorana_bilinear_all_state_bound",
+          "kind": "theorem",
+          "line": 134
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.orthonormal_bilinear_observable_and_bound",
+          "kind": "theorem",
+          "line": 149
+        }
+      ]
+    },
+    {
+      "name": "OrthogonalSource",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/OrthogonalSource.lean",
+      "source_sha256": "b957aa6e73b8ebbbf26711e0aebffffc8dced50aabc239a35ecd8f0cc8db0fd1",
+      "declarations": [
+        {
+          "name": "PC3084.MajoranaCompletion.MajoranaCoordinates",
+          "kind": "abbrev",
+          "line": 14
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.encodeCoordinates",
+          "kind": "def",
+          "line": 17
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.encodeCoordinates_norm_sq",
+          "kind": "lemma",
+          "line": 20
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.encodeCoordinates_norm_sum",
+          "kind": "theorem",
+          "line": 25
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.encodeCoordinates_realPairing",
+          "kind": "theorem",
+          "line": 29
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.orthogonal_row_normalized",
+          "kind": "theorem",
+          "line": 37
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.orthogonal_rows_realPairing",
+          "kind": "theorem",
+          "line": 45
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.rotatedSource",
+          "kind": "def",
+          "line": 53
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.orthogonal_source_all_state_bound",
+          "kind": "theorem",
+          "line": 60
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.orthogonal_source_average_bound",
+          "kind": "theorem",
+          "line": 71
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.coordinateBasis",
+          "kind": "def",
+          "line": 80
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.encode_basis_zero",
+          "kind": "lemma",
+          "line": 83
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.encode_basis_one",
+          "kind": "lemma",
+          "line": 92
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.linearAnnihilator_basis",
+          "kind": "lemma",
+          "line": 101
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.coordinate_pair_is_onSite_Z",
+          "kind": "theorem",
+          "line": 107
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.identity_rotation_is_onSite_Z",
+          "kind": "theorem",
+          "line": 122
+        }
+      ]
+    },
+    {
+      "name": "StaticQuadraticDynamics",
+      "source": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/StaticQuadraticDynamics.lean",
+      "source_sha256": "79fc6e596a6d5c8fa23c2a470a6f9aef9024d64043652f448d2adac5049e068d",
+      "declarations": [
+        {
+          "name": "PC3084.MajoranaCompletion.basisMajorana",
+          "kind": "def",
+          "line": 15
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.coordinateBasis_realPairing",
+          "kind": "lemma",
+          "line": 18
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.basisMajorana_isHermitian",
+          "kind": "lemma",
+          "line": 27
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.basisMajorana_car",
+          "kind": "lemma",
+          "line": 30
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.basisMajorana_quadratic_comm",
+          "kind": "lemma",
+          "line": 36
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaHamiltonian",
+          "kind": "def",
+          "line": 49
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.skew_entry",
+          "kind": "lemma",
+          "line": 53
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaHamiltonian_isHermitian",
+          "kind": "theorem",
+          "line": 58
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.majoranaHamiltonian_commutator",
+          "kind": "theorem",
+          "line": 75
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.complexifyMatrix",
+          "kind": "def",
+          "line": 110
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.complexifyMatrix_continuous",
+          "kind": "lemma",
+          "line": 126
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.exp_complexifyMatrix",
+          "kind": "theorem",
+          "line": 131
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.realMajoranaPropagator",
+          "kind": "def",
+          "line": 137
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.realMajoranaPropagator_orthogonal",
+          "kind": "theorem",
+          "line": 142
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.basisMajorana_zero",
+          "kind": "lemma",
+          "line": 151
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.basisMajorana_one",
+          "kind": "lemma",
+          "line": 155
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.field_coordinates_expansion",
+          "kind": "theorem",
+          "line": 159
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.basisMajorana_timeEvolution",
+          "kind": "theorem",
+          "line": 173
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.static_density_evolution",
+          "kind": "theorem",
+          "line": 197
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.static_quadratic_all_state_bound",
+          "kind": "theorem",
+          "line": 211
+        },
+        {
+          "name": "PC3084.MajoranaCompletion.static_quadratic_average_bound",
+          "kind": "theorem",
+          "line": 222
+        }
+      ]
+    }
+  ]
+}

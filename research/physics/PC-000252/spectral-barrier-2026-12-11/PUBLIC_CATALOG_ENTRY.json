@@ -1,0 +1,67 @@
+{
+  "source_repository": "OpenRSI-Foundation/openrsi-physics",
+  "source_commit": "ad3b4bbf2bda0bf6ddfcd244c38c269f23b724f5",
+  "source_path": "data/commons_founding.json",
+  "source_url": "https://github.com/OpenRSI-Foundation/openrsi-physics/blob/ad3b4bbf2bda0bf6ddfcd244c38c269f23b724f5/data/commons_founding.json",
+  "source_snapshot_sha256": "2d692a1d84c2ae1e0c6127eb5cfc5fe662e91e6138283e2b4199bbe972960738",
+  "source_snapshot_generated": "2026-12-04T11:44:02Z",
+  "source_license_notice": "Statements are original text by Physics Commons; Wikipedia-derived material CC BY-SA 4.0.",
+  "selection": "The complete public PC-000252 entry, extracted without altering its fields. Other catalog entries are omitted.",
+  "entry": {
+    "id": "PC-000252",
+    "no": 252,
+    "title": "Thermal self-correction in the three-dimensional Bacon–Shor Hamiltonian",
+    "summary": "Does the cubic Bacon-Shor qubit model passively store an encoded qubit at low nonzero temperature for times growing unboundedly with size?",
+    "statement": "Place qubits on an odd-sided cubic box. The Bacon–Shor gauge Hamiltonian is the negative sum of nearest-neighbor XX couplings on edges in the xy planes and ZZ couplings on edges in the yz planes, with a fixed positive coupling strength. Its gauge algebra leaves a logical qubit with anticommuting Pauli operators supported on planes. Does this specific system preserve an arbitrary state of the logical qubit for a time growing without bound with box size at sufficiently low fixed positive temperature, under local thermal noise and with recovery allowed at readout?",
+    "field": "quantum_information",
+    "sub": "error-correction-and-magic-states",
+    "also": [
+      "condensed_matter",
+      "statistical"
+    ],
+    "tags": [
+      "Bacon–Shor code",
+      "quantum compass model",
+      "thermal stability",
+      "subsystem codes"
+    ],
+    "type": "conjecture",
+    "status": "open",
+    "recently_solved": false,
+    "year": 2005,
+    "evidence": "E3",
+    "tier": "open_problem",
+    "checked": "2026-11-29",
+    "sources": [
+      {
+        "venue": "Phys. Rev. A (journal version, 2006)",
+        "year": 2005,
+        "url": "https://arxiv.org/pdf/quant-ph/0506023",
+        "role": "posed"
+      },
+      {
+        "title": "Self-correcting quantum code | Error Correction Zoo",
+        "venue": "Error Correction Zoo",
+        "year": 2026,
+        "url": "https://errorcorrectionzoo.org/c/self_correct",
+        "role": "restated as open"
+      },
+      {
+        "venue": "Phys. Rev. Research",
+        "year": 2024,
+        "url": "https://arxiv.org/pdf/2305.06389",
+        "role": "restated as open"
+      },
+      {
+        "title": "Quantum memories at finite temperature",
+        "venue": "Reviews of Modern Physics",
+        "year": 2016,
+        "url": "https://doi.org/10.1103/revmodphys.88.045005",
+        "role": "survey"
+      }
+    ],
+    "verification": "checker",
+    "checker": "checker for a scoped milestone",
+    "checker_scope": "Certified enclosure of the minimum spectral barrier for one logical Z channel on the open 3×3×3 Bacon–Shor cube, with single-site Z transitions between the lowest energies of the X-plane parity sectors."
+  }
+}

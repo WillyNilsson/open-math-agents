@@ -1,0 +1,1701 @@
+{
+  "scope": "Sharp finite-matrix Gibbs moment and unitary commutator-norm bounds",
+  "actual_matrix_exponential_gibbs_density": true,
+  "canonical_positive_square_root": true,
+  "arbitrary_hermitian_hamiltonian": true,
+  "arbitrary_complex_probe_for_moment_bound": true,
+  "unitary_probe_for_operator_norm_bound": true,
+  "all_finite_real_inverse_temperatures": true,
+  "arbitrary_nonzero_finite_dimension": true,
+  "spectral_transport_derived": true,
+  "normalization_derived": true,
+  "two_level_operator_norm_and_moment_saturation": true,
+  "zero_response_case_included_with_total_real_division": true,
+  "threads": 1,
+  "runner_sha256": "cc10cf752e25390e6c13f7c0eff2be685df512573f3e0a3c71003650be6b943f",
+  "source_order": [
+    "TraceBound",
+    "ThermalScalar",
+    "ThermalGibbs",
+    "DiagonalThermalMatrix",
+    "UnitaryThermalMatrix",
+    "GibbsMatrixBound",
+    "ThermalUnitaryBound",
+    "ThermalMatrixSharpness"
+  ],
+  "modules": [
+    {
+      "module": "TraceBound",
+      "role": "published dependency",
+      "exit_code": 0,
+      "seconds": 3.38,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/dependencies/TraceBound.lean"
+      ],
+      "source_sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0"
+    },
+    {
+      "module": "ThermalScalar",
+      "role": "scalar dependency",
+      "exit_code": 0,
+      "seconds": 5.587,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_formal/ThermalScalar.lean"
+      ],
+      "source_sha256": "c31056545ccf60a891a975945902a9da989464b29053a9dc88bfceee60eebecd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c"
+    },
+    {
+      "module": "ThermalGibbs",
+      "role": "scalar dependency",
+      "exit_code": 0,
+      "seconds": 5.283,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_formal/ThermalGibbs.lean"
+      ],
+      "source_sha256": "a45f7ac0c724c9fa1db90d066942bb0d93ce1da9d84b7a7a4dbd47a8590691db",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612"
+    },
+    {
+      "module": "DiagonalThermalMatrix",
+      "role": "matrix bridge",
+      "exit_code": 0,
+      "seconds": 2.88,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/DiagonalThermalMatrix.lean"
+      ],
+      "source_sha256": "376d46c07ec1dc85034d550b080b2fdff9fb38ee81390384787a453e7eb38179",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305"
+    },
+    {
+      "module": "UnitaryThermalMatrix",
+      "role": "matrix bridge",
+      "exit_code": 0,
+      "seconds": 2.673,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/UnitaryThermalMatrix.lean"
+      ],
+      "source_sha256": "2b559663f7abf7c6ffee6e3738ccebb6b982bf2bec370436f64e1baa04ad449c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243"
+    },
+    {
+      "module": "GibbsMatrixBound",
+      "role": "matrix bridge",
+      "exit_code": 0,
+      "seconds": 5.789,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/GibbsMatrixBound.lean"
+      ],
+      "source_sha256": "a19383ea305565f96ebb8d5d95616e2890b3899eb4fbc14b8a19a78ccace4a06",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce"
+    },
+    {
+      "module": "ThermalUnitaryBound",
+      "role": "matrix bridge",
+      "exit_code": 0,
+      "seconds": 4.331,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/ThermalUnitaryBound.lean"
+      ],
+      "source_sha256": "76543ffbcdb304874caa8441e6a92f1c0f576a28fbeb82a22f76b716cda204cd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd"
+    },
+    {
+      "module": "ThermalMatrixSharpness",
+      "role": "matrix bridge",
+      "exit_code": 0,
+      "seconds": 4.933,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/ThermalMatrixSharpness.lean"
+      ],
+      "source_sha256": "3cb14ec240f4117aee1f4b879060e2664dcd3131d6b1a3e354c53576738c66cb",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warning_count": 0,
+      "olean_sha256": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10"
+    },
+    {
+      "module": "ThermalMatrixAxiomAudit",
+      "role": "complete declaration axiom audit",
+      "exit_code": 0,
+      "seconds": 4.3,
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean",
+        "/workspace/scratch/08c677675b19/round5/thermal_matrix/ThermalMatrixAxiomAudit.lean"
+      ],
+      "source_sha256": "0289861bffdb26c90755e525ea4575b210570975ba6179dcbbc6c37bb61bdad3",
+      "log_sha256": "6fd91d0e4e7d5974f91a4932e1b36b409b3dcaab7069c6f0fb887bf5fc07b096",
+      "warning_count": 0,
+      "olean_sha256": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5"
+    }
+  ],
+  "passed": true,
+  "declaration_inventory": {
+    "TraceBound": [
+      {
+        "name": "PC3084.TraceBound.hsSq",
+        "kind": "def",
+        "line": 22
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_nonneg",
+        "kind": "lemma",
+        "line": 25
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_eq_sum",
+        "kind": "lemma",
+        "line": 29
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_conjTranspose",
+        "kind": "lemma",
+        "line": 44
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_mul_le",
+        "kind": "lemma",
+        "line": 48
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_mul_right_le",
+        "kind": "lemma",
+        "line": 59
+      },
+      {
+        "name": "PC3084.TraceBound.re_trace_inner_le",
+        "kind": "lemma",
+        "line": 67
+      },
+      {
+        "name": "PC3084.TraceBound.regularized_trace_le",
+        "kind": "theorem",
+        "line": 84
+      },
+      {
+        "name": "PC3084.TraceBound.normalized_regularized_trace_le",
+        "kind": "theorem",
+        "line": 99
+      },
+      {
+        "name": "PC3084.TraceBound.density_regularized_trace_le",
+        "kind": "theorem",
+        "line": 106
+      }
+    ],
+    "ThermalScalar": [
+      {
+        "name": "ThermalOverlap.thermalFactor",
+        "kind": "def",
+        "line": 19
+      },
+      {
+        "name": "ThermalOverlap.curvatureNumerator",
+        "kind": "def",
+        "line": 21
+      },
+      {
+        "name": "ThermalOverlap.hasDerivAt_curvatureNumerator",
+        "kind": "lemma",
+        "line": 24
+      },
+      {
+        "name": "ThermalOverlap.curvatureNumerator_nonneg",
+        "kind": "lemma",
+        "line": 33
+      },
+      {
+        "name": "ThermalOverlap.continuous_thermalFactor",
+        "kind": "lemma",
+        "line": 49
+      },
+      {
+        "name": "ThermalOverlap.thermalFactorDeriv",
+        "kind": "def",
+        "line": 54
+      },
+      {
+        "name": "ThermalOverlap.thermalFactorSecond",
+        "kind": "def",
+        "line": 58
+      },
+      {
+        "name": "ThermalOverlap.hasDerivAt_thermalFactor",
+        "kind": "lemma",
+        "line": 62
+      },
+      {
+        "name": "ThermalOverlap.hasDerivAt_thermalFactorDeriv",
+        "kind": "lemma",
+        "line": 71
+      },
+      {
+        "name": "ThermalOverlap.convexOn_thermalFactor",
+        "kind": "theorem",
+        "line": 84
+      },
+      {
+        "name": "ThermalOverlap.thermalFactor_sq",
+        "kind": "lemma",
+        "line": 98
+      },
+      {
+        "name": "ThermalOverlap.finite_spectral_moment_bound",
+        "kind": "theorem",
+        "line": 102
+      },
+      {
+        "name": "ThermalOverlap.finite_spectral_upper_bound",
+        "kind": "theorem",
+        "line": 119
+      },
+      {
+        "name": "ThermalOverlap.antitoneOn_thermalFactor",
+        "kind": "theorem",
+        "line": 126
+      },
+      {
+        "name": "ThermalOverlap.normalized_spectral_moment_bound",
+        "kind": "theorem",
+        "line": 133
+      },
+      {
+        "name": "ThermalOverlap.normalized_spectral_norm_bound",
+        "kind": "theorem",
+        "line": 139
+      },
+      {
+        "name": "ThermalOverlap.finite_spectral_constant_gap",
+        "kind": "theorem",
+        "line": 149
+      }
+    ],
+    "ThermalGibbs": [
+      {
+        "name": "ThermalOverlap.exp_midpoint_cosh",
+        "kind": "lemma",
+        "line": 17
+      },
+      {
+        "name": "ThermalOverlap.sqrt_exp",
+        "kind": "lemma",
+        "line": 25
+      },
+      {
+        "name": "ThermalOverlap.sqrt_boltzmann_pair",
+        "kind": "lemma",
+        "line": 31
+      },
+      {
+        "name": "ThermalOverlap.gibbs_pair_identity",
+        "kind": "lemma",
+        "line": 40
+      },
+      {
+        "name": "ThermalOverlap.partition",
+        "kind": "def",
+        "line": 50
+      },
+      {
+        "name": "ThermalOverlap.partition_pos",
+        "kind": "lemma",
+        "line": 52
+      },
+      {
+        "name": "ThermalOverlap.gibbsProbability",
+        "kind": "def",
+        "line": 58
+      },
+      {
+        "name": "ThermalOverlap.gibbsProbability_pos",
+        "kind": "lemma",
+        "line": 61
+      },
+      {
+        "name": "ThermalOverlap.sum_gibbsProbability",
+        "kind": "lemma",
+        "line": 65
+      },
+      {
+        "name": "ThermalOverlap.gap",
+        "kind": "def",
+        "line": 70
+      },
+      {
+        "name": "ThermalOverlap.gibbsWeight",
+        "kind": "def",
+        "line": 72
+      },
+      {
+        "name": "ThermalOverlap.symmetricMass",
+        "kind": "def",
+        "line": 75
+      },
+      {
+        "name": "ThermalOverlap.energyMoment",
+        "kind": "def",
+        "line": 78
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap",
+        "kind": "def",
+        "line": 81
+      },
+      {
+        "name": "ThermalOverlap.gibbsWeight_nonneg",
+        "kind": "lemma",
+        "line": 85
+      },
+      {
+        "name": "ThermalOverlap.energyMoment_nonneg",
+        "kind": "lemma",
+        "line": 92
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_spectral",
+        "kind": "theorem",
+        "line": 97
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_upper",
+        "kind": "theorem",
+        "line": 114
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_moment_lower",
+        "kind": "theorem",
+        "line": 120
+      },
+      {
+        "name": "ThermalOverlap.symmetricMass_pos_of_pos",
+        "kind": "lemma",
+        "line": 146
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_nonneg",
+        "kind": "lemma",
+        "line": 158
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_of_moment_le",
+        "kind": "theorem",
+        "line": 166
+      },
+      {
+        "name": "ThermalOverlap.gibbsOverlap_normalized_of_moment_le",
+        "kind": "theorem",
+        "line": 185
+      },
+      {
+        "name": "ThermalOverlap.twoLevelEnergy",
+        "kind": "def",
+        "line": 192
+      },
+      {
+        "name": "ThermalOverlap.swapIntensity",
+        "kind": "def",
+        "line": 194
+      },
+      {
+        "name": "ThermalOverlap.swapIntensity_nonneg",
+        "kind": "lemma",
+        "line": 196
+      },
+      {
+        "name": "ThermalOverlap.twoLevel_symmetricMass",
+        "kind": "theorem",
+        "line": 200
+      },
+      {
+        "name": "ThermalOverlap.twoLevel_energyMoment",
+        "kind": "theorem",
+        "line": 210
+      },
+      {
+        "name": "ThermalOverlap.twoLevel_exact_overlap",
+        "kind": "theorem",
+        "line": 226
+      },
+      {
+        "name": "ThermalOverlap.zero_intensity",
+        "kind": "theorem",
+        "line": 243
+      },
+      {
+        "name": "ThermalOverlap.symmetricMass_eq_zero_iff",
+        "kind": "theorem",
+        "line": 249
+      }
+    ],
+    "DiagonalThermalMatrix": [
+      {
+        "name": "ThermalMatrix.realDiagonal",
+        "kind": "def",
+        "line": 17
+      },
+      {
+        "name": "ThermalMatrix.diagonalHalf",
+        "kind": "def",
+        "line": 19
+      },
+      {
+        "name": "ThermalMatrix.regularizedTrace",
+        "kind": "def",
+        "line": 21
+      },
+      {
+        "name": "ThermalMatrix.symmetricResponse",
+        "kind": "def",
+        "line": 23
+      },
+      {
+        "name": "ThermalMatrix.commutator",
+        "kind": "def",
+        "line": 25
+      },
+      {
+        "name": "ThermalMatrix.commutatorMoment",
+        "kind": "def",
+        "line": 27
+      },
+      {
+        "name": "ThermalMatrix.intensity",
+        "kind": "def",
+        "line": 29
+      },
+      {
+        "name": "ThermalMatrix.intensity_nonneg",
+        "kind": "lemma",
+        "line": 32
+      },
+      {
+        "name": "ThermalMatrix.scalar_weighted_conj_mul",
+        "kind": "lemma",
+        "line": 35
+      },
+      {
+        "name": "ThermalMatrix.regularized_realDiagonal",
+        "kind": "theorem",
+        "line": 46
+      },
+      {
+        "name": "ThermalMatrix.hsSq_realDiagonal_mul",
+        "kind": "theorem",
+        "line": 66
+      },
+      {
+        "name": "ThermalMatrix.hsSq_mul_realDiagonal",
+        "kind": "theorem",
+        "line": 72
+      },
+      {
+        "name": "ThermalMatrix.regularized_diagonalHalf",
+        "kind": "theorem",
+        "line": 83
+      },
+      {
+        "name": "ThermalMatrix.symmetricResponse_diagonalHalf",
+        "kind": "theorem",
+        "line": 88
+      },
+      {
+        "name": "ThermalMatrix.commutator_realDiagonal_apply",
+        "kind": "theorem",
+        "line": 100
+      },
+      {
+        "name": "ThermalMatrix.intensity_diagonal_commutator",
+        "kind": "theorem",
+        "line": 106
+      },
+      {
+        "name": "ThermalMatrix.commutatorMoment_diagonal",
+        "kind": "theorem",
+        "line": 112
+      },
+      {
+        "name": "ThermalMatrix.realDiagonal_posSemidef",
+        "kind": "theorem",
+        "line": 125
+      },
+      {
+        "name": "ThermalMatrix.diagonalHalf_mul_self",
+        "kind": "theorem",
+        "line": 132
+      },
+      {
+        "name": "ThermalMatrix.sqrt_realDiagonal",
+        "kind": "theorem",
+        "line": 140
+      },
+      {
+        "name": "ThermalMatrix.trace_realDiagonal",
+        "kind": "theorem",
+        "line": 146
+      },
+      {
+        "name": "ThermalMatrix.exp_realDiagonal",
+        "kind": "theorem",
+        "line": 150
+      },
+      {
+        "name": "ThermalMatrix.realDiagonal_real_smul",
+        "kind": "theorem",
+        "line": 159
+      }
+    ],
+    "UnitaryThermalMatrix": [
+      {
+        "name": "ThermalMatrix.conjugate",
+        "kind": "def",
+        "line": 15
+      },
+      {
+        "name": "ThermalMatrix.trace_conjugate",
+        "kind": "theorem",
+        "line": 19
+      },
+      {
+        "name": "ThermalMatrix.hsSq_conjugate",
+        "kind": "theorem",
+        "line": 24
+      },
+      {
+        "name": "ThermalMatrix.regularizedTrace_conjugate",
+        "kind": "theorem",
+        "line": 30
+      },
+      {
+        "name": "ThermalMatrix.symmetricResponse_conjugate",
+        "kind": "theorem",
+        "line": 37
+      },
+      {
+        "name": "ThermalMatrix.commutator_conjugate",
+        "kind": "theorem",
+        "line": 42
+      },
+      {
+        "name": "ThermalMatrix.commutatorMoment_conjugate",
+        "kind": "theorem",
+        "line": 46
+      },
+      {
+        "name": "ThermalMatrix.conjugate_continuous",
+        "kind": "theorem",
+        "line": 52
+      },
+      {
+        "name": "ThermalMatrix.exp_conjugate",
+        "kind": "theorem",
+        "line": 57
+      },
+      {
+        "name": "ThermalMatrix.conjugate_posSemidef",
+        "kind": "theorem",
+        "line": 61
+      }
+    ],
+    "GibbsMatrixBound": [
+      {
+        "name": "ThermalMatrix.matrixPartition",
+        "kind": "def",
+        "line": 16
+      },
+      {
+        "name": "ThermalMatrix.matrixGibbsDensity",
+        "kind": "def",
+        "line": 19
+      },
+      {
+        "name": "ThermalMatrix.matrixHalfGibbs",
+        "kind": "def",
+        "line": 22
+      },
+      {
+        "name": "ThermalMatrix.matrixPartition_diagonal",
+        "kind": "theorem",
+        "line": 26
+      },
+      {
+        "name": "ThermalMatrix.matrixGibbsDensity_diagonal",
+        "kind": "theorem",
+        "line": 32
+      },
+      {
+        "name": "ThermalMatrix.matrixHalfGibbs_diagonal",
+        "kind": "theorem",
+        "line": 41
+      },
+      {
+        "name": "ThermalMatrix.matrixPartition_conjugate",
+        "kind": "theorem",
+        "line": 55
+      },
+      {
+        "name": "ThermalMatrix.matrixGibbsDensity_conjugate",
+        "kind": "theorem",
+        "line": 60
+      },
+      {
+        "name": "ThermalMatrix.matrixHalfGibbs_conjugate",
+        "kind": "theorem",
+        "line": 65
+      },
+      {
+        "name": "ThermalMatrix.matrixPartition_spectral",
+        "kind": "theorem",
+        "line": 70
+      },
+      {
+        "name": "ThermalMatrix.matrixPartition_pos",
+        "kind": "theorem",
+        "line": 79
+      },
+      {
+        "name": "ThermalMatrix.matrixGibbsDensity_spectral",
+        "kind": "theorem",
+        "line": 84
+      },
+      {
+        "name": "ThermalMatrix.matrixHalfGibbs_spectral",
+        "kind": "theorem",
+        "line": 94
+      },
+      {
+        "name": "ThermalMatrix.matrixGibbsDensity_posSemidef",
+        "kind": "theorem",
+        "line": 106
+      },
+      {
+        "name": "ThermalMatrix.matrixGibbsDensity_trace_one",
+        "kind": "theorem",
+        "line": 112
+      },
+      {
+        "name": "ThermalMatrix.matrixHalfGibbs_eq_sqrt",
+        "kind": "theorem",
+        "line": 118
+      },
+      {
+        "name": "ThermalMatrix.diagonal_symmetricResponse",
+        "kind": "theorem",
+        "line": 129
+      },
+      {
+        "name": "ThermalMatrix.diagonal_regularizedTrace",
+        "kind": "theorem",
+        "line": 137
+      },
+      {
+        "name": "ThermalMatrix.diagonal_commutatorMoment",
+        "kind": "theorem",
+        "line": 143
+      },
+      {
+        "name": "ThermalMatrix.diagonal_gibbs_moment_lower",
+        "kind": "theorem",
+        "line": 150
+      },
+      {
+        "name": "ThermalMatrix.diagonal_gibbs_upper",
+        "kind": "theorem",
+        "line": 161
+      },
+      {
+        "name": "ThermalMatrix.energyBasisProbe",
+        "kind": "def",
+        "line": 167
+      },
+      {
+        "name": "ThermalMatrix.matrix_spectral_responses",
+        "kind": "theorem",
+        "line": 171
+      },
+      {
+        "name": "ThermalMatrix.symmetricResponse_nonneg",
+        "kind": "theorem",
+        "line": 200
+      },
+      {
+        "name": "ThermalMatrix.matrix_regularizedTrace_nonneg",
+        "kind": "theorem",
+        "line": 203
+      },
+      {
+        "name": "ThermalMatrix.matrix_gibbs_upper",
+        "kind": "theorem",
+        "line": 211
+      },
+      {
+        "name": "ThermalMatrix.matrix_gibbs_moment_lower_of_pos",
+        "kind": "theorem",
+        "line": 218
+      },
+      {
+        "name": "ThermalMatrix.matrix_gibbs_moment_lower",
+        "kind": "theorem",
+        "line": 231
+      },
+      {
+        "name": "ThermalMatrix.gibbs_matrix_overlap_bounds",
+        "kind": "theorem",
+        "line": 247
+      },
+      {
+        "name": "ThermalMatrix.normalized_matrix_overlap_of_moment_le",
+        "kind": "theorem",
+        "line": 258
+      },
+      {
+        "name": "ThermalMatrix.traceResponse",
+        "kind": "def",
+        "line": 270
+      },
+      {
+        "name": "ThermalMatrix.symmetricResponse_eq_trace",
+        "kind": "theorem",
+        "line": 274
+      },
+      {
+        "name": "ThermalMatrix.symmetricResponse_sqrt",
+        "kind": "theorem",
+        "line": 291
+      },
+      {
+        "name": "ThermalMatrix.gibbs_trace_moment_bounds",
+        "kind": "theorem",
+        "line": 298
+      }
+    ],
+    "ThermalUnitaryBound": [
+      {
+        "name": "ThermalMatrix.symmetricResponse_le_norm_mul",
+        "kind": "theorem",
+        "line": 14
+      },
+      {
+        "name": "ThermalMatrix.traceResponse_unitary",
+        "kind": "theorem",
+        "line": 21
+      },
+      {
+        "name": "ThermalMatrix.hsSq_matrixHalfGibbs",
+        "kind": "theorem",
+        "line": 33
+      },
+      {
+        "name": "ThermalMatrix.matrix_symmetricResponse_le_norm",
+        "kind": "theorem",
+        "line": 42
+      },
+      {
+        "name": "ThermalMatrix.matrix_unitary_response_one",
+        "kind": "theorem",
+        "line": 47
+      },
+      {
+        "name": "ThermalMatrix.matrix_unitary_norm_lower",
+        "kind": "theorem",
+        "line": 57
+      },
+      {
+        "name": "ThermalMatrix.gibbs_unitary_trace_bounds",
+        "kind": "theorem",
+        "line": 65
+      }
+    ],
+    "ThermalMatrixSharpness": [
+      {
+        "name": "ThermalMatrix.twoLevelProbe",
+        "kind": "def",
+        "line": 12
+      },
+      {
+        "name": "ThermalMatrix.twoLevelHamiltonian",
+        "kind": "def",
+        "line": 14
+      },
+      {
+        "name": "ThermalMatrix.twoLevelProbe_isHermitian",
+        "kind": "theorem",
+        "line": 16
+      },
+      {
+        "name": "ThermalMatrix.twoLevelProbe_sq",
+        "kind": "theorem",
+        "line": 21
+      },
+      {
+        "name": "ThermalMatrix.twoLevelProbe_mem_unitaryGroup",
+        "kind": "theorem",
+        "line": 25
+      },
+      {
+        "name": "ThermalMatrix.twoLevelHamiltonian_isHermitian",
+        "kind": "theorem",
+        "line": 30
+      },
+      {
+        "name": "ThermalMatrix.intensity_twoLevelProbe",
+        "kind": "theorem",
+        "line": 35
+      },
+      {
+        "name": "ThermalMatrix.two_level_matrix_response",
+        "kind": "theorem",
+        "line": 39
+      },
+      {
+        "name": "ThermalMatrix.two_level_matrix_moment",
+        "kind": "theorem",
+        "line": 44
+      },
+      {
+        "name": "ThermalMatrix.two_level_matrix_overlap",
+        "kind": "theorem",
+        "line": 50
+      },
+      {
+        "name": "ThermalMatrix.two_level_matrix_saturates",
+        "kind": "theorem",
+        "line": 57
+      },
+      {
+        "name": "ThermalMatrix.two_level_canonical_trace_saturates",
+        "kind": "theorem",
+        "line": 71
+      },
+      {
+        "name": "ThermalMatrix.two_level_commutator_star_mul",
+        "kind": "theorem",
+        "line": 86
+      },
+      {
+        "name": "ThermalMatrix.two_level_commutator_norm",
+        "kind": "theorem",
+        "line": 95
+      },
+      {
+        "name": "ThermalMatrix.two_level_operator_norm_saturates",
+        "kind": "theorem",
+        "line": 105
+      }
+    ]
+  },
+  "new_matrix_declaration_count": 89,
+  "dependency_declaration_count": 58,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean_path": [
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean"
+  ],
+  "axiom_audit": {
+    "requested": 147,
+    "audited": 147,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "PC3084.TraceBound.hsSq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_eq_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_conjTranspose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_mul_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_mul_right_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.re_trace_inner_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.normalized_regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.density_regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.curvatureNumerator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.hasDerivAt_curvatureNumerator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.curvatureNumerator_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.continuous_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.thermalFactorDeriv": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.thermalFactorSecond": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.hasDerivAt_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.hasDerivAt_thermalFactorDeriv": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.convexOn_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.thermalFactor_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.finite_spectral_moment_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.finite_spectral_upper_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.antitoneOn_thermalFactor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.normalized_spectral_moment_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.normalized_spectral_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.finite_spectral_constant_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.exp_midpoint_cosh": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.sqrt_exp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.sqrt_boltzmann_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbs_pair_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.partition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.partition_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsProbability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsProbability_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.sum_gibbsProbability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsWeight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.symmetricMass": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.energyMoment": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsWeight_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.energyMoment_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_spectral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_moment_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.symmetricMass_pos_of_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_of_moment_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.gibbsOverlap_normalized_of_moment_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevelEnergy": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.swapIntensity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.swapIntensity_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevel_symmetricMass": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevel_energyMoment": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.twoLevel_exact_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.zero_intensity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalOverlap.symmetricMass_eq_zero_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.realDiagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.diagonalHalf": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.regularizedTrace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.symmetricResponse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.commutatorMoment": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.intensity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.intensity_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.scalar_weighted_conj_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.regularized_realDiagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.hsSq_realDiagonal_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.hsSq_mul_realDiagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.regularized_diagonalHalf": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.symmetricResponse_diagonalHalf": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.commutator_realDiagonal_apply": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.intensity_diagonal_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.commutatorMoment_diagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.realDiagonal_posSemidef": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.diagonalHalf_mul_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.sqrt_realDiagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.trace_realDiagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.exp_realDiagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.realDiagonal_real_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.trace_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.hsSq_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.regularizedTrace_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.symmetricResponse_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.commutator_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.commutatorMoment_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.conjugate_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.exp_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.conjugate_posSemidef": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixPartition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixGibbsDensity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixHalfGibbs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixPartition_diagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixGibbsDensity_diagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixHalfGibbs_diagonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixPartition_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixGibbsDensity_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixHalfGibbs_conjugate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixPartition_spectral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixPartition_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixGibbsDensity_spectral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixHalfGibbs_spectral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixGibbsDensity_posSemidef": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixGibbsDensity_trace_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrixHalfGibbs_eq_sqrt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.diagonal_symmetricResponse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.diagonal_regularizedTrace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.diagonal_commutatorMoment": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.diagonal_gibbs_moment_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.diagonal_gibbs_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.energyBasisProbe": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_spectral_responses": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.symmetricResponse_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_regularizedTrace_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_gibbs_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_gibbs_moment_lower_of_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_gibbs_moment_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.gibbs_matrix_overlap_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.normalized_matrix_overlap_of_moment_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.traceResponse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.symmetricResponse_eq_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.symmetricResponse_sqrt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.gibbs_trace_moment_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.symmetricResponse_le_norm_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.traceResponse_unitary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.hsSq_matrixHalfGibbs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_symmetricResponse_le_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_unitary_response_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.matrix_unitary_norm_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.gibbs_unitary_trace_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.twoLevelProbe": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.twoLevelHamiltonian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.twoLevelProbe_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.twoLevelProbe_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.twoLevelProbe_mem_unitaryGroup": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.twoLevelHamiltonian_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.intensity_twoLevelProbe": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_matrix_response": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_matrix_moment": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_matrix_overlap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_matrix_saturates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_canonical_trace_saturates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_commutator_star_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_commutator_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ThermalMatrix.two_level_operator_norm_saturates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "forbidden_dependencies": {},
+    "missing": [],
+    "unexpected": [],
+    "source_drift": []
+  },
+  "all_source_compilation_logs_empty": true
+}

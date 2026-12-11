@@ -1,0 +1,15 @@
+{
+  "package": "PC3084 interacting witness",
+  "status": "compiled-and-audited",
+  "files": {
+    "QuenchAlgebra.lean": "4d2ff476031d921fd8ce838e61c97b1b756e760e5de6f79c1f9875fbe36d0e38",
+    "InteractingWitness.lean": "aacb25d010461c8b6d22f91c8885893dbee736c4b6b32ca83d38f8f42dea1c20",
+    "WitnessAxiomAudit.lean": "20df10cec049698544c6efd8fc8725fef9005c972bd0e8741ee8f448585f62b1",
+    "README.md": "d1c040171d99dcfa6ec6884f92bf2985a69f378939b1aabef526022822e63063",
+    "verify_witness.py": "cf8051f55948fb28367caad60243b1034431aed508570c42369f7a011ed09167",
+    "witness_verification.json": "3337b7304c34eb438abff0d952de5bc57aaf4a3334ea309ce54c70cdce8bf016",
+    "logs/QuenchAlgebra.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/InteractingWitness.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/WitnessAxiomAudit.log": "4617593042de2a81e390f3ee7eea4ce42eeb5dd6fbd4b0492ccd9d625c6106ef"
+  }
+}

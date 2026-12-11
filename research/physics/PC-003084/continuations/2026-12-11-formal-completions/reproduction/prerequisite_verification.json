@@ -1,0 +1,2629 @@
+{
+  "scope": "Unchanged published public prerequisite proofs rebuilt locally",
+  "passed": true,
+  "threads": 1,
+  "manifest_sha256": "12bc15e9d3cd00e66a0e2bc4e46bc446f0ce5b3d850944bb91d10d1e62009d30",
+  "runner_sha256": "ba8ee7fc2831c7c810358a0d9dfbc0b5ee9000f5ca3f3122243dffb41973203d",
+  "modules": [
+    {
+      "module": "SpinTransfer",
+      "exit_code": 0,
+      "seconds": 6.042,
+      "source_sha256": "65bbbbb7deb7e1fe03e1802a3057bd3c3b0570b1944556196db91e4008d25583",
+      "log_sha256": "a09fbac30295f5f565058461212fdb7b44b9e78b5bf30d01cd18cb958dced189",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/SpinTransfer.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean"
+      ],
+      "warning_count": 9,
+      "olean_sha256": "ee2340ecb555fcce7ef67f1f1fbfc4c8cb989f80b3fe0569287c403e6c5c5ee3"
+    },
+    {
+      "module": "OneParticleTransfer",
+      "exit_code": 0,
+      "seconds": 5.292,
+      "source_sha256": "cb9f6daabfe0ba64b7d53e73c44540b1138913b91f1fc25b34d777072c5e7fde",
+      "log_sha256": "f8a6a645013484948fea1ed63e5cac50073e64d9b2401de0909869d259f72d6c",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/OneParticleTransfer.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/OneParticleTransfer.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "7d09ee3f67a98d8805adccea25a43e4216f7cc88a22c293561872f73071120d8"
+    },
+    {
+      "module": "ParityGibbs",
+      "exit_code": 0,
+      "seconds": 2.573,
+      "source_sha256": "fbd13ed7b1388caf40393a5dffc0f38267ae472a4d4f7379101cf3326a3fb4db",
+      "log_sha256": "c626a87b97afc69eeec9e92fdf65800fa08ca57e65026fb8c364fea790145996",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/ParityGibbs.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ParityGibbs.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "4a577109ebc5f76e0d917b37cfe54c87fc7c3316e438c4f076a32e75f0f26b3e"
+    },
+    {
+      "module": "SpinDynamics",
+      "exit_code": 0,
+      "seconds": 4.428,
+      "source_sha256": "a7c0dfe594b9c92d6016555548857b4144340061ab28bcc04b7e6a1404fb0270",
+      "log_sha256": "1b2a3cd0887ab45042010f58628e035346c470574ca19b3156ed12fa127c51bc",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/SpinDynamics.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean"
+      ],
+      "warning_count": 5,
+      "olean_sha256": "8dbdc416f6abe0db46d0d158994218f9154131708ef116fcdd2fdc17e36329c3"
+    },
+    {
+      "module": "SpinNorms",
+      "exit_code": 0,
+      "seconds": 4.082,
+      "source_sha256": "90c2155775f83da6c300a8fd2c941964b9edcb0c6989ddff45c4f5bab1e1aa2f",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/SpinNorms.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinNorms.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "55f71d3dc2f6e8e09d6136c6fd7fcbafb0807455fc27ddd578f57dd7198f312d"
+    },
+    {
+      "module": "DensityCAR",
+      "exit_code": 0,
+      "seconds": 4.479,
+      "source_sha256": "a8fd7e32086ca895221f73fbdde3892ccc212441bdb9937c6a387d2aada3ace2",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/DensityCAR.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/DensityCAR.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "83d8ff3bf789bf044945bda84221af99ac5dda67e2f7858909466a24609b26d0"
+    },
+    {
+      "module": "DensityDynamics",
+      "exit_code": 0,
+      "seconds": 2.823,
+      "source_sha256": "6f1081ac8e2c35ccd94e6f91eb188c10e7c0ea692b0a688db08a9cea024b8b9e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/DensityDynamics.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/DensityDynamics.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "277c4827c558305117ebb2cc4b754cf8c7a1a552443477fd0abc50ac79eaf17a"
+    },
+    {
+      "module": "TraceBound",
+      "exit_code": 0,
+      "seconds": 2.575,
+      "source_sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/TraceBound.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-general-response/thermal_identity/TraceBound.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0"
+    },
+    {
+      "module": "CollectiveDensity",
+      "exit_code": 0,
+      "seconds": 2.573,
+      "source_sha256": "b9a9bae099b05dfa1cbc54cfaab9dc4b7b799ee82778f16567823cee33d5b031",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/CollectiveDensity.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/CollectiveDensity.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "2bd19d13efac2bb3858c9ded06d798ffb99bc0031260031db0125261db3278c2"
+    },
+    {
+      "module": "QuadratureStrengthening",
+      "exit_code": 0,
+      "seconds": 3.838,
+      "source_sha256": "85e5d0f1991e4f4f6e9a2544eb16b2680c6d3c4b030a17daca197afe372b3a41",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/QuadratureStrengthening.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/QuadratureStrengthening.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "8a0feab35708e03aa815e07566c262ef476670ed8cda7bcca3a2bc5d2e329808"
+    },
+    {
+      "module": "MajoranaAlgebra",
+      "exit_code": 0,
+      "seconds": 2.723,
+      "source_sha256": "dccfef530fbdb0e4b8018da153d735d8df58c7cee131e26ccb0a3ceb997366dd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/MajoranaAlgebra.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/MajoranaAlgebra.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "9a7f64f800757e7426d935f6ddc3996fa955e2566dafaa9abb1e64686343d634"
+    },
+    {
+      "module": "FiniteDegreeBound",
+      "exit_code": 0,
+      "seconds": 3.426,
+      "source_sha256": "3cbc2560706d6dfd4116f625fa8685429b399e5d3b7c97bcfb9ef2b33675f932",
+      "log_sha256": "06ad72233406f3e488f8c3b7dc482b05c87e025a56e0c6a83fc61005bc78b6d7",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/FiniteDegreeBound.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/FiniteDegreeBound.lean"
+      ],
+      "warning_count": 4,
+      "olean_sha256": "32a4df4d35ada86317b4a0816c03d4a0c772d071c50cc8a74e9532dd501d8a43"
+    },
+    {
+      "module": "OrthogonalSource",
+      "exit_code": 0,
+      "seconds": 2.625,
+      "source_sha256": "b957aa6e73b8ebbbf26711e0aebffffc8dced50aabc239a35ecd8f0cc8db0fd1",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/OrthogonalSource.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/OrthogonalSource.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "2ddc10b98afb9433fbfc9fea3127d177b715920275db12a81603d4ab444e3158"
+    },
+    {
+      "module": "StaticQuadraticDynamics",
+      "exit_code": 0,
+      "seconds": 3.826,
+      "source_sha256": "79fc6e596a6d5c8fa23c2a470a6f9aef9024d64043652f448d2adac5049e068d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/StaticQuadraticDynamics.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/StaticQuadraticDynamics.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "693efa02b1cc94f9d3ecff26bfc5ddf6b489662d9760eb4c691107c24a7f3d55"
+    },
+    {
+      "module": "MatrixCore",
+      "exit_code": 0,
+      "seconds": 3.628,
+      "source_sha256": "d5267569e37192ce380649b4a35fd06b0e336f21b2c3fff48faee4fac2d9a754",
+      "log_sha256": "db5c68477b4c2ab25caf3e0bdcaa8dd4487602fcc81ba3dd61f1cb013837fe02",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/MatrixCore.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/MatrixCore.lean"
+      ],
+      "warning_count": 5,
+      "olean_sha256": "99c5e30a89e4fd11c8e5c6258dead5074f726fd00a10dd127b86afeb032266bb"
+    },
+    {
+      "module": "GrowthWindow",
+      "exit_code": 0,
+      "seconds": 3.13,
+      "source_sha256": "d7c0c33b13fd5c92ce667c7e8673cb5b1ab2e3795a7bdafff877f13c6f79fd84",
+      "log_sha256": "4bef0f45e92435d12fef2e76b4d5cb04a69e0b0347c5dc868adf98710cadbb90",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/GrowthWindow.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/GrowthWindow.lean"
+      ],
+      "warning_count": 2,
+      "olean_sha256": "c971b5a476d6fb092ec7b276807e2d86d1d5dfe3e032b4ca42e7ff9f23a88dd6"
+    },
+    {
+      "module": "TransferWindow",
+      "exit_code": 0,
+      "seconds": 3.69,
+      "source_sha256": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4",
+      "log_sha256": "30e980dc404e15a5e6d3bcde79439c288b7d000caecf355c09d8e8c7f985c6d4",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/TransferWindow.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/TransferWindow.lean"
+      ],
+      "warning_count": 4,
+      "olean_sha256": "5b3db01ab970350b9f41885a453bc22cf4c19ececcfb1fb1d6d2e1ec919cf916"
+    },
+    {
+      "module": "ScalarWindow",
+      "exit_code": 0,
+      "seconds": 3.38,
+      "source_sha256": "2d706619deffaf852391784f343801604111335212d6d008cefc0c423b7bb307",
+      "log_sha256": "20b813ec463027ae621a1e864cdee8f64969fcd89752f4c0c0b8264aada10b1e",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/ScalarWindow.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean"
+      ],
+      "warning_count": 13,
+      "olean_sha256": "6453ead2b17fa6cd2b5bf004e910ee70d22d50cbcb893403e638144118061099"
+    },
+    {
+      "module": "ExplicitWindow",
+      "exit_code": 0,
+      "seconds": 4.24,
+      "source_sha256": "15cde149585206fe39ce1d1650aa4e23a80a00b0602f70a58cb13390ae6c64fc",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/ExplicitWindow.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ExplicitWindow.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "a8e59a50d8fbcec5144b848645849b4140db88151c028fba95963920f1b38dda"
+    },
+    {
+      "module": "WeightedTransferODE",
+      "exit_code": 0,
+      "seconds": 4.848,
+      "source_sha256": "62c21d42b690f9fda4ab0805ae2e4a330ecb3b16209dc676e69002004b99316b",
+      "log_sha256": "dda5134e72e8aef8fd7a29374cf92a4524e6a8cfe35ce6f30d62ecbba12d2a23",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/WeightedTransferODE.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/WeightedTransferODE.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "372dcc77025a8964d0b62c5def12ab89b8fe75d76e8025a1e086e22444ca3340"
+    },
+    {
+      "module": "EngineeredChain",
+      "exit_code": 0,
+      "seconds": 2.832,
+      "source_sha256": "25159f60de20067c0fc6dc5e3f7029958644d38999884145b51480ffadb7ff36",
+      "log_sha256": "6cda73f704d20222c27076b616777915d79d3711afa07297c1cfd4ff3a068f54",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/EngineeredChain.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/EngineeredChain.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "aeef6e8659feab2b1986a53e7afa08167d7b3e034a63654149233f84aead60c0"
+    },
+    {
+      "module": "AssemblyBridge",
+      "exit_code": 0,
+      "seconds": 3.024,
+      "source_sha256": "586b87bcb3266fb51bf739b5ba5c56ec49b89ca874ef6cbec40524489620f803",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/AssemblyBridge.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/AssemblyBridge.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "e7f743c616bd351767716e6223dcb6235652c55a7f9a79a2545ead116606ed12"
+    },
+    {
+      "module": "QubitConfiguration",
+      "exit_code": 0,
+      "seconds": 2.026,
+      "source_sha256": "9a9648656ee8edf768d5d21f8fc5f7cfb555cdd7ac97331c91321e8cda03730e",
+      "log_sha256": "501d54c55908a9f8093a93e736c5f41b324b19a3915debb59c119e19dcabe9f3",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/QubitConfiguration.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/QubitConfiguration.lean"
+      ],
+      "warning_count": 3,
+      "olean_sha256": "13f649bf74477caa7ca9dc7d98ceda5041c5c11525d43051ce5f4636a1e988d1"
+    },
+    {
+      "module": "ReindexGibbs",
+      "exit_code": 0,
+      "seconds": 3.938,
+      "source_sha256": "ce48fcee4e325ecaac3d06eae7a547a99d31ad86b80848cee53960c4e685e278",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/ReindexGibbs.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ReindexGibbs.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "b68d9b2c644da51bbef4c0845799358f2ae5b8a2b279fb325e4f9ab9934c257f"
+    },
+    {
+      "module": "ChainPadding",
+      "exit_code": 0,
+      "seconds": 3.027,
+      "source_sha256": "bbb685d813d9dc513cabbc365c6778bf9339b009c731368271f6e41e37d79d07",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/ChainPadding.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ChainPadding.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "85b5d1df5d16baea6eb0ae15c4730e91c72e037a93e3ae46b240065d48a91a3f"
+    },
+    {
+      "module": "FullChainWindow",
+      "exit_code": 0,
+      "seconds": 2.787,
+      "source_sha256": "24315948e171f705858043f6c5b90a36d6d28e2b0f643ed37a5bfa6de32eb3a4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/FullChainWindow.olean",
+        "/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/FullChainWindow.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "c5db2554f53436bf0e76c49149eb8351018c4833ecd7bca951a8a570c0e1e483"
+    },
+    {
+      "module": "PrerequisiteAxiomAudit",
+      "exit_code": 0,
+      "seconds": 2.473,
+      "source_sha256": "3e89fa6b4ce2b2a2abb65c362fd64ebae69518c61e0b8d1733d310b345e110f3",
+      "log_sha256": "d048aa618cc49ef0bfe38d9911104a0ec872c37d4fa6fa03f7169c0ba0616f72",
+      "command": [
+        "/workspace/scratch/08c677675b19/round5_runtime/lean-4.35.0-linux/bin/lean",
+        "-j1",
+        "-o",
+        "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean/PrerequisiteAxiomAudit.olean",
+        "/workspace/scratch/08c677675b19/round5/reproduction/PrerequisiteAxiomAudit.lean"
+      ],
+      "warning_count": 0,
+      "olean_sha256": "7fd8428f0ae92d21dbe16d02c0062cc9fd909601faae9e08ec8accc4c4c5e3b2"
+    }
+  ],
+  "compilation_order": [
+    "SpinTransfer",
+    "OneParticleTransfer",
+    "ParityGibbs",
+    "SpinDynamics",
+    "SpinNorms",
+    "DensityCAR",
+    "DensityDynamics",
+    "TraceBound",
+    "CollectiveDensity",
+    "QuadratureStrengthening",
+    "MajoranaAlgebra",
+    "FiniteDegreeBound",
+    "OrthogonalSource",
+    "StaticQuadraticDynamics",
+    "MatrixCore",
+    "GrowthWindow",
+    "TransferWindow",
+    "ScalarWindow",
+    "ExplicitWindow",
+    "WeightedTransferODE",
+    "EngineeredChain",
+    "AssemblyBridge",
+    "QubitConfiguration",
+    "ReindexGibbs",
+    "ChainPadding",
+    "FullChainWindow"
+  ],
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean_path": [
+    "/workspace/scratch/08c677675b19/round5/reproduction/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "/workspace/scratch/08c677675b19/round5_runtime/packages/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean"
+  ],
+  "axiom_audit": {
+    "requested": 428,
+    "audited": 428,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "PC3084.MatrixCore.form_sum_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_sum_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_ind": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_diag": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.rectangle_diag": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.layers_quadratic_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.mass_mono": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.nested_min_mass": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.rectangle_to_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_matrix_sub": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.gram_subtraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_nonnegative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.abs_form_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_abs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.response_quadratic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_add_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_add_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_sub_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_sub_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_symm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.polarization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_parallelogram": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.quadratic_to_bilinear_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.quadratic_to_weighted_bilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.exists_nested_layers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.rectangle_to_quadratic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.energy_nonnegative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.form_scale_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.zero_energy_form": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.quadratic_to_weighted_bilinear_all": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.deterministic_response_bilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.deterministic_response_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MatrixCore.thermal_constant_response_bilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.thermalWeight_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.thermalWeight_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.thermalWeight_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.exp_integrable": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.length_le_exponential_integral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.rate_lt_of_long_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.fixed_rate_lt_of_diverging_windows": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.finite_window_deficit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.relative_fit_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.observable_to_exponential_budget": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.GrowthWindow.collective_rate_strict": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_ne_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.hasDerivAt_logSin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.hasDerivAt_cot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.cot_derivative_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.cot_lipschitz": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.center_mem": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.cot_center": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.logSin_tangent_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.scaled_log_profile_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.abs_exp_sub_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.exp_profile_relative_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.exp_logSin_mul_nat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.exp_logSin_center": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_power_exponential_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.angle_mem_of_small_shift": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_power_uniform_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TransferWindow.sin_power_uniform_relative_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.prefactor_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.prefactor_bounds_of_rounding": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.half_pow": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.prefactor_time_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.phase_time_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.profile_uniform_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.absolute_small_of_relative_fit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.profile_uniform_relative_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ScalarWindow.scalar_window_from_sequences": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.coefficient_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_rounding": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_ge_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.windowWidth_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.windowWidth_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.width_square_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.width_square_ratio_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.fourthRoot_le_sqrt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.width_ratio_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.window_phase_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.window_start_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.window_envelope_tendsto": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.explicit_scalar_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.explicit_scalar_rate_exceeds_thermal_coefficient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ExplicitWindow.chainLength_fits_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.halfGibbs_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.halfGibbs_mul_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.halfGibbs_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.partition_eq_trace_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.partition_ne_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.partition_re_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.unitary_channel_matrix_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.normalizedGibbsTrace_smul_unitary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.exact_half_density_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.normalizedGibbsTrace_imaginary_amplitude": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ParityGibbs.normalizedGibbsTrace_sine_power": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliX_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliZ_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliX_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliZ_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_pauliX_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.upper_pauliX_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_parity_anti": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_upper_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.lower_add_upper": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.upper_mul_pauliZ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.pauliZ_mul_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.tensor_sub_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.tensor_neg_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.tensor_neg_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.onSite_commutes_of_ne": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.parity_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.parity_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.endpointX_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.endpointX_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.earlier_endpoint_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.last_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_parity_anticommute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_parity_anticommute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.product_commutes_of_anticommute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.hopping_parity_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.hopping_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.chainHamiltonian_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.chainHamiltonian_parity_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.creator_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.nearest_hopping_is_two_site": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.annihilator_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.mixed_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_add_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_smul_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.comm_sum_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.quadratic_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.secondQuantized_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.hopping_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.chainHamiltonian_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.source_pauli_field": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.field_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinTransfer.field_endpoint_commutator_of_imaginary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.hermitian_involution_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.parity_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.onSite_pauliX_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.lower_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.upper_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.nearest_hopping_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.chainHamiltonian_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.product_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.nearest_hopping_comm_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.comm_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.weighted_hopping_comm_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.incident_edges_card_le_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.chainHamiltonian_local_commutator_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.engineeredWeight_abs_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.engineered_chain_global_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinNorms.engineered_chain_local_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensorRightHom_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensorLeftHom_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_kronecker_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_one_kronecker": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensor_factors_commute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_kronecker_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.pauliX_diagonalization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_pauliX_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_pauliX_rotation_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.exp_sumCopies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.tensorPower_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.sumCopies_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercube_rotation_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.scaled_hypercube_transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.sumCopies_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercubeHamiltonian_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercube_evolution_corner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.OneParticleTransfer.hypercube_transition_probability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.matrix_exp_column_hasDerivAt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.eq_matrix_exp_column": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.binomialAmplitude_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.binomialAmplitude_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_binomial_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.hopping_binomial_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_hasDerivAt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.phase_step_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.upper_flux": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.lower_flux": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidateDerivative_recurrence": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.fin_sum_nat_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.fin_sum_succ_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.pathMatrix_mulVec_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.weightedPath_mulVec_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.candidate_vector_hasDerivAt": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.weighted_path_column": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.WeightedTransferODE.weighted_path_endpoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.rectangular_exp_intertwine": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.stack_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.stack_right_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.tensor_mul_stack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.left_tensor_stack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.right_tensor_stack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.closure_intertwiner": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.exp_neg_smul_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.exp_smul_mul_neg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.heisenberg_of_closed_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_single": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_secondQuantization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.secondQuantized_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_annihilator_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.exp_time_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.timeEvolution_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.timeEvolution_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_source_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_endpoint_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SpinDynamics.chain_gibbs_correlator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineeredWeight_eq_scaled_hopping": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_oneParticle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.chainOneParticle_transpose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.chainPropagator_transpose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_generator_scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_chain_endpoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.odd_phase_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.odd_phase_channel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.EngineeredChain.engineered_chain_gibbs_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_fits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.activeLength_eventually": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.endpoint_sites_distinct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.total_site_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.growthWindow_of_eventual_equality": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.fallback_scalar_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.growthWindow_of_eventual_profile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.padHom_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_exp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_halfGibbs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_partition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.normalizedGibbsTrace_pad": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.spectator_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.pad_heisenberg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.AssemblyBridge.padded_correlator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.configEquiv_last": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.configEquiv_castSucc": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.offEqual_last_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.offEqual_castSucc_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.onSite_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.QubitConfiguration.configOperator_onSite": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_exp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_hermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_halfGibbs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_partition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.normalizedGibbsTrace_relabel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabel_heisenberg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.relabeled_correlator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.pad_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ReindexGibbs.pad_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.extendWeights_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.paddedWeights_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.paddedWeights_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.hopping_castSucc": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.chainHamiltonian_zero_last": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.chainHamiltonian_padded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.onSite_padded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.spinCorrelator_pad": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.appendSpectators_correlator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.ChainPadding.extended_chain_correlator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.extended_engineered_chain_gibbs_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.full_chain_profile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.fullSpinCorrelator_profile": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.fullSpinCorrelator_window": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.FullChainWindow.fullSpinCorrelator_rate_exceeds_thermal_coefficient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_eq_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_conjTranspose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_mul_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_mul_right_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.re_trace_inner_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.normalized_regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.density_regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_anti": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_mixed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.car_contraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.annihilator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_comm_annihilator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_comm_creator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_commutator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityCommutator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityCommutator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.sum_densityCommutator_norm_sq_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_onSite": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.oneQubit_density": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityOf_annihilator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.secondQuantized_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_sub": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_densityOf": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.propagator_mul_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.row_norm_sq_of_mul_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.propagator_row_normalized": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.physicalDensityCommutator_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_collective_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityResponse_le_transition_probability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.normalized_factor_collective_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_all_targets_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.star_mul_eq_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.mul_star_eq_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.pair_quadrature_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityOf_factorization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityOf_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.annihilator_density_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.creator_density_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadrature_density_comm_norms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityCommutator_norm_le_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.annihilator_sq_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_sq_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityResponse_le_sixteen_transition_probability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_all_targets_bound_sixteen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_average_bound_sixteen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.linearAnnihilator_anti_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.linearAnnihilator_mixed_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.mixed_pair_real": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaBilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaBilinear_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaBilinear_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_density_comm_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.phasedMajoranaProduct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.comm_product": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_comm_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_collective_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.phasedMajoranaProduct_collective_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.sourceDensityResponse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.finite_degree_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.finite_degree_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.even_degree_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majorana_bilinear_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthonormal_bilinear_observable_and_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates_norm_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates_realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_row_normalized": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_rows_realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.rotatedSource": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_source_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_source_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.coordinateBasis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encode_basis_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encode_basis_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.linearAnnihilator_basis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.coordinate_pair_is_onSite_Z": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.identity_rotation_is_onSite_Z": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.coordinateBasis_realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_quadratic_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaHamiltonian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.skew_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaHamiltonian_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaHamiltonian_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.complexifyMatrix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.complexifyMatrix_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.exp_complexifyMatrix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.realMajoranaPropagator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.realMajoranaPropagator_orthogonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.field_coordinates_expansion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_timeEvolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.static_density_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.static_quadratic_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.static_quadratic_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.MajoranaCoordinates": []
+    },
+    "forbidden_dependencies": {},
+    "missing": [],
+    "unexpected": [],
+    "source_drift": []
+  }
+}

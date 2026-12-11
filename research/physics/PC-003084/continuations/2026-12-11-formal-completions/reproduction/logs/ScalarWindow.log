@@ -1,0 +1,39 @@
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:67:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:67:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:74:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:74:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:91:20: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:91:35: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:91:39: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:91:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:91:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:160:22: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:160:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:160:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean:160:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

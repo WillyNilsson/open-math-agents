@@ -1,0 +1,6 @@
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/GrowthWindow.lean:114:45: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

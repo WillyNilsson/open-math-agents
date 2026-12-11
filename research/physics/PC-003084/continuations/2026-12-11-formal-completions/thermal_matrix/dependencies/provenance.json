@@ -1,0 +1,9 @@
+{
+  "file": "TraceBound.lean",
+  "sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e",
+  "role": "Unchanged previously published Hilbert-Schmidt matrix inequalities; not counted as new matrix work",
+  "repository": "https://github.com/WillyNilsson/open-math-agents",
+  "restored_commit": "e37859bb0b79f24ba76deb69a873a139cc9e6732",
+  "path": "research/physics/PC-003084/continuations/2026-12-11-general-response/thermal_identity/TraceBound.lean",
+  "modified": false
+}

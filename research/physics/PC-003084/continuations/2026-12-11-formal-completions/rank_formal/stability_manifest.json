@@ -1,0 +1,23 @@
+{
+  "package": "PC3084 interacting witness and general response stability",
+  "status": "compiled-and-audited",
+  "files": {
+    "QuenchAlgebra.lean": "4d2ff476031d921fd8ce838e61c97b1b756e760e5de6f79c1f9875fbe36d0e38",
+    "InteractingWitness.lean": "aacb25d010461c8b6d22f91c8885893dbee736c4b6b32ca83d38f8f42dea1c20",
+    "WitnessAxiomAudit.lean": "20df10cec049698544c6efd8fc8725fef9005c972bd0e8741ee8f448585f62b1",
+    "README.md": "d1c040171d99dcfa6ec6884f92bf2985a69f378939b1aabef526022822e63063",
+    "verify_witness.py": "cf8051f55948fb28367caad60243b1034431aed508570c42369f7a011ed09167",
+    "witness_verification.json": "3337b7304c34eb438abff0d952de5bc57aaf4a3334ea309ce54c70cdce8bf016",
+    "logs/QuenchAlgebra.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/InteractingWitness.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/WitnessAxiomAudit.log": "4617593042de2a81e390f3ee7eea4ce42eeb5dd6fbd4b0492ccd9d625c6106ef",
+    "artifact_manifest.json": "585b57d88c73cb6be7a49b0d046fa8ddd073755304081451a5eac3514d61787d",
+    "ResponseStability.lean": "941b1eaa2695535e45e2742e23592c7bfbc65b3d756bd9ed39835422f52cb010",
+    "StabilityAxiomAudit.lean": "a5c00dd4428d73d438ef9ab9f642f43d9740a055e1df63713624d426dc0b0104",
+    "STABILITY.md": "36e06ebd0e34b77a1b0f03ff5b6eb70df3e5c1e258a16e2634c6512cdad26204",
+    "verify_stability.py": "e0bf3e6b65ee773e345cb7725c5ecf86a83484bb488eb64f86b8357b233e8757",
+    "stability_verification.json": "22870d6ddd8c16cdfbceb7d1e45324cd74f5daf85f32f7fde7fb130c6fa8cd10",
+    "logs/ResponseStability.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/StabilityAxiomAudit.log": "12f70792c9fb5d789214f3e0d6fd5f370e34b9f775074797b3fbf8671f3856e0"
+  }
+}

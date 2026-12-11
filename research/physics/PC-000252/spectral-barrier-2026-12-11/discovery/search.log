@@ -1,0 +1,11 @@
+{"sector": 0, "matvecs": 25, "seconds": 4.96}
+{"sector": 0, "matvecs": 50, "seconds": 10.96}
+{"sector": 0, "matvecs": 75, "seconds": 14.96}
+{"sector": 0, "matvecs": 100, "seconds": 16.94}
+{"sector": 0, "ritz_value": 77.90012671828691, "energy_over_J": -41.90012671828691, "initial_min_component": 4.360838026472629e-06, "max_min_ratio": 89004.03621464076, "float_ratio_min": 77.900126718285, "float_ratio_max": 77.90012671828892, "quantized_min": 48256, "quantized_max": 4294967295, "matvecs": 102, "seconds": 17.20254934700006}
+{"sector": 1, "matvecs": 25, "seconds": 4.54}
+{"sector": 1, "matvecs": 50, "seconds": 9.62}
+{"sector": 1, "matvecs": 75, "seconds": 14.95}
+{"sector": 1, "matvecs": 100, "seconds": 17.03}
+{"sector": 1, "ritz_value": 77.57187826945992, "energy_over_J": -41.571878269459916, "initial_min_component": 5.657965785990593e-06, "max_min_ratio": 18842.675349390807, "float_ratio_min": 77.5718782694598, "float_ratio_max": 77.57187826946006, "quantized_min": 227938, "quantized_max": 4294967295, "matvecs": 112, "seconds": 18.147556113999826}
+{"done": true, "vectors_sha256": "0fdfe329d905f2ad9cc24c8dd7d6174a78e421ed11f7463f7f4217bf7c295cd9"}

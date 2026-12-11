@@ -1,0 +1,32 @@
+{
+  "scope": "Finite Boltzmann spectral thermal-overlap theorem",
+  "date": "2026-12-11",
+  "publication_files": [
+    "ThermalScalar.lean",
+    "ThermalGibbs.lean",
+    "ThermalAxiomAudit.lean",
+    "ThermalAxiomAudit.log",
+    "verify_thermal.py",
+    "thermal_verification.json",
+    "README.md",
+    "logs/ThermalScalar.log",
+    "logs/ThermalGibbs.log"
+  ],
+  "declarations_by_kind": {
+    "def": 13,
+    "lemma": 18,
+    "theorem": 17
+  },
+  "audit_passed": true,
+  "sha256": {
+    "ThermalScalar.lean": "c31056545ccf60a891a975945902a9da989464b29053a9dc88bfceee60eebecd",
+    "ThermalGibbs.lean": "a45f7ac0c724c9fa1db90d066942bb0d93ce1da9d84b7a7a4dbd47a8590691db",
+    "ThermalAxiomAudit.lean": "40f9de14016a158f1639c8553df4f7ac645d784989f82ba60f883e2fc1bc8f00",
+    "ThermalAxiomAudit.log": "fa9bd4ec911e48866c4c715c71578b0df01cc415922cede32962266f3467cc99",
+    "verify_thermal.py": "017662041cb132ceda649950dcc81e511d5f074d00a41b6c5ce6ac400aea6dec",
+    "thermal_verification.json": "7a964a09b5962d8c3dfe081d096abca53cf92f560dde10c949a01ffbba3f5060",
+    "README.md": "c1423ac009da338a3c39e889a1cd95b7c6709c8446508e9c2696f0a7fdcc1e8b",
+    "logs/ThermalScalar.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/ThermalGibbs.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

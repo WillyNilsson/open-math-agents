@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "problem_id": "PC-000252",
+  "record_date": "2026-12-11",
+  "repository_publication_path": "research/physics/PC-000252/spectral-barrier-2026-12-11",
+  "record_kind": "Local execution evidence and artifact identities; not an official acceptance decision.",
+  "official_acceptance_claimed": false,
+  "scope": {
+    "qubits": 27,
+    "lattice": [
+      3,
+      3,
+      3
+    ],
+    "boundary": "open",
+    "hamiltonian": "-J sum_(xy bonds) XX - J sum_(yz bonds) ZZ, J > 0",
+    "quantity": "Minimum spectral barrier B from parity mask 0 to 7, with single-site Z transitions between X-plane parity sector minima.",
+    "identity": "B = E(1) - E(0)",
+    "states_per_reduced_sector": 4194304,
+    "computed_sector_order": [
+      0,
+      1
+    ],
+    "not_claimed": [
+      "asymptotic self-correction",
+      "finite-temperature memory lifetime",
+      "transition-rate lower bounds",
+      "a recovered logical quantum channel",
+      "a Lean proof of this numerical milestone",
+      "publication priority"
+    ]
+  },
+  "integer_units": {
+    "scale": 1000000,
+    "one_integer_unit": "10^-6 J",
+    "reported_expression": "10^6 * B / J",
+    "objective_direction": "min",
+    "registered_record": 4000000
+  },
+  "released_checker": {
+    "dataset_revision": "c8eaa2a1b604f4106a012d66f660644cbb6a8568",
+    "provenance": "Authorized released package obtained by the primary agent at the stated revision; hashes computed from the local source files.",
+    "wrapper_and_checker_used_unchanged": true,
+    "raw_source_redistributed": false,
+    "files": [
+      {
+        "authorized_package_path": "instruction.md",
+        "role": "private task instructions",
+        "bytes": 9067,
+        "sha256": "6a8ff64940306fb97c8fb4c29d6f9cda8858412135ee9969c617490d9962c44d",
+        "contents_redistributed": false
+      },
+      {
+        "authorized_package_path": "tests/run_check.py",
+        "role": "released unchanged wrapper",
+        "bytes": 2588,
+        "sha256": "e2f21d01fe8a66b69c780b4869bfbd5730fcaf9427087141cec76f9a3039224c",
+        "contents_redistributed": false
+      },
+      {
+        "authorized_package_path": "tests/verifier/check.py",
+        "role": "released unchanged exact checker",
+        "bytes": 8134,
+        "sha256": "a34f96d94a8fefd82f08fdbf3f2f9ae27955a628e31cddee480da3332f0781d4",
+        "contents_redistributed": false
+      },
+      {
+        "authorized_package_path": "tests/verifier/records.json",
+        "role": "released unchanged record",
+        "bytes": 202,
+        "sha256": "cc0518d2213d0b9584db6c10cd626b0ca9d5859b2c318d297f2e809ac2c9fd88",
+        "contents_redistributed": false
+      }
+    ],
+    "dependency_note": "The released exact checker requires NumPy. Its source and wrapper must be obtained through authorized access."
+  },
+  "primary_certificate": {
+    "status": "completed; primary and strongest verified certificate",
+    "method": "sector_vectors",
+    "path": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "construction": "Floating-point eigensolver discovery followed by positive uint32 quantization. Exact integer checker arithmetic alone certifies the enclosure.",
+    "certificate_file": {
+      "path": "certificate/certificate.json",
+      "bytes": 45,
+      "sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55"
+    },
+    "uncompressed_vector": {
+      "bytes": 33554432,
+      "sha256": "0fdfe329d905f2ad9cc24c8dd7d6174a78e421ed11f7463f7f4217bf7c295cd9",
+      "format": "Two consecutive arrays of 2^22 positive uint32 values, little-endian, sector order 0 then 1."
+    },
+    "lossless_transport": {
+      "integrity_file": {
+        "path": "certificate/integrity.json",
+        "bytes": 797,
+        "sha256": "ad091f36d2962ac7b7b4faa6221c9ffeb3c14454512ec1e3fa01758898cfb4b5"
+      },
+      "compressed_bytes": 18258524,
+      "compressed_sha256": "70b2f65e8a5a0ad6224607db371c07662cb562c863282bd12b39c92390e18222",
+      "vectors_bytes": 33554432,
+      "vectors_sha256": "0fdfe329d905f2ad9cc24c8dd7d6174a78e421ed11f7463f7f4217bf7c295cd9",
+      "parts": [
+        {
+          "file": "vectors.u32le.xz.part1",
+          "bytes": 10000000,
+          "sha256": "251cfe937e6060b9c9a7faab73c69f49304d1a67be3e19e0c05b1a33907c9375",
+          "git_blob": "4c1da4232613e0c96c81501be7809953e66f7a51"
+        },
+        {
+          "file": "vectors.u32le.xz.part2",
+          "bytes": 8258524,
+          "sha256": "a1336115c0420c63db669f99b5b8692ce8423f4f3f750e3c4b89146c6ef0cfd9",
+          "git_blob": "6fb63fc3cd245041e546288da46d8d876261ea6a"
+        }
+      ],
+      "certificate_sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55"
+    },
+    "discovery_artifacts": [
+      {
+        "path": "discovery/sector_operator.cpp",
+        "bytes": 2246,
+        "sha256": "b40c78889c4506e15e7a522d383058212f4d1bf6bbf5a7c9d79ab8feae328d9c"
+      },
+      {
+        "path": "discovery/construct_vectors.py",
+        "bytes": 4144,
+        "sha256": "b9c81130b7754dd2a77d818bb0b8cb4c1e254dce61a43ea1aae2ad115216d8b9"
+      },
+      {
+        "path": "discovery/candidate_search.json",
+        "bytes": 1279,
+        "sha256": "2a5074eeaea800d11bb964f0cbd16375dcdb85d9cabae961c039fc40787e44f7"
+      },
+      {
+        "path": "discovery/search.log",
+        "bytes": 1163,
+        "sha256": "5a2efa856a3d11c67849e98741883838c0c9ae48c814331b1849a6c1cb87d38e"
+      }
+    ],
+    "checker_verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L3",
+      "score": 328861,
+      "objective": 328861,
+      "improves_record": true,
+      "barrier_lower": 327593,
+      "barrier_upper": 328861,
+      "message": "Certified enclosure of the minimum spectral path barrier"
+    },
+    "wrapper_reward": {
+      "reward": 328861.0,
+      "valid": 1,
+      "milestone": "L3",
+      "score": 328861.0
+    },
+    "evidence_files": [
+      {
+        "path": "primary_evidence/check_output.txt",
+        "bytes": 233,
+        "sha256": "78037e5caaa65f789513a23edae867944f9726d17174560b486d797599835862"
+      },
+      {
+        "path": "primary_evidence/reward.json",
+        "bytes": 70,
+        "sha256": "270a34529676202740e61364f540e8eb0092475bfbb132055712171505159c08"
+      }
+    ],
+    "certified_interval_in_J": [
+      "0.327593",
+      "0.328861"
+    ]
+  },
+  "additional_deterministic_certificate": {
+    "status": "completed; additional reproducible certificate",
+    "method": "sector_vectors",
+    "path": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "construction": "400 positive integer matrix iterations per sector; exact uint128 rescaling; no approximate eigenvalue or floating-point convergence decision.",
+    "iterations_per_sector": 400,
+    "uncompressed_vector": {
+      "bytes": 33554432,
+      "sha256": "28106b9c05ca1dd55e0e42644f07d298836cf55d631828486a2e9e5295976861"
+    },
+    "certificate_sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55",
+    "source_artifacts": [
+      {
+        "path": "sector_operator.cpp",
+        "bytes": 3664,
+        "sha256": "7bb5e529348d8a3c34ac80be80485111baa228ac96d115d9acb2afd705505d83"
+      },
+      {
+        "path": "build_certificate.py",
+        "bytes": 3797,
+        "sha256": "508a2b1fbf159b853de1e8108d345d5a1aa9c9e06592202a08969fe3a4ea7266"
+      }
+    ],
+    "checker_verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L3",
+      "score": 329452,
+      "objective": 329452,
+      "improves_record": true,
+      "barrier_lower": 326091,
+      "barrier_upper": 329452,
+      "message": "Certified enclosure of the minimum spectral path barrier"
+    },
+    "wrapper_reward": {
+      "reward": 329452.0,
+      "valid": 1,
+      "milestone": "L3",
+      "score": 329452.0
+    },
+    "evidence_files": [
+      {
+        "path": "integer_evidence/check_output.txt",
+        "bytes": 233,
+        "sha256": "95d86a5925666627df0c5e3085fd5451e69f4e13b5547e9351d4c1ca0a7d6f08"
+      },
+      {
+        "path": "integer_evidence/reward.json",
+        "bytes": 70,
+        "sha256": "daaf8e1c130e21592bc1733ca238d466d6bbf45ed2a743adf196502887acc904"
+      },
+      {
+        "path": "integer_evidence/construction_receipt.json",
+        "bytes": 6450,
+        "sha256": "4ab9d25161a6084d5a6b140d5bc70a3484b14a6b67aa7a70390b545d3ef21a7e"
+      },
+      {
+        "path": "integer_evidence/iteration.log",
+        "bytes": 3824,
+        "sha256": "1ada5973d6fe20cf3e05e3d797d674080f9e754c75849eb4ddb8d042268fb525"
+      }
+    ],
+    "certified_interval_in_J": [
+      "0.326091",
+      "0.329452"
+    ],
+    "raw_vectors_published": false,
+    "reproduction_note": "Regenerate with build_certificate.py; these bytes differ from the primary certificate."
+  },
+  "execution_history": [
+    {
+      "phase": "preflight before submission generation completed",
+      "checker_verdict": {
+        "valid": false,
+        "level": "A",
+        "milestone": "L0",
+        "score": 0,
+        "objective": null,
+        "improves_record": false,
+        "message": "FileNotFoundError"
+      },
+      "wrapper_reward": {
+        "reward": 0.0,
+        "valid": 0
+      },
+      "classification": "Incomplete-submission execution outcome; not a failed mathematical enclosure.",
+      "missing_path_identified_by_output": false,
+      "evidence_files": [
+        {
+          "path": "execution_history/preflight_check_output.txt",
+          "bytes": 139,
+          "sha256": "882f3f962ad8b6f1912bd6a72b7cb9469d569df52aa407808bd750a1a43f3d23"
+        },
+        {
+          "path": "execution_history/preflight_reward.json",
+          "bytes": 27,
+          "sha256": "ed195f428ba5bd3e562620a7fa3bf747f2314b1ecc173c872764564f31cd75c5"
+        }
+      ]
+    },
+    {
+      "phase": "completed primary certificate",
+      "result_reference": "primary_certificate.checker_verdict"
+    },
+    {
+      "phase": "completed deterministic certificate",
+      "result_reference": "additional_deterministic_certificate.checker_verdict"
+    }
+  ],
+  "packaging_identity_checks": {
+    "all_copied_evidence_bytes_identical_to_original": true,
+    "discovery_source_matches_recorded_original_hash": true,
+    "extended_source_original_prefix_matches_preserved_discovery_file": true,
+    "both_construction_receipts_match_current_source_hashes": true,
+    "both_raw_vector_hashes_match_their_receipts": true,
+    "compressed_part_sizes_and_hashes_match_integrity_manifest": true,
+    "locally_restored_primary_files_match_original_hashes": true,
+    "additional_eigensolver_or_checker_run_for_evidence_packaging": false
+  },
+  "review_and_context": {
+    "internal_review": {
+      "path": "INTERNAL_REVIEW.md",
+      "bytes": 15188,
+      "sha256": "669ea52fddb9603d232402078ebee62beef921c9bf0b15b383fc1d13fb0d290c"
+    },
+    "ai_research_log": {
+      "path": "AI_RESEARCH_LOG.md",
+      "bytes": 8734,
+      "sha256": "8184e26d204db6bba13f1b513c6b07a7b084389bb3036316640885e3663e14cb"
+    },
+    "ai_log_is_full_conversation_export": false,
+    "public_catalog_entry": {
+      "path": "PUBLIC_CATALOG_ENTRY.json",
+      "bytes": 3227,
+      "sha256": "0dca41606b884b3cf3643d6951f6dbdad5064504b7234d0f3fd215b77e2779f9"
+    },
+    "review_type": "Independent source review by a separate collaborating ChatGPT agent; not external peer review."
+  }
+}

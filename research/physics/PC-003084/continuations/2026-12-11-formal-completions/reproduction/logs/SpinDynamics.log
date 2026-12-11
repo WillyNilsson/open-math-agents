@@ -1,0 +1,42 @@
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean:70:0: warning: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.stack_add`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean:73:0: warning: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.stack_right_mul`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean:76:0: warning: automatically included section variable(s) unused in theorem `PC3084.SpinDynamics.tensor_mul_stack`:
+  [DecidableEq ι]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean:170:30: warning: This simp argument is unused:
+  Matrix.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [secondQuantized, Finset.sum_apply, Finset.sum_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean:181:76: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [secondQuantized, Matrix.single, Matrix.of_apply, ite_smul, ite_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3084.SpinDynamics.heisenberg_of_closed_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinDynamics.chain_annihilator_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinDynamics.chain_source_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinDynamics.chain_gibbs_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]

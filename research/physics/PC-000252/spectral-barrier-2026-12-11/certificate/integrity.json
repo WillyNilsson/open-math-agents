@@ -1,0 +1,21 @@
+{
+  "compressed_bytes": 18258524,
+  "compressed_sha256": "70b2f65e8a5a0ad6224607db371c07662cb562c863282bd12b39c92390e18222",
+  "vectors_bytes": 33554432,
+  "vectors_sha256": "0fdfe329d905f2ad9cc24c8dd7d6174a78e421ed11f7463f7f4217bf7c295cd9",
+  "parts": [
+    {
+      "file": "vectors.u32le.xz.part1",
+      "bytes": 10000000,
+      "sha256": "251cfe937e6060b9c9a7faab73c69f49304d1a67be3e19e0c05b1a33907c9375",
+      "git_blob": "4c1da4232613e0c96c81501be7809953e66f7a51"
+    },
+    {
+      "file": "vectors.u32le.xz.part2",
+      "bytes": 8258524,
+      "sha256": "a1336115c0420c63db669f99b5b8692ce8423f4f3f750e3c4b89146c6ef0cfd9",
+      "git_blob": "6fb63fc3cd245041e546288da46d8d876261ea6a"
+    }
+  ],
+  "certificate_sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55"
+}

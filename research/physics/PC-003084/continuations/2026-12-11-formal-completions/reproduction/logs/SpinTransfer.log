@@ -1,0 +1,56 @@
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:47:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:260:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:262:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:276:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:276:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:279:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:279:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:441:21: warning: This simp argument is unused:
+  Matrix.one_kronecker_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/08c677675b19/restored_repository/research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean:442:21: warning: This simp argument is unused:
+  Matrix.zero_kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3084.SpinTransfer.field_endpoint_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.field_endpoint_commutator_of_imaginary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.hopping_parity_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.parity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.nearest_hopping_is_two_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.annihilator_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.mixed_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.secondQuantized_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.chainHamiltonian_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.SpinTransfer.source_pauli_field' depends on axioms: [propext, Classical.choice, Quot.sound]

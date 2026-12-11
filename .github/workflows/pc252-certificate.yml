@@ -1,0 +1,42 @@
+name: Prepare verified PC-252 certificate
+
+on:
+  push:
+    branches:
+      - pc3084-lean-verification-20261210
+    paths:
+      - .github/workflows/pc252-certificate.yml
+      - research/physics/PC-000252/spectral-barrier-2026-12-11/certificate/**
+      - research/physics/PC-000252/spectral-barrier-2026-12-11/prepare_certificate.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pc252-certificate-publication
+  cancel-in-progress: false
+
+jobs:
+  materialize:
+    if: github.repository == 'WillyNilsson/open-math-agents' && github.ref == 'refs/heads/pc3084-lean-verification-20261210'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PC252_ROOT: research/physics/PC-000252/spectral-barrier-2026-12-11
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Restore exact reviewed bytes and verify every hash
+        run: python3 "$PC252_ROOT/prepare_certificate.py" --output "$PC252_ROOT/submission"
+      - name: Commit only the two registered input files
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$PC252_ROOT/submission/certificate.json" "$PC252_ROOT/submission/vectors.u32le"
+          if git diff --cached --quiet; then
+            echo 'The exact certificate is already present.'
+            exit 0
+          fi
+          git commit -m 'Materialize hash-verified PC-252 primary certificate'
+          git push origin HEAD:refs/heads/pc3084-lean-verification-20261210

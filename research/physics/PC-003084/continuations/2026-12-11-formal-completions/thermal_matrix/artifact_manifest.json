@@ -1,0 +1,28 @@
+{
+  "package": "Sharp finite Gibbs matrix moment and unitary commutator-norm bounds",
+  "status": "compiled-and-audited",
+  "files": {
+    "DiagonalThermalMatrix.lean": "376d46c07ec1dc85034d550b080b2fdff9fb38ee81390384787a453e7eb38179",
+    "UnitaryThermalMatrix.lean": "2b559663f7abf7c6ffee6e3738ccebb6b982bf2bec370436f64e1baa04ad449c",
+    "GibbsMatrixBound.lean": "a19383ea305565f96ebb8d5d95616e2890b3899eb4fbc14b8a19a78ccace4a06",
+    "ThermalUnitaryBound.lean": "76543ffbcdb304874caa8441e6a92f1c0f576a28fbeb82a22f76b716cda204cd",
+    "ThermalMatrixSharpness.lean": "3cb14ec240f4117aee1f4b879060e2664dcd3131d6b1a3e354c53576738c66cb",
+    "ThermalMatrixAxiomAudit.lean": "0289861bffdb26c90755e525ea4575b210570975ba6179dcbbc6c37bb61bdad3",
+    "README.md": "b1918b2bd64dd064ed6557bb751113e9c6d308306e662dea3941308b3e61f868",
+    "model_scope.json": "3dc5815a82e28c4ffd9ef6870faf28010ddd13a2d2d11c0cd87e4c17fb0bc859",
+    "verify_thermal_matrix.py": "cc10cf752e25390e6c13f7c0eff2be685df512573f3e0a3c71003650be6b943f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "thermal_matrix_verification.json": "460eba1c74467b540ed576ed2083f2271d1589ea3db6a978c90fb2132864710b",
+    "ThermalMatrixAxiomAudit.log": "6fd91d0e4e7d5974f91a4932e1b36b409b3dcaab7069c6f0fb887bf5fc07b096",
+    "dependencies/TraceBound.lean": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e",
+    "dependencies/provenance.json": "85364e58bc48c6c2363884a1d45c96f0636f7e93ab55ab0feb4429dd3b0ecaad",
+    "logs/DiagonalThermalMatrix.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/GibbsMatrixBound.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/ThermalGibbs.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/ThermalMatrixSharpness.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/ThermalScalar.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/ThermalUnitaryBound.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/TraceBound.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/UnitaryThermalMatrix.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

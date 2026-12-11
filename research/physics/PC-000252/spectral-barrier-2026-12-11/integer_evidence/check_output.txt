@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 329452, "objective": 329452, "improves_record": true, "barrier_lower": 326091, "barrier_upper": 329452, "message": "Certified enclosure of the minimum spectral path barrier"}

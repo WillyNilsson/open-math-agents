@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "repository_publication_path": "research/physics/PC-000252/spectral-barrier-2026-12-11",
+  "path_convention": "All listed file paths are relative to the PC252 package root.",
+  "rule": "Publish the explicit text_files and binary_certificate_parts. The publication workflow may additionally materialize only the two hash-identified generated_submission_files. Do not recursively upload the working directory.",
+  "text_files": [
+    "README.md",
+    "INTERNAL_REVIEW.md",
+    "AI_RESEARCH_LOG.md",
+    "VERIFICATION.json",
+    "PUBLIC_CATALOG_ENTRY.json",
+    "PUBLICATION_ALLOWLIST.json",
+    "build_certificate.py",
+    "sector_operator.cpp",
+    "prepare_certificate.py",
+    "certificate/certificate.json",
+    "certificate/integrity.json",
+    "discovery/sector_operator.cpp",
+    "discovery/construct_vectors.py",
+    "discovery/candidate_search.json",
+    "discovery/search.log",
+    "primary_evidence/check_output.txt",
+    "primary_evidence/reward.json",
+    "integer_evidence/check_output.txt",
+    "integer_evidence/reward.json",
+    "integer_evidence/construction_receipt.json",
+    "integer_evidence/iteration.log",
+    "execution_history/preflight_check_output.txt",
+    "execution_history/preflight_reward.json"
+  ],
+  "binary_certificate_parts": [
+    {
+      "path": "certificate/vectors.u32le.xz.part1",
+      "bytes": 10000000,
+      "sha256": "251cfe937e6060b9c9a7faab73c69f49304d1a67be3e19e0c05b1a33907c9375",
+      "git_blob": "4c1da4232613e0c96c81501be7809953e66f7a51"
+    },
+    {
+      "path": "certificate/vectors.u32le.xz.part2",
+      "bytes": 8258524,
+      "sha256": "a1336115c0420c63db669f99b5b8692ce8423f4f3f750e3c4b89146c6ef0cfd9",
+      "git_blob": "6fb63fc3cd245041e546288da46d8d876261ea6a"
+    }
+  ],
+  "excluded_categories": [
+    "All authorized private task, checker, wrapper, and benchmark source contents; only their hashes and output evidence are included.",
+    "Uncompressed intermediate and per-sector vectors, except the exact reviewed primary submission identified below.",
+    "Shared libraries, compiled runtime binaries, caches, toolchains, and temporary directories.",
+    "Duplicate root discovery files and original working log directories superseded by the organized evidence copies.",
+    "Any file not explicitly listed above."
+  ],
+  "examples_of_excluded_local_paths": [
+    "private_pc252/",
+    "round5_runtime/",
+    "sector_operator.so",
+    "integer_submission/",
+    "restored_primary/",
+    "released_verifier_logs/",
+    "released_verifier_complete/",
+    "released_verifier_integer/",
+    "construct_vectors.py",
+    "candidate_search.json",
+    "search.log",
+    "integer_search.log"
+  ],
+  "private_source_redistributed": false,
+  "generated_submission_files": [
+    {
+      "path": "submission/certificate.json",
+      "bytes": 45,
+      "sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55",
+      "git_blob": "2df033ee5dc8add476b191afafd8cbb320ec9b6f"
+    },
+    {
+      "path": "submission/vectors.u32le",
+      "bytes": 33554432,
+      "sha256": "0fdfe329d905f2ad9cc24c8dd7d6174a78e421ed11f7463f7f4217bf7c295cd9",
+      "git_blob": "4008afaab124bbfaf9fe73e19b9e99598be68c58"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "compiled-and-axiom-audited",
+  "primary_namespace": "ThermalMatrix",
+  "main_declarations": [
+    "gibbs_trace_moment_bounds",
+    "gibbs_unitary_trace_bounds",
+    "two_level_canonical_trace_saturates",
+    "two_level_operator_norm_saturates"
+  ],
+  "hilbert_space": "Arbitrary finite nonzero dimension over the complex numbers",
+  "hamiltonian": "Arbitrary Hermitian complex matrix, including degenerate spectra",
+  "inverse_temperature": "Every real beta; positive temperature is beta=1/T",
+  "density": "Actual exp(-beta H)/Re Tr exp(-beta H)",
+  "density_positivity_and_normalization": "Derived, not assumed",
+  "half_density": "Canonical CFC.sqrt of the actual Gibbs density; identified with normalized half exponential",
+  "moment_probe": "Arbitrary complex square matrix D",
+  "unitary_norm_probe": "Arbitrary unitary square matrix U",
+  "norm": "Euclidean operator norm via Matrix.Norms.L2Operator",
+  "moment_bound": "R/cosh((abs(beta)/2)*sqrt(V/R)) <= Q <= R",
+  "response_R": "Re Tr[rho (D* D + D D*)]/2",
+  "moment_V": "Re Tr[rho (C* C + C C*)]/2, C=H D-D H",
+  "overlap_Q": "Re Tr[sqrt(rho) D* sqrt(rho) D]",
+  "zero_R_case": "Q=0 follows from nonnegativity and upper bound. Lean total division defines the unconditional lower expression as zero; the ratio V/R is not assigned a physical interpretation at R=0.",
+  "unitary_bound": "sech(abs(beta)*norm(H U-U H)/2) <= Re Tr[sqrt(rho) U* sqrt(rho) U] <= 1",
+  "equality_witness": "H=diag(-kappa/2,kappa/2), U=[[0,1],[1,0]], all real beta and kappa",
+  "new_matrix_named_declarations": 89,
+  "scalar_dependency_named_declarations": 48,
+  "unchanged_trace_dependency_named_declarations": 10,
+  "total_audited_declarations": 147,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "not_claimed": [
+    "thermodynamic-limit theorem",
+    "many-body chaos theorem",
+    "locality-constrained interaction theorem",
+    "literature priority",
+    "external challenge acceptance"
+  ]
+}
