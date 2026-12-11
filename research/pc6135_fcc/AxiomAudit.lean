@@ -2,6 +2,7 @@ import FCCFinite
 import FCCBounds
 import FCCGramBridge
 import FCCRealBridge
+import FCCCellWeights
 
 #print axioms PC6135.input_count
 #print axioms PC6135.inner_input_count
@@ -52,3 +53,19 @@ import FCCRealBridge
 #print axioms PC6135.real_candidate_card_table
 #print axioms PC6135.twelve_codes_force_det_four
 #print axioms PC6135.twelve_real_roots_force_det_four
+
+#print axioms PC6135.cell_roots_nodup
+#print axioms PC6135.cell_rim_shell_pair_counts
+#print axioms PC6135.cell_rim_vertex_shell_counts
+#print axioms PC6135.cell_rim_difference_sum_table
+#print axioms PC6135.cell_weighted_force_table
+#print axioms PC6135.cell_each_weighted_force
+#print axioms PC6135.cell_root_vector_sum_zero
+#print axioms PC6135.cell_first_four_shell_cardinalities
+#print axioms PC6135.cell_common_neighbor_count_table
+#print axioms PC6135.cell_pair_coverage_table
+#print axioms PC6135.cell_pair_coverage
+#print axioms PC6135.cell_energy_equals_bulk
+#print axioms PC6135.cell_force_coefficient_is_pressure
+#print axioms PC6135.cell_force_proxy_is_pressure
+#print axioms PC6135.zero_pressure_cell_force

@@ -55,6 +55,8 @@ jobs:
           python3 verify_geometry.py 2>&1 | tee evidence/geometry.log
           if test -f verify_extensions.py; then python3 verify_extensions.py 2>&1 | tee evidence/extensions.log; fi
           python3 other_challenges/verify_eth_obstructions.py | tee evidence/eth_exact_checks.json
+          python3 verify_cell_weights.py | tee evidence/cell_weights.json
+          python3 verify_coercivity.py | tee evidence/coercivity.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

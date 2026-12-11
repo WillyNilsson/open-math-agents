@@ -1,6 +1,6 @@
 name = "pc6135_fcc"
 version = "0.1.0"
-defaultTargets = ["FCCFinite", "FCCBounds", "FCCGramBridge", "FCCRealBridge"]
+defaultTargets = ["FCCFinite", "FCCBounds", "FCCGramBridge", "FCCRealBridge", "FCCCellWeights"]
 
 [[require]]
 name = "mathlib"
@@ -20,3 +20,6 @@ name = "FCCGramBridge"
 
 [[lean_lib]]
 name = "FCCRealBridge"
+
+[[lean_lib]]
+name = "FCCCellWeights"
