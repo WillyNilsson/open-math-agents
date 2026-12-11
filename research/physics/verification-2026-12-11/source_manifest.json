@@ -1,0 +1,182 @@
+{
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "files": [
+    {
+      "path": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/CutBound.lean",
+      "sha256": "7d9448fca3ffae401b6a1a40f218e0a73e3b20ec4a82bf4a3353f29299078bd3"
+    },
+    {
+      "path": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/PC253Finite.lean",
+      "sha256": "265823fe92bf93aa0d6d2dabc751b4787c863bbd8c02f8710360d1ca224a4602"
+    },
+    {
+      "path": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/verify_pc253.py",
+      "sha256": "4cf2286b959b948e099418e71de24c25145b8731931e52a7c3bb558ff9bdfe56"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/InteractingWitness.lean",
+      "sha256": "aacb25d010461c8b6d22f91c8885893dbee736c4b6b32ca83d38f8f42dea1c20"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/QuenchAlgebra.lean",
+      "sha256": "4d2ff476031d921fd8ce838e61c97b1b756e760e5de6f79c1f9875fbe36d0e38"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/ResponseStability.lean",
+      "sha256": "941b1eaa2695535e45e2742e23592c7bfbc65b3d756bd9ed39835422f52cb010"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/verify_stability.py",
+      "sha256": "e0bf3e6b65ee773e345cb7725c5ecf86a83484bb488eb64f86b8357b233e8757"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/reproduction/prereq_manifest.json",
+      "sha256": "12bc15e9d3cd00e66a0e2bc4e46bc446f0ce5b3d850944bb91d10d1e62009d30"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/reproduction/rebuild_prerequisites.py",
+      "sha256": "ba8ee7fc2831c7c810358a0d9dfbc0b5ee9000f5ca3f3122243dffb41973203d"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_formal/ThermalGibbs.lean",
+      "sha256": "a45f7ac0c724c9fa1db90d066942bb0d93ce1da9d84b7a7a4dbd47a8590691db"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_formal/ThermalScalar.lean",
+      "sha256": "c31056545ccf60a891a975945902a9da989464b29053a9dc88bfceee60eebecd"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/DiagonalThermalMatrix.lean",
+      "sha256": "376d46c07ec1dc85034d550b080b2fdff9fb38ee81390384787a453e7eb38179"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/GibbsMatrixBound.lean",
+      "sha256": "a19383ea305565f96ebb8d5d95616e2890b3899eb4fbc14b8a19a78ccace4a06"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/ThermalMatrixSharpness.lean",
+      "sha256": "3cb14ec240f4117aee1f4b879060e2664dcd3131d6b1a3e354c53576738c66cb"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/ThermalUnitaryBound.lean",
+      "sha256": "76543ffbcdb304874caa8441e6a92f1c0f576a28fbeb82a22f76b716cda204cd"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/UnitaryThermalMatrix.lean",
+      "sha256": "2b559663f7abf7c6ffee6e3738ccebb6b982bf2bec370436f64e1baa04ad449c"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/dependencies/TraceBound.lean",
+      "sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/verify_thermal_matrix.py",
+      "sha256": "cc10cf752e25390e6c13f7c0eff2be685df512573f3e0a3c71003650be6b943f"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/CollectiveDensity.lean",
+      "sha256": "b9a9bae099b05dfa1cbc54cfaab9dc4b7b799ee82778f16567823cee33d5b031"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/DensityCAR.lean",
+      "sha256": "a8fd7e32086ca895221f73fbdde3892ccc212441bdb9937c6a387d2aada3ace2"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/DensityDynamics.lean",
+      "sha256": "6f1081ac8e2c35ccd94e6f91eb188c10e7c0ea692b0a688db08a9cea024b8b9e"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-general-response/collective_density/QuadratureStrengthening.lean",
+      "sha256": "85e5d0f1991e4f4f6e9a2544eb16b2680c6d3c4b030a17daca197afe372b3a41"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-general-response/thermal_identity/TraceBound.lean",
+      "sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/FiniteDegreeBound.lean",
+      "sha256": "3cbc2560706d6dfd4116f625fa8685429b399e5d3b7c97bcfb9ef2b33675f932"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/MajoranaAlgebra.lean",
+      "sha256": "dccfef530fbdb0e4b8018da153d735d8df58c7cee131e26ccb0a3ceb997366dd"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/OrthogonalSource.lean",
+      "sha256": "b957aa6e73b8ebbbf26711e0aebffffc8dced50aabc239a35ecd8f0cc8db0fd1"
+    },
+    {
+      "path": "research/physics/PC-003084/continuations/2026-12-11-multiple-completions/majorana_completion/StaticQuadraticDynamics.lean",
+      "sha256": "79fc6e596a6d5c8fa23c2a470a6f9aef9024d64043652f448d2adac5049e068d"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/AssemblyBridge.lean",
+      "sha256": "586b87bcb3266fb51bf739b5ba5c56ec49b89ca874ef6cbec40524489620f803"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ChainPadding.lean",
+      "sha256": "bbb685d813d9dc513cabbc365c6778bf9339b009c731368271f6e41e37d79d07"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/EngineeredChain.lean",
+      "sha256": "25159f60de20067c0fc6dc5e3f7029958644d38999884145b51480ffadb7ff36"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ExplicitWindow.lean",
+      "sha256": "15cde149585206fe39ce1d1650aa4e23a80a00b0602f70a58cb13390ae6c64fc"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/FullChainWindow.lean",
+      "sha256": "24315948e171f705858043f6c5b90a36d6d28e2b0f643ed37a5bfa6de32eb3a4"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/OneParticleTransfer.lean",
+      "sha256": "cb9f6daabfe0ba64b7d53e73c44540b1138913b91f1fc25b34d777072c5e7fde"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ParityGibbs.lean",
+      "sha256": "fbd13ed7b1388caf40393a5dffc0f38267ae472a4d4f7379101cf3326a3fb4db"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/QubitConfiguration.lean",
+      "sha256": "9a9648656ee8edf768d5d21f8fc5f7cfb555cdd7ac97331c91321e8cda03730e"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/ReindexGibbs.lean",
+      "sha256": "ce48fcee4e325ecaac3d06eae7a547a99d31ad86b80848cee53960c4e685e278"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinDynamics.lean",
+      "sha256": "a7c0dfe594b9c92d6016555548857b4144340061ab28bcc04b7e6a1404fb0270"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinNorms.lean",
+      "sha256": "90c2155775f83da6c300a8fd2c941964b9edcb0c6989ddff45c4f5bab1e1aa2f"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/SpinTransfer.lean",
+      "sha256": "65bbbbb7deb7e1fe03e1802a3057bd3c3b0570b1944556196db91e4008d25583"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Extension/WeightedTransferODE.lean",
+      "sha256": "62c21d42b690f9fda4ab0805ae2e4a330ecb3b16209dc676e69002004b99316b"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/GrowthWindow.lean",
+      "sha256": "d7c0c33b13fd5c92ce667c7e8673cb5b1ab2e3795a7bdafff877f13c6f79fd84"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/MatrixCore.lean",
+      "sha256": "d5267569e37192ce380649b4a35fd06b0e336f21b2c3fff48faee4fac2d9a754"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/ScalarWindow.lean",
+      "sha256": "2d706619deffaf852391784f343801604111335212d6d008cefc0c423b7bb307"
+    },
+    {
+      "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/TransferWindow.lean",
+      "sha256": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4"
+    }
+  ]
+}

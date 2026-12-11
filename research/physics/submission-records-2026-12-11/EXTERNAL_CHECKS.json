@@ -1,0 +1,25 @@
+{
+  "recorded_date": "2026-12-11",
+  "pc253": {
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241",
+    "comment_id": 7616151241,
+    "created_at": "2026-12-11T09:32:51Z",
+    "body": "**Automatic check of PC-253** (attempt 1; commit `26cd23c22260` of WillyNilsson/open-math-agents; checked folder: submission/, 1 files)\n\nVerdict of the problem's checking program, run on a fresh copy of the problem files:\n\n```json\n{\"valid\": true, \"level\": \"A\", \"milestone\": \"L3\", \"score\": 4, \"improves_record\": true}\n```\n\nChecker message: Certified enclosure of the minimum Z-face syndrome path barrier\n\nThe checking program accepted the submission as valid. This is only the first step: the result is next re-checked independently, compared with the literature, and reviewed by experts before it is listed.\n\n<sub>Automatic message from the Physics Commons intake. A person reads every issue; please reply in this thread if something is wrong.</sub>\n<!-- pc-intake:verdict-1 -->",
+    "verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L3",
+      "score": 4,
+      "improves_record": true
+    },
+    "expert_review": "pending"
+  },
+  "pc252": {
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503",
+    "hosted_check": "queued"
+  },
+  "pc3084": {
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
+    "hosted_check": "awaiting maintainer private input assembly and check"
+  }
+}

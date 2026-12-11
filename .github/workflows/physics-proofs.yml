@@ -1,0 +1,50 @@
+name: Rebuild physics proofs and audit axioms
+
+on:
+  push:
+    branches:
+      - pc3084-lean-verification-20261210
+    paths:
+      - .github/workflows/physics-proofs.yml
+      - research/physics/verification-2026-12-11/**
+      - research/physics/PC-003084/**.lean
+      - research/physics/PC-003084/**/verify*.py
+      - research/physics/PC-000253/**.lean
+      - research/physics/PC-000253/**/verify*.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: physics-proof-verification-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'WillyNilsson/open-math-agents' && github.ref == 'refs/heads/pc3084-lean-verification-20261210'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PCVERIFY_PACKAGE: research/physics/verification-2026-12-11
+      LEAN_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install checksum-verified Lean and pinned Mathlib
+        run: bash "$PCVERIFY_PACKAGE/install_runtime.sh" "$RUNNER_TEMP/physics-proof-runtime"
+      - name: Rebuild public sources and audit every named declaration
+        run: |
+          python3 "$PCVERIFY_PACKAGE/verify_published.py" \
+            --repository-root "$GITHUB_WORKSPACE" \
+            --runtime-root "$RUNNER_TEMP/physics-proof-runtime" \
+            --output "$GITHUB_WORKSPACE/physics-verification-output"
+      - name: Retain compiler logs and verification receipts
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: physics-proof-verification-${{ github.sha }}
+          path: physics-verification-output
+          if-no-files-found: warn
+          retention-days: 30
