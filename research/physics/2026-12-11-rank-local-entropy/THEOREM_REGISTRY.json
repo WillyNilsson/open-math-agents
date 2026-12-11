@@ -684,7 +684,7 @@
     {
       "id": "fourth_kernel",
       "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/fourth_kernel",
-      "publication_commit": null,
+      "publication_commit": "7592cdca052c53521541e4b096f758507b99389f",
       "sources": [
         {
           "path": "FourthKernelCurvature.lean",
@@ -715,17 +715,25 @@
           ]
         },
         "hosted": {
-          "status": "pending",
+          "status": "passed",
           "provider": "GitHub Actions",
+          "run_id": 48784349932,
+          "job_id": 149980704491,
+          "commit": "7592cdca052c53521541e4b096f758507b99389f",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48784349932",
+          "source_file_count": 103,
+          "stage_count": 15,
+          "source_drift": [],
+          "evidence": "../2026-12-11-moment-affinity-degree/evidence/hosted_run.json",
           "stage": "fourth_moment_kernel",
-          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+          "note": "Exact published source rebuilt successfully with all dependency stages and declaration audits."
         }
       }
     },
     {
       "id": "fourth_moment",
       "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/fourth_moment",
-      "publication_commit": null,
+      "publication_commit": "7592cdca052c53521541e4b096f758507b99389f",
       "sources": [
         {
           "path": "FourthMomentMatrix.lean",
@@ -751,17 +759,25 @@
           ]
         },
         "hosted": {
-          "status": "pending",
+          "status": "passed",
           "provider": "GitHub Actions",
+          "run_id": 48784349932,
+          "job_id": 149980704491,
+          "commit": "7592cdca052c53521541e4b096f758507b99389f",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48784349932",
+          "source_file_count": 103,
+          "stage_count": 15,
+          "source_drift": [],
+          "evidence": "../2026-12-11-moment-affinity-degree/evidence/hosted_run.json",
           "stage": "fourth_moment_matrix",
-          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+          "note": "Exact published source rebuilt successfully with all dependency stages and declaration audits."
         }
       }
     },
     {
       "id": "faithful_states",
       "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/faithful_states",
-      "publication_commit": null,
+      "publication_commit": "7592cdca052c53521541e4b096f758507b99389f",
       "sources": [
         {
           "path": "FaithfulAffinityAll.lean",
@@ -792,17 +808,25 @@
           ]
         },
         "hosted": {
-          "status": "pending",
+          "status": "passed",
           "provider": "GitHub Actions",
+          "run_id": 48784349932,
+          "job_id": 149980704491,
+          "commit": "7592cdca052c53521541e4b096f758507b99389f",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48784349932",
+          "source_file_count": 103,
+          "stage_count": 15,
+          "source_drift": [],
+          "evidence": "../2026-12-11-moment-affinity-degree/evidence/hosted_run.json",
           "stage": "faithful_state_affinity",
-          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+          "note": "Exact published source rebuilt successfully with all dependency stages and declaration audits."
         }
       }
     },
     {
       "id": "clifford_tail",
       "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/clifford_tail",
-      "publication_commit": null,
+      "publication_commit": "7592cdca052c53521541e4b096f758507b99389f",
       "sources": [
         {
           "path": "CliffordTailDistance.lean",
@@ -828,17 +852,25 @@
           ]
         },
         "hosted": {
-          "status": "pending",
+          "status": "passed",
           "provider": "GitHub Actions",
+          "run_id": 48784349932,
+          "job_id": 149980704491,
+          "commit": "7592cdca052c53521541e4b096f758507b99389f",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48784349932",
+          "source_file_count": 103,
+          "stage_count": 15,
+          "source_drift": [],
+          "evidence": "../2026-12-11-moment-affinity-degree/evidence/hosted_run.json",
           "stage": "clifford_tail_distance",
-          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+          "note": "Exact published source rebuilt successfully with all dependency stages and declaration audits."
         }
       }
     },
     {
       "id": "moment_affinity_exploration",
       "repository_directory": "research/physics/2026-12-11-moment-affinity-degree",
-      "publication_commit": null,
+      "publication_commit": "7592cdca052c53521541e4b096f758507b99389f",
       "sources": [
         {
           "path": "FAITHFUL_STATE_ATTAINABLE_RANGE.md",
@@ -881,7 +913,7 @@
     {
       "id": "clifford_chain_exploration",
       "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/exploration",
-      "publication_commit": null,
+      "publication_commit": "7592cdca052c53521541e4b096f758507b99389f",
       "sources": [
         {
           "path": "DEGREE_TAIL_THEOREM.md",
@@ -958,7 +990,7 @@
       "title": "Nearest-neighbor driven response witness",
       "package": "local_protocol",
       "result_status": "proved_within_stated_scope",
-      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U\u2020 Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
+      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U† Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
       "assumptions": [
         "Six qubits; chronological pulses XX01,ZZ12,XX23,ZZ34,XX45",
         "Actual matrix-exponential propagator; all generators Hermitian and total-parity preserving",
@@ -1108,7 +1140,7 @@
       "title": "Sharp finite thermal overlap bound",
       "package": "previous_formal_extensions",
       "result_status": "proved_within_stated_scope",
-      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U\u2020 sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
+      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U† sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
       "assumptions": [
         "Finite nonzero complex Hilbert space",
         "Arbitrary Hermitian H, real beta, and unitary U",
@@ -1263,7 +1295,7 @@
       ],
       "parent_question": "PC-003084",
       "unproved_parent_questions": [
-        "Independent scientific recheck, literature comparison and expert review pending",
+        "Expert evaluation announced as a future step; venue accepted the registered contribution as Audited",
         "Does not establish extensive chaotic scrambling or contradict MSS under its additional assumptions"
       ],
       "external_verification": {
@@ -1273,13 +1305,16 @@
         "score": 1,
         "evidence_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493",
         "checked_commit": "e4ee7ef9499085cac56f6cb5eaff0f0af7210df6",
-        "expert_review": "not_separately_reported",
+        "expert_review": "announced_as_future_step",
         "independent_recheck": "completed_as_reported_by_venue",
         "novelty_review": "literature_check_completed_no_priority_claim",
         "registered_definitions_match": true,
         "private_input_byte_identical": true,
-        "venue_decision": "pending",
-        "prereview_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7618517565"
+        "venue_decision": "accepted_with_status_Audited",
+        "prereview_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7618517565",
+        "decision_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620048795",
+        "decision_created_at": "2026-12-11T12:12:51Z",
+        "contributor_credit": "will_be_listed_as_announced_by_venue"
       }
     },
     {
@@ -1698,7 +1733,7 @@
       "title": "Sharp fourth-moment thermal envelope with Hermitian attainment",
       "package": "fourth_moment",
       "result_status": "proved_within_stated_scope",
-      "statement": "For actual Gibbs rho and any complex probe, Q lies between R sech((|beta|/2)sqrt(V/R)) and R-(V\u00b2/W)[1-sech((|beta|/2)sqrt(W/V))]. Here V and W are the symmetric responses of the first and second commutators. Every feasible R>0,V>0,V\u00b2<=RW attains the upper endpoint with a Hermitian two-level observable.",
+      "statement": "For actual Gibbs rho and any complex probe, Q lies between R sech((|beta|/2)sqrt(V/R)) and R-(V²/W)[1-sech((|beta|/2)sqrt(W/V))]. Here V and W are the symmetric responses of the first and second commutators. Every feasible R>0,V>0,V²<=RW attains the upper endpoint with a Hermitian two-level observable.",
       "assumptions": [
         "Finite nonempty complex Hilbert space, Hermitian H, any real beta and arbitrary complex D",
         "rho is the literal normalized matrix exponential; its square root is canonical CFC.sqrt",
@@ -1731,7 +1766,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+        "supplement_comment_id": 7620947022
       }
     },
     {
@@ -1739,7 +1776,7 @@
       "title": "Arbitrary faithful-state affinity lower and norm bounds",
       "package": "faithful_states",
       "result_status": "proved_within_stated_scope",
-      "statement": "For faithful finite states rho,sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L\u00b2)/2 give 1>=Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Actual CFC logarithms, exponentials, square roots and all block trace identities are proved.",
+      "statement": "For faithful finite states rho,sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L²)/2 give 1>=Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Actual CFC logarithms, exponentials, square roots and all block trace identities are proved.",
       "assumptions": [
         "Finite complex matrices with actual positive definiteness and complex trace one",
         "No common eigenbasis or commutativity assumption; Hilbert-space L2 operator norm",
@@ -1762,7 +1799,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+        "supplement_comment_id": 7620947022
       }
     },
     {
@@ -1770,7 +1809,7 @@
       "title": "Noncommuting faithful-state fourth-moment interval",
       "package": "faithful_states",
       "result_status": "proved_within_stated_scope",
-      "statement": "With X=log(rho),Y=log(sigma),T=X\u00b2-2XY+Y\u00b2 and J4=ReTr(rho TT\u2020+sigma T\u2020T)/2, the actual affinity is at most 1-(M\u00b2/J4)[1-sech(0.5sqrt(J4/M))] and at least sech(sqrt(M)/2). J4>=M\u00b2 and trace reality are proved.",
+      "statement": "With X=log(rho),Y=log(sigma),T=X²-2XY+Y² and J4=ReTr(rho TT†+sigma T†T)/2, the actual affinity is at most 1-(M²/J4)[1-sech(0.5sqrt(J4/M))] and at least sech(sqrt(M)/2). J4>=M² and trace reality are proved.",
       "assumptions": [
         "Actual faithful finite trace-one states, with arbitrary noncommutativity",
         "The fourth moment uses ordered T; it is not replaced by Tr((rho+sigma)(X-Y)^4)/2",
@@ -1797,7 +1836,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+        "supplement_comment_id": 7620947022
       }
     },
     {
@@ -1833,7 +1874,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+        "supplement_comment_id": 7620947022
       }
     },
     {
@@ -1861,7 +1904,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+        "supplement_comment_id": 7620947022
       }
     },
     {
@@ -1869,7 +1914,7 @@
       "title": "Exact attainable state-affinity range at fixed second/fourth moments",
       "package": "moment_affinity_exploration",
       "result_status": "written_proof_complete",
-      "statement": "Allowing arbitrary finite dimension, for M>0,J4>M\u00b2 the affinity range is (sech(sqrt(M)/2), 1-(M\u00b2/J4)[1-sech(0.5sqrt(J4/M))]]. The upper endpoint has a faithful qubit realization; a faithful four-state sequence approaches the unattained lower infimum. Direct sums attain every intermediate value. J4=M\u00b2 gives a singleton.",
+      "statement": "Allowing arbitrary finite dimension, for M>0,J4>M² the affinity range is (sech(sqrt(M)/2), 1-(M²/J4)[1-sech(0.5sqrt(J4/M))]]. The upper endpoint has a faithful qubit realization; a faithful four-state sequence approaches the unattained lower infimum. Direct sums attain every intermediate value. J4=M² gives a singleton.",
       "assumptions": [
         "Actual faithful finite states and the ordered modular fourth moment",
         "The dimension may vary; no assertion of the same range at each fixed dimension",
@@ -1885,7 +1930,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+        "supplement_comment_id": 7620947022
       }
     },
     {
@@ -1911,7 +1958,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+        "supplement_comment_id": 7620947022
       }
     }
   ],

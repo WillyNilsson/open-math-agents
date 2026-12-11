@@ -58,6 +58,8 @@ def main():
             status = f"[Commons checker: {external['level']} / {external['milestone']}]({external['evidence_url']})"
             if external.get('venue_decision') == 'accepted_with_status_Checker-accepted':
                 status += f"; [venue accepted as Checker-accepted]({external['decision_url']})"
+            elif external.get('venue_decision') == 'accepted_with_status_Audited':
+                status += f"; [venue accepted as Audited]({external['decision_url']}); expert evaluation announced"
             elif external.get('venue_decision') == 'pending':
                 status += '; literature/reproduction check completed; maintainer decision pending'
             else:

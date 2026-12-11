@@ -1,0 +1,15 @@
+{
+  "observed_on": "2026-12-11",
+  "issue": 483,
+  "comment_id": 7620048795,
+  "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620048795",
+  "created_at": "2026-12-11T12:12:51Z",
+  "updated_at": "2026-12-11T12:12:51Z",
+  "author": "Schuture",
+  "author_association": "COLLABORATOR",
+  "body": "Thank you for contributing this result. It has been accepted for PC-3084 with the status Audited and will be listed with contributor credit. We will ask an expert in the field to evaluate the result.\n<!-- pc-intake:decision-1 -->",
+  "scope": "Venue acceptance of the registered PC-3084 contribution; does not establish acceptance of the subsequently published 159-declaration continuation.",
+  "registered_primary_source": "e4ee7ef9499085cac56f6cb5eaff0f0af7210df6",
+  "status": "Audited",
+  "expert_review": "announced_as_future_step"
+}

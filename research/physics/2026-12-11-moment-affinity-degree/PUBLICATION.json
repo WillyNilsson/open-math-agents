@@ -4,8 +4,8 @@
   "branch": "pc3084-lean-verification-20261210",
   "previous_source_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
   "previous_records_commit": "b60c80c34d2df6845f234f5f1d46a1d7f8773777",
-  "source_commit": null,
-  "source_status": "local_verified_ready_for_publication",
+  "source_commit": "7592cdca052c53521541e4b096f758507b99389f",
+  "source_status": "published_and_hosted_verified",
   "new_proof_modules": 6,
   "new_distinct_named_declarations": 159,
   "count_note": "Includes definitions and supporting lemmas; audit modules excluded.",
@@ -44,7 +44,31 @@
     }
   ],
   "hosted": {
-    "status": "pending"
+    "status": "passed",
+    "provider": "GitHub Actions",
+    "run_id": 48784349932,
+    "job_id": 149980704491,
+    "commit": "7592cdca052c53521541e4b096f758507b99389f",
+    "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48784349932",
+    "source_file_count": 103,
+    "stage_count": 15,
+    "new_proof_modules": 6,
+    "new_distinct_named_declarations": 159,
+    "new_audit_counts": [
+      35,
+      39,
+      75,
+      10
+    ],
+    "source_drift": [],
+    "evidence": "evidence/hosted_run.json",
+    "summary": "evidence/hosted_summary.json",
+    "log": "evidence/hosted_job.log",
+    "log_sha256": "d3e0bc07e239614bbe521a2f419ac305a7bdd42e8a3dfa9693e5516d39a8cb35",
+    "artifact_id": 16522044762,
+    "artifact_sha256": "43d42b4195836f1c82f4fe9b14c0939e281a56b7013627ea128c07717ebef122",
+    "archived_artifact": "evidence/hosted_artifact.zip",
+    "archived_artifact_files": 149
   },
   "written_only": [
     "Exact arbitrary-finite-dimension affinity range and state-pair extremizers",
@@ -59,13 +83,29 @@
     "exploration/INTERNAL_REVIEW.md"
   ],
   "supplement": {
-    "status": "prepared_after_source_verification",
-    "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483"
+    "status": "posted",
+    "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
+    "comment_id": 7620947022,
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
+    "created_at": "2026-12-11T12:49:23Z",
+    "method": "signed_in_browser_after_connector_permission_denial",
+    "receipt": "evidence/commons_supplement_receipt.json",
+    "text": "evidence/commons_supplement.md",
+    "body_sha256": "d7e1902be4d9931f3630764fc7d91d6b582514763c5a874a16f87abaf709f8b0"
   },
   "novelty_review": "priority_not_established",
   "credit": {
     "direction": "Willy Nilsson",
     "mathematics_code_formalization_internal_reviews": "ChatGPT (GPT-6 Astra Pro with collaborating agents)"
   },
-  "aggregate_source_manifest_sha256": "9868e2cb89fd246eee365e0fc825c55d8f15ce169f6e839f46c20fb88408a5c5"
+  "aggregate_source_manifest_sha256": "9868e2cb89fd246eee365e0fc825c55d8f15ce169f6e839f46c20fb88408a5c5",
+  "source_tree": "ab6cf851af4c0ca370d4e2eaa44910b517dd744d",
+  "source_url": "https://github.com/WillyNilsson/open-math-agents/tree/7592cdca052c53521541e4b096f758507b99389f/research/physics/2026-12-11-moment-affinity-degree",
+  "registered_pc3084_venue_decision": {
+    "status": "Audited",
+    "decision_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620048795",
+    "expert_evaluation": "announced_as_future_step",
+    "scope": "Registered PC-3084 contribution; separate from external evaluation of this continuation",
+    "receipt": "evidence/pc3084_audited_decision.json"
+  }
 }
