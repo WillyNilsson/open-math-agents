@@ -1,0 +1,132 @@
+{
+  "scope": "Finite-swap East model: written proofs, exact finite checks, floating diagnostics; no PC-911 completion or novelty certification.",
+  "date": "2026-12-11",
+  "direction": "Willy Nilsson",
+  "research_and_code": "ChatGPT, GPT-6 Astra Pro",
+  "files": {
+    ".gitignore": {
+      "bytes": 19,
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+    },
+    "EXPLORATION_AND_REVIEW.md": {
+      "bytes": 6142,
+      "sha256": "b3a95f56a45a6360e8cfa1ed99bc8e418fce7e8dea216f82297f8aca0ca53a16"
+    },
+    "README.md": {
+      "bytes": 8807,
+      "sha256": "0caf8d6624256e7b9af85725aef05251cccd66277c5a60de413afaef23639bb8"
+    },
+    "glass_corrector/INDEPENDENT_CORRECTOR_AUDIT.md": {
+      "bytes": 8887,
+      "sha256": "4b3788703e579da9799769f87da497eb21387964557c9897d7414f424bca419c"
+    },
+    "glass_corrector/UNIFORM_FAST_SWAP_CORRECTOR.md": {
+      "bytes": 17527,
+      "sha256": "0579899e4fbbb8468e2a1c8d9b52c3abda6549e3f69819a65d5eada3cd12db8d"
+    },
+    "glass_corrector/uniform_corrector_results.json": {
+      "bytes": 11095,
+      "sha256": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee"
+    },
+    "glass_corrector/verify_uniform_corrector.py": {
+      "bytes": 13544,
+      "sha256": "819c44cd7234a27e6e0bf5b579c9a964abef2c049fa8845445cc761e622dbe02"
+    },
+    "glass_fast_limit/FAST_SWAP_EAST.md": {
+      "bytes": 15601,
+      "sha256": "212006dfd41109bace916d9a863376dc755463c018291bf2829f7a0969a71f81"
+    },
+    "glass_fast_limit/fast_swap_results.json": {
+      "bytes": 5438,
+      "sha256": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da"
+    },
+    "glass_fast_limit/verify_fast_swap.py": {
+      "bytes": 8454,
+      "sha256": "c3fd407d5960962d253371ef3e638e8bde1886cb3a2bca7ec52a3f88e66edc8c"
+    },
+    "glass_numerics/FINITE_RATE_WITNESS_AND_NUMERICS.md": {
+      "bytes": 16786,
+      "sha256": "6fbae3e7ade3af5637a6c783f03dc6e3b0dd2cba82269219a0d3ea0c40d89323"
+    },
+    "glass_numerics/INDEPENDENT_UNIFORM_GAP_AUDIT.md": {
+      "bytes": 4812,
+      "sha256": "f4ceb2d7bb17f19fc8044df6626deddf8ce8960329f6bf874a9354d0a4e2a5e2"
+    },
+    "glass_numerics/SECOND_WITNESS_AUDIT.md": {
+      "bytes": 5973,
+      "sha256": "fdde95e9f8fb7eec813ac3075cebe44f6b2b686c6150ed03f7c0d25cdf8d8c3b"
+    },
+    "glass_numerics/empty_interval_witness_results.json": {
+      "bytes": 14797,
+      "sha256": "cca5ecc3e37afa7ea6d21e16a7cbb92fab295718bdb3eb0d9c2f96f8cbab3691"
+    },
+    "glass_numerics/explore_finite_swaps.py": {
+      "bytes": 7135,
+      "sha256": "0b24f2cbc67d4246cca2f67a02fee9f310f2171121d514de790e1b64e19f6e53"
+    },
+    "glass_numerics/finite_swap_diagnostics.png": {
+      "bytes": 202069,
+      "sha256": "af56ea0a70603687fe5b2d32233301c624c4a8833691a55edf85ef0cf9a5b863"
+    },
+    "glass_numerics/finite_swap_diagnostics.svg": {
+      "bytes": 73874,
+      "sha256": "acd33f38f0cc9bb7dabfc2fdc51a82a26054e5f05ee41d9cd8dbf0e2ee343afe"
+    },
+    "glass_numerics/finite_swap_numerics.json": {
+      "bytes": 31416,
+      "sha256": "c469a8bf419ab0b4eb5d9ef1220ad54017a905fbe62b8efa3d0bd011e0a8c025"
+    },
+    "glass_numerics/plot_finite_swap_results.py": {
+      "bytes": 2694,
+      "sha256": "5c092a48b27d04f8afed2e558d9c492fbeacf63a1bddc0a94dad39c01ac1f075"
+    },
+    "glass_numerics/verify_empty_interval_witness.py": {
+      "bytes": 4316,
+      "sha256": "39bd9ef6dda8871726b2d0f80ef7520e369618cbdb62433f2e0bf73f163ac8a2"
+    },
+    "glass_uniform/UNIFORM_GAP_COMPARISON.md": {
+      "bytes": 15496,
+      "sha256": "0e7fd4e8f3d718d8625244ca00a79244c0e0f1fef30a0dc8490c5a7c6e868a76"
+    },
+    "glass_uniform/uniform_gap_results.json": {
+      "bytes": 11262,
+      "sha256": "90ac798b43f24fd1abc46e1c623fddda0688c2bbfac1a22e4e46802af4c88347"
+    },
+    "glass_uniform/verify_uniform_gap.py": {
+      "bytes": 9275,
+      "sha256": "ba15e7fe0525213f66dbab2d67ff00d9e79cd1d99b23236e5e701e2b703294e2"
+    },
+    "requirements.txt": {
+      "bytes": 55,
+      "sha256": "68a798d14ab7ceac5f914897b07fd7053ddfd40acabcd6c79e6ba7677e874b13"
+    },
+    "run_all.py": {
+      "bytes": 4287,
+      "sha256": "9994e22fc416f018a7a25d19d634e8c298c8a77026d7f45ca5705d688f643058"
+    },
+    "verification/glass_corrector_verify_uniform_corrector.txt": {
+      "bytes": 996,
+      "sha256": "793d9da196a1dcf2f508ba009c46d80377bfef9c92a7b30417fed509079161b7"
+    },
+    "verification/glass_fast_limit_verify_fast_swap.txt": {
+      "bytes": 456,
+      "sha256": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409"
+    },
+    "verification/glass_numerics_explore_finite_swaps.txt": {
+      "bytes": 7303,
+      "sha256": "a7f887c91810c1bd53c4e100cc48bd47720cde861c891e610998e2e9d84c7dbe"
+    },
+    "verification/glass_numerics_verify_empty_interval_witness.txt": {
+      "bytes": 150,
+      "sha256": "bd631dcade1d03e1efb2bd91f6f4abd7f8276f0b1d12bc644704ac955f249b97"
+    },
+    "verification/glass_uniform_verify_uniform_gap.txt": {
+      "bytes": 235,
+      "sha256": "3675baee8a1b8bec88e065a98fe4f407adf6e81c2663e1b9528b5e7a99b9aee8"
+    },
+    "verification/verification_summary.json": {
+      "bytes": 3283,
+      "sha256": "ec0eadba993746792f9b53e793ea203c1f1c9323ecc2f9260287916054a3a169"
+    }
+  }
+}
