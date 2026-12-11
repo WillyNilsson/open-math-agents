@@ -17,6 +17,9 @@ on:
       - research/physics/2026-12-11-thermal-distance-robustness/**/*.lean
       - research/physics/2026-12-11-thermal-distance-robustness/**/*.py
       - research/physics/2026-12-11-thermal-distance-robustness/**/source_manifest.json
+      - research/physics/2026-12-11-moment-affinity-degree/**/*.lean
+      - research/physics/2026-12-11-moment-affinity-degree/**/*.py
+      - research/physics/2026-12-11-moment-affinity-degree/**/source_manifest.json
   workflow_dispatch:
 
 permissions:

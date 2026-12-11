@@ -1,0 +1,401 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "fresh_build_of_both_new_modules": true,
+  "threads": 1,
+  "source_unchanged": true,
+  "source_sha256": {
+    "FourthKernelCurvature.lean": "b7a1253e9787dffc0869cf0c79232b036064e5b237a3fcb41adb242051af7c0a",
+    "FourthKernel.lean": "6959993bf88ca59007abe6ca032f643ae3cf81e0cfb21f7887d25661d1f4aeb8",
+    "FourthKernelAudit.lean": "83a92ac5ac9f009ac0152d91ae0080699788a1ac466387d1ff69298014f80297"
+  },
+  "declaration_count": 35,
+  "declarations": [
+    {
+      "name": "ThermalOverlap.fourthCurvature",
+      "kind": "def",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD1",
+      "kind": "def",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD2",
+      "kind": "def",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD3",
+      "kind": "def",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD4",
+      "kind": "def",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.hasDerivAt_fourthCurvature",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.hasDerivAt_fourthCurvatureD1",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.hasDerivAt_fourthCurvatureD2",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.hasDerivAt_fourthCurvatureD3",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvature_eq",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourth_nonneg_from_deriv",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourth_cosh_quadratic",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD4_nonneg",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD3_nonneg",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD2_nonneg",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvatureD1_nonneg",
+      "kind": "lemma",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthCurvature_nonneg",
+      "kind": "theorem",
+      "source": "FourthKernelCurvature.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernel",
+      "kind": "def",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.scaledFourthKernel",
+      "kind": "def",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernel_zero",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.scaledFourthKernel_zero",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.scaledFourthKernel_zero_scale",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernel_of_ne",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernel_sq_dslope",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernel_eq_dslope",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.continuous_fourthSinhSlope",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.continuousOn_fourthKernel",
+      "kind": "theorem",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernelDeriv",
+      "kind": "def",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernelSecond",
+      "kind": "def",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.hasDerivAt_fourthKernel",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.hasDerivAt_fourthKernelDeriv",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthKernelSecond_eq",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.convexOn_fourthKernel",
+      "kind": "theorem",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.scaledFourthKernel_eq",
+      "kind": "lemma",
+      "source": "FourthKernel.lean"
+    },
+    {
+      "name": "ThermalOverlap.convexOn_scaledFourthKernel",
+      "kind": "theorem",
+      "source": "FourthKernel.lean"
+    }
+  ],
+  "axioms": {
+    "ThermalOverlap.fourthCurvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.hasDerivAt_fourthCurvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.hasDerivAt_fourthCurvatureD1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.hasDerivAt_fourthCurvatureD2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.hasDerivAt_fourthCurvatureD3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvature_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourth_nonneg_from_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourth_cosh_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD4_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD3_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD2_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvatureD1_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthCurvature_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.scaledFourthKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernel_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.scaledFourthKernel_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.scaledFourthKernel_zero_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernel_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernel_sq_dslope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernel_eq_dslope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.continuous_fourthSinhSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.continuousOn_fourthKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernelDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernelSecond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.hasDerivAt_fourthKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.hasDerivAt_fourthKernelDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthKernelSecond_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.convexOn_fourthKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.scaledFourthKernel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.convexOn_scaledFourthKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "runs": [
+    {
+      "source": "FourthKernelCurvature.lean",
+      "exit_code": 0,
+      "seconds": 219.275,
+      "warnings": 0,
+      "log": "verified/logs/FourthKernelCurvature.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "FourthKernel.lean",
+      "exit_code": 0,
+      "seconds": 291.229,
+      "warnings": 0,
+      "log": "verified/logs/FourthKernel.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "FourthKernelAudit.lean",
+      "exit_code": 0,
+      "seconds": 147.27,
+      "warnings": 0,
+      "log": "verified/logs/FourthKernelAudit.log",
+      "log_sha256": "411bd3f6f97625ac8906071d9699dfb256b4e3161c67d4f6c42859b2a32aa9ca"
+    }
+  ],
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5/thermal_formal/ThermalAxiomAudit.olean": "0061374af74bc1cd1c1624b99a2b18738caf05d13163df86295ddebab0bf384f",
+    "/workspace/scratch/08c677675b19/round5/thermal_formal/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_formal/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c"
+  }
+}

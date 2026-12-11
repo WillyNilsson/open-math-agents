@@ -3,7 +3,7 @@
   "schema_version": 1,
   "observed_on": "2026-12-11",
   "record_kind": "Verified theorem and submission registry",
-  "integration_note": "Public source paths are relative to the repository. Historical immutable publications remain recorded. The three formal packages under research/physics/2026-12-11-thermal-distance-robustness were published at 535777043559c9e93f3ce2130024245b2a3ff4c4 and passed exact-source hosted run 48775119386. The faithful-state and fourth-moment extensions retain written-only status; the subsequent elementary convexity appendix is documented separately in the continuation publication record.",
+  "integration_note": "Current unified record; historical source identities retained, and the previously written thermal and faithful-state targets are upgraded to explicit formal packages. Written physical/range/weighted extensions retain separate status.",
   "status_definitions": {
     "local_verification": "A source/certificate check run by the project in its local environment.",
     "hosted_verification": "A public GitHub Actions rebuild of exact source snapshots. This is separate from Commons checking.",
@@ -668,11 +668,246 @@
         "local": {
           "status": "written_proof_complete",
           "lean_formalized": false,
-          "note": "Faithful-state affinity and fourth-moment inequalities have complete written derivations in sections 5 and 6. The fourth-moment convexity argument uses the cited classical Brownian interval-exit Laplace transform. Neither extension is claimed as a Lean theorem."
+          "note": "Historical written snapshot; the thermal fourth-moment and faithful-state envelopes are now formalized in the named follow-up packages."
         },
         "hosted": {
           "status": "not_applicable",
           "note": "These two extensions are written arguments, separate from the formally verified thermal bandwidth envelope."
+        }
+      },
+      "follow_up_packages": [
+        "fourth_kernel",
+        "fourth_moment",
+        "faithful_states"
+      ]
+    },
+    {
+      "id": "fourth_kernel",
+      "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/fourth_kernel",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "FourthKernelCurvature.lean",
+          "sha256": "b7a1253e9787dffc0869cf0c79232b036064e5b237a3fcb41adb242051af7c0a",
+          "kind": "lean_source"
+        },
+        {
+          "path": "FourthKernel.lean",
+          "sha256": "6959993bf88ca59007abe6ca032f643ae3cf81e0cfb21f7887d25661d1f4aeb8",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 2,
+      "audit_named_declarations": 35,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "kernel_verification.json",
+          "receipt_sha256": "a0026d385d279df72e332b60d20cfe7e10baf295f85de9b63ada852b52896935",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "793d76fe5c3e722c1bbcf8aeb93224afb919d6c7d8e61422f190a7c89392b40c",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending",
+          "provider": "GitHub Actions",
+          "stage": "fourth_moment_kernel",
+          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+        }
+      }
+    },
+    {
+      "id": "fourth_moment",
+      "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/fourth_moment",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "FourthMomentMatrix.lean",
+          "sha256": "41a0dfc60f04cad0c9db9d02af2ab4e6ba242b5f6ee94fda33d11d2828f58a9b",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 1,
+      "audit_named_declarations": 39,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "fourth_moment_verification.json",
+          "receipt_sha256": "09173a95d78c192a55d4cc74f75f2ee45ea94c20f511fe894761d0f6ca0490f0",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "2dce949e497cc3253f36fe251abb3a9b66a6efdeefa1c94c44fab7caf0fe444a",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending",
+          "provider": "GitHub Actions",
+          "stage": "fourth_moment_matrix",
+          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+        }
+      }
+    },
+    {
+      "id": "faithful_states",
+      "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/faithful_states",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "FaithfulAffinityAll.lean",
+          "sha256": "b1ecc8ecad9bc3cead03226fdaeb5b66bcf1ed2d2b13099b2586e637a624a1d5",
+          "kind": "lean_source"
+        },
+        {
+          "path": "FaithfulFourth.lean",
+          "sha256": "fbbbfeb1e1225323d8ddd29170c7371730211ace17cb99d7e53b8b2f07252dc0",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 2,
+      "audit_named_declarations": 75,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "faithful_verification.json",
+          "receipt_sha256": "f1bb41ff25457e3beabb20e0fd8e25395be2e29ebe158bc61ef9feaa3db9cbe4",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "79c361172ab23ba9b319fca103ff369c6cf486a86b2a5e91f6bcfed59d2fd179",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending",
+          "provider": "GitHub Actions",
+          "stage": "faithful_state_affinity",
+          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+        }
+      }
+    },
+    {
+      "id": "clifford_tail",
+      "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/clifford_tail",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "CliffordTailDistance.lean",
+          "sha256": "8cdd82751962a1f1661209fa25f1c48c718851e4b8e08532b197210caf327105",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 1,
+      "audit_named_declarations": 10,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "clifford_tail_verification.json",
+          "receipt_sha256": "b6cb4fe56a9db29024a8e4b8d1115fe8f017076acf5ce238ba7db87eac3e137e",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "9a6f4ad09b3c8e5f30ca9567aa241142f107ee9d0c24ab3f2d561167069fe462",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending",
+          "provider": "GitHub Actions",
+          "stage": "clifford_tail_distance",
+          "note": "Local fresh audit passed; exact published-source hosted build is pending."
+        }
+      }
+    },
+    {
+      "id": "moment_affinity_exploration",
+      "repository_directory": "research/physics/2026-12-11-moment-affinity-degree",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "FAITHFUL_STATE_ATTAINABLE_RANGE.md",
+          "sha256": "ee8f5f86dcc030b0f2c8be7bf5c979f788660449f1dff465edf55c1415896a55",
+          "kind": "written_proof"
+        },
+        {
+          "path": "WEIGHTED_AFFINITY_LITERATURE.md",
+          "sha256": "fd6ef1914ab83f77506b7a02ab7486182b290fd4e1a875cb44aa80a2e3fbdfb9",
+          "kind": "written_proof"
+        },
+        {
+          "path": "exploration/CENTERED_AFFINITY_EXTENSION.md",
+          "sha256": "9d7bf710cf521ecf44918c5a95d06ca9e58815dbf59945a95bf02519bb270c10",
+          "kind": "written_proof"
+        },
+        {
+          "path": "exploration/verify_centered_affinity.py",
+          "sha256": "9943c37f66b3ede5a4b8537733f71dd3addd20fa9c81d977083216ca5478e2a7",
+          "kind": "finite_diagnostic"
+        },
+        {
+          "path": "exploration/centered_affinity_diagnostics.json",
+          "sha256": "cd5df2d2487a5a7f545736229964e4f3b973641ed860907caea13a30796201c9",
+          "kind": "finite_diagnostic"
+        }
+      ],
+      "audit_named_declarations": 0,
+      "verification": {
+        "local": {
+          "status": "written_proof_and_finite_diagnostics",
+          "receipt": "exploration/centered_affinity_diagnostics.json"
+        },
+        "hosted": {
+          "status": "not_applicable",
+          "note": "Written theorem; no universal Lean certification is inferred from finite diagnostics."
+        }
+      }
+    },
+    {
+      "id": "clifford_chain_exploration",
+      "repository_directory": "research/physics/2026-12-11-moment-affinity-degree/exploration",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "DEGREE_TAIL_THEOREM.md",
+          "sha256": "e965d05cafa6c8f2ba4783f305811f9093bd57013aad1fa7d2c9a975a3c60ff7",
+          "kind": "written_proof"
+        },
+        {
+          "path": "verify_degree_tail.py",
+          "sha256": "2196814d342d0286c974f37a5a69b2d6cf75043960a69e2acfa61981aed1b935",
+          "kind": "finite_diagnostic"
+        },
+        {
+          "path": "degree_tail_diagnostics.json",
+          "sha256": "cd789252ed88ccde5093abc3fea67e8efbe370a55012496b9545788ead6c0d19",
+          "kind": "finite_diagnostic"
+        }
+      ],
+      "audit_named_declarations": 0,
+      "verification": {
+        "local": {
+          "status": "written_proof_and_finite_diagnostics",
+          "receipt": "degree_tail_diagnostics.json"
+        },
+        "hosted": {
+          "status": "not_applicable",
+          "note": "Written theorem; no universal Lean certification is inferred from finite diagnostics."
         }
       }
     }
@@ -723,7 +958,7 @@
       "title": "Nearest-neighbor driven response witness",
       "package": "local_protocol",
       "result_status": "proved_within_stated_scope",
-      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U† Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
+      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U\u2020 Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
       "assumptions": [
         "Six qubits; chronological pulses XX01,ZZ12,XX23,ZZ34,XX45",
         "Actual matrix-exponential propagator; all generators Hermitian and total-parity preserving",
@@ -873,7 +1108,7 @@
       "title": "Sharp finite thermal overlap bound",
       "package": "previous_formal_extensions",
       "result_status": "proved_within_stated_scope",
-      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U† sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
+      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U\u2020 sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
       "assumptions": [
         "Finite nonzero complex Hilbert space",
         "Arbitrary Hermitian H, real beta, and unitary U",
@@ -1459,58 +1694,224 @@
       }
     },
     {
-      "id": "faithful-state-affinity-written",
-      "title": "Faithful-state affinity bound from logarithmic state difference",
-      "package": "thermal_written_extensions",
-      "result_status": "written_proof_complete",
-      "statement": "For positive-definite finite density matrices rho and sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L^2)/2 give Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Reversed binary states attain equality. Two complete written derivations are given, including a block-Hamiltonian reduction to the verified thermal theorem.",
+      "id": "fourth-moment-thermal-envelope",
+      "title": "Sharp fourth-moment thermal envelope with Hermitian attainment",
+      "package": "fourth_moment",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For actual Gibbs rho and any complex probe, Q lies between R sech((|beta|/2)sqrt(V/R)) and R-(V\u00b2/W)[1-sech((|beta|/2)sqrt(W/V))]. Here V and W are the symmetric responses of the first and second commutators. Every feasible R>0,V>0,V\u00b2<=RW attains the upper endpoint with a Hermitian two-level observable.",
       "assumptions": [
-        "rho and sigma act on the same finite nonzero complex Hilbert space, are positive definite and have trace one",
-        "Principal Hermitian matrix logarithms and positive square roots; Euclidean operator norm",
-        "The proof uses either the standard two-basis spectral construction or the explicitly described direct-sum Gibbs/swap reduction",
-        "Complete written proof only; none of the new Lean modules formalizes this two-state extension"
+        "Finite nonempty complex Hilbert space, Hermitian H, any real beta and arbitrary complex D",
+        "rho is the literal normalized matrix exponential; its square root is canonical CFC.sqrt",
+        "No energy-bandwidth input; V=0 is included through total division, and the mathematical zero branch has Q=R",
+        "The Hermitian equality witness is constructed, not assumed"
       ],
-      "lean_declarations": [],
+      "lean_declarations": [
+        {
+          "package": "fourth_kernel",
+          "module": "FourthKernel.lean",
+          "name": "ThermalOverlap.convexOn_scaledFourthKernel"
+        },
+        {
+          "package": "fourth_moment",
+          "module": "FourthMomentMatrix.lean",
+          "name": "ThermalMatrix.gibbs_trace_fourthMoment_bounds"
+        },
+        {
+          "package": "fourth_moment",
+          "module": "FourthMomentMatrix.lean",
+          "name": "ThermalMatrix.every_feasible_fourthMoment_attained"
+        }
+      ],
       "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
       "unproved_parent_questions": [
-        "Lean formalization of the matrix logarithm/block-Gibbs reduction remains to be done",
-        "No singular-state extension is asserted",
-        "Literature novelty is unestablished"
+        "Literature priority is unestablished",
+        "The Lanczos interpretation is written, not a separately formalized recurrence theorem"
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
-        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
+        "supplement_status": "planned_consolidated_update_after_hosted_verification"
       }
     },
     {
-      "id": "fourth-moment-envelope-written",
-      "title": "Bandwidth-free fourth-energy-moment envelope",
-      "package": "thermal_written_extensions",
-      "result_status": "written_proof_complete",
-      "statement": "Let I=R-Q, V be the symmetric thermal squared commutator moment, and W the corresponding squared double-commutator moment. For V>0, I>=(V^2/W)[1-sech((|beta|/2)sqrt(W/V))]. The bound is attained for every feasible positive (R,V,W) with V^2<=RW by a scaled two-level diagonal/flip unitary family.",
+      "id": "faithful-state-affinity",
+      "title": "Arbitrary faithful-state affinity lower and norm bounds",
+      "package": "faithful_states",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For faithful finite states rho,sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L\u00b2)/2 give 1>=Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Actual CFC logarithms, exponentials, square roots and all block trace identities are proved.",
       "assumptions": [
-        "Finite nonzero complex Hilbert space, Hermitian H, actual Gibbs density, arbitrary complex probe D and finite real beta",
-        "R=ReTr rho(D-dagger D+DD-dagger)/2, Q=ReTr(sqrt(rho) D-dagger sqrt(rho) D), V is the same symmetric response of [H,D], W that of [H,[H,D]]",
-        "V>0, hence R>0 and W>0; no energy-bandwidth hypothesis",
-        "Written convexity proof uses the cited standard Brownian interval-exit Laplace transform and size-biased Jensen; two-level saturation is derived in writing",
-        "This fourth-moment result has no Lean declaration in the delivered continuation"
+        "Finite complex matrices with actual positive definiteness and complex trace one",
+        "No common eigenbasis or commutativity assumption; Hilbert-space L2 operator norm",
+        "Trace-one normalization eliminates the empty-dimensional case; all trace reality claims are separately proved"
       ],
-      "lean_declarations": [],
+      "lean_declarations": [
+        {
+          "package": "faithful_states",
+          "module": "FaithfulAffinityAll.lean",
+          "name": "FaithfulAffinity.faithful_state_affinity"
+        }
+      ],
       "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
       "unproved_parent_questions": [
-        "Formal convexity of (1-sech(sqrt(y)))/y and the fourth-moment matrix bridge remain to be completed",
-        "A separate priority search has not established novelty",
-        "The old Jensen upper bound on I is not asserted to attain equality at every fixed fourth moment"
+        "Singular and infinite-dimensional states are outside scope",
+        "State-pair equality classification is written only",
+        "Literature priority is unestablished"
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
-        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
+        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+      }
+    },
+    {
+      "id": "faithful-fourth-moment-affinity",
+      "title": "Noncommuting faithful-state fourth-moment interval",
+      "package": "faithful_states",
+      "result_status": "proved_within_stated_scope",
+      "statement": "With X=log(rho),Y=log(sigma),T=X\u00b2-2XY+Y\u00b2 and J4=ReTr(rho TT\u2020+sigma T\u2020T)/2, the actual affinity is at most 1-(M\u00b2/J4)[1-sech(0.5sqrt(J4/M))] and at least sech(sqrt(M)/2). J4>=M\u00b2 and trace reality are proved.",
+      "assumptions": [
+        "Actual faithful finite trace-one states, with arbitrary noncommutativity",
+        "The fourth moment uses ordered T; it is not replaced by Tr((rho+sigma)(X-Y)^4)/2",
+        "The zero-M case is included in the Lean totalized expression; in ordinary mathematical notation it has rho=sigma and affinity1"
+      ],
+      "lean_declarations": [
+        {
+          "package": "faithful_states",
+          "module": "FaithfulFourth.lean",
+          "name": "FaithfulAffinity.faithful_state_affinity_fourth_bounds"
+        },
+        {
+          "package": "faithful_states",
+          "module": "FaithfulFourth.lean",
+          "name": "FaithfulAffinity.logMoment_sq_le_fourthMoment"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "Qubit saturation and exact attainable range are complete written results, not formal claims",
+        "Literature priority is unestablished"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+      }
+    },
+    {
+      "id": "finite-clifford-tail-distance",
+      "title": "Exact full-complex-subspace Clifford-tail distance",
+      "package": "clifford_tail",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For a real linear combination of finite Hermitian CAR matrices, with retained generators in a complex subspace and omitted generators trace-orthogonal to it, the literal operator-norm infimum distance equals the square root of the omitted squared coefficient mass. The retained sum attains the minimum.",
+      "assumptions": [
+        "Finite nonempty matrix dimension and finite family of actual Hermitian matrices squaring to1 and pairwise anticommuting",
+        "Real expansion coefficients; arbitrary full complex comparison subspace, without Hermiticity or normalization of candidates",
+        "Membership of retained generators and trace orthogonality of omitted generators to the whole subspace",
+        "The source derives scalar-square and norm identities from CAR; it does not assume the target norm or distance"
+      ],
+      "lean_declarations": [
+        {
+          "package": "clifford_tail",
+          "module": "CliffordTailDistance.lean",
+          "name": "PC3084.CliffordTail.finite_clifford_tail_infDist"
+        },
+        {
+          "package": "clifford_tail",
+          "module": "CliffordTailDistance.lean",
+          "name": "PC3084.CliffordTail.scalar_tail_infDist"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "The all-size physical spin-chain/Jordan-Wigner identification is a separate written theorem",
+        "No representation-independent approximation obstruction"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+      }
+    },
+    {
+      "id": "all-time-original-degree-tail",
+      "title": "All-time original-degree tails, response and low operator entanglement",
+      "package": "clifford_chain_exploration",
+      "result_status": "written_proof_complete",
+      "statement": "The alternating XX/ZZ chain has exact original-degree operator-norm distance sqrt(sum_{d_r>d} c_r(t)^2), d_r=2floor(r/2)+2. Nonzero reflection-symmetric weights give at least1/3 lower time density with distance>=1/2 from degree<=floor(N/2), extensive same-Hamiltonian Gibbs response, and operator Schmidt rank<=2. Uniform bonds give an explicit polynomial horizon.",
+      "assumptions": [
+        "Even N, actual matrix-exponential evolution of the right-end physical Z, fixed original Jordan-Wigner coordinates",
+        "Arbitrary real bonds for exact dynamics, distance and Schmidt formulas; nonzero reflection symmetry for average/density claims",
+        "Upper bond bound g and finite real beta for thermal comparison; uniform positive bonds for the finite polynomial horizon",
+        "Complete written physical proof plus finite diagnostics; only the abstract Clifford-tail matrix theorem is separately Lean verified"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "All-size physical/dynamical identification and time averages remain to be formalized",
+        "An explicit alternative free CAR representation exists",
+        "No uniform horizon for arbitrarily weak nonzero endpoint bonds",
+        "No fixed absolute bond tolerance for the engineered family: endpoint cancellation is an exact obstruction",
+        "Literature priority is unestablished"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+      }
+    },
+    {
+      "id": "exact-affinity-moment-range",
+      "title": "Exact attainable state-affinity range at fixed second/fourth moments",
+      "package": "moment_affinity_exploration",
+      "result_status": "written_proof_complete",
+      "statement": "Allowing arbitrary finite dimension, for M>0,J4>M\u00b2 the affinity range is (sech(sqrt(M)/2), 1-(M\u00b2/J4)[1-sech(0.5sqrt(J4/M))]]. The upper endpoint has a faithful qubit realization; a faithful four-state sequence approaches the unattained lower infimum. Direct sums attain every intermediate value. J4=M\u00b2 gives a singleton.",
+      "assumptions": [
+        "Actual faithful finite states and the ordered modular fourth moment",
+        "The dimension may vary; no assertion of the same range at each fixed dimension",
+        "Complete written strict-convexity, extremizer and interpolation proof; the underlying envelope is separately formalized"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "Range and extremizer constructions have not been formalized in Lean",
+        "Literature priority is unestablished"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "planned_consolidated_update_after_hosted_verification"
+      }
+    },
+    {
+      "id": "centered-log-affinity",
+      "title": "Sharp centered-log affinity and Gibbs spectral-width bounds",
+      "package": "moment_affinity_exploration",
+      "result_status": "written_proof_complete",
+      "statement": "For all real c, affinity>=cosh(c/2)sech(||log(rho)-log(sigma)-cI||/2). The spectral midpoint gives the optimal center/width ratio, attained by faithful binary states with prescribed strict endpoints. Gibbs affinity is at least sech(|beta|osc(H-K)/4), and half trace distance at most tanh of the same argument.",
+      "assumptions": [
+        "Arbitrary faithful finite states; actual normalized Gibbs states in the specialization",
+        "osc is spectral maximum minus minimum; all norms and half-trace-distance conventions explicit",
+        "Complete written weighted-block proof with independent finite diagnostics; not a new Lean declaration",
+        "The trace-distance consequence also follows from established sharp Jeffreys-divergence inequalities"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "Weighted-block extension remains to be formalized",
+        "Does not resolve the all-orders Chernoff conjecture discussed in the literature comparison",
+        "Literature priority is unestablished"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "planned_consolidated_update_after_hosted_verification"
       }
     }
   ],

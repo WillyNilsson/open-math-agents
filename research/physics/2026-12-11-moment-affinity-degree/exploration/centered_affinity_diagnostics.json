@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "status": "deterministic floating-point diagnostics; not proof",
+  "seed": 20261211,
+  "numpy_version": "2.3.5",
+  "tolerance": 3e-11,
+  "counts": {
+    "faithful_pairs": 40,
+    "weighted_blocks": 240,
+    "gibbs_pairs": 160,
+    "binary_endpoint_pairs": 16,
+    "binary_gibbs_pairs": 16
+  },
+  "maximum_identity_errors": {
+    "weighted_partition_identity_error": 8.881784197001252e-15,
+    "weighted_overlap_identity_error": 1.6653345369377348e-15,
+    "weighted_commutator_norm_identity_error": 3.552713678800501e-15,
+    "binary_endpoint_saturation_error": 3.3306690738754696e-16,
+    "binary_gibbs_affinity_saturation_error": 2.220446049250313e-16,
+    "binary_gibbs_trace_saturation_error": 1.1102230246251565e-16
+  },
+  "minimum_inequality_margins": {
+    "weighted_affinity": 0.002534218649095532,
+    "centered_ratio_affinity": 0.002534218649095532,
+    "gibbs_oscillation_affinity": -8.881784197001252e-16,
+    "gibbs_trace_distance": -5.984616310815729e-16,
+    "root_fidelity_above_affinity": 0.0009603631079869723
+  }
+}

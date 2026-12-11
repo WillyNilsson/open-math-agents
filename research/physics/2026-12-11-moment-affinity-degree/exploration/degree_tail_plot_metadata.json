@@ -1,0 +1,15 @@
+{
+  "N": 64,
+  "g": 1.0,
+  "time_interval": [
+    0.0,
+    32.0
+  ],
+  "points": 1281,
+  "source": "Z at right endpoint",
+  "Hamiltonian": "alternating XX/ZZ, every bond coefficient 1",
+  "method": "spectral evolution of the proved invariant Jacobi chain",
+  "status": "numerical illustration of written exact identities, not a formal certificate",
+  "degree_cutoff": 32,
+  "maximum_probability_normalization_error": 1.1102230246251565e-15
+}

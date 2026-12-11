@@ -1,0 +1,448 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "FourthMomentMatrix.lean": "41a0dfc60f04cad0c9db9d02af2ab4e6ba242b5f6ee94fda33d11d2828f58a9b",
+    "FourthMomentAxiomAudit.lean": "11bb987e7dabe1f4e90a5735c75351c62af8c365972c1debf365eede148d00d7"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "FourthMomentMatrix.lean",
+      "exit_code": 0,
+      "seconds": 8.638,
+      "log": "logs/FourthMomentMatrix.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "997467a073368049e3529f16bea7efed0b3b42c43362212d12353e691e0aa3ef"
+    },
+    {
+      "source": "FourthMomentAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 4.662,
+      "log": "logs/FourthMomentAxiomAudit.log",
+      "log_sha256": "c2783678faa9f92f9447ba550e2dcfefd3c3917bb9852f6a5ef91afd19b2467b",
+      "warnings": 0,
+      "olean_sha256": "9c77e691fcef112d008a59785d4e2dc6ca48799971522fe41b5e75350195b9dc"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "ThermalOverlap.finite_weighted_moment_feasibility",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.finite_secondMoment_pos",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.finite_sizeBiased_jensen",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthEnergyMoment",
+      "kind": "def",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthEnergyMoment_nonneg",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.gibbs_fourthMoment_feasibility",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthEnergyMoment_pos",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.fourthCommutatorMoment",
+      "kind": "def",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.fourthCommutatorMoment_conjugate",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.diagonal_fourthCommutatorMoment",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.matrix_spectral_fourthMoment",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_trace_fourthMoment_spectral",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.matrix_fourthMoment_feasibility",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.scaledFourthKernel_mul_arg",
+      "kind": "lemma",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.scaledFourthKernel_mul_sq",
+      "kind": "lemma",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.finite_fourthMoment_deficit_of_pos",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.finite_fourthMoment_deficit",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.gibbsOverlap_fourthMoment_upper",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.matrix_gibbs_fourthMoment_upper",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_trace_fourthMoment_bounds",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_trace_fourthMoment_deficit",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_unitary_fourthMoment_upper",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.mixedTwoLevel_fourthMoment",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.symmetricMass_scale",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.energyMoment_scale",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.fourthEnergyMoment_scale",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalOverlap.gibbsOverlap_scale",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixed_unitary_matrix_fourthMoment",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.intensity_real_smul",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedHermitianProbe",
+      "kind": "def",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedHermitianProbe_isHermitian",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedHermitianProbe_intensity",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedHermitianProbe_sq",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedHermitianProbe_mem",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.scaledMixedUnitaryProbe",
+      "kind": "def",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.scaledMixedUnitaryProbe_isHermitian",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.scaledMixedUnitaryProbe_intensity",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.scaled_mixed_matrix_moments",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    },
+    {
+      "name": "ThermalMatrix.every_feasible_fourthMoment_attained",
+      "kind": "theorem",
+      "source": "FourthMomentMatrix.lean"
+    }
+  ],
+  "declaration_count": 39,
+  "axioms": {
+    "ThermalOverlap.finite_weighted_moment_feasibility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.finite_secondMoment_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.finite_sizeBiased_jensen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthEnergyMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthEnergyMoment_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.gibbs_fourthMoment_feasibility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthEnergyMoment_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.fourthCommutatorMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.fourthCommutatorMoment_conjugate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.diagonal_fourthCommutatorMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.matrix_spectral_fourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_trace_fourthMoment_spectral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.matrix_fourthMoment_feasibility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.scaledFourthKernel_mul_arg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.scaledFourthKernel_mul_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.finite_fourthMoment_deficit_of_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.finite_fourthMoment_deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.gibbsOverlap_fourthMoment_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.matrix_gibbs_fourthMoment_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_trace_fourthMoment_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_trace_fourthMoment_deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_unitary_fourthMoment_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.mixedTwoLevel_fourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.symmetricMass_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.energyMoment_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.fourthEnergyMoment_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.gibbsOverlap_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixed_unitary_matrix_fourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.intensity_real_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedHermitianProbe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedHermitianProbe_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedHermitianProbe_intensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedHermitianProbe_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedHermitianProbe_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.scaledMixedUnitaryProbe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.scaledMixedUnitaryProbe_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.scaledMixedUnitaryProbe_intensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.scaled_mixed_matrix_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.every_feasible_fourthMoment_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/EnvelopeAxiomAudit.olean": "153af84a11236c965d889a391e21effdcb0724a4e37adacfc139d793c1fb11af",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelope.olean": "4f5ebb76b35a394f21cedac8015699ce4a3036f2a904d93c3fed165c317a0498",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelopeSharpness.olean": "ef397c6ebcf998dc39f26126dd78d0d1b8b5c3d07aac257f55d8648e5f1663fb",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalMatrixEnvelope.olean": "5a94f68c24bf4f3f054a983df88de002f1150f5a055c602be850a91cd4c71ce8",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernel.olean": "6103d634c9fa886a70800a692d13b80bf633dbc51525c8798d370fa1bf5ca464",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelAudit.olean": "da6ed3bf04365b86efad67fd0aed12e472e2c7c5dbe380ce65a51e83f8231c6f",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelCurvature.olean": "d1abf11e4542a8e8b9132d369e0eb4ff9014c538ccdb3c78efd7710f36ee2e7e"
+  }
+}

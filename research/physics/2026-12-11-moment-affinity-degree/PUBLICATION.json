@@ -1,0 +1,71 @@
+{
+  "observed_on": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "pc3084-lean-verification-20261210",
+  "previous_source_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
+  "previous_records_commit": "b60c80c34d2df6845f234f5f1d46a1d7f8773777",
+  "source_commit": null,
+  "source_status": "local_verified_ready_for_publication",
+  "new_proof_modules": 6,
+  "new_distinct_named_declarations": 159,
+  "count_note": "Includes definitions and supporting lemmas; audit modules excluded.",
+  "frozen_build_files": 103,
+  "aggregate_stage_count": 15,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "packages": [
+    {
+      "directory": "fourth_kernel",
+      "proof_modules": 2,
+      "distinct_named_declarations": 35,
+      "local_passed": true,
+      "receipt": "fourth_kernel/kernel_verification.json"
+    },
+    {
+      "directory": "fourth_moment",
+      "proof_modules": 1,
+      "distinct_named_declarations": 39,
+      "local_passed": true,
+      "receipt": "fourth_moment/fourth_moment_verification.json"
+    },
+    {
+      "directory": "faithful_states",
+      "proof_modules": 2,
+      "distinct_named_declarations": 75,
+      "local_passed": true,
+      "receipt": "faithful_states/faithful_verification.json"
+    },
+    {
+      "directory": "clifford_tail",
+      "proof_modules": 1,
+      "distinct_named_declarations": 10,
+      "local_passed": true,
+      "receipt": "clifford_tail/clifford_tail_verification.json"
+    }
+  ],
+  "hosted": {
+    "status": "pending"
+  },
+  "written_only": [
+    "Exact arbitrary-finite-dimension affinity range and state-pair extremizers",
+    "Physical all-even-size chain/Jordan-Wigner bridge and time-density consequences",
+    "Operator Schmidt/MPO description and structured all-size perturbation consequences",
+    "Weighted-block/centered-log affinity and Gibbs spectral-width extension"
+  ],
+  "internal_reviews": [
+    "review_fourth_moment_matrix.md",
+    "review_faithful_affinity.md",
+    "review_integration.md",
+    "exploration/INTERNAL_REVIEW.md"
+  ],
+  "supplement": {
+    "status": "prepared_after_source_verification",
+    "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483"
+  },
+  "novelty_review": "priority_not_established",
+  "credit": {
+    "direction": "Willy Nilsson",
+    "mathematics_code_formalization_internal_reviews": "ChatGPT (GPT-6 Astra Pro with collaborating agents)"
+  },
+  "aggregate_source_manifest_sha256": "9868e2cb89fd246eee365e0fc825c55d8f15ce169f6e839f46c20fb88408a5c5"
+}

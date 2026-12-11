@@ -1,0 +1,815 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "FaithfulAffinityAll.lean": "b1ecc8ecad9bc3cead03226fdaeb5b66bcf1ed2d2b13099b2586e637a624a1d5",
+    "FaithfulFourth.lean": "fbbbfeb1e1225323d8ddd29170c7371730211ace17cb99d7e53b8b2f07252dc0",
+    "FaithfulAxiomAudit.lean": "4396b280770ef2b48c7c47044e7524231634e01a9dc75e06d7349dd8597087d6"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "FaithfulAffinityAll.lean",
+      "exit_code": 0,
+      "seconds": 11.272,
+      "log": "logs/FaithfulAffinityAll.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "78c794447ebe6ed12a642e8701965046d58848e50243825cb4301253b41041a6"
+    },
+    {
+      "source": "FaithfulFourth.lean",
+      "exit_code": 0,
+      "seconds": 6.251,
+      "log": "logs/FaithfulFourth.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "bd22a596a97bac44701656415d4edee15db5219e8b8a388fd98990c5a03976eb"
+    },
+    {
+      "source": "FaithfulAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 5.226,
+      "log": "logs/FaithfulAxiomAudit.log",
+      "log_sha256": "dc697c6d67516f368b7b4fde10296ca3930308aaede0cdf4ac1fb27f736ba769",
+      "warnings": 0,
+      "olean_sha256": "efbc89b6b10ff29d382d8723d435a859ee15854c88911ad668d91636884d3fc4"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "FaithfulAffinity.log_isHermitian",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.exp_log",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.exp_add_self",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.exp_half_log_eq_sqrt",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logDifference",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logDifference_isHermitian",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logMoment",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.affinity",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_mul",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_add",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_sub",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_neg",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_smul",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_star",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_one",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_trace",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_isHermitian",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_exp",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.flipPair",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.flipPair_inv",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.flipPair_mul_self",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.swapMatrix",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.swapMatrix_star",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.swapMatrix_sq",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.swapUnitary",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.swap_twoBlock_swap",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.swap_twoBlock",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.hsSq_sqrt",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.traceResponse_nonneg",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.traceResponse_le_norm_sq",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.traceResponse_hermitian",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logMoment_eq_average_responses",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logMoment_nonneg",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logMoment_le_norm_sq",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.sqrt_logMoment_le_norm",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.moment_sech_ge_norm_sech",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian",
+      "kind": "def",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_isHermitian",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_exp",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_half_exp",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_partition",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_gibbs",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_halfGibbs",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_commutator",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.commutator_star_mul",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.commutator_mul_star",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_trace_moment",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.inv_sqrt_two_sq",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_overlap",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_moment",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.faithful_affinity_moment_bound",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.faithful_affinity_norm_bound",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.faithful_affinity_le_one",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.hermitian_product_trace_im_zero",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.affinity_trace_im_zero",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logMoment_trace_im_zero",
+      "kind": "lemma",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.faithful_state_affinity",
+      "kind": "theorem",
+      "source": "FaithfulAffinityAll.lean"
+    },
+    {
+      "name": "FaithfulAffinity.orderedLogSecond",
+      "kind": "def",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.orderedLogSecond_expanded",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.orderedLogSecond_star",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logFourthMoment",
+      "kind": "def",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_commutator_offDiagonal",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_double_commutator",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_offDiagonal_star",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.twoBlock_offDiagonal_sq",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.double_commutator_star_mul",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.double_commutator_mul_star",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_trace_fourthMoment",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logHamiltonian_fourthMoment",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.faithful_affinity_fourthMoment_upper",
+      "kind": "theorem",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logFourthMoment_nonneg",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logMoment_sq_le_fourthMoment",
+      "kind": "theorem",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.logFourthMoment_trace_im_zero",
+      "kind": "lemma",
+      "source": "FaithfulFourth.lean"
+    },
+    {
+      "name": "FaithfulAffinity.faithful_state_affinity_fourth_bounds",
+      "kind": "theorem",
+      "source": "FaithfulFourth.lean"
+    }
+  ],
+  "declaration_count": 75,
+  "axioms": {
+    "FaithfulAffinity.log_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.exp_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.exp_add_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.exp_half_log_eq_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logDifference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logDifference_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.affinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.flipPair": [
+      "propext"
+    ],
+    "FaithfulAffinity.flipPair_inv": [
+      "propext"
+    ],
+    "FaithfulAffinity.flipPair_mul_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.swapMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.swapMatrix_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.swapMatrix_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.swapUnitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.swap_twoBlock_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.swap_twoBlock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.hsSq_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.traceResponse_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.traceResponse_le_norm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.traceResponse_hermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logMoment_eq_average_responses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logMoment_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logMoment_le_norm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.sqrt_logMoment_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.moment_sech_ge_norm_sech": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_half_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_gibbs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_halfGibbs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.commutator_star_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.commutator_mul_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_trace_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.inv_sqrt_two_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_overlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.faithful_affinity_moment_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.faithful_affinity_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.faithful_affinity_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.hermitian_product_trace_im_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.affinity_trace_im_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logMoment_trace_im_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.faithful_state_affinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.orderedLogSecond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.orderedLogSecond_expanded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.orderedLogSecond_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logFourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_commutator_offDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_double_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_offDiagonal_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.twoBlock_offDiagonal_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.double_commutator_star_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.double_commutator_mul_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_trace_fourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logHamiltonian_fourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.faithful_affinity_fourthMoment_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logFourthMoment_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logMoment_sq_le_fourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.logFourthMoment_trace_im_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulAffinity.faithful_state_affinity_fourth_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/EnvelopeAxiomAudit.olean": "153af84a11236c965d889a391e21effdcb0724a4e37adacfc139d793c1fb11af",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelope.olean": "4f5ebb76b35a394f21cedac8015699ce4a3036f2a904d93c3fed165c317a0498",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelopeSharpness.olean": "ef397c6ebcf998dc39f26126dd78d0d1b8b5c3d07aac257f55d8648e5f1663fb",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalMatrixEnvelope.olean": "5a94f68c24bf4f3f054a983df88de002f1150f5a055c602be850a91cd4c71ce8",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_complete/build/lib/lean/FourthMomentAxiomAudit.olean": "9c77e691fcef112d008a59785d4e2dc6ca48799971522fe41b5e75350195b9dc",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_complete/build/lib/lean/FourthMomentMatrix.olean": "997467a073368049e3529f16bea7efed0b3b42c43362212d12353e691e0aa3ef",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernel.olean": "6103d634c9fa886a70800a692d13b80bf633dbc51525c8798d370fa1bf5ca464",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelAudit.olean": "da6ed3bf04365b86efad67fd0aed12e472e2c7c5dbe380ce65a51e83f8231c6f",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelCurvature.olean": "d1abf11e4542a8e8b9132d369e0eb4ff9014c538ccdb3c78efd7710f36ee2e7e"
+  }
+}

@@ -16,6 +16,7 @@ FORMAL = Path('research/physics/PC-003084/continuations/2026-12-11-formal-comple
 FINITE = Path('research/physics/PC-000253/finite-barrier-2026-12-11/lean')
 CONTINUATION = Path('research/physics/2026-12-11-rank-local-entropy')
 EXTENSIONS = Path('research/physics/2026-12-11-thermal-distance-robustness')
+MOMENTS = Path('research/physics/2026-12-11-moment-affinity-degree')
 MATHLIB_COMMIT = '56a005855ea17e0b0958f73ec801ae140b0a1679'
 
 
@@ -99,6 +100,24 @@ def main() -> int:
           '--include', str(repo/CONTINUATION/'static_formal/build/lib/lean'),
           '--include', str(repo/EXTENSIONS/'perturbation/build/lib/lean')],
          EXTENSIONS/'exact_distance/distance_verification.json'),
+        ('fourth_moment_kernel', MOMENTS/'fourth_kernel/verify_fourth_kernel.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean')],
+         MOMENTS/'fourth_kernel/kernel_verification.json'),
+        ('fourth_moment_matrix', MOMENTS/'fourth_moment/verify_fourth_moment.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/EXTENSIONS/'thermal_envelope/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_kernel/verified/lib/lean')],
+         MOMENTS/'fourth_moment/fourth_moment_verification.json'),
+        ('faithful_state_affinity', MOMENTS/'faithful_states/verify_faithful.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/EXTENSIONS/'thermal_envelope/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_kernel/verified/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_moment/build/lib/lean')],
+         MOMENTS/'faithful_states/faithful_verification.json'),
+        ('clifford_tail_distance', MOMENTS/'clifford_tail/verify_clifford_tail.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/EXTENSIONS/'exact_distance/build/lib/lean')],
+         MOMENTS/'clifford_tail/clifford_tail_verification.json'),
     ]
     summary = {'lean_version': version, 'mathlib_commit': revision,
                'source_manifest_sha256': sha(package/'source_manifest.json'),

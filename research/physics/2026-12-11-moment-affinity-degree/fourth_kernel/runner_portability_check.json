@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "syntax_checked": [
+    "verify_fourth_kernel.py",
+    "run_lean.py"
+  ],
+  "source_manifest_exact_allowlist": true,
+  "all_source_hashes_match_completed_lean_audit": true,
+  "explicit_required_paths": true,
+  "no_scratch_defaults": true,
+  "verifier_sha256": "d98b8a86d5a696b7ab3251aa488385d6388c2b0fdd19918a89231c8a2cfdd698",
+  "manifest_sha256": "793d76fe5c3e722c1bbcf8aeb93224afb919d6c7d8e61422f190a7c89392b40c",
+  "lean_recompiled_for_runner_change": false
+}

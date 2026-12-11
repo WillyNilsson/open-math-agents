@@ -1,0 +1,37 @@
+import FourthKernel
+
+#print axioms ThermalOverlap.fourthCurvature
+#print axioms ThermalOverlap.fourthCurvatureD1
+#print axioms ThermalOverlap.fourthCurvatureD2
+#print axioms ThermalOverlap.fourthCurvatureD3
+#print axioms ThermalOverlap.fourthCurvatureD4
+#print axioms ThermalOverlap.hasDerivAt_fourthCurvature
+#print axioms ThermalOverlap.hasDerivAt_fourthCurvatureD1
+#print axioms ThermalOverlap.hasDerivAt_fourthCurvatureD2
+#print axioms ThermalOverlap.hasDerivAt_fourthCurvatureD3
+#print axioms ThermalOverlap.fourthCurvature_eq
+#print axioms ThermalOverlap.fourth_nonneg_from_deriv
+#print axioms ThermalOverlap.fourth_cosh_quadratic
+#print axioms ThermalOverlap.fourthCurvatureD4_nonneg
+#print axioms ThermalOverlap.fourthCurvatureD3_nonneg
+#print axioms ThermalOverlap.fourthCurvatureD2_nonneg
+#print axioms ThermalOverlap.fourthCurvatureD1_nonneg
+#print axioms ThermalOverlap.fourthCurvature_nonneg
+#print axioms ThermalOverlap.fourthKernel
+#print axioms ThermalOverlap.scaledFourthKernel
+#print axioms ThermalOverlap.fourthKernel_zero
+#print axioms ThermalOverlap.scaledFourthKernel_zero
+#print axioms ThermalOverlap.scaledFourthKernel_zero_scale
+#print axioms ThermalOverlap.fourthKernel_of_ne
+#print axioms ThermalOverlap.fourthKernel_sq_dslope
+#print axioms ThermalOverlap.fourthKernel_eq_dslope
+#print axioms ThermalOverlap.continuous_fourthSinhSlope
+#print axioms ThermalOverlap.continuousOn_fourthKernel
+#print axioms ThermalOverlap.fourthKernelDeriv
+#print axioms ThermalOverlap.fourthKernelSecond
+#print axioms ThermalOverlap.hasDerivAt_fourthKernel
+#print axioms ThermalOverlap.hasDerivAt_fourthKernelDeriv
+#print axioms ThermalOverlap.fourthKernelSecond_eq
+#print axioms ThermalOverlap.convexOn_fourthKernel
+#print axioms ThermalOverlap.scaledFourthKernel_eq
+#print axioms ThermalOverlap.convexOn_scaledFourthKernel

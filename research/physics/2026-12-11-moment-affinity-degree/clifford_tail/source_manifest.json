@@ -1,0 +1,7 @@
+{
+  "scope": "general finite Clifford-tail operator-norm distance theorem; physical chain bridge remains written",
+  "source_sha256": {
+    "CliffordTailDistance.lean": "8cdd82751962a1f1661209fa25f1c48c718851e4b8e08532b197210caf327105"
+  },
+  "verifier_sha256": "9e54ddefcce15c7abb2e715bbb0bf5cc3fdf40d00ebb38a9d550a79179e954b2"
+}

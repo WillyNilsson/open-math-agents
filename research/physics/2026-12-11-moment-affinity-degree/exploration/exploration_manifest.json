@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "scope": "written all-size chain theorem and centered-affinity extension; deterministic finite diagnostics and figure; separate abstract Clifford-tail Lean proof only",
+  "files_sha256": {
+    "README.md": "a91cdc484b116b868390690c52dfb6876c2f8bd9d96481f1595f28ed4eacd0c4",
+    "DEGREE_TAIL_THEOREM.md": "e965d05cafa6c8f2ba4783f305811f9093bd57013aad1fa7d2c9a975a3c60ff7",
+    "CENTERED_AFFINITY_EXTENSION.md": "9d7bf710cf521ecf44918c5a95d06ca9e58815dbf59945a95bf02519bb270c10",
+    "INTERNAL_REVIEW.md": "597c3fb527211543ceb77bb6384244d5013de0994f26fa9785cf2eb57f21c3c9",
+    "verify_degree_tail.py": "2196814d342d0286c974f37a5a69b2d6cf75043960a69e2acfa61981aed1b935",
+    "degree_tail_diagnostics.json": "cd789252ed88ccde5093abc3fea67e8efbe370a55012496b9545788ead6c0d19",
+    "verify_centered_affinity.py": "9943c37f66b3ede5a4b8537733f71dd3addd20fa9c81d977083216ca5478e2a7",
+    "centered_affinity_diagnostics.json": "cd5df2d2487a5a7f545736229964e4f3b973641ed860907caea13a30796201c9",
+    "plot_degree_tail.py": "859297621bcb0f0399468e42475a80676b1ceeadc31b10f537034013be43b9e4",
+    "degree_tail_profile.png": "8fcd68505661e10f8d3bc07690ff44b37770ec056a5c39aba4e7535bb3695d6d",
+    "degree_tail_profile.pdf": "a8f7b4c54821110b87284fc9a500d33810ea5ee2a3fc8733920deee9a2b992cf",
+    "degree_tail_profile.csv": "10f99526ffbaa44e72eaf2408259923f6f50f45530cfe882faf7453cfa139d9f",
+    "degree_tail_plot_metadata.json": "30b5c565fa2c682988181d60da3c27b78c302947add850ceac95507e75439737"
+  },
+  "cross_branch_refs": {
+    "WillyNilsson/Physics-challenge-solution": "699dcd8cb875b4bd74de2f03f9641e1542a6ecc3",
+    "WillyNilsson/GOATPhysics": "1e7c540b55b889a288c97dcdd4691e631ed9ecd1"
+  }
+}

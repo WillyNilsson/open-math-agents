@@ -1,89 +1,45 @@
 # Current Physics Commons research state
 
-**Updated 11 December 2026.** This is the starting point for the next
-continuation after the earlier chat reached its context limit.
+**Updated 11 December 2026.** Repository `WillyNilsson/open-math-agents`, research branch `pc3084-lean-verification-20261210`.
 
-Repository: `WillyNilsson/open-math-agents`.
-Research branch: `pc3084-lean-verification-20261210`.
-Latest continuation: [thermal envelopes, exact distances, and perturbed Gibbs dynamics](2026-12-11-thermal-distance-robustness/README.md).
-Its [publication record](2026-12-11-thermal-distance-robustness/PUBLICATION.json)
-identifies the immutable source commit and hosted build outcome.
-Source commit `535777043559c9e93f3ce2130024245b2a3ff4c4` passed
-[hosted run 48775119386](https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386)
-with all 11 stages successful, all 89 frozen files matching, and no source
-drift. The [supplementary update](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651)
-has been posted to the existing PC-3084 issue.
+The latest continuation is [fourth moments, faithful-state affinity and exact degree tails](2026-12-11-moment-affinity-degree/README.md). Its [publication record](2026-12-11-moment-affinity-degree/PUBLICATION.json) identifies the immutable source commit, hosted build and supplementary submission status. The new local verification is complete: **six proof modules, 159 named declarations, all audited, zero warnings**. The updated aggregate has 15 stages and 103 frozen proof/runner/configuration files. Hosted verification is pending in this source snapshot and is recorded separately when completed.
 
-## Submitted results
+The preceding source `535777043559c9e93f3ce2130024245b2a3ff4c4` passed [hosted run 48775119386](https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386), with all 11 then-current stages and all 89 frozen files matching. Its [supplement](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651) was posted. The earlier rank/local/entropy continuation `1d8e71bf00ecafeca54b7cf68853c593a28329e6` also passed its exact-source hosted rebuild.
 
-| Target | Observed venue status | Primary evidence |
+## Submitted challenge results
+
+| Target | Observed venue status at the recorded check | Evidence |
 |---|---|---|
-| PC-252, finite 27-qubit spectral barrier | Accepted by Commons with status **Checker-accepted**, A/L3, score 328861; enclosure [0.327593J,0.328861J] | [Decision](https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7617722508) |
-| PC-253, finite 15-qubit syndrome barrier | Accepted by Commons with status **Checker-accepted**, A/L3, score 4; exact barrier 4 | [Decision](https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616918096) |
-| PC-3084, registered all-size thermal-growth counterexample | Original checker passed A/L3; literature/reproduction stage complete; maintainer decision pending at the recorded check | [Checker](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493), [prereview](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7618517565) |
+| PC-252, finite 27-qubit spectral barrier | Accepted as **Checker-accepted**, A/L3, score 328861; enclosure [0.327593J,0.328861J] | [Decision](https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7617722508) |
+| PC-253, finite 15-qubit syndrome barrier | Accepted as **Checker-accepted**, A/L3, score 4; exact barrier 4 | [Decision](https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616918096) |
+| PC-3084, registered all-size thermal-growth counterexample | Original checker passed A/L3; literature/reproduction stage complete; maintainer decision pending | [Checker](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493), [prereview](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7618517565) |
 
-The finite memory targets do not settle the thermodynamic self-correction
-questions. PC-3084 addresses the exact registered quantitative growth-window
-condition. Preserve those scopes when discussing the submissions.
+The finite memory targets do not settle thermodynamic self-correction. PC-3084 addresses the exact registered quantitative growth-window condition. Neither compilation of a continuation nor posting a supplement establishes external acceptance of the additional results.
 
-## Completed formal packages
+## Newly completed formal work
 
-The previous rank/local/entropy continuation at commit
-`1d8e71bf00ecafeca54b7cf68853c593a28329e6` contains 20 new modules and
-279 declarations. Its exact source passed hosted run
-[48764459537](https://github.com/WillyNilsson/open-math-agents/actions/runs/48764459537).
-The current continuation adds 11 modules and 115 declarations: a sharp
-thermal bandwidth envelope with matrix equality cases; exact lower-degree
-and bilinear-orbit distances; and actual perturbed dynamics measured in the
-Gibbs state of the same perturbed Hamiltonian. Counts include supporting
-definitions and lemmas and exclude audit modules.
+The previous two explicit thermal formalization targets are complete. The new kernel proof establishes convexity of `(1-sech(sqrt y))/y` with value 1/2 at zero, using finite derivatives and filled derivative slopes. The fourth-moment matrix theorem removes the bandwidth assumption and proves actual Hermitian two-level attainment for every feasible positive moment triple. The state-pair package proves arbitrary faithful-state affinity lower bounds and an upper bound using the correctly ordered fourth modular moment. The abstract Clifford-tail package proves an exact attained operator-norm minimum over an entire complex comparison subspace.
 
-Use the [unified theorem registry](2026-12-11-rank-local-entropy/THEOREM_REGISTRY.md)
-for exact assumptions, theorem names, hashes, local/hosted status, and
-remaining parent questions. The aggregate build is
-`research/physics/verification-2026-12-11/verify_published.py`.
-Lean is 4.35.0; Mathlib is pinned at
-`56a005855ea17e0b0958f73ec801ae140b0a1679`.
+The six modules contribute 35+39+75+10=159 new named declarations, including definitions and supporting lemmas. Audit modules are excluded. The [unified registry](2026-12-11-rank-local-entropy/THEOREM_REGISTRY.md) contains exact assumptions, theorem names, hashes, local/hosted evidence and unresolved broader questions. Historical package identities are preserved.
 
-## Strongest next research targets
+## New written completions and exploratory connections
 
-1. **Formalize the fourth-moment thermal bound.** The current research note
-   gives a complete written sharp inequality using the squared double
-   commutator. It removes the global bandwidth input. The outstanding
-   technical lemma to formalize is convexity of `(1-sech(sqrt y))/y`, including
-   its continuous value at zero. A subsequent
-   [elementary appendix](2026-12-11-thermal-distance-robustness/ELEMENTARY_CONVEXITY.md)
-   now supplies a complete finite derivative proof and an independent
-   positive-series proof. The finite derivative route uses four derivatives,
-   standard hyperbolic inequalities, and a positive polynomial factorization;
-   it avoids formalizing the Brownian representation.
-2. **Formalize the arbitrary faithful-state affinity theorem.** A block
-   Hamiltonian and block-swap unitary reduce it to the existing unitary Gibbs
-   theorem. The needed bridge is the positive matrix logarithm/exponential
-   and block-matrix trace/norm identities. The result is already proved in
-   writing and has a second spectral proof.
-3. **Formalize the all-even-size static transfer theorem.** The arbitrary-size
-   observable geometry is now in Lean, while the universal dynamical family
-   in `2026-12-11-rank-local-entropy/static_exploration` remains written.
-4. **Improve disorder scaling using locality.** The completed Duhamel bound
-   controls the total perturbation norm. Its elementary many-body extension
-   requires shrinking errors as the chain grows. A meaningful stronger
-   target is response separation with fixed small local errors, with explicit
-   time and temperature dependence.
-5. **Continue bounded exploration of memory barriers and spectral entropy.**
-   Preserve the distinction between finite certificates and asymptotic
-   thermal lifetime claims; the required interacting-chain spectral input
-   for the broader entropy direction remains open.
+The [exact state-affinity range theorem](2026-12-11-moment-affinity-degree/FAITHFUL_STATE_ATTAINABLE_RANGE.md) proves the entire attainable interval at fixed second/fourth moments when arbitrary finite dimension is allowed. The upper endpoint has a faithful qubit realization; a faithful four-state family approaches the unattained lower infimum. The formal state-pair package proves its bounding envelope, while strictness, state-pair realizations and interpolation remain written.
 
-The [thermal literature note](2026-12-11-thermal-distance-robustness/THERMAL_LITERATURE_AND_EXTENSIONS.md)
-records close existing work. No priority claim is established for the new
-thermal formulas. The XX/ZZ chain is quadratic after a uniform spin rotation
-that also transforms the probes; all observable-class exclusions refer to
-the fixed original Majorana representation, not representation-independent
-nonintegrability or chaos.
+The [all-time chain theorem](2026-12-11-moment-affinity-degree/exploration/DEGREE_TAIL_THEOREM.md) identifies exact original-degree operator-norm tails and normalized orbit distances, then combines reflection symmetry, actual Gibbs response and operator Schmidt rank at most two. It gives a positive density of times with macroscopic original-degree separation and a sufficient polynomial horizon for uniform bonds. Its physical all-size identification and average-time statements remain written, with independent finite diagnostics.
 
-Willy Nilsson directed the project and has authorized the research,
-repository publication, and related submissions. ChatGPT performed the
-mathematics, implementation, formalization, and internal reviews. Do not
-attribute personal proof checking to Willy. External review remains a
-separate record from internal agent reviews and successful compilation.
+The same exploration improves sufficient structured per-bond errors from 1/N² to 1/N for the engineered family. A single vanishing endpoint bond can be cancelled by an arbitrarily small local perturbation, so unrestricted fixed absolute bond tolerance for that family is impossible. Nonzero reflection symmetry gives an all-time statement but no common finite horizon under an upper bond bound alone.
+
+A [weighted-block extension](2026-12-11-moment-affinity-degree/exploration/CENTERED_AFFINITY_EXTENSION.md) gives a sharp centered-log affinity bound and a Gibbs comparison depending only on the spectral width of the Hamiltonian difference. These results remain written. The trace-distance tanh corollary also follows from established sharp Jeffreys-divergence inequalities; see [the primary literature comparison](2026-12-11-moment-affinity-degree/WEIGHTED_AFFINITY_LITERATURE.md).
+
+## Concrete next targets
+
+1. Formalize the all-even-size physical Clifford-chain/Jordan–Wigner identification and its reflection-average theorem, using the now-verified exact matrix-tail minimum.
+2. Formalize the weighted-block/centered-log extension and exact state-affinity attainable range. The proofs, equality families and endpoint cases are already written explicitly.
+3. Investigate robustness classes that survive the endpoint-cancellation obstruction. Uniform positive bonds, reflection-preserving disorder and finite-time spectral-gap assumptions supply precise alternatives to an impossible unrestricted tolerance claim.
+4. Continue bounded exploration of the memory and spectral-entropy branches while preserving finite-certificate versus thermodynamic-lifetime scope. The required interacting-chain spectral input for the broader entropy direction remains open.
+5. Obtain a fuller priority review of the explicit inequalities before making novelty claims or preparing a publication that depends on novelty.
+
+The chain has an explicit alternative free CAR representation. All low-degree exclusions refer to the fixed original physical Majorana coordinates. They are compatible with its bounded operator entanglement and do not establish chaos or representation-independent nonintegrability.
+
+Willy Nilsson directed the project and has authorized the research, repository publication and related submissions. ChatGPT performed the mathematics, code, formalization and internal reviews. Do not attribute personal proof verification to Willy. Lean is pinned at 4.35.0 and Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679`; use the aggregate reproduction guide in the latest package.

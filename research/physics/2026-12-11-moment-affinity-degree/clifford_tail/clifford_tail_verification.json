@@ -1,0 +1,184 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "CliffordTailDistance.lean": "8cdd82751962a1f1661209fa25f1c48c718851e4b8e08532b197210caf327105",
+    "CliffordTailAxiomAudit.lean": "21d316dbc583c20e8e3a9089bf579bac1934fbc6123068c0783e30ba69d7330b"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "CliffordTailDistance.lean",
+      "exit_code": 0,
+      "seconds": 3.928,
+      "log": "logs/CliffordTailDistance.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "22509c30b3feac84d889a392e41860d926dd20f8518ed7ef776413d33e9be38b"
+    },
+    {
+      "source": "CliffordTailAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 2.76,
+      "log": "logs/CliffordTailAxiomAudit.log",
+      "log_sha256": "65c5400899222963a76282282996277aa5e492b6b9ba85b5ec1b7ae6308881ce",
+      "warnings": 0,
+      "olean_sha256": "78d5c0a83d3d51314ea09e7365b7f03202d683e4516b1919680b929a70a92417"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "PC3084.CliffordTail.norm_eq_sqrt_of_scalar_star_sq",
+      "kind": "lemma",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.scalar_tail_lower",
+      "kind": "lemma",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.scalar_tail_infDist",
+      "kind": "theorem",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.cliffordSum",
+      "kind": "def",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.cliffordSum_insert",
+      "kind": "lemma",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.cliffordSum_star",
+      "kind": "lemma",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.cliffordSum_anti",
+      "kind": "lemma",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.cliffordSum_sq",
+      "kind": "lemma",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.cliffordSum_star_sq",
+      "kind": "lemma",
+      "source": "CliffordTailDistance.lean"
+    },
+    {
+      "name": "PC3084.CliffordTail.finite_clifford_tail_infDist",
+      "kind": "theorem",
+      "source": "CliffordTailDistance.lean"
+    }
+  ],
+  "declaration_count": 10,
+  "axioms": {
+    "PC3084.CliffordTail.norm_eq_sqrt_of_scalar_star_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.scalar_tail_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.scalar_tail_infDist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.cliffordSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.cliffordSum_insert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.cliffordSum_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.cliffordSum_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.cliffordSum_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.cliffordSum_star_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.CliffordTail.finite_clifford_tail_infDist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/AssemblyBridge.olean": "e7f743c616bd351767716e6223dcb6235652c55a7f9a79a2545ead116606ed12",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ChainPadding.olean": "85b5d1df5d16baea6eb0ae15c4730e91c72e037a93e3ae46b240065d48a91a3f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/CollectiveDensity.olean": "2bd19d13efac2bb3858c9ded06d798ffb99bc0031260031db0125261db3278c2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityCAR.olean": "83d8ff3bf789bf044945bda84221af99ac5dda67e2f7858909466a24609b26d0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityDynamics.olean": "277c4827c558305117ebb2cc4b754cf8c7a1a552443477fd0abc50ac79eaf17a",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/EngineeredChain.olean": "aeef6e8659feab2b1986a53e7afa08167d7b3e034a63654149233f84aead60c0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ExplicitWindow.olean": "a8e59a50d8fbcec5144b848645849b4140db88151c028fba95963920f1b38dda",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FiniteDegreeBound.olean": "32a4df4d35ada86317b4a0816c03d4a0c772d071c50cc8a74e9532dd501d8a43",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FullChainWindow.olean": "c5db2554f53436bf0e76c49149eb8351018c4833ecd7bca951a8a570c0e1e483",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/GrowthWindow.olean": "c971b5a476d6fb092ec7b276807e2d86d1d5dfe3e032b4ca42e7ff9f23a88dd6",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MajoranaAlgebra.olean": "9a7f64f800757e7426d935f6ddc3996fa955e2566dafaa9abb1e64686343d634",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MatrixCore.olean": "99c5e30a89e4fd11c8e5c6258dead5074f726fd00a10dd127b86afeb032266bb",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OneParticleTransfer.olean": "7d09ee3f67a98d8805adccea25a43e4216f7cc88a22c293561872f73071120d8",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OrthogonalSource.olean": "2ddc10b98afb9433fbfc9fea3127d177b715920275db12a81603d4ab444e3158",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ParityGibbs.olean": "4a577109ebc5f76e0d917b37cfe54c87fc7c3316e438c4f076a32e75f0f26b3e",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/PrerequisiteAxiomAudit.olean": "7fd8428f0ae92d21dbe16d02c0062cc9fd909601faae9e08ec8accc4c4c5e3b2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QuadratureStrengthening.olean": "8a0feab35708e03aa815e07566c262ef476670ed8cda7bcca3a2bc5d2e329808",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QubitConfiguration.olean": "13f649bf74477caa7ca9dc7d98ceda5041c5c11525d43051ce5f4636a1e988d1",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ReindexGibbs.olean": "b68d9b2c644da51bbef4c0845799358f2ae5b8a2b279fb325e4f9ab9934c257f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ScalarWindow.olean": "6453ead2b17fa6cd2b5bf004e910ee70d22d50cbcb893403e638144118061099",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinDynamics.olean": "8dbdc416f6abe0db46d0d158994218f9154131708ef116fcdd2fdc17e36329c3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinNorms.olean": "55f71d3dc2f6e8e09d6136c6fd7fcbafb0807455fc27ddd578f57dd7198f312d",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinTransfer.olean": "ee2340ecb555fcce7ef67f1f1fbfc4c8cb989f80b3fe0569287c403e6c5c5ee3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/StaticQuadraticDynamics.olean": "693efa02b1cc94f9d3ecff26bfc5ddf6b489662d9760eb4c691107c24a7f3d55",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TransferWindow.olean": "5b3db01ab970350b9f41885a453bc22cf4c19ececcfb1fb1d6d2e1ec919cf916",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/WeightedTransferODE.olean": "372dcc77025a8964d0b62c5def12ab89b8fe75d76e8025a1e086e22444ca3340",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243",
+    "/workspace/scratch/a99babef813e/work/formal_distance/build/lib/lean/DistanceAxiomAudit.olean": "fd41c49096ddffbc2607c7b539e33c5ac71240bd825db6f260696c13cecd0b95",
+    "/workspace/scratch/a99babef813e/work/formal_distance/build/lib/lean/LowDegreeSeparation.olean": "da9cd5f77f82b7e905fbc2f2d4a7f12354f168c8ca8b4aa8bed03950bb0d4c8d",
+    "/workspace/scratch/a99babef813e/work/formal_distance/build/lib/lean/MajoranaSeparation.olean": "93afc83abe877173c132292ce7aeaf304ea3a7e0eb798f592a55a7c08b1f7976",
+    "/workspace/scratch/a99babef813e/work/formal_distance/build/lib/lean/StaticExactDistance.olean": "cf4f1b982451c2ebd915efd64760ee817b1cd3010b85ee0511c9b0d2c39b1200",
+    "/workspace/scratch/a99babef813e/work/formal_distance/build/lib/lean/StaticRobustDistance.olean": "7deaf2f8c9b647020649897b5f8ed52080c7269bc6e1d0541bdbb975d5e2fcd0",
+    "/workspace/scratch/a99babef813e/work/formal_distance/build/lib/lean/TraceSeparation.olean": "bc6dcba1baabb95b2dcc86dbc3619cfd4593a7a4d32cb2b6b618277a2c2ed76e"
+  }
+}

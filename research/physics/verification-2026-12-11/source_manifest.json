@@ -4,7 +4,63 @@
   "files": [
     {
       "path": ".github/workflows/physics-proofs.yml",
-      "sha256": "5b3a6a9d9f4bfd14894c746b0575d38afcf87f3c98b87189594d63550cde15ff"
+      "sha256": "116f33c7b6032b6dc9bec99491fdc20de237c1e683c23fbd32c3c69a73930d32"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/clifford_tail/CliffordTailDistance.lean",
+      "sha256": "8cdd82751962a1f1661209fa25f1c48c718851e4b8e08532b197210caf327105"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/clifford_tail/source_manifest.json",
+      "sha256": "9a6f4ad09b3c8e5f30ca9567aa241142f107ee9d0c24ab3f2d561167069fe462"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/clifford_tail/verify_clifford_tail.py",
+      "sha256": "9e54ddefcce15c7abb2e715bbb0bf5cc3fdf40d00ebb38a9d550a79179e954b2"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/faithful_states/FaithfulAffinityAll.lean",
+      "sha256": "b1ecc8ecad9bc3cead03226fdaeb5b66bcf1ed2d2b13099b2586e637a624a1d5"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/faithful_states/FaithfulFourth.lean",
+      "sha256": "fbbbfeb1e1225323d8ddd29170c7371730211ace17cb99d7e53b8b2f07252dc0"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/faithful_states/source_manifest.json",
+      "sha256": "79c361172ab23ba9b319fca103ff369c6cf486a86b2a5e91f6bcfed59d2fd179"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/faithful_states/verify_faithful.py",
+      "sha256": "ecfcd465e1c77b4c5ff8afb207fe21c00dc5e40d58328da8990ab94f6c92d502"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/fourth_kernel/FourthKernel.lean",
+      "sha256": "6959993bf88ca59007abe6ca032f643ae3cf81e0cfb21f7887d25661d1f4aeb8"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/fourth_kernel/FourthKernelCurvature.lean",
+      "sha256": "b7a1253e9787dffc0869cf0c79232b036064e5b237a3fcb41adb242051af7c0a"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/fourth_kernel/source_manifest.json",
+      "sha256": "793d76fe5c3e722c1bbcf8aeb93224afb919d6c7d8e61422f190a7c89392b40c"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/fourth_kernel/verify_fourth_kernel.py",
+      "sha256": "d98b8a86d5a696b7ab3251aa488385d6388c2b0fdd19918a89231c8a2cfdd698"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/fourth_moment/FourthMomentMatrix.lean",
+      "sha256": "41a0dfc60f04cad0c9db9d02af2ab4e6ba242b5f6ee94fda33d11d2828f58a9b"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/fourth_moment/source_manifest.json",
+      "sha256": "2dce949e497cc3253f36fe251abb3a9b66a6efdeefa1c94c44fab7caf0fe444a"
+    },
+    {
+      "path": "research/physics/2026-12-11-moment-affinity-degree/fourth_moment/verify_fourth_moment.py",
+      "sha256": "535e3e9f768b8053daa394488713aa2b2645ba735fcab7f038f0f6a8f893332e"
     },
     {
       "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/CountingConverse.lean",
@@ -356,7 +412,7 @@
     },
     {
       "path": "research/physics/verification-2026-12-11/verify_published.py",
-      "sha256": "0e2613894ef349388ce51032e3811b16043e5a80cecd190df8bc26d2e41dd1e6"
+      "sha256": "28853dd9ab18567c0e56ab2a9ea0138ffde654e0d08c7898030dd154c2c93742"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "description": "Actual faithful-state affinity lower and fourth modular-moment upper bounds",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source_sha256": {
+    "FaithfulAffinityAll.lean": "b1ecc8ecad9bc3cead03226fdaeb5b66bcf1ed2d2b13099b2586e637a624a1d5",
+    "FaithfulFourth.lean": "fbbbfeb1e1225323d8ddd29170c7371730211ace17cb99d7e53b8b2f07252dc0"
+  },
+  "verifier_sha256": "ecfcd465e1c77b4c5ff8afb207fe21c00dc5e40d58328da8990ab94f6c92d502",
+  "expected_declarations": 75
+}
