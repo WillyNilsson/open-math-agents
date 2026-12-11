@@ -9,12 +9,12 @@
       "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
     },
     "EXPLORATION_AND_REVIEW.md": {
-      "bytes": 6142,
-      "sha256": "b3a95f56a45a6360e8cfa1ed99bc8e418fce7e8dea216f82297f8aca0ca53a16"
+      "bytes": 6138,
+      "sha256": "24ca2e59b643e9603a3974641a6a96c3c0874430ccd123d4e47b1eda04018c90"
     },
     "README.md": {
-      "bytes": 8807,
-      "sha256": "0caf8d6624256e7b9af85725aef05251cccd66277c5a60de413afaef23639bb8"
+      "bytes": 9268,
+      "sha256": "230f767ca9a23c28d326c737c6b2967278b3d120146ff5281ff791c5c184b6b3"
     },
     "glass_corrector/INDEPENDENT_CORRECTOR_AUDIT.md": {
       "bytes": 8887,
@@ -103,6 +103,18 @@
     "run_all.py": {
       "bytes": 4287,
       "sha256": "9994e22fc416f018a7a25d19d634e8c298c8a77026d7f45ca5705d688f643058"
+    },
+    "verification/GITHUB_ACTIONS_RECEIPT.json": {
+      "bytes": 1734,
+      "sha256": "de316011df888ede14bc2470f4a1817f8d00e37197e097f3dc8af815a64d7637"
+    },
+    "verification/GITHUB_ACTIONS_RECEIPT.md": {
+      "bytes": 2119,
+      "sha256": "e3155204bc30497bfc36742618167aa2432d56ec200d575bccd64a299a4e9903"
+    },
+    "verification/github_actions_job.txt": {
+      "bytes": 20486,
+      "sha256": "968877ba797754efd3111d7c5e565181621712076acd34692bcde43bdfa7ccc5"
     },
     "verification/glass_corrector_verify_uniform_corrector.txt": {
       "bytes": 996,

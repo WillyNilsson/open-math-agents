@@ -68,7 +68,7 @@ does not prove that a Ritz eigenvalue is the lowest positive eigenvalue; the
 written variational and comparison proofs supply the all-size conclusions.
 
 All code and output hashes are retained by the local runner and by the
-GitHub workflow. The CI receipt, once present under `verification/`, identifies
+GitHub workflow. The successful CI receipt under `verification/` identifies
 the exact tested commit and artifact. A clean run tests reproducibility of
 the calculations, not novelty or the logical correctness of every written
 step. No Lean certificate is claimed for this continuation.

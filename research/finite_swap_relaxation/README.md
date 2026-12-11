@@ -16,6 +16,13 @@ have been checked through separate AI-assisted derivations and executable
 certificates; they have not been independently peer reviewed or formalized in
 Lean.
 
+**Publication and reproduction:** [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1)
+is open. [GitHub Actions run 48812701053](https://github.com/WillyNilsson/open-math-agents/actions/runs/48812701053)
+successfully reran all five checks at code commit
+`072ae4fa05ce05e60e675e68da16ec7ceb12a613`.
+[The verification receipt](verification/GITHUB_ACTIONS_RECEIPT.md) identifies
+the tested commit, retained artifact and source hashes.
+
 ## The model and the quantities being bounded
 
 There are N binary variables eta_i, a permanently excited left boundary
