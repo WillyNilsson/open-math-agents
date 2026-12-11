@@ -5,3 +5,4 @@
 *.olean.private
 __pycache__/
 submission/Solution.lean
+submission/PhaseSolution.lean

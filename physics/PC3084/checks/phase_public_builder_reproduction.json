@@ -1,0 +1,214 @@
+{
+  "scope": "Reconstruction from the staged public package with the unchanged generator and its default source root; no Lean compilation",
+  "cwd": "/workspace/scratch/69142ed16207/PC3084_Lean_and_Physics_Commons",
+  "command": [
+    "python3",
+    "tools/prepare_submission.py",
+    "--entry",
+    "PhaseRegistered",
+    "--proof-name",
+    "PC3084.Next.PhaseRegistered.counterexample",
+    "--challenge",
+    "/workspace/scratch/69142ed16207/official_task/tests/verifier/lean/Challenge.lean",
+    "--output",
+    "/workspace/scratch/69142ed16207/PC3084_phase_private/reproduced/PhaseSolution.lean"
+  ],
+  "started_at_utc": "2026-12-11T00:24:08.423879+00:00",
+  "output_kept_private": true,
+  "compilation_run": false,
+  "original_comparator_run": false,
+  "hosted_verdict": false,
+  "expected_solution_sha256": "ca599f20211ee3ab113f663b4a2f682f464e81b0950f4937e9a49e6bb93c00c9",
+  "passed": true,
+  "exit_code": 0,
+  "elapsed_seconds": 0.219,
+  "stdout": "{\n  \"solution\": \"/workspace/scratch/69142ed16207/PC3084_phase_private/reproduced/PhaseSolution.lean\",\n  \"manifest\": \"/workspace/scratch/69142ed16207/PC3084_phase_private/reproduced/assembly_manifest.json\",\n  \"bytes\": 168920,\n  \"modules\": 25\n}\n",
+  "stderr": "",
+  "generator_sha256": "2b2de3a10d868a0247bc0e25fecd0edc84e4eefdcc577da625656c7eb52b8ee4",
+  "generator_matches_previous_run": true,
+  "solution_sha256": "ca599f20211ee3ab113f663b4a2f682f464e81b0950f4937e9a49e6bb93c00c9",
+  "solution_bytes": 168920,
+  "solution_matches_expected_hash": true,
+  "byte_identical_to_independently_compiled_source": true,
+  "source_order_matches_independent_assembly": true,
+  "source_modules": [
+    {
+      "module": "QubitTensor",
+      "staged_source": "QubitTensor.lean",
+      "expected_sha256": "aedac66d13d057df8a82f029128f0f2512fae83b3dc8b6d0b5ddb5006314b47b",
+      "actual_sha256": "aedac66d13d057df8a82f029128f0f2512fae83b3dc8b6d0b5ddb5006314b47b",
+      "matches": true
+    },
+    {
+      "module": "JordanWigner",
+      "staged_source": "JordanWigner.lean",
+      "expected_sha256": "ed7c459d6df7199f212976e5027c2fb2803b5be83c53ee345326d72ceb3bbdf4",
+      "actual_sha256": "ed7c459d6df7199f212976e5027c2fb2803b5be83c53ee345326d72ceb3bbdf4",
+      "matches": true
+    },
+    {
+      "module": "AdmissibilityBounds",
+      "staged_source": "AdmissibilityBounds.lean",
+      "expected_sha256": "82a21dd2a708e35af627fc89f41aef47bd21b4216fcb855cef4db58dec81455a",
+      "actual_sha256": "82a21dd2a708e35af627fc89f41aef47bd21b4216fcb855cef4db58dec81455a",
+      "matches": true
+    },
+    {
+      "module": "OfficialLocality",
+      "staged_source": "OfficialLocality.lean",
+      "expected_sha256": "ee2184b83eb0a804d285285f1fc0c5e9fa88af7f1ca581a09030d5722decf03c",
+      "actual_sha256": "ee2184b83eb0a804d285285f1fc0c5e9fa88af7f1ca581a09030d5722decf03c",
+      "matches": true
+    },
+    {
+      "module": "DynamicsBridge",
+      "staged_source": "DynamicsBridge.lean",
+      "expected_sha256": "ebf576b1529812bd884647ca68c85fa9b10abadc76c475ac28ab99417a871d7b",
+      "actual_sha256": "ebf576b1529812bd884647ca68c85fa9b10abadc76c475ac28ab99417a871d7b",
+      "matches": true
+    },
+    {
+      "module": "GibbsParity",
+      "staged_source": "GibbsParity.lean",
+      "expected_sha256": "140887a47e96538da113bf0870d2430dfb936ad54c8203badf93805ec8e479fc",
+      "actual_sha256": "140887a47e96538da113bf0870d2430dfb936ad54c8203badf93805ec8e479fc",
+      "matches": true
+    },
+    {
+      "module": "GibbsThermal",
+      "staged_source": "GibbsThermal.lean",
+      "expected_sha256": "acea416136ac5a40bb0e80e6d123c7726e90eae29bfdd207e9217e37c578ef41",
+      "actual_sha256": "acea416136ac5a40bb0e80e6d123c7726e90eae29bfdd207e9217e37c578ef41",
+      "matches": true
+    },
+    {
+      "module": "ChainThermal",
+      "staged_source": "ChainThermal.lean",
+      "expected_sha256": "14e8cbd558e452def310246fbabe14e3ba2b1968630ce8e24f1ab4ab315d6b7a",
+      "actual_sha256": "14e8cbd558e452def310246fbabe14e3ba2b1968630ce8e24f1ab4ab315d6b7a",
+      "matches": true
+    },
+    {
+      "module": "ChainMatrix",
+      "staged_source": "ChainMatrix.lean",
+      "expected_sha256": "d4b1ea818985c99337d30d16523f2dc885ad5f27d184a419e1b5e160f24b3d9d",
+      "actual_sha256": "d4b1ea818985c99337d30d16523f2dc885ad5f27d184a419e1b5e160f24b3d9d",
+      "matches": true
+    },
+    {
+      "module": "TransferWindow",
+      "staged_source": "TransferWindow.lean",
+      "expected_sha256": "5b52b8c87c47b5cf1860c35a06f894a7bfffa6092f337f5e1c14812b22a4fa00",
+      "actual_sha256": "5b52b8c87c47b5cf1860c35a06f894a7bfffa6092f337f5e1c14812b22a4fa00",
+      "matches": true
+    },
+    {
+      "module": "TransferIndex",
+      "staged_source": "TransferIndex.lean",
+      "expected_sha256": "98421811fff2f69ad5e00f97c2f1e2793035d30bd6a52e846de7cdf51eaf6e55",
+      "actual_sha256": "98421811fff2f69ad5e00f97c2f1e2793035d30bd6a52e846de7cdf51eaf6e55",
+      "matches": true
+    },
+    {
+      "module": "ScalarWindow",
+      "staged_source": "ScalarWindow.lean",
+      "expected_sha256": "fb0350cf0c8e02742de1dd9e5ac87874ce2464834d26ab9860ee531c3cf4b9d0",
+      "actual_sha256": "fb0350cf0c8e02742de1dd9e5ac87874ce2464834d26ab9860ee531c3cf4b9d0",
+      "matches": true
+    },
+    {
+      "module": "ChainIndexFit",
+      "staged_source": "ChainIndexFit.lean",
+      "expected_sha256": "7fc628ebe247c3530640d87f77560a2043e9931aefbe3e32836a23b115041117",
+      "actual_sha256": "7fc628ebe247c3530640d87f77560a2043e9931aefbe3e32836a23b115041117",
+      "matches": true
+    },
+    {
+      "module": "OfficialFamily",
+      "staged_source": "OfficialFamily.lean",
+      "expected_sha256": "d384c56dfc52f177f2c33a78465254d10eb96d3dc52a3095b374570ac1e45094",
+      "actual_sha256": "d384c56dfc52f177f2c33a78465254d10eb96d3dc52a3095b374570ac1e45094",
+      "matches": true
+    },
+    {
+      "module": "PerfectTransfer",
+      "staged_source": "PerfectTransfer.lean",
+      "expected_sha256": "b7723bea9f38b07f7770d14eacb9352df3bac41a0aecec558ae04febb21cd27c",
+      "actual_sha256": "b7723bea9f38b07f7770d14eacb9352df3bac41a0aecec558ae04febb21cd27c",
+      "matches": true
+    },
+    {
+      "module": "EngineeredWeights",
+      "staged_source": "EngineeredWeights.lean",
+      "expected_sha256": "35b3626f54cfed61971faf702fc8b5295e10504f274e28109c6d067c8093bc33",
+      "actual_sha256": "35b3626f54cfed61971faf702fc8b5295e10504f274e28109c6d067c8093bc33",
+      "matches": true
+    },
+    {
+      "module": "DickeCompression",
+      "staged_source": "DickeCompression.lean",
+      "expected_sha256": "71d1c0336d623a1412c5bb0f1ac360d8bd23cb8440b7ace6952fe20f4fe1a92d",
+      "actual_sha256": "71d1c0336d623a1412c5bb0f1ac360d8bd23cb8440b7ace6952fe20f4fe1a92d",
+      "matches": true
+    },
+    {
+      "module": "EndpointScalar",
+      "staged_source": "EndpointScalar.lean",
+      "expected_sha256": "6ec0ed553a92ff86c76d15b69476be52af7ecfa67252f4224fa40bfda02b1462",
+      "actual_sha256": "6ec0ed553a92ff86c76d15b69476be52af7ecfa67252f4224fa40bfda02b1462",
+      "matches": true
+    },
+    {
+      "module": "EngineeredTransfer",
+      "staged_source": "EngineeredTransfer.lean",
+      "expected_sha256": "ce319e2c598c15410a6618a52097fd95cb362eb03df4a2ff2afba1823e256f16",
+      "actual_sha256": "ce319e2c598c15410a6618a52097fd95cb362eb03df4a2ff2afba1823e256f16",
+      "matches": true
+    },
+    {
+      "module": "PhaseAnalytic",
+      "staged_source": "PhaseAnalytic.lean",
+      "expected_sha256": "9b8837e1ac00aeecc2ff0f15a38347d078508f261d82df457bfa82a37c80ba26",
+      "actual_sha256": "9b8837e1ac00aeecc2ff0f15a38347d078508f261d82df457bfa82a37c80ba26",
+      "matches": true
+    },
+    {
+      "module": "PhaseIndex",
+      "staged_source": "PhaseIndex.lean",
+      "expected_sha256": "031771aee790026ab3fe33063358da1f093c2b84539b4d82c3c0ababfd19de2d",
+      "actual_sha256": "031771aee790026ab3fe33063358da1f093c2b84539b4d82c3c0ababfd19de2d",
+      "matches": true
+    },
+    {
+      "module": "PhaseWindow",
+      "staged_source": "PhaseWindow.lean",
+      "expected_sha256": "d595fd5cc3505b128f86b3f6aac033e5fa3e3f49d938bfa9f0b495074beeca60",
+      "actual_sha256": "d595fd5cc3505b128f86b3f6aac033e5fa3e3f49d938bfa9f0b495074beeca60",
+      "matches": true
+    },
+    {
+      "module": "CotangentRates",
+      "staged_source": "CotangentRates.lean",
+      "expected_sha256": "6e4ab94ca955df8b025bcb69d2cc3621e52a3553e74b4a98c46533951c9bfb02",
+      "actual_sha256": "6e4ab94ca955df8b025bcb69d2cc3621e52a3553e74b4a98c46533951c9bfb02",
+      "matches": true
+    },
+    {
+      "module": "PhaseFamily",
+      "staged_source": "PhaseFamily.lean",
+      "expected_sha256": "b22551f9d85e8e80d3217172ab16223780b2cf139ac7f7f4e9aa07b02af0241e",
+      "actual_sha256": "b22551f9d85e8e80d3217172ab16223780b2cf139ac7f7f4e9aa07b02af0241e",
+      "matches": true
+    },
+    {
+      "module": "PhaseRegistered",
+      "staged_source": "PhaseRegistered.lean",
+      "expected_sha256": "ad81155174df1acc8776cdd107f8bae06f0b4c04c4b415ee8570ca385aae441b",
+      "actual_sha256": "ad81155174df1acc8776cdd107f8bae06f0b4c04c4b415ee8570ca385aae441b",
+      "matches": true
+    }
+  ],
+  "owned_module_count": 25,
+  "all_staged_source_hashes_match": true,
+  "finished_at_utc": "2026-12-11T00:24:08.645855+00:00"
+}

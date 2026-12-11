@@ -1,0 +1,2 @@
+'PC3084.Next.PhaseFamily.arbitrary_rate_fixed_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseRegistered.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

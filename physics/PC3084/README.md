@@ -1,4 +1,14 @@
-# PC-3084: formal counterexample to the registered growth-window formulation
+# PC-3084: formal counterexample and general growth-window extensions
+
+## Extension: 11 December 2026
+
+**The registered fitted rates are now proved unbounded at fixed temperature and fixed numerical resource bounds.** The new [PhaseFamily.lean](PhaseFamily.lean) theorem provides one family and rate exceeding any finite threshold, with qubit dimension 2, Hamiltonian norm at most 4N, every one-site contraction commutator norm at most 16, and thermal growth at every positive temperature. The separate 25-module standalone source compiled and passed fresh-object type and axiom audits. See [PHASE_PROOF_BUILD.md](PHASE_PROOF_BUILD.md) for reproduction and exact evidence.
+
+A [completed written uniform-chain theorem](extensions/2026-12-11/UNIFORM_CHAIN_THEOREM.md) removes spectators and engineered weights: every bond has the same positive coupling and every site participates. That stronger physical construction is not yet Lean-checked. The [research report](extensions/2026-12-11/RESEARCH_REPORT.md) develops its meaning, general Majorana/Gibbs and Taylor-window lemmas, finite-N stability, and further Physics Commons directions. The original local checker verdict below remains tied to the earlier exact source; it is not represented as a new checker verdict for this extension.
+
+The hosted intake's first attempt on the earlier parallel implementation [stopped at an HTTP 429 download error](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7604814456), before proof checking. Hosted acceptance and independent review remain pending.
+
+## Earlier complete counterexample and checker result
 
 **The complete counterexample theorem compiles in Lean 4.35.0 and is accepted by the unchanged original Physics Commons checker run locally.** The explicit physical family has temperature 1 and growth rate 8, exceeding \(2\pi T\). Its final theorem's axiom dependency closure contains only propositional extensionality, classical choice and quotient soundness.
 

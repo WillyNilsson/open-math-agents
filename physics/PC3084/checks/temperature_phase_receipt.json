@@ -1,0 +1,78 @@
+{
+  "lean_version": "4.35.0",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "method": "ordinary Lean compile with printed theorem axiom dependencies; not a new Physics Commons comparator run",
+  "modules": {
+    "TemperatureUniversality": {
+      "exit_code": 0,
+      "exit_observation": "exec session 67906, completion collected",
+      "axiom_audits": 4,
+      "source": "TemperatureUniversality.lean",
+      "source_sha256": "c8c5d44b64f8147df5a84c423867526fc3916e61ba8169f5e937c676bcfacc9d",
+      "compiler_log": "checks/TemperatureUniversality.log",
+      "compiler_log_sha256": "29c9f9ec6af12ef7f04716902fe7f2e1de4bef0ee376a02647c1c2905d3b93c9",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "PhaseAnalytic": {
+      "exit_code": 0,
+      "exit_observation": "exec session 69856, completion collected",
+      "axiom_audits": 4,
+      "source": "PhaseAnalytic.lean",
+      "source_sha256": "9b8837e1ac00aeecc2ff0f15a38347d078508f261d82df457bfa82a37c80ba26",
+      "compiler_log": "checks/PhaseAnalytic.log",
+      "compiler_log_sha256": "b5fb34a737f58fd12497970051f2ceb8b33970c8e4024d6eb5b4c9deec3532f4",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "CotangentRates": {
+      "exit_code": 0,
+      "exit_observation": "exec session 73856, completion collected",
+      "axiom_audits": 3,
+      "source": "CotangentRates.lean",
+      "source_sha256": "6e4ab94ca955df8b025bcb69d2cc3621e52a3553e74b4a98c46533951c9bfb02",
+      "compiler_log": "checks/CotangentRates.log",
+      "compiler_log_sha256": "90a74da3959060a8cb76f90fc1f8471cb4e432fc39f836d6173d86d8523978f3",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "PhaseFamily": {
+      "exit_code": 0,
+      "exit_observation": "exec session 57325, completion collected",
+      "axiom_audits": 6,
+      "source": "PhaseFamily.lean",
+      "source_sha256": "b22551f9d85e8e80d3217172ab16223780b2cf139ac7f7f4e9aa07b02af0241e",
+      "compiler_log": "checks/PhaseFamily.log",
+      "compiler_log_sha256": "686c04b06796ec9ec4dd8209bd7e84d3b27a3952029f1a485774bf598bf78e5f",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "PhaseRegistered": {
+      "exit_code": 0,
+      "exit_observation": "exec session 57774, completion collected",
+      "axiom_audits": 2,
+      "source": "PhaseRegistered.lean",
+      "source_sha256": "ad81155174df1acc8776cdd107f8bae06f0b4c04c4b415ee8570ca385aae441b",
+      "compiler_log": "checks/PhaseRegistered.log",
+      "compiler_log_sha256": "b6aa7fb8b910723dd5c05b9e3d32ab345171f2e9d5b3bca4e79ac90591ad8492",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}

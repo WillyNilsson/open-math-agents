@@ -1,0 +1,6 @@
+'PC3084.Next.PhaseFamily.family_fixed_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.family_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.family_thermal_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.arbitrary_rate_fixed_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.arbitrary_rate_at_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.arbitrary_ratio_at_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]

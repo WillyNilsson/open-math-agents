@@ -1,0 +1,12 @@
+'PC3084.Next.TemperatureUniversality.fixed_family_thermal_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.Next.TemperatureUniversality.fixed_family_all_temperatures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.Next.TemperatureUniversality.fixed_family_unbounded_rate_temperature_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3084.Next.TemperatureUniversality.fixed_family_violation_below_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

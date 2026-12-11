@@ -1,0 +1,38 @@
+{
+  "status": "finite floating-point algebra/routing validation only",
+  "not_verified": [
+    "infinite-volume CUE law",
+    "Lean formalization",
+    "PC-4440 checker"
+  ],
+  "results": [
+    {
+      "qubits": 3,
+      "even_sector_dimension": 4,
+      "pulse_count": 38,
+      "period": 28.473305038088533,
+      "max_pulse_generator_norm": 1.0,
+      "max_instantaneous_parity_commutator_norm": 0.0,
+      "even_sector_target_unitary_operator_norm_error": 9.632427554522553e-16,
+      "normalized_gap_mean": 1.0,
+      "minimum_normalized_gap": 0.7009872002780826,
+      "local_observable_sector_trace": 0.0,
+      "minimum_eigenstate_deviation": 1.0,
+      "violating_fraction_epsilon_half": 1.0
+    },
+    {
+      "qubits": 4,
+      "even_sector_dimension": 8,
+      "pulse_count": 157,
+      "period": 167.88207062790536,
+      "max_pulse_generator_norm": 1.0,
+      "max_instantaneous_parity_commutator_norm": 0.0,
+      "even_sector_target_unitary_operator_norm_error": 4.510862111587881e-15,
+      "normalized_gap_mean": 1.0,
+      "minimum_normalized_gap": 0.6927590783165479,
+      "local_observable_sector_trace": 0.0,
+      "minimum_eigenstate_deviation": 1.0,
+      "violating_fraction_epsilon_half": 1.0
+    }
+  ]
+}

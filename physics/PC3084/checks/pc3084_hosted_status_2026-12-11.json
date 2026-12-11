@@ -1,0 +1,16 @@
+{
+  "observed_date": "2026-12-11",
+  "issue_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
+  "status_comment_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7604814456",
+  "comment_created_at_utc": "2026-12-11T00:04:03Z",
+  "automatic_attempt_number": 1,
+  "attempted_commit_prefix": "59ac4e4084cb",
+  "attempted_implementation": "Earlier parallel completed version; not the new phase extension",
+  "failure_stage": "download",
+  "http_status": 429,
+  "proof_evaluation_completed": false,
+  "hosted_mathematical_acceptance_reported": false,
+  "local_checker_records_affected": false,
+  "private_preparation_request": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7604182039",
+  "scope": "Observed public intake status, separate from successful local compiler and original-checker runs"
+}

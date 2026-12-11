@@ -1,0 +1,78 @@
+{
+  "scope": "Fresh-object stronger-statement typecheck and six axiom audits of the phase extension",
+  "command": [
+    "/workspace/scratch/69142ed16207/official_runtime/lean-env/elan/toolchains/leanprover--lean4---v4.35.0/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "PhaseAudit.lean"
+  ],
+  "cwd": "/workspace/scratch/69142ed16207/PC3084_phase_private",
+  "started_at_utc": "2026-12-11T00:18:20.620900+00:00",
+  "solution_sha256": "ca599f20211ee3ab113f663b4a2f682f464e81b0950f4937e9a49e6bb93c00c9",
+  "fresh_object_sha256": "6da7cca2d691301a0f44ef04cdd6bd61ac77896af47517006ab83302d015bfd0",
+  "audit_source_sha256": "bd02c790152b101c660954fb4726968401ae92d78b650e538b32324290ed0ffc",
+  "official_comparator_run": false,
+  "hosted_physics_commons_verdict": false,
+  "passed": true,
+  "exit_code": 0,
+  "elapsed_seconds": 46.4,
+  "targets": {
+    "phase_unbounded_exact_type": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unexpected_axioms": [],
+      "passed": true
+    },
+    "PC3084.Next.PhaseFamily.arbitrary_rate_fixed_scale": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unexpected_axioms": [],
+      "passed": true
+    },
+    "PC3084.Next.PhaseFamily.arbitrary_rate_at_temperature": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unexpected_axioms": [],
+      "passed": true
+    },
+    "PC3084.Next.PhaseFamily.arbitrary_ratio_at_temperature": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unexpected_axioms": [],
+      "passed": true
+    },
+    "PC3084.Next.PhaseRegistered.counterexample": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unexpected_axioms": [],
+      "passed": true
+    },
+    "PC003084.thermalChaosCounterexample": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "unexpected_axioms": [],
+      "passed": true
+    }
+  },
+  "solution_unchanged": true,
+  "finished_at_utc": "2026-12-11T00:19:07.095374+00:00"
+}

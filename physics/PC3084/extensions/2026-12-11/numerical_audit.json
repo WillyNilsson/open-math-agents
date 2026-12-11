@@ -1,0 +1,1560 @@
+{
+  "status": "PASS",
+  "warning": "Floating-point diagnostics only; not a proof or a Lean check.",
+  "full_spin_cases": 81,
+  "random_stability_cases": 75,
+  "asymptotic_cases": 15,
+  "max_scalar_identity_error": 1.819732592050716e-13,
+  "max_normalized_energy_commutator": 2.1097572318152173,
+  "full_spin": [
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 3.738823353220478e-15,
+      "commutator_norm": 2.0205396638953976,
+      "thermal_overlap": 0.9900469335391919,
+      "thermal_lower_bound": 0.8170508334688849
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 3.738823353220478e-15,
+      "commutator_norm": 2.0205396638953976,
+      "thermal_overlap": 0.8183167771010741,
+      "thermal_lower_bound": 0.364120714912945
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 3.738823353220478e-15,
+      "commutator_norm": 2.0205396638953976,
+      "thermal_overlap": 0.5712495897094871,
+      "thermal_lower_bound": 0.04827654264379825
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 8.270749017521839e-15,
+      "commutator_norm": 2.0610254262189494,
+      "thermal_overlap": 0.9898476913381429,
+      "thermal_lower_bound": 0.8137496279840707
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 8.270749017521839e-15,
+      "commutator_norm": 2.0610254262189494,
+      "thermal_overlap": 0.8147033006622292,
+      "thermal_lower_bound": 0.356823965336326
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 8.270749017521839e-15,
+      "commutator_norm": 2.0610254262189494,
+      "thermal_overlap": 0.5612310540708592,
+      "thermal_lower_bound": 0.04543201985735845
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 1.1029270586557245e-14,
+      "commutator_norm": 2.1097572318152173,
+      "thermal_overlap": 0.989608046406534,
+      "thermal_lower_bound": 0.8097937258579341
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 1.1029270586557245e-14,
+      "commutator_norm": 2.1097572318152173,
+      "thermal_overlap": 0.8103421301799654,
+      "thermal_lower_bound": 0.34823469489321807
+    },
+    {
+      "N": 4,
+      "target": 2,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 1.1029270586557245e-14,
+      "commutator_norm": 2.1097572318152173,
+      "thermal_overlap": 0.548917520084108,
+      "thermal_lower_bound": 0.04222951698925964
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 1.5709861610737825e-15,
+      "commutator_norm": 1.1460492816188446e-13,
+      "thermal_overlap": 0.9999999999999891,
+      "thermal_lower_bound": 0.9999999999999886
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 1.5709861610737825e-15,
+      "commutator_norm": 1.1460492816188446e-13,
+      "thermal_overlap": 0.9999999999999879,
+      "thermal_lower_bound": 0.9999999999999427
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 1.5709861610737825e-15,
+      "commutator_norm": 1.1460492816188446e-13,
+      "thermal_overlap": 1.0000000000000082,
+      "thermal_lower_bound": 0.9999999999998281
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 1.0235131768809868e-14,
+      "commutator_norm": 2.921802212700961e-14,
+      "thermal_overlap": 0.9999999999999969,
+      "thermal_lower_bound": 0.9999999999999971
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 1.0235131768809868e-14,
+      "commutator_norm": 2.921802212700961e-14,
+      "thermal_overlap": 0.9999999999999938,
+      "thermal_lower_bound": 0.9999999999999853
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 1.0235131768809868e-14,
+      "commutator_norm": 2.921802212700961e-14,
+      "thermal_overlap": 0.9999999999999978,
+      "thermal_lower_bound": 0.9999999999999561
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 2.2100875876245693e-14,
+      "commutator_norm": 1.570576958911273e-14,
+      "thermal_overlap": 0.9999999999999987,
+      "thermal_lower_bound": 0.9999999999999984
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 2.2100875876245693e-14,
+      "commutator_norm": 1.570576958911273e-14,
+      "thermal_overlap": 0.9999999999999959,
+      "thermal_lower_bound": 0.9999999999999921
+    },
+    {
+      "N": 4,
+      "target": 4,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 2.2100875876245693e-14,
+      "commutator_norm": 1.570576958911273e-14,
+      "thermal_overlap": 0.9999999999999962,
+      "thermal_lower_bound": 0.9999999999999765
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 5.336294498790593e-14,
+      "commutator_norm": 2.0205291160760455,
+      "thermal_overlap": 0.990046354469304,
+      "thermal_lower_bound": 0.8170516952797986
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 5.336294498790593e-14,
+      "commutator_norm": 2.0205291160760455,
+      "thermal_overlap": 0.8169645538672975,
+      "thermal_lower_bound": 0.3641226352577705
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 5.336294498790593e-14,
+      "commutator_norm": 2.0205291160760455,
+      "thermal_overlap": 0.5228538818113749,
+      "thermal_lower_bound": 0.048277306468216874
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 9.35959571244336e-14,
+      "commutator_norm": 2.0609322115825,
+      "thermal_overlap": 0.9898451094227182,
+      "thermal_lower_bound": 0.8137572133569974
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 9.35959571244336e-14,
+      "commutator_norm": 2.0609322115825,
+      "thermal_overlap": 0.8131641040481657,
+      "thermal_lower_bound": 0.35684059633198867
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 9.35959571244336e-14,
+      "commutator_norm": 2.0609322115825,
+      "thermal_overlap": 0.5115770853333769,
+      "thermal_lower_bound": 0.04543837269530245
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 1.2373143267341795e-13,
+      "commutator_norm": 2.109454747186795,
+      "thermal_overlap": 0.9896010417870325,
+      "thermal_lower_bound": 0.8098182212438326
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 1.2373143267341795e-13,
+      "commutator_norm": 2.109454747186795,
+      "thermal_overlap": 0.8085463789614888,
+      "thermal_lower_bound": 0.3482873666973647
+    },
+    {
+      "N": 6,
+      "target": 2,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 1.2373143267341795e-13,
+      "commutator_norm": 2.109454747186795,
+      "thermal_overlap": 0.4977459978104116,
+      "thermal_lower_bound": 0.042248682006405594
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 6.566659538115383e-15,
+      "commutator_norm": 2.012771854664441,
+      "thermal_overlap": 0.9900867833892639,
+      "thermal_lower_bound": 0.8176857495329409
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 6.566659538115383e-15,
+      "commutator_norm": 2.012771854664441,
+      "thermal_overlap": 0.8179905030992176,
+      "thermal_lower_bound": 0.3655376749257508
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 6.566659538115383e-15,
+      "commutator_norm": 2.012771854664441,
+      "thermal_overlap": 0.5274150346062273,
+      "thermal_lower_bound": 0.048842336939674956
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 3.459691004993125e-14,
+      "commutator_norm": 2.040758208613011,
+      "thermal_overlap": 0.9899597897846678,
+      "thermal_lower_bound": 0.8154005444718576
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 3.459691004993125e-14,
+      "commutator_norm": 2.040758208613011,
+      "thermal_overlap": 0.8161269057278133,
+      "thermal_lower_bound": 0.3604582629874463
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 3.459691004993125e-14,
+      "commutator_norm": 2.040758208613011,
+      "thermal_overlap": 0.5249451313183963,
+      "thermal_lower_bound": 0.046834399551119565
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 7.99047814752219e-14,
+      "commutator_norm": 2.080007400984288,
+      "thermal_overlap": 0.9897937785972323,
+      "thermal_lower_bound": 0.8122064355990097
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 7.99047814752219e-14,
+      "commutator_norm": 2.080007400984288,
+      "thermal_overlap": 0.8136539310345461,
+      "thermal_lower_bound": 0.3534533740049263
+    },
+    {
+      "N": 6,
+      "target": 4,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 7.99047814752219e-14,
+      "commutator_norm": 2.080007400984288,
+      "thermal_overlap": 0.521239919023027,
+      "thermal_lower_bound": 0.04415667821264935
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 2.4357926243145643e-15,
+      "commutator_norm": 4.703928144596423e-12,
+      "thermal_overlap": 1.0000000000000602,
+      "thermal_lower_bound": 0.9999999999995296
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 2.4357926243145643e-15,
+      "commutator_norm": 4.703928144596423e-12,
+      "thermal_overlap": 0.9999999999999365,
+      "thermal_lower_bound": 0.999999999997648
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 2.4357926243145643e-15,
+      "commutator_norm": 4.703928144596423e-12,
+      "thermal_overlap": 0.9999999999996236,
+      "thermal_lower_bound": 0.9999999999929441
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 2.699119621284657e-14,
+      "commutator_norm": 4.176352737148271e-13,
+      "thermal_overlap": 1.0000000000000109,
+      "thermal_lower_bound": 0.9999999999999583
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 2.699119621284657e-14,
+      "commutator_norm": 4.176352737148271e-13,
+      "thermal_overlap": 0.9999999999999991,
+      "thermal_lower_bound": 0.9999999999997912
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 2.699119621284657e-14,
+      "commutator_norm": 4.176352737148271e-13,
+      "thermal_overlap": 0.999999999999957,
+      "thermal_lower_bound": 0.9999999999993735
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 9.280562500189865e-14,
+      "commutator_norm": 1.3699411629072248e-13,
+      "thermal_overlap": 1.0000000000000047,
+      "thermal_lower_bound": 0.9999999999999863
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 9.280562500189865e-14,
+      "commutator_norm": 1.3699411629072248e-13,
+      "thermal_overlap": 1.0000000000000002,
+      "thermal_lower_bound": 0.9999999999999315
+    },
+    {
+      "N": 6,
+      "target": 6,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 9.280562500189865e-14,
+      "commutator_norm": 1.3699411629072248e-13,
+      "thermal_overlap": 0.9999999999999822,
+      "thermal_lower_bound": 0.9999999999997945
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 6.72567127315022e-14,
+      "commutator_norm": 2.02052911601285,
+      "thermal_overlap": 0.990046354457399,
+      "thermal_lower_bound": 0.817051695284962
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 6.72567127315022e-14,
+      "commutator_norm": 2.02052911601285,
+      "thermal_overlap": 0.8169548128311309,
+      "thermal_lower_bound": 0.36412263526927596
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 6.72567127315022e-14,
+      "commutator_norm": 2.02052911601285,
+      "thermal_overlap": 0.5164860522617954,
+      "thermal_lower_bound": 0.048277306472793255
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 1.3013090411037468e-13,
+      "commutator_norm": 2.060932206704846,
+      "thermal_overlap": 0.9898451092887998,
+      "thermal_lower_bound": 0.81375721375392
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 1.3013090411037468e-13,
+      "commutator_norm": 2.060932206704846,
+      "thermal_overlap": 0.81315299828001,
+      "thermal_lower_bound": 0.3568405972022612
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 1.3013090411037468e-13,
+      "commutator_norm": 2.060932206704846,
+      "thermal_overlap": 0.5050543553547362,
+      "thermal_lower_bound": 0.04543837302775147
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 1.819732592050716e-13,
+      "commutator_norm": 2.1094546965319356,
+      "thermal_overlap": 0.9896010409668203,
+      "thermal_lower_bound": 0.8098182253459554
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 1.819732592050716e-13,
+      "commutator_norm": 2.1094546965319356,
+      "thermal_overlap": 0.8085333540294846,
+      "thermal_lower_bound": 0.3482873755185886
+    },
+    {
+      "N": 8,
+      "target": 2,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 1.819732592050716e-13,
+      "commutator_norm": 2.1094546965319356,
+      "thermal_overlap": 0.4910383633042846,
+      "thermal_lower_bound": 0.04224868521655728
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 8.583049125520646e-15,
+      "commutator_norm": 2.0128100718238944,
+      "thermal_overlap": 0.9900853664550221,
+      "thermal_lower_bound": 0.817682624576245
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 8.583049125520646e-15,
+      "commutator_norm": 2.0128100718238944,
+      "thermal_overlap": 0.8165577193434591,
+      "thermal_lower_bound": 0.3655306900866817
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 8.583049125520646e-15,
+      "commutator_norm": 2.0128100718238944,
+      "thermal_overlap": 0.4746971042784176,
+      "thermal_lower_bound": 0.04883953709685888
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 4.116201095932421e-14,
+      "commutator_norm": 2.0410870673129877,
+      "thermal_overlap": 0.9899504320126609,
+      "thermal_lower_bound": 0.8153737297564712
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 4.116201095932421e-14,
+      "commutator_norm": 2.0410870673129877,
+      "thermal_overlap": 0.8142804984609211,
+      "thermal_lower_bound": 0.36039899794215535
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 4.116201095932421e-14,
+      "commutator_norm": 2.0410870673129877,
+      "thermal_overlap": 0.46971124608882286,
+      "thermal_lower_bound": 0.04681130239873671
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 9.621295820315175e-14,
+      "commutator_norm": 2.081022688293013,
+      "thermal_overlap": 0.9897642342899097,
+      "thermal_lower_bound": 0.812123977496401
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 9.621295820315175e-14,
+      "commutator_norm": 2.081022688293013,
+      "thermal_overlap": 0.8111124146470019,
+      "thermal_lower_bound": 0.353273991177629
+    },
+    {
+      "N": 8,
+      "target": 4,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 9.621295820315175e-14,
+      "commutator_norm": 2.081022688293013,
+      "thermal_overlap": 0.4625861073385303,
+      "thermal_lower_bound": 0.04408948182089251
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 1.5997432518718427e-15,
+      "commutator_norm": 2.00927376529329,
+      "thermal_overlap": 0.9901044650712796,
+      "thermal_lower_bound": 0.8179718333503
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 1.5997432518718427e-15,
+      "commutator_norm": 2.00927376529329,
+      "thermal_overlap": 0.8183055688951097,
+      "thermal_lower_bound": 0.3661775760981999
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 1.5997432518718427e-15,
+      "commutator_norm": 2.00927376529329,
+      "thermal_overlap": 0.5222684230190537,
+      "thermal_lower_bound": 0.04909929278056214
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 2.0041100674819945e-14,
+      "commutator_norm": 2.0307308009637732,
+      "thermal_overlap": 0.9900143137775639,
+      "thermal_lower_bound": 0.8162185899127515
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 2.0041100674819945e-14,
+      "commutator_norm": 2.0307308009637732,
+      "thermal_overlap": 0.8171285253841017,
+      "thermal_lower_bound": 0.36227003200058155
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 2.0041100674819945e-14,
+      "commutator_norm": 2.0307308009637732,
+      "thermal_overlap": 0.5222758259417503,
+      "thermal_lower_bound": 0.04754416542831018
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 6.971469596881151e-14,
+      "commutator_norm": 2.063745939345242,
+      "thermal_overlap": 0.9898954460570051,
+      "thermal_lower_bound": 0.8135282764404802
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 6.971469596881151e-14,
+      "commutator_norm": 2.063745939345242,
+      "thermal_overlap": 0.8155529210315792,
+      "thermal_lower_bound": 0.35633892316127974
+    },
+    {
+      "N": 8,
+      "target": 6,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 6.971469596881151e-14,
+      "commutator_norm": 2.063745939345242,
+      "thermal_overlap": 0.5218950179877876,
+      "thermal_lower_bound": 0.04524700001623068
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.35,
+      "beta": 0.2,
+      "scalar_identity_error": 4.678915041876128e-16,
+      "commutator_norm": 2.8424477841699267e-11,
+      "thermal_overlap": 1.000000000000499,
+      "thermal_lower_bound": 0.9999999999971576
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.35,
+      "beta": 1.0,
+      "scalar_identity_error": 4.678915041876128e-16,
+      "commutator_norm": 2.8424477841699267e-11,
+      "thermal_overlap": 1.0000000000016387,
+      "thermal_lower_bound": 0.9999999999857878
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.35,
+      "beta": 3.0,
+      "scalar_identity_error": 4.678915041876128e-16,
+      "commutator_norm": 2.8424477841699267e-11,
+      "thermal_overlap": 1.0000000000044809,
+      "thermal_lower_bound": 0.9999999999573633
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.6,
+      "beta": 0.2,
+      "scalar_identity_error": 1.533775042939194e-14,
+      "commutator_norm": 1.0089187784114255e-12,
+      "thermal_overlap": 1.0000000000000293,
+      "thermal_lower_bound": 0.9999999999998991
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.6,
+      "beta": 1.0,
+      "scalar_identity_error": 1.533775042939194e-14,
+      "commutator_norm": 1.0089187784114255e-12,
+      "thermal_overlap": 1.0000000000000981,
+      "thermal_lower_bound": 0.9999999999994955
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.6,
+      "beta": 3.0,
+      "scalar_identity_error": 1.533775042939194e-14,
+      "commutator_norm": 1.0089187784114255e-12,
+      "thermal_overlap": 1.000000000000254,
+      "thermal_lower_bound": 0.9999999999984867
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.8,
+      "beta": 0.2,
+      "scalar_identity_error": 8.357142020046343e-14,
+      "commutator_norm": 2.295927495278315e-13,
+      "thermal_overlap": 1.0000000000000118,
+      "thermal_lower_bound": 0.999999999999977
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.8,
+      "beta": 1.0,
+      "scalar_identity_error": 8.357142020046343e-14,
+      "commutator_norm": 2.295927495278315e-13,
+      "thermal_overlap": 1.0000000000000269,
+      "thermal_lower_bound": 0.9999999999998852
+    },
+    {
+      "N": 8,
+      "target": 8,
+      "v": 0.8,
+      "beta": 3.0,
+      "scalar_identity_error": 8.357142020046343e-14,
+      "commutator_norm": 2.295927495278315e-13,
+      "thermal_overlap": 1.0000000000000615,
+      "thermal_lower_bound": 0.9999999999996556
+    }
+  ],
+  "random_stability": [
+    {
+      "dim": 2,
+      "beta": 1.9522043763520571,
+      "defect": 0.18090463177610083,
+      "defect_bound": 0.3035902996733377,
+      "relative_error": 0.18487357978620134,
+      "relative_bound": 0.20447776282693386
+    },
+    {
+      "dim": 2,
+      "beta": 2.3657957476083333,
+      "defect": 0.3477192835603734,
+      "defect_bound": 1.0,
+      "relative_error": 0.3263011138643731,
+      "relative_bound": 0.4615248309901735
+    },
+    {
+      "dim": 2,
+      "beta": 0.5848917968500564,
+      "defect": 0.049371752907565014,
+      "defect_bound": 0.05273354769962195,
+      "relative_error": 0.044136302491313284,
+      "relative_bound": 0.26697353454409245
+    },
+    {
+      "dim": 2,
+      "beta": 2.1323041503563087,
+      "defect": 0.6821128526813092,
+      "defect_bound": 1.0,
+      "relative_error": 0.6821201893674895,
+      "relative_bound": 0.6907872955244231
+    },
+    {
+      "dim": 2,
+      "beta": 2.810765850873335,
+      "defect": 0.1658629080042464,
+      "defect_bound": 0.3247870408225861,
+      "relative_error": 0.025910028754408287,
+      "relative_bound": 0.4729696384107792
+    },
+    {
+      "dim": 2,
+      "beta": 2.9485453769174392,
+      "defect": 0.5908314376578516,
+      "defect_bound": 1.0,
+      "relative_error": 0.6251431978981181,
+      "relative_bound": 0.9515666326109564
+    },
+    {
+      "dim": 2,
+      "beta": 0.10847452045751041,
+      "defect": 0.0005878113074815339,
+      "defect_bound": 0.000588511211934355,
+      "relative_error": 0.009540331330646357,
+      "relative_bound": 0.3627388712943081
+    },
+    {
+      "dim": 2,
+      "beta": 2.0817019203544094,
+      "defect": 0.23344627153398612,
+      "defect_bound": 0.3198457466969623,
+      "relative_error": 0.18831428929114147,
+      "relative_bound": 0.5715013160023377
+    },
+    {
+      "dim": 2,
+      "beta": 3.8531924065310856,
+      "defect": 0.5225247095123442,
+      "defect_bound": 1.0,
+      "relative_error": 0.50527260770761,
+      "relative_bound": 0.7636303546931182
+    },
+    {
+      "dim": 2,
+      "beta": 2.0309733367729543,
+      "defect": 0.24589867354915695,
+      "defect_bound": 0.560184406522499,
+      "relative_error": 0.24440765386847363,
+      "relative_bound": 0.24996297354524816
+    },
+    {
+      "dim": 2,
+      "beta": 2.4010072750959632,
+      "defect": 0.31531525957215223,
+      "defect_bound": 0.482915213688789,
+      "relative_error": 0.34306689247229283,
+      "relative_bound": 0.466397180679035
+    },
+    {
+      "dim": 2,
+      "beta": 2.065128809541065,
+      "defect": 0.43112427395139485,
+      "defect_bound": 0.7075673751660265,
+      "relative_error": 0.44861003488687634,
+      "relative_bound": 0.681870825979946
+    },
+    {
+      "dim": 2,
+      "beta": 3.748607543893157,
+      "defect": 0.8590761305126862,
+      "defect_bound": 1.0,
+      "relative_error": 0.8546880143408326,
+      "relative_bound": 0.9547540243871031
+    },
+    {
+      "dim": 2,
+      "beta": 0.9899594881729753,
+      "defect": 0.09755698273050084,
+      "defect_bound": 0.11162997088101123,
+      "relative_error": 0.11842084924325624,
+      "relative_bound": 0.18396566956989588
+    },
+    {
+      "dim": 2,
+      "beta": 1.020474659006042,
+      "defect": 0.1147610751686593,
+      "defect_bound": 0.1273081182040982,
+      "relative_error": 0.05955584435186123,
+      "relative_bound": 0.3595636650238538
+    },
+    {
+      "dim": 2,
+      "beta": 1.4828185902700135,
+      "defect": 0.12614002379525502,
+      "defect_bound": 0.1411933453867415,
+      "relative_error": 0.1965462461176567,
+      "relative_bound": 0.45159421863168503
+    },
+    {
+      "dim": 2,
+      "beta": 3.303802213784971,
+      "defect": 0.16475522838829326,
+      "defect_bound": 0.19440528681009747,
+      "relative_error": 0.13465563330453467,
+      "relative_bound": 0.2840409786150676
+    },
+    {
+      "dim": 2,
+      "beta": 3.8363632910030523,
+      "defect": 0.30209087821912795,
+      "defect_bound": 1.0,
+      "relative_error": 0.36016044040729556,
+      "relative_bound": 0.4196062642114013
+    },
+    {
+      "dim": 2,
+      "beta": 0.3415117869680064,
+      "defect": 0.033749776743351,
+      "defect_bound": 0.03473476143009389,
+      "relative_error": 0.09647599789596761,
+      "relative_bound": 0.27545761901080756
+    },
+    {
+      "dim": 2,
+      "beta": 3.9272805545913765,
+      "defect": 0.09051573709113403,
+      "defect_bound": 0.5492989729397246,
+      "relative_error": 0.08770147079974555,
+      "relative_bound": 0.14329890431582398
+    },
+    {
+      "dim": 2,
+      "beta": 1.1851319199450319,
+      "defect": 0.2399853699896718,
+      "defect_bound": 0.32139838948584043,
+      "relative_error": 0.2726461046443439,
+      "relative_bound": 0.6645770841782819
+    },
+    {
+      "dim": 2,
+      "beta": 1.460066681296929,
+      "defect": 0.07089176762456861,
+      "defect_bound": 0.08659200754520463,
+      "relative_error": 0.06855475805026423,
+      "relative_bound": 0.0912521383094645
+    },
+    {
+      "dim": 2,
+      "beta": 2.8725619065166397,
+      "defect": 0.6831658471047237,
+      "defect_bound": 1.0,
+      "relative_error": 0.672307437355556,
+      "relative_bound": 0.7727867558862477
+    },
+    {
+      "dim": 2,
+      "beta": 1.1833058738787046,
+      "defect": 0.13904050897350073,
+      "defect_bound": 0.15937750106314313,
+      "relative_error": 0.14248203287785244,
+      "relative_bound": 0.3390169698182329
+    },
+    {
+      "dim": 2,
+      "beta": 3.951941404315334,
+      "defect": 0.81768598373811,
+      "defect_bound": 1.0,
+      "relative_error": 0.7931931332386761,
+      "relative_bound": 1.0735498618792185
+    },
+    {
+      "dim": 4,
+      "beta": 3.260890774679878,
+      "defect": 0.6488250049423798,
+      "defect_bound": 1.0,
+      "relative_error": 0.6525855810681178,
+      "relative_bound": 0.9206738773232893
+    },
+    {
+      "dim": 4,
+      "beta": 0.7305606420701175,
+      "defect": 0.028108307652677356,
+      "defect_bound": 0.029482047331571115,
+      "relative_error": 0.04513304949024666,
+      "relative_bound": 0.31990458090705787
+    },
+    {
+      "dim": 4,
+      "beta": 1.0286078363589855,
+      "defect": 0.08150931307872722,
+      "defect_bound": 0.09739224593179932,
+      "relative_error": 0.057567729253034994,
+      "relative_bound": 0.24175298695363293
+    },
+    {
+      "dim": 4,
+      "beta": 1.5414732608399175,
+      "defect": 0.2254931639884028,
+      "defect_bound": 0.3230388446709972,
+      "relative_error": 0.2261041026408478,
+      "relative_bound": 0.2426516063413657
+    },
+    {
+      "dim": 4,
+      "beta": 0.6143325482035285,
+      "defect": 0.028324893950081864,
+      "defect_bound": 0.030505160495989073,
+      "relative_error": 0.0407838571300736,
+      "relative_bound": 0.30712285529149286
+    },
+    {
+      "dim": 4,
+      "beta": 2.7592746466513316,
+      "defect": 0.4108550091707497,
+      "defect_bound": 0.8537230823536057,
+      "relative_error": 0.42792757406278537,
+      "relative_bound": 0.8029631626804742
+    },
+    {
+      "dim": 4,
+      "beta": 3.479581570022465,
+      "defect": 0.7115888831712589,
+      "defect_bound": 1.0,
+      "relative_error": 0.7431007585419227,
+      "relative_bound": 1.133350875917211
+    },
+    {
+      "dim": 4,
+      "beta": 1.119093892242819,
+      "defect": 0.12401073775552363,
+      "defect_bound": 0.15532550507944354,
+      "relative_error": 0.12252768166804151,
+      "relative_bound": 0.16142678436386868
+    },
+    {
+      "dim": 4,
+      "beta": 3.796681003786311,
+      "defect": 0.5284851978729895,
+      "defect_bound": 1.0,
+      "relative_error": 0.49585500497255974,
+      "relative_bound": 0.9503725217551096
+    },
+    {
+      "dim": 4,
+      "beta": 1.2208675700517202,
+      "defect": 0.10951844323472648,
+      "defect_bound": 0.1350351141401625,
+      "relative_error": 0.14073117820027148,
+      "relative_bound": 0.3999736700628656
+    },
+    {
+      "dim": 4,
+      "beta": 1.3335716463414138,
+      "defect": 0.11527695819055173,
+      "defect_bound": 0.14972989582704802,
+      "relative_error": 0.12711948528998218,
+      "relative_bound": 0.473342616964326
+    },
+    {
+      "dim": 4,
+      "beta": 1.905836086760679,
+      "defect": 0.21851899370567673,
+      "defect_bound": 0.3136192845505689,
+      "relative_error": 0.22111553873943246,
+      "relative_bound": 0.5875252919877008
+    },
+    {
+      "dim": 4,
+      "beta": 3.169127902276436,
+      "defect": 0.17444136611521588,
+      "defect_bound": 0.5767880046841435,
+      "relative_error": 0.17349813567457062,
+      "relative_bound": 0.1995654181686642
+    },
+    {
+      "dim": 4,
+      "beta": 2.61955215685499,
+      "defect": 0.32482071034426274,
+      "defect_bound": 0.46834431066523097,
+      "relative_error": 0.3182033716608039,
+      "relative_bound": 0.43909249540670303
+    },
+    {
+      "dim": 4,
+      "beta": 0.4290027988191863,
+      "defect": 0.029270856683122903,
+      "defect_bound": 0.030537829030253243,
+      "relative_error": 0.05348579856314051,
+      "relative_bound": 0.15903411488257432
+    },
+    {
+      "dim": 4,
+      "beta": 1.7446558912382457,
+      "defect": 0.4069470756753497,
+      "defect_bound": 0.740537742180576,
+      "relative_error": 0.39695446587224525,
+      "relative_bound": 0.68978413357215
+    },
+    {
+      "dim": 4,
+      "beta": 2.7807628138449174,
+      "defect": 0.23494063488798778,
+      "defect_bound": 0.6911873124871694,
+      "relative_error": 0.23168872103343463,
+      "relative_bound": 0.2484906767170014
+    },
+    {
+      "dim": 4,
+      "beta": 1.333689586706211,
+      "defect": 0.09956897028626199,
+      "defect_bound": 0.13398077612781734,
+      "relative_error": 0.055231527692651716,
+      "relative_bound": 0.4102796410928033
+    },
+    {
+      "dim": 4,
+      "beta": 3.635541568119678,
+      "defect": 0.597406104026975,
+      "defect_bound": 1.0,
+      "relative_error": 0.603568324486478,
+      "relative_bound": 0.6343144568958649
+    },
+    {
+      "dim": 4,
+      "beta": 1.036418783426238,
+      "defect": 0.02793463207229574,
+      "defect_bound": 0.03081017346855037,
+      "relative_error": 0.016569619125817447,
+      "relative_bound": 0.26350171049470333
+    },
+    {
+      "dim": 4,
+      "beta": 0.5881101630196764,
+      "defect": 0.020465201202589878,
+      "defect_bound": 0.022153442066892168,
+      "relative_error": 0.04681972163399517,
+      "relative_bound": 0.34176689461889137
+    },
+    {
+      "dim": 4,
+      "beta": 2.981691501769902,
+      "defect": 0.21737132184284214,
+      "defect_bound": 0.3892313382700756,
+      "relative_error": 0.2557486185463981,
+      "relative_bound": 0.5543102902867593
+    },
+    {
+      "dim": 4,
+      "beta": 2.1422383811841224,
+      "defect": 0.4252124415305555,
+      "defect_bound": 0.8068980435465392,
+      "relative_error": 0.41903128022519986,
+      "relative_bound": 0.4963490556420072
+    },
+    {
+      "dim": 4,
+      "beta": 0.5671772473493762,
+      "defect": 0.035492796756399825,
+      "defect_bound": 0.03742814109006871,
+      "relative_error": 0.004903262999959246,
+      "relative_bound": 0.42781331234714143
+    },
+    {
+      "dim": 4,
+      "beta": 2.9986155907849765,
+      "defect": 0.37245961060048605,
+      "defect_bound": 0.9988138755091508,
+      "relative_error": 0.39959545487586645,
+      "relative_bound": 0.5858818633789614
+    },
+    {
+      "dim": 8,
+      "beta": 0.9960385546914868,
+      "defect": 0.0702037824758096,
+      "defect_bound": 0.08150312660108988,
+      "relative_error": 0.07219022651506624,
+      "relative_bound": 0.27958908841488406
+    },
+    {
+      "dim": 8,
+      "beta": 3.5905926569315882,
+      "defect": 0.47563057714119217,
+      "defect_bound": 1.0,
+      "relative_error": 0.501051939865667,
+      "relative_bound": 0.8972716077509749
+    },
+    {
+      "dim": 8,
+      "beta": 3.278435896886836,
+      "defect": 0.6089529055829888,
+      "defect_bound": 1.0,
+      "relative_error": 0.5964888855851338,
+      "relative_bound": 0.8982185691303983
+    },
+    {
+      "dim": 8,
+      "beta": 1.795677860243555,
+      "defect": 0.22322070546347694,
+      "defect_bound": 0.35789045785603046,
+      "relative_error": 0.20470917966226998,
+      "relative_bound": 0.4542451387096701
+    },
+    {
+      "dim": 8,
+      "beta": 1.3518674575272802,
+      "defect": 0.16312737212528072,
+      "defect_bound": 0.2290668039919523,
+      "relative_error": 0.15622277012337638,
+      "relative_bound": 0.2797545025235147
+    },
+    {
+      "dim": 8,
+      "beta": 2.912302768514068,
+      "defect": 0.4251360566534066,
+      "defect_bound": 1.0,
+      "relative_error": 0.42566117807547577,
+      "relative_bound": 0.7760697967502891
+    },
+    {
+      "dim": 8,
+      "beta": 2.9266237144026648,
+      "defect": 0.3545817590399545,
+      "defect_bound": 0.8264098103738134,
+      "relative_error": 0.35117834477362375,
+      "relative_bound": 0.4565467984869469
+    },
+    {
+      "dim": 8,
+      "beta": 3.012914877430822,
+      "defect": 0.4642457479692661,
+      "defect_bound": 1.0,
+      "relative_error": 0.4545565058750547,
+      "relative_bound": 0.7810774614905635
+    },
+    {
+      "dim": 8,
+      "beta": 1.3123200872399916,
+      "defect": 0.1447286812468821,
+      "defect_bound": 0.1966817501659969,
+      "relative_error": 0.14204995522970332,
+      "relative_bound": 0.5815131408065066
+    },
+    {
+      "dim": 8,
+      "beta": 1.4172208526611154,
+      "defect": 0.11291181006221207,
+      "defect_bound": 0.14693557308438968,
+      "relative_error": 0.10307504606113504,
+      "relative_bound": 0.5487257810521095
+    },
+    {
+      "dim": 8,
+      "beta": 3.9281733455090713,
+      "defect": 0.6221592044362357,
+      "defect_bound": 1.0,
+      "relative_error": 0.6245843989155617,
+      "relative_bound": 0.6882539392415035
+    },
+    {
+      "dim": 8,
+      "beta": 1.5935242847011468,
+      "defect": 0.17692515573539347,
+      "defect_bound": 0.25649449005529773,
+      "relative_error": 0.16873593543173193,
+      "relative_bound": 0.5371556040965062
+    },
+    {
+      "dim": 8,
+      "beta": 0.31086544799193905,
+      "defect": 0.008206860999223853,
+      "defect_bound": 0.00832844197881035,
+      "relative_error": 0.009064553559105848,
+      "relative_bound": 0.029938023883884318
+    },
+    {
+      "dim": 8,
+      "beta": 2.1121485223241647,
+      "defect": 0.3383146714618541,
+      "defect_bound": 0.57698884488601,
+      "relative_error": 0.3147363245542797,
+      "relative_bound": 0.6244254447091677
+    },
+    {
+      "dim": 8,
+      "beta": 2.8795298431489735,
+      "defect": 0.307155742570946,
+      "defect_bound": 0.6223450501125437,
+      "relative_error": 0.27857453782201336,
+      "relative_bound": 0.6639418629764102
+    },
+    {
+      "dim": 8,
+      "beta": 3.08670404660409,
+      "defect": 0.29898768763054284,
+      "defect_bound": 0.7228689494649927,
+      "relative_error": 0.2762982654944941,
+      "relative_bound": 0.5947504249112939
+    },
+    {
+      "dim": 8,
+      "beta": 2.7530644663159847,
+      "defect": 0.3658457658006935,
+      "defect_bound": 0.7386878297138811,
+      "relative_error": 0.3736085409462022,
+      "relative_bound": 0.49827079482752096
+    },
+    {
+      "dim": 8,
+      "beta": 0.22357723764509807,
+      "defect": 0.004639913195914724,
+      "defect_bound": 0.004679456151297322,
+      "relative_error": 0.008600849816508993,
+      "relative_bound": 0.30381147795974567
+    },
+    {
+      "dim": 8,
+      "beta": 2.6031036273299186,
+      "defect": 0.17915122969175912,
+      "defect_bound": 0.3398872739470187,
+      "relative_error": 0.1964464312666625,
+      "relative_bound": 0.4385097502379433
+    },
+    {
+      "dim": 8,
+      "beta": 0.975349992996976,
+      "defect": 0.08853047107282164,
+      "defect_bound": 0.1080886985310281,
+      "relative_error": 0.08975755782058648,
+      "relative_bound": 0.49800079941885766
+    },
+    {
+      "dim": 8,
+      "beta": 0.9994548249002324,
+      "defect": 0.10749561773054339,
+      "defect_bound": 0.12921743530666907,
+      "relative_error": 0.09422453695436828,
+      "relative_bound": 0.36076950471965424
+    },
+    {
+      "dim": 8,
+      "beta": 1.452119639674808,
+      "defect": 0.15203490561873734,
+      "defect_bound": 0.20454485491041569,
+      "relative_error": 0.15294854669204616,
+      "relative_bound": 0.18584798571343714
+    },
+    {
+      "dim": 8,
+      "beta": 3.230661843350915,
+      "defect": 0.41075738205886303,
+      "defect_bound": 1.0,
+      "relative_error": 0.3933129490745937,
+      "relative_bound": 0.739572595172616
+    },
+    {
+      "dim": 8,
+      "beta": 2.2746231716033276,
+      "defect": 0.302731241018097,
+      "defect_bound": 0.6156653629013582,
+      "relative_error": 0.2657908508021368,
+      "relative_bound": 0.6733509525767143
+    },
+    {
+      "dim": 8,
+      "beta": 2.9360699895236992,
+      "defect": 0.4489140634277884,
+      "defect_bound": 1.0,
+      "relative_error": 0.45415222328921323,
+      "relative_bound": 0.8488042914452676
+    }
+  ],
+  "asymptotic": [
+    {
+      "v": 0.25,
+      "m": 16,
+      "rate": 15.491933384829668,
+      "leading_relative_error": -0.01245099136891541,
+      "maximum_log_window_error": 4.958814280199331,
+      "log_error_times_sqrt_m": 19.835257120797323,
+      "maximum_orientation_change": 0.06793305311342819
+    },
+    {
+      "v": 0.25,
+      "m": 32,
+      "rate": 15.491933384829668,
+      "leading_relative_error": -0.006283021113617417,
+      "maximum_log_window_error": 2.964332410310565,
+      "log_error_times_sqrt_m": 16.76879639217331,
+      "maximum_orientation_change": 0.04015472956283978
+    },
+    {
+      "v": 0.25,
+      "m": 64,
+      "rate": 15.491933384829668,
+      "leading_relative_error": -0.0031565206907477167,
+      "maximum_log_window_error": 2.1638923858209864,
+      "log_error_times_sqrt_m": 17.31113908656789,
+      "maximum_orientation_change": 0.02376889180540236
+    },
+    {
+      "v": 0.25,
+      "m": 128,
+      "rate": 15.491933384829668,
+      "leading_relative_error": -0.0015820988648290327,
+      "maximum_log_window_error": 1.557622732005104,
+      "log_error_times_sqrt_m": 17.62248954129801,
+      "maximum_orientation_change": 0.01408970491315148
+    },
+    {
+      "v": 0.25,
+      "m": 256,
+      "rate": 15.491933384829668,
+      "leading_relative_error": -0.0007920203274295007,
+      "maximum_log_window_error": 1.1078187836357998,
+      "log_error_times_sqrt_m": 17.725100538172796,
+      "maximum_orientation_change": 0.008361055579403472
+    },
+    {
+      "v": 0.5,
+      "m": 16,
+      "rate": 6.928203230275509,
+      "leading_relative_error": -0.023338197286964728,
+      "maximum_log_window_error": 1.3235514415568712,
+      "log_error_times_sqrt_m": 5.294205766227485,
+      "maximum_orientation_change": 0.08360449600613061
+    },
+    {
+      "v": 0.5,
+      "m": 32,
+      "rate": 6.928203230275509,
+      "leading_relative_error": -0.01211480386101331,
+      "maximum_log_window_error": 0.9510864145524867,
+      "log_error_times_sqrt_m": 5.380157225795706,
+      "maximum_orientation_change": 0.05001407713607935
+    },
+    {
+      "v": 0.5,
+      "m": 64,
+      "rate": 6.928203230275509,
+      "leading_relative_error": -0.006182406327657217,
+      "maximum_log_window_error": 0.672629241680303,
+      "log_error_times_sqrt_m": 5.381033933442424,
+      "maximum_orientation_change": 0.029740303716630025
+    },
+    {
+      "v": 0.5,
+      "m": 128,
+      "rate": 6.928203230275509,
+      "leading_relative_error": -0.003124493371621289,
+      "maximum_log_window_error": 0.47144527250970825,
+      "log_error_times_sqrt_m": 5.333794386399273,
+      "maximum_orientation_change": 0.01765061425316127
+    },
+    {
+      "v": 0.5,
+      "m": 256,
+      "rate": 6.928203230275509,
+      "leading_relative_error": -0.0015708514116639562,
+      "maximum_log_window_error": 0.32899486853343163,
+      "log_error_times_sqrt_m": 5.263917896534906,
+      "maximum_orientation_change": 0.010473274930927319
+    },
+    {
+      "v": 0.75,
+      "m": 16,
+      "rate": 3.5276684147527875,
+      "leading_relative_error": -0.07992514399277012,
+      "maximum_log_window_error": 0.6051257208657064,
+      "log_error_times_sqrt_m": 2.4205028834628255,
+      "maximum_orientation_change": 0.12526120977698055
+    },
+    {
+      "v": 0.75,
+      "m": 32,
+      "rate": 3.5276684147527875,
+      "leading_relative_error": -0.04538586252234886,
+      "maximum_log_window_error": 0.4427580303901193,
+      "log_error_times_sqrt_m": 2.504617645709223,
+      "maximum_orientation_change": 0.07983073246675237
+    },
+    {
+      "v": 0.75,
+      "m": 64,
+      "rate": 3.5276684147527875,
+      "leading_relative_error": -0.024515838940105377,
+      "maximum_log_window_error": 0.3224643226582664,
+      "log_error_times_sqrt_m": 2.5797145812661313,
+      "maximum_orientation_change": 0.049296430362425675
+    },
+    {
+      "v": 0.75,
+      "m": 128,
+      "rate": 3.5276684147527875,
+      "leading_relative_error": -0.012805177247608707,
+      "maximum_log_window_error": 0.23377304077382366,
+      "log_error_times_sqrt_m": 2.6448400382363197,
+      "maximum_orientation_change": 0.029840340474517897
+    },
+    {
+      "v": 0.75,
+      "m": 256,
+      "rate": 3.5276684147527875,
+      "leading_relative_error": -0.006554563163005597,
+      "maximum_log_window_error": 0.16728835683200582,
+      "log_error_times_sqrt_m": 2.676613709312093,
+      "maximum_orientation_change": 0.017870024250820613
+    }
+  ]
+}

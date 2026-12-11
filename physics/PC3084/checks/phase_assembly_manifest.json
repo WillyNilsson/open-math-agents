@@ -1,0 +1,141 @@
+{
+  "purpose": "Source assembly only; no compilation or checker invocation",
+  "target": "PC003084.thermalChaosCounterexample",
+  "proof_name": "PC3084.Next.PhaseRegistered.counterexample",
+  "matches_verified_challenge_hash": true,
+  "source_modules": [
+    {
+      "module": "QubitTensor",
+      "source_file": "QubitTensor.lean",
+      "source_sha256": "aedac66d13d057df8a82f029128f0f2512fae83b3dc8b6d0b5ddb5006314b47b"
+    },
+    {
+      "module": "JordanWigner",
+      "source_file": "JordanWigner.lean",
+      "source_sha256": "ed7c459d6df7199f212976e5027c2fb2803b5be83c53ee345326d72ceb3bbdf4"
+    },
+    {
+      "module": "AdmissibilityBounds",
+      "source_file": "AdmissibilityBounds.lean",
+      "source_sha256": "82a21dd2a708e35af627fc89f41aef47bd21b4216fcb855cef4db58dec81455a"
+    },
+    {
+      "module": "OfficialLocality",
+      "source_file": "OfficialLocality.lean",
+      "source_sha256": "ee2184b83eb0a804d285285f1fc0c5e9fa88af7f1ca581a09030d5722decf03c"
+    },
+    {
+      "module": "DynamicsBridge",
+      "source_file": "DynamicsBridge.lean",
+      "source_sha256": "ebf576b1529812bd884647ca68c85fa9b10abadc76c475ac28ab99417a871d7b"
+    },
+    {
+      "module": "GibbsParity",
+      "source_file": "GibbsParity.lean",
+      "source_sha256": "140887a47e96538da113bf0870d2430dfb936ad54c8203badf93805ec8e479fc"
+    },
+    {
+      "module": "GibbsThermal",
+      "source_file": "GibbsThermal.lean",
+      "source_sha256": "acea416136ac5a40bb0e80e6d123c7726e90eae29bfdd207e9217e37c578ef41"
+    },
+    {
+      "module": "ChainThermal",
+      "source_file": "ChainThermal.lean",
+      "source_sha256": "14e8cbd558e452def310246fbabe14e3ba2b1968630ce8e24f1ab4ab315d6b7a"
+    },
+    {
+      "module": "ChainMatrix",
+      "source_file": "ChainMatrix.lean",
+      "source_sha256": "d4b1ea818985c99337d30d16523f2dc885ad5f27d184a419e1b5e160f24b3d9d"
+    },
+    {
+      "module": "TransferWindow",
+      "source_file": "TransferWindow.lean",
+      "source_sha256": "5b52b8c87c47b5cf1860c35a06f894a7bfffa6092f337f5e1c14812b22a4fa00"
+    },
+    {
+      "module": "TransferIndex",
+      "source_file": "TransferIndex.lean",
+      "source_sha256": "98421811fff2f69ad5e00f97c2f1e2793035d30bd6a52e846de7cdf51eaf6e55"
+    },
+    {
+      "module": "ScalarWindow",
+      "source_file": "ScalarWindow.lean",
+      "source_sha256": "fb0350cf0c8e02742de1dd9e5ac87874ce2464834d26ab9860ee531c3cf4b9d0"
+    },
+    {
+      "module": "ChainIndexFit",
+      "source_file": "ChainIndexFit.lean",
+      "source_sha256": "7fc628ebe247c3530640d87f77560a2043e9931aefbe3e32836a23b115041117"
+    },
+    {
+      "module": "OfficialFamily",
+      "source_file": "OfficialFamily.lean",
+      "source_sha256": "d384c56dfc52f177f2c33a78465254d10eb96d3dc52a3095b374570ac1e45094"
+    },
+    {
+      "module": "PerfectTransfer",
+      "source_file": "PerfectTransfer.lean",
+      "source_sha256": "b7723bea9f38b07f7770d14eacb9352df3bac41a0aecec558ae04febb21cd27c"
+    },
+    {
+      "module": "EngineeredWeights",
+      "source_file": "EngineeredWeights.lean",
+      "source_sha256": "35b3626f54cfed61971faf702fc8b5295e10504f274e28109c6d067c8093bc33"
+    },
+    {
+      "module": "DickeCompression",
+      "source_file": "DickeCompression.lean",
+      "source_sha256": "71d1c0336d623a1412c5bb0f1ac360d8bd23cb8440b7ace6952fe20f4fe1a92d"
+    },
+    {
+      "module": "EndpointScalar",
+      "source_file": "EndpointScalar.lean",
+      "source_sha256": "6ec0ed553a92ff86c76d15b69476be52af7ecfa67252f4224fa40bfda02b1462"
+    },
+    {
+      "module": "EngineeredTransfer",
+      "source_file": "EngineeredTransfer.lean",
+      "source_sha256": "ce319e2c598c15410a6618a52097fd95cb362eb03df4a2ff2afba1823e256f16"
+    },
+    {
+      "module": "PhaseAnalytic",
+      "source_file": "PhaseAnalytic.lean",
+      "source_sha256": "9b8837e1ac00aeecc2ff0f15a38347d078508f261d82df457bfa82a37c80ba26"
+    },
+    {
+      "module": "PhaseIndex",
+      "source_file": "PhaseIndex.lean",
+      "source_sha256": "031771aee790026ab3fe33063358da1f093c2b84539b4d82c3c0ababfd19de2d"
+    },
+    {
+      "module": "PhaseWindow",
+      "source_file": "PhaseWindow.lean",
+      "source_sha256": "d595fd5cc3505b128f86b3f6aac033e5fa3e3f49d938bfa9f0b495074beeca60"
+    },
+    {
+      "module": "CotangentRates",
+      "source_file": "CotangentRates.lean",
+      "source_sha256": "6e4ab94ca955df8b025bcb69d2cc3621e52a3553e74b4a98c46533951c9bfb02"
+    },
+    {
+      "module": "PhaseFamily",
+      "source_file": "PhaseFamily.lean",
+      "source_sha256": "b22551f9d85e8e80d3217172ab16223780b2cf139ac7f7f4e9aa07b02af0241e"
+    },
+    {
+      "module": "PhaseRegistered",
+      "source_file": "PhaseRegistered.lean",
+      "source_sha256": "ad81155174df1acc8776cdd107f8bae06f0b4c04c4b415ee8570ca385aae441b"
+    }
+  ],
+  "task_source_sha256": "662ddb6ba53852c920451ce0edf77e4868065f08fdd241845d5595357255dd73",
+  "definitions_prefix_sha256": "8d3b3585e61a3dda807c010f2b81222443421a7072d849517dd14aafbeb9aac6",
+  "target_signature_sha256": "204d10a83634d164a26f8972df623d023c7f56994f54f1f3ff4bc004339e656e",
+  "original_target_proof_bodies_included": false,
+  "solution_sha256": "ca599f20211ee3ab113f663b4a2f682f464e81b0950f4937e9a49e6bb93c00c9",
+  "solution_bytes": 168920,
+  "official_target_checked": false,
+  "hosted_verdict": false
+}

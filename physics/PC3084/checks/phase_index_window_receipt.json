@@ -1,0 +1,41 @@
+{
+  "scope": "Actual completed ordinary Lean 4.35.0 module checks; no original comparator invocation",
+  "modules": [
+    {
+      "module": "PhaseIndex",
+      "command": [
+        "python",
+        "PC3084_next/formal/run_lean.py",
+        "-o",
+        "PhaseIndex.olean",
+        "PhaseIndex.lean"
+      ],
+      "exit_code": 0,
+      "source_sha256": "031771aee790026ab3fe33063358da1f093c2b84539b4d82c3c0ababfd19de2d",
+      "stdout_file": "PhaseIndex.log",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "PhaseWindow",
+      "command": [
+        "python",
+        "PC3084_next/formal/run_lean.py",
+        "-o",
+        "PhaseWindow.olean",
+        "PhaseWindow.lean"
+      ],
+      "exit_code": 0,
+      "source_sha256": "d595fd5cc3505b128f86b3f6aac033e5fa3e3f49d938bfa9f0b495074beeca60",
+      "stdout_file": "PhaseWindow.log",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

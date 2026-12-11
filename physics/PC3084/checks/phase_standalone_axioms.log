@@ -1,0 +1,6 @@
+'phase_unbounded_exact_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.arbitrary_rate_fixed_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.arbitrary_rate_at_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseFamily.arbitrary_ratio_at_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.PhaseRegistered.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC003084.thermalChaosCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

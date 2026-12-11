@@ -1,0 +1,3 @@
+'PC3084.Next.CotangentRates.rate_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.CotangentRates.phaseFor_rate_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.Next.CotangentRates.exists_phase_rate_gt' depends on axioms: [propext, Classical.choice, Quot.sound]

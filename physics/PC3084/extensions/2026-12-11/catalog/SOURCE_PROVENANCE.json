@@ -1,0 +1,228 @@
+{
+  "audit_date_utc": "2026-12-11",
+  "scope": "Public catalog and first-party sources only. No new gated task fetched.",
+  "catalog_url": "https://raw.githubusercontent.com/OpenRSI-Foundation/openrsi-physics/main/data/commons_founding.json",
+  "pinned_catalog_url": "https://raw.githubusercontent.com/OpenRSI-Foundation/openrsi-physics/ad3b4bbf2bda0bf6ddfcd244c38c269f23b724f5/data/commons_founding.json",
+  "catalog_identity": {
+    "commit": "ad3b4bbf2bda0bf6ddfcd244c38c269f23b724f5",
+    "expected_blob_sha": "235dd4bc72494b24b84271e7c87b444fcc0a6a2b",
+    "actual_blob_sha": "235dd4bc72494b24b84271e7c87b444fcc0a6a2b",
+    "match": true,
+    "sha256": "2d692a1d84c2ae1e0c6127eb5cfc5fe662e91e6138283e2b4199bbe972960738"
+  },
+  "catalog_generated_field": "2026-12-04T11:44:02Z",
+  "catalog_count": 1950,
+  "tier_counts": {
+    "landmark": 13,
+    "grand_challenge": 128,
+    "research_frontier": 1702,
+    "open_problem": 107
+  },
+  "selected": [
+    {
+      "id": "PC-004440",
+      "no": 4440,
+      "title": "Does Wigner–Dyson eigenphase repulsion imply weak diagonal Floquet ETH?",
+      "tier": "research_frontier",
+      "status": "partially_resolved",
+      "type": "conjecture",
+      "verification": "lean",
+      "checked": "2026-12-01",
+      "checker": "checker for a scoped milestone",
+      "checker_scope": "Implication from exact limiting CUE spacings to weak diagonal ETH in the even spin-parity sector of open qubit chains with bounded, piecewise constant, nearest-neighbor drives.",
+      "community_status": null,
+      "public_page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-4440",
+      "first_party_sources": [
+        {
+          "title": "Long-time behavior of periodically driven isolated interacting lattice systems",
+          "venue": "Phys. Rev. X 4, 041048 (2014)",
+          "year": 2014,
+          "url": "https://arxiv.org/abs/1402.5141",
+          "role": "posed"
+        },
+        {
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2307.06755",
+          "role": "progress"
+        }
+      ]
+    },
+    {
+      "id": "PC-004351",
+      "no": 4351,
+      "title": "Universal Planckian lower bound on the hydrodynamic local equilibration time in quantum many-body systems",
+      "tier": "research_frontier",
+      "status": "partially_resolved",
+      "type": "conjecture",
+      "verification": "expert",
+      "checked": "2026-12-01",
+      "checker": null,
+      "checker_scope": null,
+      "community_status": null,
+      "public_page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-4351",
+      "first_party_sources": [
+        {
+          "title": "A Bound on Thermalization from Diffusive Fluctuations",
+          "venue": "Nature Physics (2025)",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2310.16948",
+          "role": "posed"
+        },
+        {
+          "title": "Planckian bound on the local equilibration time",
+          "venue": "arXiv preprint",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2602.17638",
+          "role": "restated as open"
+        }
+      ]
+    },
+    {
+      "id": "PC-000664",
+      "no": 664,
+      "title": "Strong diagonal eigenstate thermalization for local interacting Hamiltonians",
+      "tier": "grand_challenge",
+      "status": "open",
+      "type": "conjecture",
+      "verification": "lean",
+      "checked": "2026-11-29",
+      "checker": "Lean statement",
+      "checker_scope": null,
+      "community_status": null,
+      "public_page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-664",
+      "first_party_sources": [
+        {
+          "venue": "Physical Review Letters",
+          "year": 2019,
+          "url": "https://arxiv.org:443/pdf/1810.00888",
+          "role": "posed"
+        },
+        {
+          "venue": "Communications in Mathematical Physics",
+          "year": 2023,
+          "url": "https://arxiv.org:443/pdf/2304.04213",
+          "role": "posed"
+        },
+        {
+          "title": "Wikipedia contributors, \"Eigenstate thermalization hypothesis\", Wikipedia, The Free Encyclopedia (accessed 2026-11-29)",
+          "url": "https://en.wikipedia.org/wiki/Eigenstate_thermalization_hypothesis",
+          "role": "posed"
+        },
+        {
+          "year": 2024,
+          "url": "https://arxiv.org:443/pdf/2403.12330",
+          "role": "restated as open"
+        }
+      ]
+    },
+    {
+      "id": "PC-003101",
+      "no": 3101,
+      "title": "Optimal inverse-temperature exponent for the mutual-information area law in quantum Gibbs states",
+      "tier": "research_frontier",
+      "status": "partially_resolved",
+      "type": "numerical_bound",
+      "verification": "lean",
+      "checked": "2026-12-01",
+      "checker": "checker for a scoped milestone",
+      "checker_scope": "The conjectured critical exponent 1/2 for bounded-strength two-site interactions of fixed finite range on finite subsets of integer lattices of any fixed dimension, uniformly over volume and bipartition.",
+      "community_status": null,
+      "public_page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-3101",
+      "first_party_sources": [
+        {
+          "title": "Improved thermal area law and quasi-linear time algorithm for quantum Gibbs states",
+          "venue": "Phys. Rev. X 11, 011047 (2021)",
+          "year": 2021,
+          "url": "https://arxiv.org/abs/2007.11174",
+          "role": "posed"
+        },
+        {
+          "venue": "arXiv preprint",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2609.01605",
+          "role": "progress"
+        },
+        {
+          "venue": "arXiv preprint",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2609.01605",
+          "role": "restated as open"
+        }
+      ]
+    },
+    {
+      "id": "PC-000663",
+      "no": 663,
+      "title": "Thermodynamic stability of many-body localization in the random-field Heisenberg chain",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "type": "conjecture",
+      "verification": "lean",
+      "checked": "2026-11-29",
+      "checker": "Lean statement",
+      "checker_scope": null,
+      "community_status": null,
+      "public_page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-663",
+      "first_party_sources": [
+        {
+          "title": "Piotr Sierant, Maciej Lewenstein, Antonello Scardicchio, Lev Vidmar, Jakub Zakrzewski (2024), \"Many-Body Localization in the Age of Classical Computing\", arXiv:2403.07111",
+          "venue": "Reports on Progress in Physics",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2403.07111",
+          "role": "posed"
+        },
+        {
+          "title": "Muhammad Sajid, Rozhin Yousefjani, Abolfazl Bayat (2025), \"Thermal avalanches in isolated many-body localized systems\", arXiv:2506.04834",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2506.04834",
+          "role": "progress"
+        },
+        {
+          "title": "Stability and quasi-periodicity of many-body localized dynamics",
+          "venue": "New Journal of Physics",
+          "year": 2025,
+          "url": "https://doi.org/10.1088/1367-2630/adedae",
+          "role": "progress"
+        },
+        {
+          "venue": "Comprehensive Quantum Mechanics chapter preprint",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2604.12464",
+          "role": "restated as open"
+        }
+      ]
+    },
+    {
+      "id": "PC-000254",
+      "no": 254,
+      "title": "Von Neumann area law for gapped lattice ground states beyond one dimension",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "type": "conjecture",
+      "verification": "lean",
+      "checked": "2026-11-29",
+      "checker": "Lean statement",
+      "checker_scope": null,
+      "community_status": null,
+      "public_page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-254",
+      "first_party_sources": [
+        {
+          "title": "J. Eisert, M. Cramer, M. B. Plenio, Area laws for the entanglement entropy, Rev. Mod. Phys. 82, 277 (2010)",
+          "venue": "Rev. Mod. Phys.",
+          "year": 2010,
+          "url": "https://arxiv.org/pdf/0808.3773",
+          "role": "posed"
+        },
+        {
+          "year": 2026,
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/paper.pdf",
+          "role": "progress"
+        }
+      ]
+    }
+  ],
+  "issue_search_scope": "Exact PC-number label in public repository issue search, both states; not an exhaustive priority search.",
+  "analytic_notes_status": "Written derivations; not Lean-checked; not original-task checked; not submitted.",
+  "finite_check_status": "Pulse schedule algebra validated numerically at N=3,4; no finite demo of CUE convergence is claimed.",
+  "public_catalog_attribution": "OpenRSI-Physics / OpenRSI Foundation; public website repository states CC BY 4.0 for data, with separate rules for Wikipedia-derived text."
+}
