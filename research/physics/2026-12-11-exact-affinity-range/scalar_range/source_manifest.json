@@ -1,0 +1,8 @@
+{
+  "source_sha256": {
+    "AffinityStrict.lean": "f3196fba014c09e0216c05230edbee3b58c069b9fd43c287bc91ed044d6b24d4",
+    "TwoAtomAlgebra.lean": "fe09cd7e9fa5b28a0d40b74a85ff5fe2ebf41026cb59c3bf0cb6a21a229715d9",
+    "AffinityRange.lean": "65bfd2c94cd0d4110859f61ab22b1b58fbfb90371522aa894312a220012f61b7",
+    "ScalarAffinityEnvelope.lean": "3ff618f83292bac1ca0072db3ddfb33390cc6129d7c4030d90034636ac1ae524"
+  }
+}

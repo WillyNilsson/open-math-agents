@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""Fresh Lean build and exhaustive standard-axiom audit of the exact faithful-state affinity range package.
+
+Supply the pinned Lean and Mathlib plus every previously compiled dependency
+folder through --include. The script never uses source-folder oleans as a
+fallback, and clears only its own generated build directory before compiling.
+"""
+from __future__ import annotations
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import time
+
+SOURCES = ['FaithfulSpectralLaw.lean', 'FaithfulNecessaryRange.lean', 'FaithfulExactRange.lean']
+ALLOWED = {'propext', 'Classical.choice', 'Quot.sound'}
+LEAN_VERSION = '4.35.0'
+MATHLIB_COMMIT = '56a005855ea17e0b0958f73ec801ae140b0a1679'
+
+
+def sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--lean-binary', type=Path, required=True)
+    ap.add_argument('--mathlib-root', type=Path, required=True)
+    ap.add_argument('--include', type=Path, action='append', required=True)
+    ap.add_argument('--timeout', type=float, default=600)
+    args = ap.parse_args()
+    root = Path(__file__).resolve().parent
+    lean, mathlib = args.lean_binary.resolve(), args.mathlib_root.resolve()
+    version = subprocess.check_output([str(lean), '--version'], text=True).strip()
+    revision = subprocess.check_output(['git', '-C', str(mathlib), 'rev-parse', 'HEAD'], text=True).strip()
+    if f'Lean (version {LEAN_VERSION},' not in version or revision != MATHLIB_COMMIT:
+        raise SystemExit(f'Wrong toolchain: {version}; Mathlib {revision}')
+    manifest = json.loads((root / 'source_manifest.json').read_text())
+    frozen = manifest['source_sha256']
+    if sha(Path(__file__)) != manifest['verifier_sha256']:
+        raise SystemExit('Verifier source hash mismatch')
+    if set(frozen) != set(SOURCES):
+        raise SystemExit('Manifest does not exactly match the proof-source allowlist')
+    declarations = []
+    for name in SOURCES:
+        path = root / name
+        if sha(path) != frozen[name]:
+            raise SystemExit(f'Source hash mismatch: {name}')
+        source = path.read_text()
+        if re.search(r'\b(sorry|admit|axiom|native_decide)\b', source):
+            raise SystemExit(f'Forbidden proof token in {name}')
+        for kind, declaration in re.findall(
+                r'^(?:local\s+)?(theorem|lemma|def|abbrev|instance)\s+([A-Za-z0-9_]+)',
+                source, re.MULTILINE):
+            declarations.append({'name': 'FaithfulRange.' + declaration,
+                                 'kind': kind, 'source': name})
+    if len({d['name'] for d in declarations}) != len(declarations):
+        raise SystemExit('Duplicate declaration names')
+    audit = root / 'RangeAxiomAudit.lean'
+    audit.write_text('import FaithfulExactRange\n\n' + '\n'.join(
+        '#print axioms ' + d['name'] for d in declarations) + '\n')
+    source_hashes = {**frozen, audit.name: sha(audit)}
+    build = root / 'build'
+    if build.exists():
+        shutil.rmtree(build)
+    library = build / 'lib/lean'
+    library.mkdir(parents=True)
+    logs = root / 'logs'
+    logs.mkdir(exist_ok=True)
+    includes = [p.resolve() for p in args.include]
+    if {root, root/'build/lib/lean'}.intersection(includes):
+        raise SystemExit('Do not add this source folder as an import fallback')
+    paths = [library, *includes, mathlib / '.lake/build/lib/lean']
+    paths.extend(sorted((mathlib / '.lake/packages').glob('*/.lake/build/lib/lean')))
+    env = os.environ.copy()
+    env['LEAN_NUM_THREADS'] = '1'
+    env['LEAN_PATH'] = os.pathsep.join(map(str, paths))
+    env['PATH'] = str(lean.parent) + os.pathsep + env['PATH']
+    runs = []
+    for name in [*SOURCES, audit.name]:
+        source = root / name
+        log = logs / source.with_suffix('.log').name
+        output = library / source.with_suffix('.olean').name
+        start = time.monotonic()
+        run = subprocess.run([str(lean), '-j1', '-o', str(output), str(source)],
+                             cwd=root, env=env, text=True, stdout=subprocess.PIPE,
+                             stderr=subprocess.STDOUT, timeout=args.timeout)
+        log.write_text(run.stdout)
+        rec = {'source': name, 'exit_code': run.returncode,
+               'seconds': round(time.monotonic()-start, 3),
+               'log': str(log.relative_to(root)), 'log_sha256': sha(log),
+               'warnings': run.stdout.count('warning:')}
+        if run.returncode == 0:
+            rec['olean_sha256'] = sha(output)
+        runs.append(rec)
+        print(f'{name}: {"PASS" if run.returncode == 0 else "FAIL"}')
+        if run.returncode:
+            print(run.stdout)
+            break
+    axioms = {}
+    if len(runs) == len(SOURCES)+1 and runs[-1]['exit_code'] == 0:
+        content = (logs / 'RangeAxiomAudit.log').read_text()
+        for name, body in re.findall(r"'([^']+)' depends on axioms:\s*\[([^]]*)\]", content):
+            axioms[name] = [x.strip() for x in body.split(',') if x.strip()]
+        for name in re.findall(r"'([^']+)' does not depend on any axioms", content):
+            axioms[name] = []
+    missing = [d['name'] for d in declarations if d['name'] not in axioms]
+    unexpected = {name: sorted(set(values)-ALLOWED) for name, values in axioms.items()
+                  if set(values)-ALLOWED}
+    unchanged = all(sha(root/name) == value for name, value in source_hashes.items())
+    passed = (len(runs) == len(SOURCES)+1 and all(r['exit_code'] == 0 for r in runs)
+              and not missing and not unexpected and unchanged
+              and all(r['warnings'] == 0 for r in runs))
+    receipt = {'passed': passed, 'lean_version': version, 'mathlib_commit': revision,
+               'threads': 1, 'source_sha256': source_hashes, 'source_unchanged': unchanged,
+               'fresh_build': True, 'source_token_scan': True, 'runs': runs,
+               'declarations': declarations, 'declaration_count': len(declarations),
+               'axioms': axioms, 'missing_audits': missing, 'unexpected_axioms': unexpected,
+               'dependency_oleans': {str(p): sha(p) for folder in includes
+                                     for p in sorted(folder.glob('*.olean'))}}
+    (root/'range_verification.json').write_text(json.dumps(receipt, indent=2)+'\n')
+    print(f'Audit: {len(axioms)}/{len(declarations)}; {"PASS" if passed else "FAIL"}')
+    return 0 if passed else 1
+
+if __name__ == '__main__':
+    raise SystemExit(main())

@@ -1,0 +1,248 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "FaithfulSpectralLaw.lean": "c3ede6de7964ceeb3509b4949c1e92261f17485cac760f141f8a050b95d7609a",
+    "FaithfulNecessaryRange.lean": "3b5f9dfcedf6fee314adfbfb14727b5de5525af3902f9f8481214207c056e845",
+    "FaithfulExactRange.lean": "0b1eab8c49915117afb140926302d4af81953b3793c64ad26087e1ae82828838",
+    "RangeAxiomAudit.lean": "8990e3a2ee16058533f74a9f8ba684f40dfab9a63aec12cb952df92ecea8d9c4"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "FaithfulSpectralLaw.lean",
+      "exit_code": 0,
+      "seconds": 5.667,
+      "log": "logs/FaithfulSpectralLaw.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "d1626a2c2c7c0d32fd1a83b09a5421bc12c06eb20d03d65649c2794d337b52e8"
+    },
+    {
+      "source": "FaithfulNecessaryRange.lean",
+      "exit_code": 0,
+      "seconds": 5.836,
+      "log": "logs/FaithfulNecessaryRange.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "e71927eba7e06f705567b6ab853bf355051797b64f3828af86c122e3a70f01ae"
+    },
+    {
+      "source": "FaithfulExactRange.lean",
+      "exit_code": 0,
+      "seconds": 7.646,
+      "log": "logs/FaithfulExactRange.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "33310b6bf6c701f09f2153b3b62b312c24bddbe90197657644f899f874838f32"
+    },
+    {
+      "source": "RangeAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 6.059,
+      "log": "logs/RangeAxiomAudit.log",
+      "log_sha256": "2dc0b1f56fdd82db53c3611aa7774b54f6572c8b256a2efce613e7ce72173b44",
+      "warnings": 0,
+      "olean_sha256": "17a7c16a3edc05154dd5226cd963fb371afaf37fc797cf16f3e4eb0e5bad17d9"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "FaithfulRange.faithful_spectral_law",
+      "kind": "theorem",
+      "source": "FaithfulSpectralLaw.lean"
+    },
+    {
+      "name": "FaithfulRange.faithful_affinity_strict_lower",
+      "kind": "theorem",
+      "source": "FaithfulNecessaryRange.lean"
+    },
+    {
+      "name": "FaithfulRange.faithful_affinity_zero_variance",
+      "kind": "theorem",
+      "source": "FaithfulNecessaryRange.lean"
+    },
+    {
+      "name": "FaithfulRange.faithful_affinity_zero_mean",
+      "kind": "theorem",
+      "source": "FaithfulNecessaryRange.lean"
+    },
+    {
+      "name": "FaithfulRange.faithful_affinity_upper",
+      "kind": "theorem",
+      "source": "FaithfulNecessaryRange.lean"
+    },
+    {
+      "name": "FaithfulRange.faithful_affinity_data_cases",
+      "kind": "theorem",
+      "source": "FaithfulNecessaryRange.lean"
+    },
+    {
+      "name": "FaithfulRange.FourDimensionalRealizable",
+      "kind": "def",
+      "source": "FaithfulExactRange.lean"
+    },
+    {
+      "name": "FaithfulRange.FeasibleData",
+      "kind": "def",
+      "source": "FaithfulExactRange.lean"
+    },
+    {
+      "name": "FaithfulRange.fourDimensional_of_two_atoms",
+      "kind": "theorem",
+      "source": "FaithfulExactRange.lean"
+    },
+    {
+      "name": "FaithfulRange.fourDimensional_of_zero_variance",
+      "kind": "theorem",
+      "source": "FaithfulExactRange.lean"
+    },
+    {
+      "name": "FaithfulRange.fourDimensional_of_between",
+      "kind": "theorem",
+      "source": "FaithfulExactRange.lean"
+    },
+    {
+      "name": "FaithfulRange.fourDimensional_exact_range",
+      "kind": "theorem",
+      "source": "FaithfulExactRange.lean"
+    },
+    {
+      "name": "FaithfulRange.faithful_pair_has_fourDimensional_realization",
+      "kind": "theorem",
+      "source": "FaithfulExactRange.lean"
+    }
+  ],
+  "declaration_count": 13,
+  "axioms": {
+    "FaithfulRange.faithful_spectral_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.faithful_affinity_strict_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.faithful_affinity_zero_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.faithful_affinity_zero_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.faithful_affinity_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.faithful_affinity_data_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.FourDimensionalRealizable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.FeasibleData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.fourDimensional_of_two_atoms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.fourDimensional_of_zero_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.fourDimensional_of_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.fourDimensional_exact_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRange.faithful_pair_has_fourDimensional_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/AssemblyBridge.olean": "e7f743c616bd351767716e6223dcb6235652c55a7f9a79a2545ead116606ed12",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ChainPadding.olean": "85b5d1df5d16baea6eb0ae15c4730e91c72e037a93e3ae46b240065d48a91a3f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/CollectiveDensity.olean": "2bd19d13efac2bb3858c9ded06d798ffb99bc0031260031db0125261db3278c2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityCAR.olean": "83d8ff3bf789bf044945bda84221af99ac5dda67e2f7858909466a24609b26d0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityDynamics.olean": "277c4827c558305117ebb2cc4b754cf8c7a1a552443477fd0abc50ac79eaf17a",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/EngineeredChain.olean": "aeef6e8659feab2b1986a53e7afa08167d7b3e034a63654149233f84aead60c0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ExplicitWindow.olean": "a8e59a50d8fbcec5144b848645849b4140db88151c028fba95963920f1b38dda",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FiniteDegreeBound.olean": "32a4df4d35ada86317b4a0816c03d4a0c772d071c50cc8a74e9532dd501d8a43",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FullChainWindow.olean": "c5db2554f53436bf0e76c49149eb8351018c4833ecd7bca951a8a570c0e1e483",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/GrowthWindow.olean": "c971b5a476d6fb092ec7b276807e2d86d1d5dfe3e032b4ca42e7ff9f23a88dd6",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MajoranaAlgebra.olean": "9a7f64f800757e7426d935f6ddc3996fa955e2566dafaa9abb1e64686343d634",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MatrixCore.olean": "99c5e30a89e4fd11c8e5c6258dead5074f726fd00a10dd127b86afeb032266bb",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OneParticleTransfer.olean": "7d09ee3f67a98d8805adccea25a43e4216f7cc88a22c293561872f73071120d8",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OrthogonalSource.olean": "2ddc10b98afb9433fbfc9fea3127d177b715920275db12a81603d4ab444e3158",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ParityGibbs.olean": "4a577109ebc5f76e0d917b37cfe54c87fc7c3316e438c4f076a32e75f0f26b3e",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/PrerequisiteAxiomAudit.olean": "7fd8428f0ae92d21dbe16d02c0062cc9fd909601faae9e08ec8accc4c4c5e3b2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QuadratureStrengthening.olean": "8a0feab35708e03aa815e07566c262ef476670ed8cda7bcca3a2bc5d2e329808",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QubitConfiguration.olean": "13f649bf74477caa7ca9dc7d98ceda5041c5c11525d43051ce5f4636a1e988d1",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ReindexGibbs.olean": "b68d9b2c644da51bbef4c0845799358f2ae5b8a2b279fb325e4f9ab9934c257f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ScalarWindow.olean": "6453ead2b17fa6cd2b5bf004e910ee70d22d50cbcb893403e638144118061099",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinDynamics.olean": "8dbdc416f6abe0db46d0d158994218f9154131708ef116fcdd2fdc17e36329c3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinNorms.olean": "55f71d3dc2f6e8e09d6136c6fd7fcbafb0807455fc27ddd578f57dd7198f312d",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinTransfer.olean": "ee2340ecb555fcce7ef67f1f1fbfc4c8cb989f80b3fe0569287c403e6c5c5ee3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/StaticQuadraticDynamics.olean": "693efa02b1cc94f9d3ecff26bfc5ddf6b489662d9760eb4c691107c24a7f3d55",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TransferWindow.olean": "5b3db01ab970350b9f41885a453bc22cf4c19ececcfb1fb1d6d2e1ec919cf916",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/WeightedTransferODE.olean": "372dcc77025a8964d0b62c5def12ab89b8fe75d76e8025a1e086e22444ca3340",
+    "/workspace/scratch/a99babef813e/work/round9/faithful_realization/build/lib/lean/AtomicAxiomAudit.olean": "438bc4b207a6c7db790c5ddc5f26622b143d75266f3cde83d9041e6a66619b7a",
+    "/workspace/scratch/a99babef813e/work/round9/faithful_realization/build/lib/lean/AtomicMoments.olean": "192fccfb5009e6c5991603e168e3e555938085068903442307aa24a9173a21aa",
+    "/workspace/scratch/a99babef813e/work/round9/faithful_realization/build/lib/lean/AtomicRealization.olean": "5b3033e5e9fa569aad01ce6b0248db7ebe92d04be3eb02fb890619493fcbf74b",
+    "/workspace/scratch/a99babef813e/work/round9/scalar_range/verified/lib/lean/AffinityRange.olean": "6647b1ccc04fdfa251eaaed2568ffcf20faeb58d898d4a6c10bf3e478dd97bad",
+    "/workspace/scratch/a99babef813e/work/round9/scalar_range/verified/lib/lean/AffinityStrict.olean": "64f474e05cbe8038c80ecb5bd49401b212bd458df711ca4731a4eb3ee88d271a",
+    "/workspace/scratch/a99babef813e/work/round9/scalar_range/verified/lib/lean/ScalarAffinityEnvelope.olean": "a9bb5d00682e6319c10a958a29dfc5a4f214a40ee763afd4c0185c2bb97fddb6",
+    "/workspace/scratch/a99babef813e/work/round9/scalar_range/verified/lib/lean/ScalarRangeAxiomAudit.olean": "6a37be59223d71611c03ae44b993f05414850374109c45d925d3b3ece9a49fe1",
+    "/workspace/scratch/a99babef813e/work/round9/scalar_range/verified/lib/lean/TwoAtomAlgebra.olean": "491e0f86179fc2e3e316e88b53a3b495fb2995371eef3baf2dc0ed92a7888b0a",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulAffinityAll.olean": "78c794447ebe6ed12a642e8701965046d58848e50243825cb4301253b41041a6",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulAxiomAudit.olean": "efbc89b6b10ff29d382d8723d435a859ee15854c88911ad668d91636884d3fc4",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulFourth.olean": "bd22a596a97bac44701656415d4edee15db5219e8b8a388fd98990c5a03976eb",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_complete/build/lib/lean/FourthMomentAxiomAudit.olean": "9c77e691fcef112d008a59785d4e2dc6ca48799971522fe41b5e75350195b9dc",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_complete/build/lib/lean/FourthMomentMatrix.olean": "997467a073368049e3529f16bea7efed0b3b42c43362212d12353e691e0aa3ef",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernel.olean": "6103d634c9fa886a70800a692d13b80bf633dbc51525c8798d370fa1bf5ca464",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelAudit.olean": "da6ed3bf04365b86efad67fd0aed12e472e2c7c5dbe380ce65a51e83f8231c6f",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelCurvature.olean": "d1abf11e4542a8e8b9132d369e0eb4ff9014c538ccdb3c78efd7710f36ee2e7e",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/EnvelopeAxiomAudit.olean": "153af84a11236c965d889a391e21effdcb0724a4e37adacfc139d793c1fb11af",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelope.olean": "4f5ebb76b35a394f21cedac8015699ce4a3036f2a904d93c3fed165c317a0498",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelopeSharpness.olean": "ef397c6ebcf998dc39f26126dd78d0d1b8b5c3d07aac257f55d8648e5f1663fb",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalMatrixEnvelope.olean": "5a94f68c24bf4f3f054a983df88de002f1150f5a055c602be850a91cd4c71ce8",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243"
+  }
+}

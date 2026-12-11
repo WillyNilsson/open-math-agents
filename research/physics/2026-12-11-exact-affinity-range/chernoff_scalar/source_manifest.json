@@ -1,0 +1,6 @@
+{
+  "source_sha256": {
+    "ChernoffEntropy.lean": "b41cc22f20ff227a6c3a627a3bc0eb68350d630c298c67ff6cb0159d9fd1cae3",
+    "ChernoffScalar.lean": "88dac8454c2813761c1e8f27782f50635410cba0c8b2e01567bad49b23f7038b"
+  }
+}

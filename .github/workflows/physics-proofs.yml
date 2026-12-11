@@ -20,6 +20,9 @@ on:
       - research/physics/2026-12-11-moment-affinity-degree/**/*.lean
       - research/physics/2026-12-11-moment-affinity-degree/**/*.py
       - research/physics/2026-12-11-moment-affinity-degree/**/source_manifest.json
+      - research/physics/2026-12-11-exact-affinity-range/**/*.lean
+      - research/physics/2026-12-11-exact-affinity-range/**/*.py
+      - research/physics/2026-12-11-exact-affinity-range/**/source_manifest.json
   workflow_dispatch:
 
 permissions:

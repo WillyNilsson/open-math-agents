@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "pc3084-lean-verification-20261210",
+  "publication_commit": null,
+  "parent_commit": "f405efe84b5e2d7d19c2c24b8bb0fbbfd9351fe7",
+  "proof_modules": 15,
+  "audited_named_declarations": 180,
+  "local_status": "fresh_build_and_exhaustive_axiom_audit_passed",
+  "compiler_warnings": 0,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "aggregate_stages": 20,
+  "aggregate_frozen_files": 133,
+  "hosted_status": "pending_publication",
+  "supplement_status": "not_yet_posted",
+  "expert_review": "not_reported",
+  "novelty_review": "not_established",
+  "credit": {
+    "direction": "Willy Nilsson",
+    "mathematics_code_formalization_internal_review": "ChatGPT"
+  },
+  "written_chernoff_status": "complete_written_proofs_using_cited_Lieb_Stahl_GoldenThompson",
+  "chernoff_scalar_status": "two_modules_20_declarations_fresh_audit_passed"
+}

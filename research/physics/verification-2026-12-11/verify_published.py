@@ -17,6 +17,7 @@ FINITE = Path('research/physics/PC-000253/finite-barrier-2026-12-11/lean')
 CONTINUATION = Path('research/physics/2026-12-11-rank-local-entropy')
 EXTENSIONS = Path('research/physics/2026-12-11-thermal-distance-robustness')
 MOMENTS = Path('research/physics/2026-12-11-moment-affinity-degree')
+RANGES = Path('research/physics/2026-12-11-exact-affinity-range')
 MATHLIB_COMMIT = '56a005855ea17e0b0958f73ec801ae140b0a1679'
 
 
@@ -118,6 +119,33 @@ def main() -> int:
          [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
           '--include', str(repo/EXTENSIONS/'exact_distance/build/lib/lean')],
          MOMENTS/'clifford_tail/clifford_tail_verification.json'),
+        ('scalar_affinity_range', RANGES/'scalar_range/verify_scalar_range.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_kernel/verified/lib/lean')],
+         RANGES/'scalar_range/scalar_range_verification.json'),
+        ('faithful_atomic_realization', RANGES/'faithful_realization/verify_realization.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/EXTENSIONS/'thermal_envelope/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_kernel/verified/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_moment/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'faithful_states/build/lib/lean')],
+         RANGES/'faithful_realization/realization_verification.json'),
+        ('faithful_exact_range', RANGES/'faithful_range/verify_range.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/EXTENSIONS/'thermal_envelope/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_kernel/verified/lib/lean'),
+          '--include', str(repo/MOMENTS/'fourth_moment/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'faithful_states/build/lib/lean'),
+          '--include', str(repo/RANGES/'scalar_range/verified/lib/lean'),
+          '--include', str(repo/RANGES/'faithful_realization/build/lib/lean')],
+         RANGES/'faithful_range/range_verification.json'),
+        ('centered_spectral_affinity', RANGES/'centered_affinity/verify_centered.py',
+         [*common, '--include', str(repo/FORMAL/'reproduction/build/lib/lean'),
+          '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/MOMENTS/'faithful_states/build/lib/lean')],
+         RANGES/'centered_affinity/centered_verification.json'),
+        ('scalar_chernoff_endpoint', RANGES/'chernoff_scalar/verify_chernoff.py',
+         common, RANGES/'chernoff_scalar/chernoff_verification.json'),
     ]
     summary = {'lean_version': version, 'mathlib_commit': revision,
                'source_manifest_sha256': sha(package/'source_manifest.json'),

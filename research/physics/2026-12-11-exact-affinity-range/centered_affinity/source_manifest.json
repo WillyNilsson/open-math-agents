@@ -1,0 +1,10 @@
+{
+  "scope": "actual faithful-state any-center and spectral endpoint affinity bounds; actual normalized Gibbs states with arbitrary real beta and scalar-center/spectral-width comparison",
+  "source_sha256": {
+    "CenteredAffinity.lean": "7edc8c5308e025c4042bf56015fae8e2da9ffc1c6e2fcd76254e5f8e35f29529",
+    "CenteredAffinityMain.lean": "c07bebec7affe552dd776cff0a78f15746496bb9a334f8cef535453b7fdbcb68",
+    "GibbsCentered.lean": "e0b5313ecc72aaf500bee2f758e140241c33829eb827c37eb9e03df3f424fd7d",
+    "SpectralCentered.lean": "55896ca241948cbd1a9b7946e8073fe0b2bade93b84662d0f40fc0df26e2cf24"
+  },
+  "verifier_sha256": "70401d2a4bbfd09b3a0f36052467c23f4bbbf45525f39c1e23c3b246d98cfaf8"
+}

@@ -4,7 +4,127 @@
   "files": [
     {
       "path": ".github/workflows/physics-proofs.yml",
-      "sha256": "116f33c7b6032b6dc9bec99491fdc20de237c1e683c23fbd32c3c69a73930d32"
+      "sha256": "842dd5256d3b25dfd2383c3ce9abe50911a7c190a927d0ecad3df840986799e9"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/CenteredAffinity.lean",
+      "sha256": "7edc8c5308e025c4042bf56015fae8e2da9ffc1c6e2fcd76254e5f8e35f29529"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/CenteredAffinityMain.lean",
+      "sha256": "c07bebec7affe552dd776cff0a78f15746496bb9a334f8cef535453b7fdbcb68"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/CenteredAxiomAudit.lean",
+      "sha256": "931ec402d39c92f8126af0df1e2c75dfcefc707d4ee8f60b0d362dd39e538592"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/GibbsCentered.lean",
+      "sha256": "e0b5313ecc72aaf500bee2f758e140241c33829eb827c37eb9e03df3f424fd7d"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/SpectralCentered.lean",
+      "sha256": "55896ca241948cbd1a9b7946e8073fe0b2bade93b84662d0f40fc0df26e2cf24"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/source_manifest.json",
+      "sha256": "eb4a7c049c5124f72b6b5839198784817395678730ff595ab38ba7caa5a4c9a9"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/verify_centered.py",
+      "sha256": "70401d2a4bbfd09b3a0f36052467c23f4bbbf45525f39c1e23c3b246d98cfaf8"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar/ChernoffAxiomAudit.lean",
+      "sha256": "1bcfe54779562c25164db9b17a5d0b961276fb0be17c1f68f3612f7b75610a54"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar/ChernoffEntropy.lean",
+      "sha256": "b41cc22f20ff227a6c3a627a3bc0eb68350d630c298c67ff6cb0159d9fd1cae3"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar/ChernoffScalar.lean",
+      "sha256": "88dac8454c2813761c1e8f27782f50635410cba0c8b2e01567bad49b23f7038b"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar/source_manifest.json",
+      "sha256": "f6ecdb9b7b9f3b74d5be1f7caf1c8e62e7af34be256c3e0f8ee50d22bc53badb"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar/verify_chernoff.py",
+      "sha256": "0e72a05c1d9f0aa397ed9ea3cfb319b9f61c291dc01192b3be04ffabba55093e"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_range/FaithfulExactRange.lean",
+      "sha256": "0b1eab8c49915117afb140926302d4af81953b3793c64ad26087e1ae82828838"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_range/FaithfulNecessaryRange.lean",
+      "sha256": "3b5f9dfcedf6fee314adfbfb14727b5de5525af3902f9f8481214207c056e845"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_range/FaithfulSpectralLaw.lean",
+      "sha256": "c3ede6de7964ceeb3509b4949c1e92261f17485cac760f141f8a050b95d7609a"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_range/RangeAxiomAudit.lean",
+      "sha256": "8990e3a2ee16058533f74a9f8ba684f40dfab9a63aec12cb952df92ecea8d9c4"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_range/source_manifest.json",
+      "sha256": "9f21a47bf8019a07422dd4fe533eeb2f137ec14e541c607e66e4ae69f99d4e87"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_range/verify_range.py",
+      "sha256": "b6711ab116b8789b60b70afa2773ff1d30560fc83c0e212654149f572c2b7a74"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_realization/AtomicAxiomAudit.lean",
+      "sha256": "dbd6649aa13c975b1baadabd607677cd9ff9afb79e20df5cc68c52ea77a9c921"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_realization/AtomicMoments.lean",
+      "sha256": "b25922ee9903c8f1025668dad0c685d1deaec23f4582b7c3803f4f72e6d5adcb"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_realization/AtomicRealization.lean",
+      "sha256": "d8f85ffea068ca8830e08a3f55d9eecb9f2ca757347bb146c041e7f43ec79efb"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_realization/source_manifest.json",
+      "sha256": "6cf412ba1992cd3be7aa4e3f878515776b8cb85e6bd3ae9e2babeb8a8966545c"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/faithful_realization/verify_realization.py",
+      "sha256": "97dd735b47de515d5df1c95e5241c2e452f8a2aa3340cb8a2f2c1d397a3667d3"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/scalar_range/AffinityRange.lean",
+      "sha256": "65bfd2c94cd0d4110859f61ab22b1b58fbfb90371522aa894312a220012f61b7"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/scalar_range/AffinityStrict.lean",
+      "sha256": "f3196fba014c09e0216c05230edbee3b58c069b9fd43c287bc91ed044d6b24d4"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/scalar_range/ScalarAffinityEnvelope.lean",
+      "sha256": "3ff618f83292bac1ca0072db3ddfb33390cc6129d7c4030d90034636ac1ae524"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/scalar_range/ScalarRangeAxiomAudit.lean",
+      "sha256": "65388349840edf94a3197f487dde467e06538222eaa1adf34d6c5d70fed6dc2b"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/scalar_range/TwoAtomAlgebra.lean",
+      "sha256": "fe09cd7e9fa5b28a0d40b74a85ff5fe2ebf41026cb59c3bf0cb6a21a229715d9"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/scalar_range/source_manifest.json",
+      "sha256": "7bb42c26d3ea2e744d4da50159c1868d7afb0e644c722c6dd2a9a395a2009cd2"
+    },
+    {
+      "path": "research/physics/2026-12-11-exact-affinity-range/scalar_range/verify_scalar_range.py",
+      "sha256": "1d647fa5a36fd03bfe5cc347a30d7dadcee4b375cfd4e740ec87106a50a4ad01"
     },
     {
       "path": "research/physics/2026-12-11-moment-affinity-degree/clifford_tail/CliffordTailDistance.lean",
@@ -412,7 +532,7 @@
     },
     {
       "path": "research/physics/verification-2026-12-11/verify_published.py",
-      "sha256": "28853dd9ab18567c0e56ab2a9ea0138ffde654e0d08c7898030dd154c2c93742"
+      "sha256": "a69291dc5d3d62b891d0384ea05676251a7ffaa9f5adbf975188b54d501d1aa7"
     }
   ]
 }

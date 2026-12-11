@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "scope": "four formal source modules, actual faithful-state and normalized Gibbs spectral-width bounds; sharpness and trace-distance consequences excluded from formal scope",
+  "files_sha256": {
+    "README.md": "38ee82403d533bbad3cb9b12996bd6eaa5733770216e0c704a81055313a65476",
+    "CenteredAffinity.lean": "7edc8c5308e025c4042bf56015fae8e2da9ffc1c6e2fcd76254e5f8e35f29529",
+    "CenteredAffinityMain.lean": "c07bebec7affe552dd776cff0a78f15746496bb9a334f8cef535453b7fdbcb68",
+    "GibbsCentered.lean": "e0b5313ecc72aaf500bee2f758e140241c33829eb827c37eb9e03df3f424fd7d",
+    "SpectralCentered.lean": "55896ca241948cbd1a9b7946e8073fe0b2bade93b84662d0f40fc0df26e2cf24",
+    "verify_centered.py": "70401d2a4bbfd09b3a0f36052467c23f4bbbf45525f39c1e23c3b246d98cfaf8",
+    "source_manifest.json": "eb4a7c049c5124f72b6b5839198784817395678730ff595ab38ba7caa5a4c9a9",
+    "CenteredAxiomAudit.lean": "931ec402d39c92f8126af0df1e2c75dfcefc707d4ee8f60b0d362dd39e538592",
+    "centered_verification.json": "1fb5f29e92fd2bc95751d8d4aabd29dc8fba0a5347dacac4421620d9d5fbca0c",
+    "logs/CenteredAffinity.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/CenteredAffinityMain.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/GibbsCentered.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/SpectralCentered.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/CenteredAxiomAudit.log": "957602974a77087312735a52cf6386082cbab70044e03f09882a9eb1900fc215"
+  }
+}

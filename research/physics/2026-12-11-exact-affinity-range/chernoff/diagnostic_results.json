@@ -1,0 +1,28 @@
+{
+  "status": "diagnostic_checks_passed",
+  "proof_certificate": false,
+  "seed": 20261211,
+  "state_pairs": 600,
+  "fixed_s_comparisons": 6000,
+  "dimensions": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "symbolic_identities": {
+    "g_second_derivative_identity": true,
+    "numerator_derivative_identity": true
+  },
+  "minimum_observed_inequality_slacks": {
+    "quantum_minus_spectral": 3.730888618047601e-07,
+    "spectral_minus_chord": -7.993605777301127e-15,
+    "chord_minus_amgm": 7.201383933619354e-11,
+    "amgm_minus_sech": -2.220446049250313e-16
+  },
+  "maximum_chord_formula_error": 6.661338147750939e-16,
+  "maximum_binary_preparation_error": 2.884444029575346e-16,
+  "minimum_prepared_state_eigenvalue": -5.20647054589869e-15
+}

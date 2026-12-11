@@ -1,0 +1,8 @@
+{
+  "source_sha256": {
+    "FaithfulSpectralLaw.lean": "c3ede6de7964ceeb3509b4949c1e92261f17485cac760f141f8a050b95d7609a",
+    "FaithfulNecessaryRange.lean": "3b5f9dfcedf6fee314adfbfb14727b5de5525af3902f9f8481214207c056e845",
+    "FaithfulExactRange.lean": "0b1eab8c49915117afb140926302d4af81953b3793c64ad26087e1ae82828838"
+  },
+  "verifier_sha256": "b6711ab116b8789b60b70afa2773ff1d30560fc83c0e212654149f572c2b7a74"
+}

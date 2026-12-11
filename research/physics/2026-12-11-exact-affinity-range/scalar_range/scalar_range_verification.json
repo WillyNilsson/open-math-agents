@@ -1,0 +1,656 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "AffinityStrict.lean": "f3196fba014c09e0216c05230edbee3b58c069b9fd43c287bc91ed044d6b24d4",
+    "TwoAtomAlgebra.lean": "fe09cd7e9fa5b28a0d40b74a85ff5fe2ebf41026cb59c3bf0cb6a21a229715d9",
+    "AffinityRange.lean": "65bfd2c94cd0d4110859f61ab22b1b58fbfb90371522aa894312a220012f61b7",
+    "ScalarAffinityEnvelope.lean": "3ff618f83292bac1ca0072db3ddfb33390cc6129d7c4030d90034636ac1ae524",
+    "ScalarRangeAxiomAudit.lean": "65388349840edf94a3197f487dde467e06538222eaa1adf34d6c5d70fed6dc2b"
+  },
+  "source_unchanged": true,
+  "source_manifest_sha256": "7bb42c26d3ea2e744d4da50159c1868d7afb0e644c722c6dd2a9a395a2009cd2",
+  "verifier_sha256": "1d647fa5a36fd03bfe5cc347a30d7dadcee4b375cfd4e740ec87106a50a4ad01",
+  "fresh_build": true,
+  "source_token_scan": true,
+  "no_source_folder_fallback": true,
+  "runs": [
+    {
+      "source": "AffinityStrict.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 12.246,
+      "log": "verified/logs/AffinityStrict.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "64f474e05cbe8038c80ecb5bd49401b212bd458df711ca4731a4eb3ee88d271a"
+    },
+    {
+      "source": "TwoAtomAlgebra.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 9.804,
+      "log": "verified/logs/TwoAtomAlgebra.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "491e0f86179fc2e3e316e88b53a3b495fb2995371eef3baf2dc0ed92a7888b0a"
+    },
+    {
+      "source": "AffinityRange.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 5.239,
+      "log": "verified/logs/AffinityRange.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "6647b1ccc04fdfa251eaaed2568ffcf20faeb58d898d4a6c10bf3e478dd97bad"
+    },
+    {
+      "source": "ScalarAffinityEnvelope.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 5.455,
+      "log": "verified/logs/ScalarAffinityEnvelope.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "a9bb5d00682e6319c10a958a29dfc5a4f214a40ee763afd4c0185c2bb97fddb6"
+    },
+    {
+      "source": "ScalarRangeAxiomAudit.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 11.334,
+      "log": "verified/logs/ScalarRangeAxiomAudit.log",
+      "log_sha256": "5b725140a23cf8495e5b204a42cd4273da260fa35585cf0eb54822c106a054c0",
+      "warnings": 0,
+      "olean_sha256": "6a37be59223d71611c03ae44b993f05414850374109c45d925d3b3ece9a49fe1"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "ThermalAffinityRange.affinityFactor",
+      "kind": "def",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.upperAffinity",
+      "kind": "def",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.affinityFactor_zero",
+      "kind": "lemma",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.affinityFactor_pos",
+      "kind": "lemma",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.affinityFactor_le_one",
+      "kind": "lemma",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.continuous_affinityFactor",
+      "kind": "lemma",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.affinityFactor_eq_thermalFactor",
+      "kind": "lemma",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.thermalCurvature_pos",
+      "kind": "lemma",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.strictConvexOn_thermalFactor",
+      "kind": "theorem",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.strictConvexOn_affinityFactor",
+      "kind": "theorem",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_affinity_lower",
+      "kind": "theorem",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_affinity_lower_strict",
+      "kind": "theorem",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_variance_identity",
+      "kind": "lemma",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_moment_feasibility",
+      "kind": "theorem",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_affinity_eq_of_zero_variance",
+      "kind": "theorem",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_affinity_zero_mean",
+      "kind": "theorem",
+      "source": "AffinityStrict.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomLow",
+      "kind": "def",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomHigh",
+      "kind": "def",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomWeightLow",
+      "kind": "def",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomWeightHigh",
+      "kind": "def",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.twoAtomAffinity",
+      "kind": "def",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomDenom_pos",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomParameter_pos",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomLow_nonneg",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomLow_lt",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomHigh_gt",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomWeightLow_pos",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomWeightHigh_pos",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomWeights_sum",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomWeightLow_eq_one_sub",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.twoAtom_firstMoment",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.twoAtom_secondMoment",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomLow_start",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomHigh_start",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.atomWeightHigh_start",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.twoAtomAffinity_start",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.continuous_atomWeightLow",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.continuous_atomWeightHigh",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.continuous_atomHigh",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.continuousOn_atomLow",
+      "kind": "lemma",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.continuousOn_twoAtomAffinity",
+      "kind": "theorem",
+      "source": "TwoAtomAlgebra.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.tendsto_atomWeightHigh",
+      "kind": "lemma",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.tendsto_atomWeightLow",
+      "kind": "lemma",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.tendsto_atomLow",
+      "kind": "lemma",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.tendsto_weightedHighAffinity",
+      "kind": "lemma",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.tendsto_twoAtomAffinity",
+      "kind": "theorem",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.twoAtomAffinity_lower_strict",
+      "kind": "theorem",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.exists_twoAtomParameter_of_between",
+      "kind": "theorem",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.exists_twoAtom_affinity_of_between",
+      "kind": "theorem",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.exists_twoAtom_affinity_of_zero_variance",
+      "kind": "theorem",
+      "source": "AffinityRange.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.affinityKernel_mul_arg",
+      "kind": "lemma",
+      "source": "ScalarAffinityEnvelope.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_affinity_upper",
+      "kind": "theorem",
+      "source": "ScalarAffinityEnvelope.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.finite_affinity_interval_of_variance_pos",
+      "kind": "theorem",
+      "source": "ScalarAffinityEnvelope.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.twoAtom_affinity_upper",
+      "kind": "lemma",
+      "source": "ScalarAffinityEnvelope.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.exists_twoAtom_affinity_iff",
+      "kind": "theorem",
+      "source": "ScalarAffinityEnvelope.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.lower_lt_upper",
+      "kind": "theorem",
+      "source": "ScalarAffinityEnvelope.lean"
+    },
+    {
+      "name": "ThermalAffinityRange.upperAffinity_diagonal",
+      "kind": "lemma",
+      "source": "ScalarAffinityEnvelope.lean"
+    }
+  ],
+  "declaration_count": 57,
+  "axioms": {
+    "ThermalAffinityRange.affinityFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.upperAffinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.affinityFactor_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.affinityFactor_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.affinityFactor_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.continuous_affinityFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.affinityFactor_eq_thermalFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.thermalCurvature_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.strictConvexOn_thermalFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.strictConvexOn_affinityFactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_affinity_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_affinity_lower_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_variance_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_moment_feasibility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_affinity_eq_of_zero_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_affinity_zero_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomLow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomHigh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomWeightLow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomWeightHigh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.twoAtomAffinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomDenom_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomParameter_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomLow_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomLow_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomHigh_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomWeightLow_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomWeightHigh_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomWeights_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomWeightLow_eq_one_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.twoAtom_firstMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.twoAtom_secondMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomLow_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomHigh_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.atomWeightHigh_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.twoAtomAffinity_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.continuous_atomWeightLow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.continuous_atomWeightHigh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.continuous_atomHigh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.continuousOn_atomLow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.continuousOn_twoAtomAffinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.tendsto_atomWeightHigh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.tendsto_atomWeightLow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.tendsto_atomLow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.tendsto_weightedHighAffinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.tendsto_twoAtomAffinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.twoAtomAffinity_lower_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.exists_twoAtomParameter_of_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.exists_twoAtom_affinity_of_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.exists_twoAtom_affinity_of_zero_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.affinityKernel_mul_arg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_affinity_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.finite_affinity_interval_of_variance_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.twoAtom_affinity_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.exists_twoAtom_affinity_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.lower_lt_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalAffinityRange.upperAffinity_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5/thermal_formal/build/lib/lean/ThermalAxiomAudit.olean": "462ee271f6cca7149687d65fb7ad7a02e734789466b4be50689af144ca4ec339",
+    "/workspace/scratch/08c677675b19/round5/thermal_formal/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_formal/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernel.olean": "6103d634c9fa886a70800a692d13b80bf633dbc51525c8798d370fa1bf5ca464",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelAudit.olean": "da6ed3bf04365b86efad67fd0aed12e472e2c7c5dbe380ce65a51e83f8231c6f",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelCurvature.olean": "d1abf11e4542a8e8b9132d369e0eb4ff9014c538ccdb3c78efd7710f36ee2e7e"
+  }
+}

@@ -19,7 +19,9 @@ Duhamel estimate from the perturbation package.
 Component runners audit every named declaration with `#print axioms`; only
 `propext`, `Classical.choice`, and `Quot.sound` are accepted.
 
-`source_manifest.json` freezes 89 proof and build files, including the
+The subsequent packages add the fourth-moment thermal kernel and matrix envelope, arbitrary faithful-state affinity, the exact Clifford-tail distance, the exact scalar and quantum affinity range, actual four-dimensional state realizations, and centered/spectral Gibbs bounds.
+
+`source_manifest.json` freezes 133 proof and build files, including the
 component runners, aggregate runner, runtime installer, and workflow. Both
 initial hash mismatches and source changes during compilation fail the build.
 The aggregate runner requires every component receipt to report success. It

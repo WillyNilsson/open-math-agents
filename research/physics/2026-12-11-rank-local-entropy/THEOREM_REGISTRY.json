@@ -3,7 +3,7 @@
   "schema_version": 1,
   "observed_on": "2026-12-11",
   "record_kind": "Verified theorem and submission registry",
-  "integration_note": "Current unified record; historical source identities retained, and the previously written thermal and faithful-state targets are upgraded to explicit formal packages. Written physical/range/weighted extensions retain separate status.",
+  "integration_note": "Historical source identities and venue verdicts are preserved. The new exact range and centered spectral packages complete the corresponding written targets; local, hosted, venue, expert-review and novelty evidence are separate.",
   "status_definitions": {
     "local_verification": "A source/certificate check run by the project in its local environment.",
     "hosted_verification": "A public GitHub Actions rebuild of exact source snapshots. This is separate from Commons checking.",
@@ -942,6 +942,275 @@
           "note": "Written theorem; no universal Lean certification is inferred from finite diagnostics."
         }
       }
+    },
+    {
+      "id": "scalar_affinity_range",
+      "repository_directory": "research/physics/2026-12-11-exact-affinity-range/scalar_range",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "AffinityStrict.lean",
+          "sha256": "f3196fba014c09e0216c05230edbee3b58c069b9fd43c287bc91ed044d6b24d4",
+          "kind": "lean_source"
+        },
+        {
+          "path": "TwoAtomAlgebra.lean",
+          "sha256": "fe09cd7e9fa5b28a0d40b74a85ff5fe2ebf41026cb59c3bf0cb6a21a229715d9",
+          "kind": "lean_source"
+        },
+        {
+          "path": "AffinityRange.lean",
+          "sha256": "65bfd2c94cd0d4110859f61ab22b1b58fbfb90371522aa894312a220012f61b7",
+          "kind": "lean_source"
+        },
+        {
+          "path": "ScalarAffinityEnvelope.lean",
+          "sha256": "3ff618f83292bac1ca0072db3ddfb33390cc6129d7c4030d90034636ac1ae524",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 4,
+      "audit_named_declarations": 57,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "scalar_range_verification.json",
+          "receipt_sha256": "278edc84fc1e9ba60b664a68091348c18c6a038bbcf1442051452274f7146b29",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "7bb42c26d3ea2e744d4da50159c1868d7afb0e644c722c6dd2a9a395a2009cd2",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending_publication"
+        }
+      }
+    },
+    {
+      "id": "faithful_atomic_realization",
+      "repository_directory": "research/physics/2026-12-11-exact-affinity-range/faithful_realization",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "AtomicRealization.lean",
+          "sha256": "d8f85ffea068ca8830e08a3f55d9eecb9f2ca757347bb146c041e7f43ec79efb",
+          "kind": "lean_source"
+        },
+        {
+          "path": "AtomicMoments.lean",
+          "sha256": "b25922ee9903c8f1025668dad0c685d1deaec23f4582b7c3803f4f72e6d5adcb",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 2,
+      "audit_named_declarations": 39,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "realization_verification.json",
+          "receipt_sha256": "d77ca4f24a95feec221e969ad863fb43aa844f216bd1d9dee82c662787bbfb41",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "6cf412ba1992cd3be7aa4e3f878515776b8cb85e6bd3ae9e2babeb8a8966545c",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending_publication"
+        }
+      }
+    },
+    {
+      "id": "faithful_exact_range",
+      "repository_directory": "research/physics/2026-12-11-exact-affinity-range/faithful_range",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "FaithfulSpectralLaw.lean",
+          "sha256": "c3ede6de7964ceeb3509b4949c1e92261f17485cac760f141f8a050b95d7609a",
+          "kind": "lean_source"
+        },
+        {
+          "path": "FaithfulNecessaryRange.lean",
+          "sha256": "3b5f9dfcedf6fee314adfbfb14727b5de5525af3902f9f8481214207c056e845",
+          "kind": "lean_source"
+        },
+        {
+          "path": "FaithfulExactRange.lean",
+          "sha256": "0b1eab8c49915117afb140926302d4af81953b3793c64ad26087e1ae82828838",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 3,
+      "audit_named_declarations": 13,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "range_verification.json",
+          "receipt_sha256": "7317a8c9676ec5c0994e188bf70702c119ebdc0ed408f847cf92231492bc678b",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "9f21a47bf8019a07422dd4fe533eeb2f137ec14e541c607e66e4ae69f99d4e87",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending_publication"
+        }
+      }
+    },
+    {
+      "id": "centered_spectral_affinity",
+      "repository_directory": "research/physics/2026-12-11-exact-affinity-range/centered_affinity",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "CenteredAffinity.lean",
+          "sha256": "7edc8c5308e025c4042bf56015fae8e2da9ffc1c6e2fcd76254e5f8e35f29529",
+          "kind": "lean_source"
+        },
+        {
+          "path": "CenteredAffinityMain.lean",
+          "sha256": "c07bebec7affe552dd776cff0a78f15746496bb9a334f8cef535453b7fdbcb68",
+          "kind": "lean_source"
+        },
+        {
+          "path": "GibbsCentered.lean",
+          "sha256": "e0b5313ecc72aaf500bee2f758e140241c33829eb827c37eb9e03df3f424fd7d",
+          "kind": "lean_source"
+        },
+        {
+          "path": "SpectralCentered.lean",
+          "sha256": "55896ca241948cbd1a9b7946e8073fe0b2bade93b84662d0f40fc0df26e2cf24",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 4,
+      "audit_named_declarations": 51,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "centered_verification.json",
+          "receipt_sha256": "1fb5f29e92fd2bc95751d8d4aabd29dc8fba0a5347dacac4421620d9d5fbca0c",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "eb4a7c049c5124f72b6b5839198784817395678730ff595ab38ba7caa5a4c9a9",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending_publication"
+        }
+      }
+    },
+    {
+      "id": "scalar_chernoff_endpoint",
+      "repository_directory": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "ChernoffEntropy.lean",
+          "sha256": "b41cc22f20ff227a6c3a627a3bc0eb68350d630c298c67ff6cb0159d9fd1cae3",
+          "kind": "lean_source"
+        },
+        {
+          "path": "ChernoffScalar.lean",
+          "sha256": "88dac8454c2813761c1e8f27782f50635410cba0c8b2e01567bad49b23f7038b",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 2,
+      "audit_named_declarations": 20,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "chernoff_verification.json",
+          "receipt_sha256": "aa60c4c3b54f7ad45429ccc0c04a8102d544fc75a262e1cb42b210c7d3254006",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "f6ecdb9b7b9f3b74d5be1f7caf1c8e62e7af34be256c3e0f8ee50d22bc53badb",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending_publication"
+        }
+      }
+    },
+    {
+      "id": "chernoff_written",
+      "repository_directory": "research/physics/2026-12-11-exact-affinity-range/chernoff",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "CHERNOFF_THEOREM.md",
+          "sha256": "69a6547cde4fe841c07edecd223a6e5eb34d685a1335bffbc87662e963f4e8da",
+          "kind": "written_proof"
+        },
+        {
+          "path": "HILBERT_INDEPENDENT_REVIEW.md",
+          "sha256": "2e925bfabddf8586464ff655b82310441a6725e1f45742d906c7d414af9dd950",
+          "kind": "written_proof"
+        },
+        {
+          "path": "MANUSCRIPT_REVIEW.md",
+          "sha256": "c69ea9f11730cb3d2271435ce2d40edd6657e1b4ad9817b693252c6b8c21db5d",
+          "kind": "written_proof"
+        },
+        {
+          "path": "check_chernoff.py",
+          "sha256": "1884eeab0f430d0d9572dcef0ea038b9c9f20a519afa773c65fb699f9d4f4e1b",
+          "kind": "finite_diagnostic"
+        },
+        {
+          "path": "chernoff_diagnostics.json",
+          "sha256": "8c7673faf23bfb839b6bec24d391470884902da26c1a70ec82ada62f4c1f3bb4",
+          "kind": "finite_diagnostic"
+        },
+        {
+          "path": "check_derivation.py",
+          "sha256": "8c4341a439c43cf26697cd5656ddf8f36651f1b2ac92f1e6944145e13f3fa8a9",
+          "kind": "finite_diagnostic"
+        },
+        {
+          "path": "diagnostic_results.json",
+          "sha256": "dc862699b7a37300727ea90069b10c937b5ac032ded34753b1d7f426da8ad9ef",
+          "kind": "finite_diagnostic"
+        }
+      ],
+      "proof_module_count": 0,
+      "audit_named_declarations": 0,
+      "verification": {
+        "local": {
+          "status": "written_proof_with_independent_internal_review",
+          "receipt": "CHERNOFF_THEOREM.md"
+        },
+        "hosted": {
+          "status": "not_applicable",
+          "note": "The quantum arguments use established cited theorems; only the separate scalar endpoint step has a Lean certificate."
+        }
+      }
     }
   ],
   "results": [
@@ -990,7 +1259,7 @@
       "title": "Nearest-neighbor driven response witness",
       "package": "local_protocol",
       "result_status": "proved_within_stated_scope",
-      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U† Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
+      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U\u2020 Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
       "assumptions": [
         "Six qubits; chronological pulses XX01,ZZ12,XX23,ZZ34,XX45",
         "Actual matrix-exponential propagator; all generators Hermitian and total-parity preserving",
@@ -1140,7 +1409,7 @@
       "title": "Sharp finite thermal overlap bound",
       "package": "previous_formal_extensions",
       "result_status": "proved_within_stated_scope",
-      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U† sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
+      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U\u2020 sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
       "assumptions": [
         "Finite nonzero complex Hilbert space",
         "Arbitrary Hermitian H, real beta, and unitary U",
@@ -1733,7 +2002,7 @@
       "title": "Sharp fourth-moment thermal envelope with Hermitian attainment",
       "package": "fourth_moment",
       "result_status": "proved_within_stated_scope",
-      "statement": "For actual Gibbs rho and any complex probe, Q lies between R sech((|beta|/2)sqrt(V/R)) and R-(V²/W)[1-sech((|beta|/2)sqrt(W/V))]. Here V and W are the symmetric responses of the first and second commutators. Every feasible R>0,V>0,V²<=RW attains the upper endpoint with a Hermitian two-level observable.",
+      "statement": "For actual Gibbs rho and any complex probe, Q lies between R sech((|beta|/2)sqrt(V/R)) and R-(V\u00b2/W)[1-sech((|beta|/2)sqrt(W/V))]. Here V and W are the symmetric responses of the first and second commutators. Every feasible R>0,V>0,V\u00b2<=RW attains the upper endpoint with a Hermitian two-level observable.",
       "assumptions": [
         "Finite nonempty complex Hilbert space, Hermitian H, any real beta and arbitrary complex D",
         "rho is the literal normalized matrix exponential; its square root is canonical CFC.sqrt",
@@ -1776,7 +2045,7 @@
       "title": "Arbitrary faithful-state affinity lower and norm bounds",
       "package": "faithful_states",
       "result_status": "proved_within_stated_scope",
-      "statement": "For faithful finite states rho,sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L²)/2 give 1>=Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Actual CFC logarithms, exponentials, square roots and all block trace identities are proved.",
+      "statement": "For faithful finite states rho,sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L\u00b2)/2 give 1>=Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Actual CFC logarithms, exponentials, square roots and all block trace identities are proved.",
       "assumptions": [
         "Finite complex matrices with actual positive definiteness and complex trace one",
         "No common eigenbasis or commutativity assumption; Hilbert-space L2 operator norm",
@@ -1809,7 +2078,7 @@
       "title": "Noncommuting faithful-state fourth-moment interval",
       "package": "faithful_states",
       "result_status": "proved_within_stated_scope",
-      "statement": "With X=log(rho),Y=log(sigma),T=X²-2XY+Y² and J4=ReTr(rho TT†+sigma T†T)/2, the actual affinity is at most 1-(M²/J4)[1-sech(0.5sqrt(J4/M))] and at least sech(sqrt(M)/2). J4>=M² and trace reality are proved.",
+      "statement": "With X=log(rho),Y=log(sigma),T=X\u00b2-2XY+Y\u00b2 and J4=ReTr(rho TT\u2020+sigma T\u2020T)/2, the actual affinity is at most 1-(M\u00b2/J4)[1-sech(0.5sqrt(J4/M))] and at least sech(sqrt(M)/2). J4>=M\u00b2 and trace reality are proved.",
       "assumptions": [
         "Actual faithful finite trace-one states, with arbitrary noncommutativity",
         "The fourth moment uses ordered T; it is not replaced by Tr((rho+sigma)(X-Y)^4)/2",
@@ -1829,7 +2098,7 @@
       ],
       "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
       "unproved_parent_questions": [
-        "Qubit saturation and exact attainable range are complete written results, not formal claims",
+        "Qubit saturation remains a written result; the exact four-dimensional attainable range is now formalized in faithful_exact_range",
         "Literature priority is unestablished"
       ],
       "external_verification": {
@@ -1912,55 +2181,169 @@
     {
       "id": "exact-affinity-moment-range",
       "title": "Exact attainable state-affinity range at fixed second/fourth moments",
-      "package": "moment_affinity_exploration",
-      "result_status": "written_proof_complete",
-      "statement": "Allowing arbitrary finite dimension, for M>0,J4>M² the affinity range is (sech(sqrt(M)/2), 1-(M²/J4)[1-sech(0.5sqrt(J4/M))]]. The upper endpoint has a faithful qubit realization; a faithful four-state sequence approaches the unattained lower infimum. Direct sums attain every intermediate value. J4=M² gives a singleton.",
+      "package": "faithful_exact_range",
+      "result_status": "proved_within_stated_scope",
+      "statement": "Complete exact feasible (M,J4,A) triples of actual finite faithful states, including all zero/variance endpoints; every feasible triple has a faithful commuting four-dimensional realization. Strict lower endpoint when J4>M\u00b2; upper endpoint attained.",
       "assumptions": [
-        "Actual faithful finite states and the ordered modular fourth moment",
-        "The dimension may vary; no assertion of the same range at each fixed dimension",
-        "Complete written strict-convexity, extremizer and interpolation proof; the underlying envelope is separately formalized"
+        "Actual finite positive-definite trace-one matrices; arbitrary noncommutation in necessity",
+        "Ordered fourth modular moment from the literal block Gibbs construction",
+        "Four-dimensional realization matches exactly these three data, not the entire quantum statistical model"
       ],
-      "lean_declarations": [],
+      "lean_declarations": [
+        {
+          "package": "faithful_exact_range",
+          "module": "FaithfulExactRange.lean",
+          "name": "FaithfulRange.fourDimensional_exact_range"
+        },
+        {
+          "package": "faithful_exact_range",
+          "module": "FaithfulExactRange.lean",
+          "name": "FaithfulRange.faithful_pair_has_fourDimensional_realization"
+        },
+        {
+          "package": "faithful_atomic_realization",
+          "module": "AtomicMoments.lean",
+          "name": "FaithfulRealization.exists_atomic_squared_realization"
+        },
+        {
+          "package": "scalar_affinity_range",
+          "module": "AffinityRange.lean",
+          "name": "ThermalAffinityRange.exists_twoAtom_affinity_of_between"
+        }
+      ],
       "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
       "unproved_parent_questions": [
-        "Range and extremizer constructions have not been formalized in Lean",
+        "Dimension-two/qubit sharpness remains written rather than included in this four-dimensional formal realization",
         "Literature priority is unestablished"
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "posted_awaiting_external_evaluation",
-        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
-        "supplement_comment_id": 7620947022
+        "supplement_status": "pending_publication"
       }
     },
     {
       "id": "centered-log-affinity",
       "title": "Sharp centered-log affinity and Gibbs spectral-width bounds",
-      "package": "moment_affinity_exploration",
-      "result_status": "written_proof_complete",
-      "statement": "For all real c, affinity>=cosh(c/2)sech(||log(rho)-log(sigma)-cI||/2). The spectral midpoint gives the optimal center/width ratio, attained by faithful binary states with prescribed strict endpoints. Gibbs affinity is at least sech(|beta|osc(H-K)/4), and half trace distance at most tanh of the same argument.",
+      "package": "centered_spectral_affinity",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For all real c, actual affinity>=cosh(c/2)sech(||log(rho)-log(sigma)-cI||/2). Actual spectral endpoints give the center/width ratio and Gibbs affinity>=sech(|beta|osc(H-K)/4), for all real beta.",
       "assumptions": [
         "Arbitrary faithful finite states; actual normalized Gibbs states in the specialization",
-        "osc is spectral maximum minus minimum; all norms and half-trace-distance conventions explicit",
-        "Complete written weighted-block proof with independent finite diagnostics; not a new Lean declaration",
-        "The trace-distance consequence also follows from established sharp Jeffreys-divergence inequalities"
+        "Actual spectral extrema and the midpoint operator-norm identity are proved",
+        "Sharpness examples and the trace-distance consequence remain written and are excluded from this formal claim"
       ],
-      "lean_declarations": [],
+      "lean_declarations": [
+        {
+          "package": "centered_spectral_affinity",
+          "module": "CenteredAffinityMain.lean",
+          "name": "CenteredAffinity.faithful_affinity_centered_norm_bound"
+        },
+        {
+          "package": "centered_spectral_affinity",
+          "module": "SpectralCentered.lean",
+          "name": "CenteredAffinity.faithful_affinity_spectral_ratio_bound"
+        },
+        {
+          "package": "centered_spectral_affinity",
+          "module": "SpectralCentered.lean",
+          "name": "CenteredAffinity.gibbs_spectral_width_bound"
+        }
+      ],
       "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
       "unproved_parent_questions": [
-        "Weighted-block extension remains to be formalized",
-        "Does not resolve the all-orders Chernoff conjecture discussed in the literature comparison",
+        "This formal package treats affinity (Petz order one half), not the separate all-orders Chernoff result",
         "Literature priority is unestablished"
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "posted_awaiting_external_evaluation",
-        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7620947022",
-        "supplement_comment_id": 7620947022
+        "supplement_status": "pending_publication"
+      }
+    },
+    {
+      "id": "scalar-chernoff-endpoint",
+      "title": "Sharp all-order scalar Chernoff endpoint bound",
+      "package": "scalar_chernoff_endpoint",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For x>0,0\u2264s\u22641 and every real c, [exp(sc)sinh((1\u2212s)x)+exp(\u2212(1\u2212s)c)sinh(sx)]/sinh x \u2265 sech(x/2), with exact saturation at s=1/2,c=0.",
+      "assumptions": [
+        "Real scalar variables; x strictly positive; full closed order interval",
+        "The likelihood-ratio substitution and quantum reverse test are not certified by these two scalar modules"
+      ],
+      "lean_declarations": [
+        {
+          "package": "scalar_chernoff_endpoint",
+          "module": "ChernoffScalar.lean",
+          "name": "ChernoffScalar.chernoff_endpoint_bound_closed"
+        },
+        {
+          "package": "scalar_chernoff_endpoint",
+          "module": "ChernoffScalar.lean",
+          "name": "ChernoffScalar.endpointOverlap_half_zero"
+        }
+      ],
+      "parent_question": "All-orders Chernoff inequality stated after Proposition20 of Reeb\u2013Kastoryano\u2013Wolf2011",
+      "unproved_parent_questions": [
+        "Full quantum proof remains written using established Lieb and/or Stahl/Golden\u2013Thompson theorems",
+        "Literature priority is unestablished"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "pending_publication"
+      }
+    },
+    {
+      "id": "hilbert-chernoff-conjectured-inequality",
+      "title": "Proof of the Hilbert\u2013Chernoff inequality stated as a 2011 conjecture",
+      "package": "chernoff_written",
+      "result_status": "written_proof_complete",
+      "statement": "For all finite states, min_0\u2264s\u22641 Tr\u03c1^s\u03c3^(1\u2212s) \u2265 sech(h(\u03c1,\u03c3)/4), with common-support compression and the trivial infinite-distance case. Exact sharpness on commuting qubits.",
+      "assumptions": [
+        "Uses established Lieb joint concavity plus explicit binary state preparation and the proved scalar inequality",
+        "The full quantum argument is written, not Lean-certified",
+        "This is a proof of the displayed 2011 inequality, without a claim of first proof or current-open status"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Reeb\u2013Kastoryano\u2013Wolf2011 remark after Proposition20, printed page24",
+      "unproved_parent_questions": [
+        "Independent external expert assessment",
+        "Literature priority and equivalent prior formulations"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "pending_publication"
+      }
+    },
+    {
+      "id": "logwidth-chernoff-bound",
+      "title": "Sharp logarithmic-width and Gibbs Chernoff bounds",
+      "package": "chernoff_written",
+      "result_status": "written_proof_complete",
+      "statement": "For faithful finite states, every Petz overlap Q_s\u2265sech(osc(log\u03c1\u2212log\u03c3)/4), hence Gibbs Chernoff exponent\u2264log cosh(|\u03b2|osc(H\u2212K)/4). Commuting qubits attain equality.",
+      "assumptions": [
+        "Actual faithful finite states and arbitrary Hermitian Gibbs Hamiltonians; all real \u03b2",
+        "Uses Stahl positive-measure support, integrated classical chord, and Golden\u2013Thompson",
+        "The representing measure is for Tr exp((1\u2212s)log\u03c3+slog\u03c1), not Q_s directly",
+        "The stronger midpoint numerator valid for affinity does not survive the all-order minimum"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Exploration from centered affinity to full quantum-state discrimination",
+      "unproved_parent_questions": [
+        "Full quantum Lean formalization",
+        "Independent external expert assessment and priority review"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established",
+        "supplement_status": "pending_publication"
       }
     }
   ],

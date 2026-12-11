@@ -1,0 +1,463 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "AtomicRealization.lean": "d8f85ffea068ca8830e08a3f55d9eecb9f2ca757347bb146c041e7f43ec79efb",
+    "AtomicMoments.lean": "b25922ee9903c8f1025668dad0c685d1deaec23f4582b7c3803f4f72e6d5adcb",
+    "AtomicAxiomAudit.lean": "dbd6649aa13c975b1baadabd607677cd9ff9afb79e20df5cc68c52ea77a9c921"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "AtomicRealization.lean",
+      "exit_code": 0,
+      "seconds": 6.184,
+      "log": "logs/AtomicRealization.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "5b3033e5e9fa569aad01ce6b0248db7ebe92d04be3eb02fb890619493fcbf74b"
+    },
+    {
+      "source": "AtomicMoments.lean",
+      "exit_code": 0,
+      "seconds": 5.316,
+      "log": "logs/AtomicMoments.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "192fccfb5009e6c5991603e168e3e555938085068903442307aa24a9173a21aa"
+    },
+    {
+      "source": "AtomicAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 4.344,
+      "log": "logs/AtomicAxiomAudit.log",
+      "log_sha256": "d884110efb6460aec2e5cd5714c605bda9dd3f83ddd02e1fb0378856657cb727",
+      "warnings": 0,
+      "olean_sha256": "438bc4b207a6c7db790c5ddc5f26622b143d75266f3cde83d9041e6a66619b7a"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "FaithfulRealization.atomGap",
+      "kind": "def",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb",
+      "kind": "def",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomGap_not",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomGap_sq",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb_pos",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb_pair_sum",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb_sum_swap",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb_log",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb_log_difference",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb_mul_swap",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomProb_sqrt_mul_swap",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.realDiagonal_isHermitian",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.realDiagonal_posDef",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.realDiagonal_mul",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.realDiagonal_add",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.realDiagonal_sub",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.log_realDiagonal",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicRho",
+      "kind": "def",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicSigma",
+      "kind": "def",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicRho_posDef",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicSigma_posDef",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicRho_log",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicSigma_log",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicRho_trace",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicSigma_trace",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_commute",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_sum",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_logDifference",
+      "kind": "lemma",
+      "source": "AtomicRealization.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicRho_sqrt",
+      "kind": "lemma",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomicSigma_sqrt",
+      "kind": "lemma",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.paired_diagonal_trace",
+      "kind": "lemma",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_logDifference_square",
+      "kind": "lemma",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_orderedLogSecond",
+      "kind": "lemma",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_affinity",
+      "kind": "theorem",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_logMoment",
+      "kind": "theorem",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_logFourthMoment",
+      "kind": "theorem",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.atomic_realization",
+      "kind": "theorem",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.exists_atomic_realization",
+      "kind": "theorem",
+      "source": "AtomicMoments.lean"
+    },
+    {
+      "name": "FaithfulRealization.exists_atomic_squared_realization",
+      "kind": "theorem",
+      "source": "AtomicMoments.lean"
+    }
+  ],
+  "declaration_count": 39,
+  "axioms": {
+    "FaithfulRealization.atomGap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomGap_not": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomGap_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb_pair_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb_sum_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb_log_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb_mul_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomProb_sqrt_mul_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.realDiagonal_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.realDiagonal_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.realDiagonal_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.realDiagonal_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.realDiagonal_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.log_realDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicSigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicRho_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicSigma_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicRho_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicSigma_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicRho_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicSigma_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_commute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_logDifference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicRho_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomicSigma_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.paired_diagonal_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_logDifference_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_orderedLogSecond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_affinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_logMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_logFourthMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.atomic_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.exists_atomic_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FaithfulRealization.exists_atomic_squared_realization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/EnvelopeAxiomAudit.olean": "153af84a11236c965d889a391e21effdcb0724a4e37adacfc139d793c1fb11af",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelope.olean": "4f5ebb76b35a394f21cedac8015699ce4a3036f2a904d93c3fed165c317a0498",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalEnvelopeSharpness.olean": "ef397c6ebcf998dc39f26126dd78d0d1b8b5c3d07aac257f55d8648e5f1663fb",
+    "/workspace/scratch/a99babef813e/work/thermal_envelope/build/lib/lean/ThermalMatrixEnvelope.olean": "5a94f68c24bf4f3f054a983df88de002f1150f5a055c602be850a91cd4c71ce8",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_complete/build/lib/lean/FourthMomentAxiomAudit.olean": "9c77e691fcef112d008a59785d4e2dc6ca48799971522fe41b5e75350195b9dc",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_complete/build/lib/lean/FourthMomentMatrix.olean": "997467a073368049e3529f16bea7efed0b3b42c43362212d12353e691e0aa3ef",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernel.olean": "6103d634c9fa886a70800a692d13b80bf633dbc51525c8798d370fa1bf5ca464",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelAudit.olean": "da6ed3bf04365b86efad67fd0aed12e472e2c7c5dbe380ce65a51e83f8231c6f",
+    "/workspace/scratch/a99babef813e/work/round8/fourth_kernel/verified/lib/lean/FourthKernelCurvature.olean": "d1abf11e4542a8e8b9132d369e0eb4ff9014c538ccdb3c78efd7710f36ee2e7e",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulAffinityAll.olean": "78c794447ebe6ed12a642e8701965046d58848e50243825cb4301253b41041a6",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulAxiomAudit.olean": "efbc89b6b10ff29d382d8723d435a859ee15854c88911ad668d91636884d3fc4",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulFourth.olean": "bd22a596a97bac44701656415d4edee15db5219e8b8a388fd98990c5a03976eb"
+  }
+}

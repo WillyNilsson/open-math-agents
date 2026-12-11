@@ -1,0 +1,257 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "ChernoffEntropy.lean": "b41cc22f20ff227a6c3a627a3bc0eb68350d630c298c67ff6cb0159d9fd1cae3",
+    "ChernoffScalar.lean": "88dac8454c2813761c1e8f27782f50635410cba0c8b2e01567bad49b23f7038b",
+    "ChernoffAxiomAudit.lean": "1bcfe54779562c25164db9b17a5d0b961276fb0be17c1f68f3612f7b75610a54"
+  },
+  "source_unchanged": true,
+  "source_manifest_sha256": "f6ecdb9b7b9f3b74d5be1f7caf1c8e62e7af34be256c3e0f8ee50d22bc53badb",
+  "verifier_sha256": "0e72a05c1d9f0aa397ed9ea3cfb319b9f61c291dc01192b3be04ffabba55093e",
+  "fresh_build": true,
+  "source_token_scan": true,
+  "no_source_folder_fallback": true,
+  "runs": [
+    {
+      "source": "ChernoffEntropy.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 5.644,
+      "log": "verified/logs/ChernoffEntropy.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "03337d62ed06815f71481e82626aae918b54839c5b58d282b05f97bf7cb72336"
+    },
+    {
+      "source": "ChernoffScalar.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 5.126,
+      "log": "verified/logs/ChernoffScalar.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "760f4087b5c60ad50d237802c3d9743ccecce9efdf8f432168a6bb0d33684fe3"
+    },
+    {
+      "source": "ChernoffAxiomAudit.lean",
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 4.234,
+      "log": "verified/logs/ChernoffAxiomAudit.log",
+      "log_sha256": "95184f67e0dd892f4210497834b64d0807b102ea3206d4f3627db25fbca36fc5",
+      "warnings": 0,
+      "olean_sha256": "54d4393658acfbcf1a98e0f986efbf7ae8c022b7303c5058866505fc1891c903"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "ChernoffScalar.curvature",
+      "kind": "def",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.hasDerivAt_curvature",
+      "kind": "lemma",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.curvature_nonneg",
+      "kind": "lemma",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.entropy",
+      "kind": "def",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.entropyDeriv",
+      "kind": "def",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.entropySecond",
+      "kind": "def",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.hasDerivAt_entropy",
+      "kind": "lemma",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.hasDerivAt_entropyDeriv",
+      "kind": "lemma",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.convexOn_entropy",
+      "kind": "theorem",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.entropy_half",
+      "kind": "lemma",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.entropy_pair_lower",
+      "kind": "theorem",
+      "source": "ChernoffEntropy.lean"
+    },
+    {
+      "name": "ChernoffScalar.endpointOverlap",
+      "kind": "def",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.exp_logMinimum_le",
+      "kind": "lemma",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.chernoff_numerator_bound",
+      "kind": "theorem",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.inv_cosh_mul_sinh",
+      "kind": "lemma",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.chernoff_endpoint_bound",
+      "kind": "theorem",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.endpointOverlap_zero",
+      "kind": "lemma",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.endpointOverlap_one",
+      "kind": "lemma",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.chernoff_endpoint_bound_closed",
+      "kind": "theorem",
+      "source": "ChernoffScalar.lean"
+    },
+    {
+      "name": "ChernoffScalar.endpointOverlap_half_zero",
+      "kind": "theorem",
+      "source": "ChernoffScalar.lean"
+    }
+  ],
+  "declaration_count": 20,
+  "axioms": {
+    "ChernoffScalar.curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.hasDerivAt_curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.curvature_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.entropy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.entropyDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.entropySecond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.hasDerivAt_entropy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.hasDerivAt_entropyDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.convexOn_entropy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.entropy_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.entropy_pair_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.endpointOverlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.exp_logMinimum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.chernoff_numerator_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.inv_cosh_mul_sinh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.chernoff_endpoint_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.endpointOverlap_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.endpointOverlap_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.chernoff_endpoint_bound_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChernoffScalar.endpointOverlap_half_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {}
+}

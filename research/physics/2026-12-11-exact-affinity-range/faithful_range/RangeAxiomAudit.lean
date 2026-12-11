@@ -1,0 +1,15 @@
+import FaithfulExactRange
+
+#print axioms FaithfulRange.faithful_spectral_law
+#print axioms FaithfulRange.faithful_affinity_strict_lower
+#print axioms FaithfulRange.faithful_affinity_zero_variance
+#print axioms FaithfulRange.faithful_affinity_zero_mean
+#print axioms FaithfulRange.faithful_affinity_upper
+#print axioms FaithfulRange.faithful_affinity_data_cases
+#print axioms FaithfulRange.FourDimensionalRealizable
+#print axioms FaithfulRange.FeasibleData
+#print axioms FaithfulRange.fourDimensional_of_two_atoms
+#print axioms FaithfulRange.fourDimensional_of_zero_variance
+#print axioms FaithfulRange.fourDimensional_of_between
+#print axioms FaithfulRange.fourDimensional_exact_range
+#print axioms FaithfulRange.faithful_pair_has_fourDimensional_realization

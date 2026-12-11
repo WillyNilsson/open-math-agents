@@ -1,0 +1,621 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "CenteredAffinity.lean": "7edc8c5308e025c4042bf56015fae8e2da9ffc1c6e2fcd76254e5f8e35f29529",
+    "CenteredAffinityMain.lean": "c07bebec7affe552dd776cff0a78f15746496bb9a334f8cef535453b7fdbcb68",
+    "GibbsCentered.lean": "e0b5313ecc72aaf500bee2f758e140241c33829eb827c37eb9e03df3f424fd7d",
+    "SpectralCentered.lean": "55896ca241948cbd1a9b7946e8073fe0b2bade93b84662d0f40fc0df26e2cf24",
+    "CenteredAxiomAudit.lean": "931ec402d39c92f8126af0df1e2c75dfcefc707d4ee8f60b0d362dd39e538592"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "CenteredAffinity.lean",
+      "exit_code": 0,
+      "seconds": 23.596,
+      "log": "logs/CenteredAffinity.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "c279a4052255e2c0aa2a19ae750f65e3500852be65f20d428d01108575496f30"
+    },
+    {
+      "source": "CenteredAffinityMain.lean",
+      "exit_code": 0,
+      "seconds": 8.544,
+      "log": "logs/CenteredAffinityMain.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "d13d339557ee4c886f5c9e82ea2003273cfcfea41ec62bc3fdef11fbb1f1abee"
+    },
+    {
+      "source": "GibbsCentered.lean",
+      "exit_code": 0,
+      "seconds": 5.541,
+      "log": "logs/GibbsCentered.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "f0084d625d5ce803ce09bedae1d7334e51beae5bd3bfa6a94f0fc56bc7688a10"
+    },
+    {
+      "source": "SpectralCentered.lean",
+      "exit_code": 0,
+      "seconds": 5.275,
+      "log": "logs/SpectralCentered.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "46b0ef8e1432aee4ebff8490f0524ec06709b953276c8b2cfd998d7152a309b9"
+    },
+    {
+      "source": "CenteredAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 6.156,
+      "log": "logs/CenteredAxiomAudit.log",
+      "log_sha256": "957602974a77087312735a52cf6386082cbab70044e03f09882a9eb1900fc215",
+      "warnings": 0,
+      "olean_sha256": "0d09865f6f7584c060c4e7f6cbee9a66abe41c666d4438628fbcf0b046f55573"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "CenteredAffinity.duplicateHom",
+      "kind": "def",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.duplicateHom_injective",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.norm_twoBlock_self",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.exp_complex_identity",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.exp_real_identity",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.exp_add_real_identity",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.centeredLog",
+      "kind": "def",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.centeredLog_isHermitian",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian",
+      "kind": "def",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_isHermitian",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_exp",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_half_exp",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_partition",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_halfGibbs",
+      "kind": "theorem",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_commutator",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weighted_commutator_star_mul",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_commutator_norm",
+      "kind": "lemma",
+      "source": "CenteredAffinity.lean"
+    },
+    {
+      "name": "CenteredAffinity.scalar_weight_product",
+      "kind": "lemma",
+      "source": "CenteredAffinityMain.lean"
+    },
+    {
+      "name": "CenteredAffinity.weighted_swap_product",
+      "kind": "lemma",
+      "source": "CenteredAffinityMain.lean"
+    },
+    {
+      "name": "CenteredAffinity.inverse_sqrt_square",
+      "kind": "lemma",
+      "source": "CenteredAffinityMain.lean"
+    },
+    {
+      "name": "CenteredAffinity.weightedLogHamiltonian_overlap",
+      "kind": "theorem",
+      "source": "CenteredAffinityMain.lean"
+    },
+    {
+      "name": "CenteredAffinity.faithful_affinity_centered_norm_bound_nonempty",
+      "kind": "theorem",
+      "source": "CenteredAffinityMain.lean"
+    },
+    {
+      "name": "CenteredAffinity.faithful_affinity_centered_norm_bound",
+      "kind": "theorem",
+      "source": "CenteredAffinityMain.lean"
+    },
+    {
+      "name": "CenteredAffinity.faithful_affinity_centered_sech_bound",
+      "kind": "theorem",
+      "source": "CenteredAffinityMain.lean"
+    },
+    {
+      "name": "CenteredAffinity.matrix_exp_isUnit",
+      "kind": "lemma",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbsLog",
+      "kind": "def",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbsLog_isHermitian",
+      "kind": "lemma",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.matrixGibbsDensity_eq_exp_gibbsLog",
+      "kind": "lemma",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.matrixGibbsDensity_log",
+      "kind": "lemma",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.matrixGibbsDensity_posDef",
+      "kind": "lemma",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.normalizationShift",
+      "kind": "def",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbs_centeredLog",
+      "kind": "lemma",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbs_centeredLog_norm",
+      "kind": "lemma",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbs_centered_ratio_bound",
+      "kind": "theorem",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbs_centered_norm_bound",
+      "kind": "theorem",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbs_difference_norm_bound",
+      "kind": "theorem",
+      "source": "GibbsCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralMin",
+      "kind": "def",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralMax",
+      "kind": "def",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralCenter",
+      "kind": "def",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralWidth",
+      "kind": "def",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralMin_le_eigenvalue",
+      "kind": "lemma",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.eigenvalue_le_spectralMax",
+      "kind": "lemma",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralMin_le_spectralMax",
+      "kind": "lemma",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralWidth_nonneg",
+      "kind": "lemma",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectrum_bounds",
+      "kind": "lemma",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.spectralMax_mem_spectrum",
+      "kind": "lemma",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.cfc_sub_scalar",
+      "kind": "lemma",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.norm_sub_spectralCenter",
+      "kind": "theorem",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.faithful_affinity_spectral_ratio_bound",
+      "kind": "theorem",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.faithful_affinity_spectral_width_bound",
+      "kind": "theorem",
+      "source": "SpectralCentered.lean"
+    },
+    {
+      "name": "CenteredAffinity.gibbs_spectral_width_bound",
+      "kind": "theorem",
+      "source": "SpectralCentered.lean"
+    }
+  ],
+  "declaration_count": 51,
+  "axioms": {
+    "CenteredAffinity.duplicateHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.duplicateHom_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.norm_twoBlock_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.exp_complex_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.exp_real_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.exp_add_real_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.centeredLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.centeredLog_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_half_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_halfGibbs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weighted_commutator_star_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_commutator_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.scalar_weight_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weighted_swap_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.inverse_sqrt_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.weightedLogHamiltonian_overlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.faithful_affinity_centered_norm_bound_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.faithful_affinity_centered_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.faithful_affinity_centered_sech_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.matrix_exp_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbsLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbsLog_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.matrixGibbsDensity_eq_exp_gibbsLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.matrixGibbsDensity_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.matrixGibbsDensity_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.normalizationShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbs_centeredLog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbs_centeredLog_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbs_centered_ratio_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbs_centered_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbs_difference_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralMin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralMax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralCenter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralWidth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralMin_le_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.eigenvalue_le_spectralMax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralMin_le_spectralMax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralWidth_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectrum_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.spectralMax_mem_spectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.cfc_sub_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.norm_sub_spectralCenter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.faithful_affinity_spectral_ratio_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.faithful_affinity_spectral_width_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CenteredAffinity.gibbs_spectral_width_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/AssemblyBridge.olean": "e7f743c616bd351767716e6223dcb6235652c55a7f9a79a2545ead116606ed12",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ChainPadding.olean": "85b5d1df5d16baea6eb0ae15c4730e91c72e037a93e3ae46b240065d48a91a3f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/CollectiveDensity.olean": "2bd19d13efac2bb3858c9ded06d798ffb99bc0031260031db0125261db3278c2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityCAR.olean": "83d8ff3bf789bf044945bda84221af99ac5dda67e2f7858909466a24609b26d0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityDynamics.olean": "277c4827c558305117ebb2cc4b754cf8c7a1a552443477fd0abc50ac79eaf17a",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/EngineeredChain.olean": "aeef6e8659feab2b1986a53e7afa08167d7b3e034a63654149233f84aead60c0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ExplicitWindow.olean": "a8e59a50d8fbcec5144b848645849b4140db88151c028fba95963920f1b38dda",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FiniteDegreeBound.olean": "32a4df4d35ada86317b4a0816c03d4a0c772d071c50cc8a74e9532dd501d8a43",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FullChainWindow.olean": "c5db2554f53436bf0e76c49149eb8351018c4833ecd7bca951a8a570c0e1e483",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/GrowthWindow.olean": "c971b5a476d6fb092ec7b276807e2d86d1d5dfe3e032b4ca42e7ff9f23a88dd6",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MajoranaAlgebra.olean": "9a7f64f800757e7426d935f6ddc3996fa955e2566dafaa9abb1e64686343d634",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MatrixCore.olean": "99c5e30a89e4fd11c8e5c6258dead5074f726fd00a10dd127b86afeb032266bb",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OneParticleTransfer.olean": "7d09ee3f67a98d8805adccea25a43e4216f7cc88a22c293561872f73071120d8",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OrthogonalSource.olean": "2ddc10b98afb9433fbfc9fea3127d177b715920275db12a81603d4ab444e3158",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ParityGibbs.olean": "4a577109ebc5f76e0d917b37cfe54c87fc7c3316e438c4f076a32e75f0f26b3e",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/PrerequisiteAxiomAudit.olean": "7fd8428f0ae92d21dbe16d02c0062cc9fd909601faae9e08ec8accc4c4c5e3b2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QuadratureStrengthening.olean": "8a0feab35708e03aa815e07566c262ef476670ed8cda7bcca3a2bc5d2e329808",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QubitConfiguration.olean": "13f649bf74477caa7ca9dc7d98ceda5041c5c11525d43051ce5f4636a1e988d1",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ReindexGibbs.olean": "b68d9b2c644da51bbef4c0845799358f2ae5b8a2b279fb325e4f9ab9934c257f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ScalarWindow.olean": "6453ead2b17fa6cd2b5bf004e910ee70d22d50cbcb893403e638144118061099",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinDynamics.olean": "8dbdc416f6abe0db46d0d158994218f9154131708ef116fcdd2fdc17e36329c3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinNorms.olean": "55f71d3dc2f6e8e09d6136c6fd7fcbafb0807455fc27ddd578f57dd7198f312d",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinTransfer.olean": "ee2340ecb555fcce7ef67f1f1fbfc4c8cb989f80b3fe0569287c403e6c5c5ee3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/StaticQuadraticDynamics.olean": "693efa02b1cc94f9d3ecff26bfc5ddf6b489662d9760eb4c691107c24a7f3d55",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TransferWindow.olean": "5b3db01ab970350b9f41885a453bc22cf4c19ececcfb1fb1d6d2e1ec919cf916",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/WeightedTransferODE.olean": "372dcc77025a8964d0b62c5def12ab89b8fe75d76e8025a1e086e22444ca3340",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulAffinityAll.olean": "78c794447ebe6ed12a642e8701965046d58848e50243825cb4301253b41041a6",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulAxiomAudit.olean": "efbc89b6b10ff29d382d8723d435a859ee15854c88911ad668d91636884d3fc4",
+    "/workspace/scratch/a99babef813e/work/round8/faithful_states/build/lib/lean/FaithfulFourth.olean": "bd22a596a97bac44701656415d4edee15db5219e8b8a388fd98990c5a03976eb"
+  }
+}
