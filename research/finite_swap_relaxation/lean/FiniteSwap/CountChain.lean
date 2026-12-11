@@ -200,10 +200,10 @@ theorem killedWalk_poisson (N j : ℕ) (epsilon : ℝ)
         rw [hz] at hf ⊢
         have hd : (N : ℝ) - killedLifetime N epsilon 1 =
             -((N : ℝ) - 1) / epsilon := by
-          simpa only [Nat.zero_add, Nat.cast_zero, sub_zero, neg_sub, neg_div] using
+          rw [neg_div]
+          simpa only [Nat.zero_add, Nat.cast_zero, sub_zero, neg_sub] using
             congrArg (fun x : ℝ => -x) hf
         rw [hd]
-        simp only [ite_true]
         field_simp [he]
         <;> ring
       · have hn : N = 1 := by omega
@@ -220,7 +220,8 @@ theorem killedWalk_poisson (N j : ℕ) (epsilon : ℝ)
         have hd : killedLifetime N epsilon (j + 1) -
             killedLifetime N epsilon (j + 1 + 1) =
               -((N : ℝ) - ((j + 1 : ℕ) : ℝ) - 1) / epsilon := by
-          simpa only [neg_sub, neg_div] using congrArg (fun x : ℝ => -x) hf
+          rw [neg_div]
+          simpa only [neg_sub] using congrArg (fun x : ℝ => -x) hf
         rw [hd]
         push_cast
         field_simp [he]
