@@ -1,4 +1,28 @@
-⚠ [9047/9051] Built FiniteSwap.CountChain (4.9s)
+⚠ [9047/9051] Built FiniteSwap.WeightedRow (5.7s)
+warning: FiniteSwap/WeightedRow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteSwap/WeightedRow.lean:117:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: FiniteSwap/WeightedRow.lean:130:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/WeightedRow.lean:130:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/WeightedRow.lean:138:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/WeightedRow.lean:138:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/WeightedRow.lean:138:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9048/9051] Built FiniteSwap.CountChain (6.8s)
 warning: FiniteSwap/CountChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: FiniteSwap/CountChain.lean:78:12: This simp argument is unused:
   h
@@ -85,31 +109,7 @@ Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus fa
 warning: FiniteSwap/CountChain.lean:273:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9048/9051] Built FiniteSwap.WeightedRow (5.1s)
-warning: FiniteSwap/WeightedRow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-warning: FiniteSwap/WeightedRow.lean:117:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
-If you'd rather continue using `push_neg` in your project, you can implement it as follows:
-```
-open Lean.Parser.Tactic in
-macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
-  `(tactic| push $cfg:optConfig Not $[$loc]?)
-```
-warning: FiniteSwap/WeightedRow.lean:130:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
-
-Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-warning: FiniteSwap/WeightedRow.lean:130:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: FiniteSwap/WeightedRow.lean:138:6: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: FiniteSwap/WeightedRow.lean:138:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-warning: FiniteSwap/WeightedRow.lean:138:6: Unused tactic linter: `ring` does nothing.
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [9049/9051] Built FiniteSwap.LocalComparison (5.4s)
+⚠ [9049/9051] Built FiniteSwap.LocalComparison (7.4s)
 warning: FiniteSwap/LocalComparison.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: FiniteSwap/LocalComparison.lean:66:8: this tactic is never executed
 
@@ -129,5 +129,5 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: FiniteSwap/LocalComparison.lean:117:14: Unused tactic linter: `ring` does nothing.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-✔ [9050/9051] Built FiniteSwap (2.9s)
+✔ [9050/9051] Built FiniteSwap (3.4s)
 Build completed successfully (9051 jobs).

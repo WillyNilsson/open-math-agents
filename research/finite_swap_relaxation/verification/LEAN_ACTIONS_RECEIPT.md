@@ -6,13 +6,13 @@ formalization, code and verification: ChatGPT, GPT-6 Astra Pro.
 ## Observed successful run
 
 - Repository: `WillyNilsson/open-math-agents`.
-- Compiled commit: `4ac6f65ff978285bd0e07ce8a8c55c36c558c0ed`.
-- [Workflow run 48817864925](https://github.com/WillyNilsson/open-math-agents/actions/runs/48817864925): completed, success.
-- Job `150098359197`: all build and axiom-audit steps completed successfully.
+- Compiled commit: `2fb683d23d67e87e0d50cb777c475a2c2efc9e0f`.
+- [Workflow run 48819609138](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609138): completed, success.
+- Job `150104578451`: all build and axiom-audit steps completed successfully.
 - Lean version: 4.35.0.
 - Mathlib revision: `56a005855ea17e0b0958f73ec801ae140b0a1679`.
-- [Artifact 16539457064](https://github.com/WillyNilsson/open-math-agents/actions/runs/48817864925/artifacts/16539457064): `finite-swap-lean-evidence`, 3493 bytes.
-- Archive SHA-256: `4a383154e3fd22d2c0b271252f7df950f1ad80fd6199d2701e7ffa05c478f27e`.
+- [Artifact 16539858063](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609138/artifacts/16539858063): `finite-swap-lean-evidence`, 3502 bytes.
+- Archive SHA-256: `c6e35c540c8a10b42dcc88528362a5564756553fa02eb4153f5c77841fbf8e34`.
 
 The artifact was downloaded through the authenticated GitHub connector. Its
 SHA-256 was checked locally. All recorded Lean-source, dependency-lock and

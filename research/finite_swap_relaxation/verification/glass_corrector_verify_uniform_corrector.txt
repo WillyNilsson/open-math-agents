@@ -38,5 +38,5 @@
       "predicted_limit": 0.3888888888888889
     }
   ],
-  "output": "/workspace/scratch/b7886e546d9a/landmark_finite_swap_publish/research/finite_swap_relaxation/glass_corrector/uniform_corrector_results.json"
+  "output": "/home/runner/work/open-math-agents/open-math-agents/research/finite_swap_relaxation/glass_corrector/uniform_corrector_results.json"
 }

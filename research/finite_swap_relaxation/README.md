@@ -22,10 +22,13 @@ physical glass-transition landmark PC-911.
 The work is published in [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
 The [Lean verification receipt](verification/LEAN_ACTIONS_RECEIPT.md) identifies
 the compiled commit, toolchain, audited declarations and downloaded artifact.
-The retained [earlier numerical receipt](verification/GITHUB_ACTIONS_RECEIPT.md)
-records the preceding five-check package. The new joint checker and the
-six-check integrated runner are described below; their current CI status
-must be read from the latest workflow receipt.
+Both workflows passed at the same integrated source commit: all six research
+programs in [run 48819609226](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609226)
+and all 33 Lean declarations in [run 48819609138](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609138).
+The [integrated receipt](verification/JOINT_ACTIONS_RECEIPT.md) records the
+exact commit, downloaded artifacts, source hashes and retained CI outputs.
+The [earlier numerical receipt](verification/GITHUB_ACTIONS_RECEIPT.md)
+remains as historical evidence of the preceding five-check package.
 
 ## Model and observables
 
@@ -191,9 +194,9 @@ results are proved in the [joint-error note](joint_limit/SHARP_JOINT_FAST_SWAP_E
 ## 4. What Lean verifies
 
 The toolchain is Lean 4.35.0, with mathlib and its transitive revisions pinned.
-[Run 48817864925](https://github.com/WillyNilsson/open-math-agents/actions/runs/48817864925)
+[Run 48819609138](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609138)
 compiled every module and audited all 33 public theorem and lemma
-declarations at commit `4ac6f65ff978285bd0e07ce8a8c55c36c558c0ed`.
+declarations at commit `2fb683d23d67e87e0d50cb777c475a2c2efc9e0f`.
 
 | Module | Declarations | Formal content |
 |---|---:|---|

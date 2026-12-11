@@ -41,8 +41,8 @@ Lean's axiom printer, and accepts only `propext`, `Classical.choice`, and
 `Quot.sound`. It records the theorem list and source hashes.
 
 **Verified:** all 33 declarations compiled and passed the exhaustive axiom
-audit in [GitHub Actions run 48817864925](https://github.com/WillyNilsson/open-math-agents/actions/runs/48817864925)
-at commit `4ac6f65ff978285bd0e07ce8a8c55c36c558c0ed`. The downloaded artifact's
+audit in [GitHub Actions run 48819609138](https://github.com/WillyNilsson/open-math-agents/actions/runs/48819609138)
+at commit `2fb683d23d67e87e0d50cb777c475a2c2efc9e0f`. The downloaded artifact's
 SHA-256 was checked and every recorded Lean source hash was compared with
 this package. The breakdown is 8 local-comparison declarations, 7 weighted-row
 declarations, and 18 count-chain declarations.

@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "generated_at_utc": "2026-12-11T15:19:51.965680+00:00",
-  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
-  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "generated_at_utc": "2026-12-11T15:59:12.127785+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "dependencies": {
     "numpy": "2.3.5",
     "scipy": "1.17.0",
@@ -15,7 +15,7 @@
       "arguments": [],
       "source_sha256": "c3fd407d5960962d253371ef3e638e8bde1886cb3a2bca7ec52a3f88e66edc8c",
       "exit_code": 0,
-      "elapsed_seconds": 0.7224649380004848,
+      "elapsed_seconds": 0.6497045250000042,
       "log": "verification/glass_fast_limit_verify_fast_swap.txt",
       "log_sha256": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409"
     },
@@ -24,7 +24,7 @@
       "arguments": [],
       "source_sha256": "ba15e7fe0525213f66dbab2d67ff00d9e79cd1d99b23236e5e701e2b703294e2",
       "exit_code": 0,
-      "elapsed_seconds": 1.821152966000227,
+      "elapsed_seconds": 1.9031217670000018,
       "log": "verification/glass_uniform_verify_uniform_gap.txt",
       "log_sha256": "3675baee8a1b8bec88e065a98fe4f407adf6e81c2663e1b9528b5e7a99b9aee8"
     },
@@ -33,7 +33,7 @@
       "arguments": [],
       "source_sha256": "39bd9ef6dda8871726b2d0f80ef7520e369618cbdb62433f2e0bf73f163ac8a2",
       "exit_code": 0,
-      "elapsed_seconds": 0.16679073900013464,
+      "elapsed_seconds": 0.18473114200000396,
       "log": "verification/glass_numerics_verify_empty_interval_witness.txt",
       "log_sha256": "bd631dcade1d03e1efb2bd91f6f4abd7f8276f0b1d12bc644704ac955f249b97"
     },
@@ -42,9 +42,9 @@
       "arguments": [],
       "source_sha256": "819c44cd7234a27e6e0bf5b579c9a964abef2c049fa8845445cc761e622dbe02",
       "exit_code": 0,
-      "elapsed_seconds": 2.051577135000116,
+      "elapsed_seconds": 1.9745663580000041,
       "log": "verification/glass_corrector_verify_uniform_corrector.txt",
-      "log_sha256": "793d9da196a1dcf2f508ba009c46d80377bfef9c92a7b30417fed509079161b7"
+      "log_sha256": "e57b48154e76421800a545baff7ca9fabc162d0a16b8227a15d71cfe581967da"
     },
     {
       "script": "glass_numerics/explore_finite_swaps.py",
@@ -53,18 +53,28 @@
       ],
       "source_sha256": "0b24f2cbc67d4246cca2f67a02fee9f310f2171121d514de790e1b64e19f6e53",
       "exit_code": 0,
-      "elapsed_seconds": 8.150569230998371,
+      "elapsed_seconds": 6.145820424,
       "log": "verification/glass_numerics_explore_finite_swaps.txt",
-      "log_sha256": "a7f887c91810c1bd53c4e100cc48bd47720cde861c891e610998e2e9d84c7dbe"
+      "log_sha256": "668ff6ea98becc592d3735e33caed8dfba2a493670fee49ac3f89b8a91f688a1"
+    },
+    {
+      "script": "joint_limit/verify_joint_crossover.py",
+      "arguments": [],
+      "source_sha256": "de4cdf073e810dd72c1da973bf4846f29c563b21cfd0d7d14119df8a4ea36463",
+      "exit_code": 0,
+      "elapsed_seconds": 1.3216492570000042,
+      "log": "verification/joint_limit_verify_joint_crossover.txt",
+      "log_sha256": "4d778f50e8adeefed1692f43fd7d8ad9e0a8d0a538a4d097d0db5f52e826a720"
     }
   ],
   "result_sha256": {
     "glass_fast_limit/fast_swap_results.json": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da",
     "glass_uniform/uniform_gap_results.json": "90ac798b43f24fd1abc46e1c623fddda0688c2bbfac1a22e4e46802af4c88347",
+    "glass_numerics/finite_swap_numerics.json": "6a66fb3d3e17e2e4ea07cc89958917dfc24aebdce1fc1948861148606efdf61c",
     "glass_numerics/empty_interval_witness_results.json": "cca5ecc3e37afa7ea6d21e16a7cbb92fab295718bdb3eb0d9c2f96f8cbab3691",
-    "glass_numerics/finite_swap_numerics.json": "c469a8bf419ab0b4eb5d9ef1220ad54017a905fbe62b8efa3d0bd011e0a8c025",
-    "glass_corrector/uniform_corrector_results.json": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee"
+    "glass_corrector/uniform_corrector_results.json": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee",
+    "joint_limit/joint_crossover_results.json": "1b74697b9e3cfdc445ce70aab6f2ac82b9bdd0f3b5cbfabcff40cc43bdc36a6a"
   },
-  "scope": "Five reproducibility checks for explicit stochastic-model theorems, including exact algebra and separate floating diagnostics. No physical glass landmark completion.",
-  "formal_proof_assistant": "Not used for these written proofs."
+  "scope": "Six reproducibility checks for explicit stochastic-model theorems, including exact algebra and separate floating diagnostics. No physical glass landmark completion.",
+  "formal_proof_assistant": "Separate Lean build and axiom audit verifies 33 supporting theorems; see lean/README.md and verification/LEAN_ACTIONS_RECEIPT.md. The complete stochastic proofs remain written proofs."
 }

@@ -1,6 +1,6 @@
 {
-  "commit": "4ac6f65ff978285bd0e07ce8a8c55c36c558c0ed",
-  "run_id": "48817864925",
+  "commit": "2fb683d23d67e87e0d50cb777c475a2c2efc9e0f",
+  "run_id": "48819609138",
   "status": "compiled_and_axiom_audited",
   "scope": "Concrete local quadratic-form comparison, finite real-matrix weighted eigenvalue bound, exact count-generator and killed-walk Poisson identities. The entire graph spectral gap, stochastic IAT identification and uniform corrector proof are not yet formalized.",
   "audited_theorems": {

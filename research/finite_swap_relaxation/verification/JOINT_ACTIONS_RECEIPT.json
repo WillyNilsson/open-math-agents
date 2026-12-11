@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "research/finite-swap-glass-20261211",
+  "tested_commit": "2fb683d23d67e87e0d50cb777c475a2c2efc9e0f",
+  "research_workflow": {
+    "run_id": 48819609226,
+    "job_id": 150104570670,
+    "conclusion": "success",
+    "programs": 6,
+    "artifact_id": 16541205612,
+    "artifact_bytes": 34321,
+    "artifact_sha256": "9d59fe84f554a775e8f63faa19282b3c3d55490b5a7c7d1abadbce1bb4fdfa46"
+  },
+  "lean_workflow": {
+    "run_id": 48819609138,
+    "job_id": 150104578451,
+    "conclusion": "success",
+    "audited_theorems": 33,
+    "artifact_id": 16539858063,
+    "artifact_bytes": 3502,
+    "artifact_sha256": "c6e35c540c8a10b42dcc88528362a5564756553fa02eb4153f5c77841fbf8e34"
+  },
+  "both_artifacts_downloaded_and_digest_checked": true,
+  "research_source_log_and_result_hashes_checked": true,
+  "lean_recorded_source_hashes_checked": true,
+  "scope": "Complete written model proofs supported by exact finite checks; 33 supporting Lean declarations compiled and axiom-audited. Full stochastic-model formalization and novelty are not certified.",
+  "tested_code_and_configuration_sha256": {
+    ".github/workflows/finite-swap-lean.yml": "67b226e737016819d4d44723153234b72ce79af8b26aaed622c3f2fcba86f68b",
+    ".github/workflows/finite-swap-relaxation.yml": "e480173cbc7b9137fd58f6b4a562cdd0c25b31b40b5f576ec999b6a587ef8ead",
+    "research/finite_swap_relaxation/glass_corrector/verify_uniform_corrector.py": "819c44cd7234a27e6e0bf5b579c9a964abef2c049fa8845445cc761e622dbe02",
+    "research/finite_swap_relaxation/glass_fast_limit/verify_fast_swap.py": "c3fd407d5960962d253371ef3e638e8bde1886cb3a2bca7ec52a3f88e66edc8c",
+    "research/finite_swap_relaxation/glass_numerics/explore_finite_swaps.py": "0b24f2cbc67d4246cca2f67a02fee9f310f2171121d514de790e1b64e19f6e53",
+    "research/finite_swap_relaxation/glass_numerics/plot_finite_swap_results.py": "5c092a48b27d04f8afed2e558d9c492fbeacf63a1bddc0a94dad39c01ac1f075",
+    "research/finite_swap_relaxation/glass_numerics/verify_empty_interval_witness.py": "39bd9ef6dda8871726b2d0f80ef7520e369618cbdb62433f2e0bf73f163ac8a2",
+    "research/finite_swap_relaxation/glass_uniform/verify_uniform_gap.py": "ba15e7fe0525213f66dbab2d67ff00d9e79cd1d99b23236e5e701e2b703294e2",
+    "research/finite_swap_relaxation/joint_limit/verify_joint_crossover.py": "de4cdf073e810dd72c1da973bf4846f29c563b21cfd0d7d14119df8a4ea36463",
+    "research/finite_swap_relaxation/lean/FiniteSwap/CountChain.lean": "f39751ef986fd1aaaf2f7ddb928384b21e20cdf25e7f99d17ea89ef35c057fce",
+    "research/finite_swap_relaxation/lean/FiniteSwap/LocalComparison.lean": "2189af8450f1cdee988755c16dae535bde268a9d350335762959566cf638dede",
+    "research/finite_swap_relaxation/lean/FiniteSwap/WeightedRow.lean": "e4dd833e02fbc93e43a6b78a2c8eb8dc4c6fa0b8d0ac73911a8177e187aeb94a",
+    "research/finite_swap_relaxation/lean/FiniteSwap.lean": "b46d45d1b8ac98b7390488864d06a9d2cb0097cc659906aade046633be17a827",
+    "research/finite_swap_relaxation/lean/audit_lean.py": "48bf2c63d228defabec2dc32d72428c83eb397fd39f2a5d4cf0364216ade539f",
+    "research/finite_swap_relaxation/lean/lake-manifest.json": "8b083f5e0a2241913cf5d366cd235304c4cd1fd05bd00890b57636b623dd5a1f",
+    "research/finite_swap_relaxation/lean/lakefile.toml": "4a2d3987e113ff2ad3446b25edba1173df13550428861709c5a163671bd1078b",
+    "research/finite_swap_relaxation/lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "research/finite_swap_relaxation/requirements.txt": "68a798d14ab7ceac5f914897b07fd7053ddfd40acabcd6c79e6ba7677e874b13",
+    "research/finite_swap_relaxation/run_all.py": "db3d367c1023f0c3adc9ef32c56700f476d96be0b99115cee4610fb00fca0fad"
+  }
+}
