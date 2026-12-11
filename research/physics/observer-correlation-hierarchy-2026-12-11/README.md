@@ -32,3 +32,7 @@ The scripts write JSON diagnostics to evidence/. They use finite configuration s
 - The primitive-root finite Fourier sum, elementary Pauli algebra, and finite-dimensional reachable-space argument are standard. The combination and particular exact thresholds require focused comparison with the literature.
 
 No Physics Commons issue is claimed here: the current public index includes PC-3079 (late-time autocorrelation envelopes), PC-3084 (thermal chaos bound), PC-3654 (dual-unitary circuit correlations) and PC-1416 (computational barriers), but these finite Ising/selector results do not settle their exact general claims. We do not submit an unrelated result under those numbers.
+
+## Sharp thermal extension
+
+[OPTIMAL_THERMAL_CONTRAST.md](OPTIMAL_THERMAL_CONTRAST.md) gives the matching exact optimum 2u^(N−m)(1−u^(2m))/(1−u^(2N)) at every even order m≤N, where u=|tanh(beta g)|. Odd words have zero contrast; even orders ≥N attain two. The independent enumeration script `scripts/optimal_thermal_contrast.py` passed 231 comparisons. The full physical formalization remains incomplete at this snapshot.
