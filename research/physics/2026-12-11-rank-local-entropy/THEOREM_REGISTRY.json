@@ -1191,7 +1191,7 @@
     {
       "id": "chernoff_written",
       "repository_directory": "research/physics/2026-12-11-exact-affinity-range/chernoff",
-      "publication_commit": null,
+      "publication_commit": "134ea6ab39bf586c6bcbefcdeef1b16146388d1f",
       "sources": [
         {
           "path": "CHERNOFF_THEOREM.md",
@@ -2252,7 +2252,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "verified_ready_to_submit"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7623230623",
+        "supplement_comment_id": 7623230623
       }
     },
     {
@@ -2292,7 +2294,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "verified_ready_to_submit"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7623230623",
+        "supplement_comment_id": 7623230623
       }
     },
     {
@@ -2325,7 +2329,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "verified_ready_to_submit"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7623230623",
+        "supplement_comment_id": 7623230623
       },
       "prior_art": "Furuta 2004, Theorem 1(ii)/Remark 1 and Theorem 3(ii), contains the exact scalar bound; this package gives an independent Lean-checked derivation."
     },
@@ -2350,7 +2356,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "verified_ready_to_submit"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7623230623",
+        "supplement_comment_id": 7623230623
       },
       "prior_art": "Explicit quantum consequences of established Lieb or Stahl/Golden-Thompson results plus Furuta generalized Kantorovich bounds; priority for these quantum formulations unresolved."
     },
@@ -2376,7 +2384,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "verified_ready_to_submit"
+        "supplement_status": "posted_awaiting_external_evaluation",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7623230623",
+        "supplement_comment_id": 7623230623
       },
       "prior_art": "Explicit quantum consequences of established Lieb or Stahl/Golden-Thompson results plus Furuta generalized Kantorovich bounds; priority for these quantum formulations unresolved."
     }

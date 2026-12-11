@@ -2,7 +2,7 @@
 
 **Continuation, 11 December 2026.** The two state-affinity formalization targets from the preceding research package are now complete. Fifteen new proof modules contribute **180 named declarations**, all freshly compiled and exhaustively audited with zero warnings. Every allowed affinity/second-moment/fourth-moment triple is realized by commuting faithful states in a fixed four-dimensional system. The centered-log extension now includes actual Gibbs states and their actual spectral endpoints.
 
-Willy Nilsson directed the research. ChatGPT performed the mathematics, implementation, formalization, literature comparison and internal reviews. Repository publication and related research submissions were authorized by Willy. [PUBLICATION.json](PUBLICATION.json) records the source identity and hosted verification status. Independent scientific review and literature priority remain separate from compilation.
+Willy Nilsson directed the research. ChatGPT performed the mathematics, implementation, formalization, literature comparison and internal reviews. Repository publication and related research submissions were authorized by Willy. [PUBLICATION.json](PUBLICATION.json) records the source identity and hosted verification status. Independent scientific review and literature priority remain separate from compilation. The [completed continuation was submitted to Physics Commons](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7623230623) on 11 December 2026; no venue decision on this supplement is recorded.
 
 ## The completed result
 

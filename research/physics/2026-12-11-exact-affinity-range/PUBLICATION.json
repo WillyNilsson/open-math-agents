@@ -16,7 +16,7 @@
   "aggregate_stages": 20,
   "aggregate_frozen_files": 133,
   "hosted_status": "passed",
-  "supplement_status": "verified_ready_to_submit",
+  "supplement_status": "posted_awaiting_external_evaluation",
   "expert_review": "not_reported",
   "novelty_review": "not_established",
   "credit": {
@@ -35,5 +35,10 @@
   "compiler_warning_scope": "all new Lean modules and audits; excludes unrelated Actions platform notices",
   "scalar_prior_art": "Furuta 2004, Theorem 1(ii)/Remark 1 and Theorem 3(ii)",
   "quantum_priority": "unresolved; statements derived explicitly from established theorems",
-  "documentation_note": "Subsequent documentation records contain the exact Furuta attribution and hosted evidence; the compiled proof source is identified separately by source_commit."
+  "documentation_note": "Subsequent documentation records contain the exact Furuta attribution and hosted evidence; the compiled proof source is identified separately by source_commit.",
+  "documentation_commit": "134ea6ab39bf586c6bcbefcdeef1b16146388d1f",
+  "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7623230623",
+  "supplement_comment_id": 7623230623,
+  "supplement_created_at": "2026-12-11T14:14:39Z",
+  "supplement_readback_matches": true
 }
