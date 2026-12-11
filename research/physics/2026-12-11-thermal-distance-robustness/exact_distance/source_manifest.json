@@ -1,0 +1,10 @@
+{
+  "source_sha256": {
+    "TraceSeparation.lean": "6a5af34196568404a40d140bf37f2aa33cb9d859a20a4689beb18950748a0b96",
+    "MajoranaSeparation.lean": "d64484027c76f292ca0a84180131027a82a50f87bac9016636e5591fd8f494ef",
+    "LowDegreeSeparation.lean": "ffb5fb1deb41da4a4c31f343c1fcaaffb6474d95a64f31ce85caada1021bb0ad",
+    "StaticExactDistance.lean": "bf2f378bcd02e04bd4f2deecc255a49d9211e61bc71eea15fa78afdef25a33b7",
+    "StaticRobustDistance.lean": "4358441ad3453b1ab1cd888ff258b50bc0d07282481aeeafb7f847346f5377fd"
+  },
+  "verifier_sha256": "96131f85a22a71d2adea88c8395c1cad0d1e9d01c3998a0896a68688fb18902f"
+}

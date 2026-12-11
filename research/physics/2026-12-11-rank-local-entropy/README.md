@@ -21,12 +21,14 @@ All three earlier Commons submissions have now passed their original checkers:
 | Target | External result | Exact scope |
 |---|---|---|
 | [PC-3084](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493) | Valid, A/L3, score 1 | The registered all-size `thermalChaosCounterexample`, with byte-identical private assembly and exact registered definitions |
-| [PC-253](https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241) | Valid, A/L3, score 4, improves record | Exact minimum syndrome barrier 4 in the specified finite fifteen-bit model |
-| [PC-252](https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616900268) | Valid, A/L3, score 328861, improves record | The submitted finite 27-qubit spectral enclosure [0.327593J, 0.328861J] |
+| [PC-253](https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241) | Accepted by Commons as **Checker-accepted**, A/L3, score 4 | Exact minimum syndrome barrier 4 in the specified finite fifteen-bit model |
+| [PC-252](https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616900268) | Accepted by Commons as **Checker-accepted**, A/L3, score 328861 | The submitted finite 27-qubit spectral enclosure [0.327593J, 0.328861J] |
 
-The venue identifies independent rechecking, literature comparison and expert
-review as subsequent stages. Checker acceptance does not itself settle those
-stages. The finite memory milestones do not establish asymptotic thermal
+The venue subsequently reported completed literature and reproduction checks
+for all three submissions. PC-252 and PC-253 received a final venue decision
+with status **Checker-accepted**; PC-3084 awaits the maintainer decision.
+These precise statuses do not imply a separately reported expert endorsement.
+[Current venue evidence](evidence/venue_status_2026-12-11.json). The finite memory milestones do not establish asymptotic thermal
 self-correction. The PC-3084 result concerns its precise registered
 small-signal exponential-window condition.
 
@@ -209,8 +211,10 @@ contain no admitted proofs, newly introduced axioms or `native_decide`.
 The [reproduction guide](REPRODUCE.md) supplies one aggregate command.
 The [earlier-package Actions evidence](evidence/prior_packages_actions.json)
 records a successful fresh hosted rebuild of the prior packages and PC-253.
-Its scope predates the new modules here; the final publication record identifies
-any subsequent hosted run of these exact new sources.
+Its scope predates the new modules here. A subsequent [successful hosted
+rebuild](https://github.com/WillyNilsson/open-math-agents/actions/runs/48764459537)
+compiled this exact source commit, including all 20 new modules and their
+279-declaration audits. [Hosted log and receipt](evidence/round6_hosted.json).
 
 Willy Nilsson directed the research and authorized publication. ChatGPT
 (GPT-6 Astra Pro, including separate agents of the same model) performed the

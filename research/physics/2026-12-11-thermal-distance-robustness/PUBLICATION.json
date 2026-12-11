@@ -1,0 +1,61 @@
+{
+  "observed_on": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "pc3084-lean-verification-20261210",
+  "previous_source_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
+  "source_commit": null,
+  "source_status": "local_verified_pending_publication_and_hosted_rebuild",
+  "new_proof_modules": 11,
+  "new_distinct_named_declarations": 115,
+  "note": "Counts include definitions and supporting lemmas and exclude audit modules. The two further thermal extensions have written proofs and numerical diagnostics, but no Lean formalization or established literature-priority claim.",
+  "frozen_build_files": 89,
+  "aggregate_source_manifest_sha256": "dabca73bdee6fca69505709e37d5e9a5677eea65c5a967b47b78162a8a942fdd",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "packages": [
+    {
+      "directory": "thermal_envelope",
+      "proof_modules": 3,
+      "distinct_named_declarations": 24,
+      "local_passed": true,
+      "receipt": "thermal_envelope/envelope_verification.json"
+    },
+    {
+      "directory": "perturbation",
+      "proof_modules": 3,
+      "distinct_named_declarations": 43,
+      "local_passed": true,
+      "receipt": "perturbation/perturbed_verification.json"
+    },
+    {
+      "directory": "exact_distance",
+      "proof_modules": 5,
+      "distinct_named_declarations": 48,
+      "local_passed": true,
+      "receipt": "exact_distance/distance_verification.json"
+    }
+  ],
+  "hosted": {
+    "status": "not_run_for_this_snapshot"
+  },
+  "internal_reviews": [
+    "review_distance.md",
+    "review_perturbation.md",
+    "review_integration.md",
+    "THERMAL_LITERATURE_AND_EXTENSIONS.md"
+  ],
+  "written_diagnostics": {
+    "receipt": "written_diagnostics/written_extensions_diagnostics.json",
+    "cases": 668,
+    "passed": true,
+    "scope": "deterministic binary64 diagnostics, not formal proofs or interval certificates"
+  },
+  "supplement": {
+    "status": "not_posted_for_this_snapshot",
+    "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483"
+  },
+  "credit": {
+    "direction": "Willy Nilsson",
+    "mathematics_code_formalization_internal_reviews": "ChatGPT (GPT-6 Astra Pro with collaborating agents)"
+  }
+}

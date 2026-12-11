@@ -1,0 +1,7 @@
+{
+  "source_sha256": {
+    "ThermalEnvelope.lean": "e2f0326eaa8978dd7b7387b8b2895d99d16d6ccbd39a94f4ff0da04677c1ed19",
+    "ThermalMatrixEnvelope.lean": "a902f0d8de3ca13e3beeb90175393b42d764de6b654f6bdfbc5b198058b49113",
+    "ThermalEnvelopeSharpness.lean": "5119b289c8fe138cb3d1fc188c1876434cf6f04e864254f02203bc7d2b290f4f"
+  }
+}

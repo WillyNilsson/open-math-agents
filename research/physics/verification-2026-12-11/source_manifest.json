@@ -3,6 +3,10 @@
   "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
   "files": [
     {
+      "path": ".github/workflows/physics-proofs.yml",
+      "sha256": "5b3a6a9d9f4bfd14894c746b0575d38afcf87f3c98b87189594d63550cde15ff"
+    },
+    {
       "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/CountingConverse.lean",
       "sha256": "9b85243c147f81a1535d1f1014c2dc70946dcbf529c1f3ffe3ff6a7cbdabb227"
     },
@@ -113,6 +117,62 @@
     {
       "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/verify_static_witness.py",
       "sha256": "8ff36d28f5c13d62b16559654d417991b1f2cf39ccbafeebdbbf9345909c348d"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/LowDegreeSeparation.lean",
+      "sha256": "ffb5fb1deb41da4a4c31f343c1fcaaffb6474d95a64f31ce85caada1021bb0ad"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/MajoranaSeparation.lean",
+      "sha256": "d64484027c76f292ca0a84180131027a82a50f87bac9016636e5591fd8f494ef"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/StaticExactDistance.lean",
+      "sha256": "bf2f378bcd02e04bd4f2deecc255a49d9211e61bc71eea15fa78afdef25a33b7"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/StaticRobustDistance.lean",
+      "sha256": "4358441ad3453b1ab1cd888ff258b50bc0d07282481aeeafb7f847346f5377fd"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/TraceSeparation.lean",
+      "sha256": "6a5af34196568404a40d140bf37f2aa33cb9d859a20a4689beb18950748a0b96"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/verify_distance.py",
+      "sha256": "96131f85a22a71d2adea88c8395c1cad0d1e9d01c3998a0896a68688fb18902f"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/perturbation/DuhamelStability.lean",
+      "sha256": "23cd5fa4d91280f0bd4da2ad19ef7e07b9c59ba52916b26ef833e01ec307bc24"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/perturbation/PerturbedDynamics.lean",
+      "sha256": "1777966bcd9fe917499626d372b12456a1fca7e7a839392d61b8bf8e0290661e"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/perturbation/PerturbedGibbs.lean",
+      "sha256": "c886635b3f82c4b088a665ddfebf9b333c74fd89f01a2cf8b196a8f10de366d6"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/perturbation/verify_perturbed.py",
+      "sha256": "b1a019ed3811e5ada7aad3eb9e3b7e414a4a67701b13444185604c1b16ae905e"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope/ThermalEnvelope.lean",
+      "sha256": "e2f0326eaa8978dd7b7387b8b2895d99d16d6ccbd39a94f4ff0da04677c1ed19"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope/ThermalEnvelopeSharpness.lean",
+      "sha256": "5119b289c8fe138cb3d1fc188c1876434cf6f04e864254f02203bc7d2b290f4f"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope/ThermalMatrixEnvelope.lean",
+      "sha256": "a902f0d8de3ca13e3beeb90175393b42d764de6b654f6bdfbc5b198058b49113"
+    },
+    {
+      "path": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope/verify_thermal_envelope.py",
+      "sha256": "46a720afa52eba7fdb39d946fa310c9680d5d2a62763f6b620033b45c2391bbe"
     },
     {
       "path": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/CutBound.lean",
@@ -289,6 +349,14 @@
     {
       "path": "research/physics/PC-003084/lean-verification-2026-12-10/PC3084Lean/TransferWindow.lean",
       "sha256": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4"
+    },
+    {
+      "path": "research/physics/verification-2026-12-11/install_runtime.sh",
+      "sha256": "5303bbfab1cec6389a979b09a5122c4edd23a2cb52683a0f62e25e20a7c4f73b"
+    },
+    {
+      "path": "research/physics/verification-2026-12-11/verify_published.py",
+      "sha256": "0e2613894ef349388ce51032e3811b16043e5a80cecd190df8bc26d2e41dd1e6"
     }
   ]
 }

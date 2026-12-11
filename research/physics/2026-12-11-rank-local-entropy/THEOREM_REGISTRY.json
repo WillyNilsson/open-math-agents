@@ -3,7 +3,7 @@
   "schema_version": 1,
   "observed_on": "2026-12-11",
   "record_kind": "Verified theorem and submission registry",
-  "integration_note": "Public source paths are relative to the repository. New package source hashes identify this snapshot; PUBLICATION.json records the final immutable publication and hosted run.",
+  "integration_note": "Public source paths are relative to the repository. Historical immutable publications remain recorded. The three formal packages and the written extensions under research/physics/2026-12-11-thermal-distance-robustness have local verification/status records; their publication commit and exact-source hosted verification remain pending until entered by the publication step.",
   "status_definitions": {
     "local_verification": "A source/certificate check run by the project in its local environment.",
     "hosted_verification": "A public GitHub Actions rebuild of exact source snapshots. This is separate from Commons checking.",
@@ -19,7 +19,7 @@
     {
       "id": "rank_degree",
       "repository_directory": "research/physics/2026-12-11-rank-local-entropy/sharp_rank",
-      "publication_commit": null,
+      "publication_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
       "sources": [
         {
           "path": "RealMajoranaGeometry.lean",
@@ -57,15 +57,22 @@
           ]
         },
         "hosted": {
-          "status": "not_run_for_this_snapshot",
-          "note": "The reviewed ef7895 workflow predates these new modules; root must replace this only after a new successful run."
+          "status": "passed",
+          "provider": "GitHub Actions",
+          "run_id": 48764459537,
+          "commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48764459537",
+          "stages": [
+            "arbitrary_rank"
+          ],
+          "evidence": "evidence/round6_hosted.json"
         }
       }
     },
     {
       "id": "local_protocol",
       "repository_directory": "research/physics/2026-12-11-rank-local-entropy/local_witness",
-      "publication_commit": null,
+      "publication_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
       "sources": [
         {
           "path": "LocalPauliAlgebra.lean",
@@ -113,15 +120,22 @@
           ]
         },
         "hosted": {
-          "status": "not_run_for_this_snapshot",
-          "note": "The reviewed ef7895 workflow predates these new modules; root must replace this only after a new successful run."
+          "status": "passed",
+          "provider": "GitHub Actions",
+          "run_id": 48764459537,
+          "commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48764459537",
+          "stages": [
+            "local_driven_witness"
+          ],
+          "evidence": "evidence/round6_hosted.json"
         }
       }
     },
     {
       "id": "entropy_bridge",
       "repository_directory": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge",
-      "publication_commit": null,
+      "publication_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
       "sources": [
         {
           "path": "SpectralCounting.lean",
@@ -159,8 +173,15 @@
           ]
         },
         "hosted": {
-          "status": "not_run_for_this_snapshot",
-          "note": "The reviewed ef7895 workflow predates these new modules; root must replace this only after a new successful run."
+          "status": "passed",
+          "provider": "GitHub Actions",
+          "run_id": 48764459537,
+          "commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48764459537",
+          "stages": [
+            "spectral_entropy"
+          ],
+          "evidence": "evidence/round6_hosted.json"
         }
       }
     },
@@ -345,7 +366,7 @@
     {
       "id": "static_even_family",
       "repository_directory": "research/physics/2026-12-11-rank-local-entropy/static_exploration",
-      "publication_commit": null,
+      "publication_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
       "sources": [
         {
           "path": "STATIC_CHAIN_THEOREM.md",
@@ -370,14 +391,15 @@
           "receipt": "static_diagnostics.json"
         },
         "hosted": {
-          "status": "not_run_for_this_snapshot"
+          "status": "not_applicable",
+          "note": "Written all-size theorem; finite diagnostics do not constitute a universal Lean proof."
         }
       }
     },
     {
       "id": "static_six_site",
       "repository_directory": "research/physics/2026-12-11-rank-local-entropy/static_formal",
-      "publication_commit": null,
+      "publication_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
       "audit_named_declarations": 67,
       "sources": [
         {
@@ -425,14 +447,22 @@
           ]
         },
         "hosted": {
-          "status": "not_run_for_this_snapshot"
+          "status": "passed",
+          "provider": "GitHub Actions",
+          "run_id": 48764459537,
+          "commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48764459537",
+          "stages": [
+            "static_local_witness"
+          ],
+          "evidence": "evidence/round6_hosted.json"
         }
       }
     },
     {
       "id": "observable_geometry",
       "repository_directory": "research/physics/2026-12-11-rank-local-entropy",
-      "publication_commit": null,
+      "publication_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
       "audit_named_declarations": 0,
       "sources": [
         {
@@ -444,10 +474,184 @@
       "verification": {
         "local": {
           "status": "written_proof_complete",
-          "note": "Trace orthogonality and finite-dimensional Duhamel proof internally checked; no new Lean formalization."
+          "note": "Historical written-proof snapshot. Exact geometry, finite-matrix Duhamel stability and the concrete six-site dynamical consequences are now formalized in the exact_distance and perturbation packages; the original source and publication identity are preserved."
         },
         "hosted": {
           "status": "not_applicable"
+        }
+      },
+      "follow_up_packages": [
+        "exact_distance",
+        "perturbation"
+      ]
+    },
+    {
+      "id": "thermal_envelope",
+      "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "ThermalEnvelope.lean",
+          "sha256": "e2f0326eaa8978dd7b7387b8b2895d99d16d6ccbd39a94f4ff0da04677c1ed19",
+          "kind": "lean_source"
+        },
+        {
+          "path": "ThermalMatrixEnvelope.lean",
+          "sha256": "a902f0d8de3ca13e3beeb90175393b42d764de6b654f6bdfbc5b198058b49113",
+          "kind": "lean_source"
+        },
+        {
+          "path": "ThermalEnvelopeSharpness.lean",
+          "sha256": "5119b289c8fe138cb3d1fc188c1876434cf6f04e864254f02203bc7d2b290f4f",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 3,
+      "audit_named_declarations": 24,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "envelope_verification.json",
+          "receipt_sha256": "81bcb023b2f4f29df6305ea223a1e52269cce6be9126aeddac55b2899e287add",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "db80381364839a9c11136cda2cc6b07af82265ee367f18530aed1d098c065853",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending",
+          "provider": "GitHub Actions",
+          "note": "Awaiting a hosted rebuild and immutable publication record for this exact continuation."
+        }
+      }
+    },
+    {
+      "id": "perturbation",
+      "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness/perturbation",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "DuhamelStability.lean",
+          "sha256": "23cd5fa4d91280f0bd4da2ad19ef7e07b9c59ba52916b26ef833e01ec307bc24",
+          "kind": "lean_source"
+        },
+        {
+          "path": "PerturbedGibbs.lean",
+          "sha256": "c886635b3f82c4b088a665ddfebf9b333c74fd89f01a2cf8b196a8f10de366d6",
+          "kind": "lean_source"
+        },
+        {
+          "path": "PerturbedDynamics.lean",
+          "sha256": "1777966bcd9fe917499626d372b12456a1fca7e7a839392d61b8bf8e0290661e",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 3,
+      "audit_named_declarations": 43,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "perturbed_verification.json",
+          "receipt_sha256": "4588540756a4becb00cd14bb12e98ca9559c8458d437169234bca176408f10a9",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "80a2d53430ad7553fb46c4c53e1e481982bb0f28460183e9e02b4b6f171f42cf",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending",
+          "provider": "GitHub Actions",
+          "note": "Awaiting a hosted rebuild and immutable publication record for this exact continuation."
+        }
+      }
+    },
+    {
+      "id": "exact_distance",
+      "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "TraceSeparation.lean",
+          "sha256": "6a5af34196568404a40d140bf37f2aa33cb9d859a20a4689beb18950748a0b96",
+          "kind": "lean_source"
+        },
+        {
+          "path": "MajoranaSeparation.lean",
+          "sha256": "d64484027c76f292ca0a84180131027a82a50f87bac9016636e5591fd8f494ef",
+          "kind": "lean_source"
+        },
+        {
+          "path": "LowDegreeSeparation.lean",
+          "sha256": "ffb5fb1deb41da4a4c31f343c1fcaaffb6474d95a64f31ce85caada1021bb0ad",
+          "kind": "lean_source"
+        },
+        {
+          "path": "StaticExactDistance.lean",
+          "sha256": "bf2f378bcd02e04bd4f2deecc255a49d9211e61bc71eea15fa78afdef25a33b7",
+          "kind": "lean_source"
+        },
+        {
+          "path": "StaticRobustDistance.lean",
+          "sha256": "4358441ad3453b1ab1cd888ff258b50bc0d07282481aeeafb7f847346f5377fd",
+          "kind": "lean_source"
+        }
+      ],
+      "proof_module_count": 5,
+      "audit_named_declarations": 48,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "distance_verification.json",
+          "receipt_sha256": "340866cc7148e43b09a89eeeab5ac4b79e8449c8529d7c60724bc23be0eedf62",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "13f2f34f3f47841df0e8a3950bbb05ded529ce538361d930942af103c513ea4a",
+          "fresh_package_build": true,
+          "compiler_warnings": 0,
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "pending",
+          "provider": "GitHub Actions",
+          "note": "Awaiting a hosted rebuild and immutable publication record for this exact continuation."
+        }
+      }
+    },
+    {
+      "id": "thermal_written_extensions",
+      "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "THERMAL_LITERATURE_AND_EXTENSIONS.md",
+          "sha256": "1b7e2f3709855d01ce46a6bcfc209691733b235368df919b60a8670230f1a953",
+          "kind": "written_proof_and_literature_audit"
+        }
+      ],
+      "proof_module_count": 0,
+      "audit_named_declarations": 0,
+      "verification": {
+        "local": {
+          "status": "written_proof_complete",
+          "lean_formalized": false,
+          "note": "Faithful-state affinity and fourth-moment inequalities have complete written derivations in sections 5 and 6. The fourth-moment convexity argument uses the cited classical Brownian interval-exit Laplace transform. Neither extension is claimed as a Lean theorem."
+        },
+        "hosted": {
+          "status": "not_applicable",
+          "note": "These two extensions are written arguments, separate from the formally verified thermal bandwidth envelope."
         }
       }
     }
@@ -498,7 +702,7 @@
       "title": "Nearest-neighbor driven response witness",
       "package": "local_protocol",
       "result_status": "proved_within_stated_scope",
-      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U\u2020 Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
+      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U† Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
       "assumptions": [
         "Six qubits; chronological pulses XX01,ZZ12,XX23,ZZ34,XX45",
         "Actual matrix-exponential propagator; all generators Hermitian and total-parity preserving",
@@ -532,14 +736,18 @@
         "No chaos theorem",
         "No scalable-family formalization",
         "No optimal transfer-time claim",
-        "Comparison excludes a normalized bilinear orbit, not arbitrary quadratic linear combinations",
         "A uniform spin rotation maps this XX/ZZ protocol to quadratic XX/YY dynamics with transformed probes; no representation-independent nonintegrability claim."
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established"
-      }
+      },
+      "strengthened_by": [
+        "all-size-low-degree-exact-distance",
+        "static-six-site-exact-distances"
+      ],
+      "historical_scope_note": "The original response proof compared only the normalized bilinear orbit. The same transferred output now has an independently formalized exact distance from the entire even quadratic and degree-cutoff linear spaces."
     },
     {
       "id": "entropy-sqrt-counting",
@@ -644,7 +852,7 @@
       "title": "Sharp finite thermal overlap bound",
       "package": "previous_formal_extensions",
       "result_status": "proved_within_stated_scope",
-      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U\u2020 sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
+      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U† sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
       "assumptions": [
         "Finite nonzero complex Hilbert space",
         "Arbitrary Hermitian H, real beta, and unitary U",
@@ -702,14 +910,17 @@
         }
       ],
       "parent_question": "PC-003084 supplements",
-      "unproved_parent_questions": [
-        "No Hamiltonian-perturbation-to-source-distance theorem"
-      ],
+      "unproved_parent_questions": [],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established"
-      }
+      },
+      "follow_up_completions": [
+        "perturbed-same-gibbs-dynamics",
+        "perturbed-exact-class-distances"
+      ],
+      "resolved_gap_note": "The new perturbation package proves the finite-matrix Duhamel bridge, and the exact_distance package connects it to actual class distances."
     },
     {
       "id": "pc253-finite-barrier",
@@ -739,9 +950,11 @@
         "score": 4,
         "evidence_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241",
         "checked_commit": "26cd23c222606ae68afb5b78646bdc6247ab1734",
-        "expert_review": "pending",
-        "independent_recheck": "pending",
-        "novelty_review": "pending"
+        "expert_review": "not_separately_reported",
+        "independent_recheck": "completed_as_reported_by_venue",
+        "novelty_review": "literature_check_completed_no_priority_claim",
+        "venue_decision": "accepted_with_status_Checker-accepted",
+        "decision_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616918096"
       }
     },
     {
@@ -768,9 +981,11 @@
         "improves_record": true,
         "evidence_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616900268",
         "checked_commit": "963867d4e4dae71bb12dcd0bde85f8102f5da093",
-        "expert_review": "pending",
-        "independent_recheck": "pending",
-        "novelty_review": "pending"
+        "expert_review": "not_separately_reported",
+        "independent_recheck": "completed_as_reported_by_venue",
+        "novelty_review": "literature_check_completed_no_priority_claim",
+        "venue_decision": "accepted_with_status_Checker-accepted",
+        "decision_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7617722508"
       }
     },
     {
@@ -802,11 +1017,13 @@
         "score": 1,
         "evidence_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493",
         "checked_commit": "e4ee7ef9499085cac56f6cb5eaff0f0af7210df6",
-        "expert_review": "pending",
-        "independent_recheck": "pending",
-        "novelty_review": "pending",
+        "expert_review": "not_separately_reported",
+        "independent_recheck": "completed_as_reported_by_venue",
+        "novelty_review": "literature_check_completed_no_priority_claim",
         "registered_definitions_match": true,
-        "private_input_byte_identical": true
+        "private_input_byte_identical": true,
+        "venue_decision": "pending",
+        "prereview_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7618517565"
       }
     },
     {
@@ -874,14 +1091,18 @@
       "parent_question": "PC-003084 supplementary response theory",
       "unproved_parent_questions": [
         "Universal even-N transfer remains a separate written proof",
-        "Uniform spin rotation maps XX/ZZ to quadratic XX/YY with transformed probes; no representation-independent nonintegrability or chaos claim",
-        "Exact stronger observable distances are written separately, not yet Lean-formalized"
+        "Uniform spin rotation maps XX/ZZ to quadratic XX/YY with transformed probes; no representation-independent nonintegrability or chaos claim"
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established"
-      }
+      },
+      "strengthened_by": [
+        "static-six-site-exact-distances",
+        "perturbed-exact-class-distances",
+        "perturbed-same-gibbs-dynamics"
+      ]
     },
     {
       "id": "observable-exact-distance",
@@ -897,9 +1118,357 @@
       "lean_declarations": [],
       "parent_question": "Exploratory continuation of local-response construction",
       "unproved_parent_questions": [
-        "These stronger exact distances and Duhamel consequences are complete written arguments, not new Lean proofs",
+        "The universal static transfer dynamics needed to instantiate the original all-size dynamical statement is still written rather than Lean-formalized",
         "No uniform fixed-per-bond perturbation tolerance as N grows",
-        "No same-H perturbed Gibbs-response bound, chaos theorem, or representation-independent nonintegrability claim"
+        "No chaos theorem or representation-independent nonintegrability claim"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      },
+      "follow_up_completions": [
+        "all-size-low-degree-exact-distance",
+        "static-six-site-exact-distances",
+        "perturbed-exact-class-distances",
+        "perturbed-same-gibbs-dynamics"
+      ],
+      "historical_status_note": "This result retains the original written-proof status and immutable source. The general geometry and concrete six-site dynamical and same-Gibbs perturbation gaps have since been completed in Lean; the all-size static transfer remains a separate written theorem."
+    },
+    {
+      "id": "thermal-bandwidth-envelope",
+      "title": "Two-sided Gibbs bandwidth and commutator-moment envelope",
+      "package": "thermal_envelope",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For the actual finite Gibbs density and R>0, R sech((|beta|/2)sqrt(V/R)) <= Q <= R - (1-sech(beta Omega/2)) V/Omega^2. The upper bound and the formal response-zero branch also hold for R=0; generalized skew-information deficit bounds and an enclosing-energy-interval corollary are included.",
+      "assumptions": [
+        "Finite nonzero complex Hilbert space; arbitrary Hermitian H, complex probe D, and real beta, including zero and negative beta",
+        "rho=exp(-beta H)/Tr exp(-beta H), Q=ReTr(sqrt(rho) D-dagger sqrt(rho) D), R=ReTr rho(D-dagger D+DD-dagger)/2",
+        "V is the same symmetric response of [H,D]; R=0 is interpreted by the separately valid zero-response case",
+        "Omega>0 and every pair of actual Hamiltonian eigenvalues differs by at most Omega; the enclosing bandwidth need not be minimal"
+      ],
+      "lean_declarations": [
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalEnvelope.lean",
+          "name": "ThermalOverlap.finite_spectral_bandwidth_upper"
+        },
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalMatrixEnvelope.lean",
+          "name": "ThermalMatrix.gibbs_trace_bandwidth_bounds"
+        },
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalMatrixEnvelope.lean",
+          "name": "ThermalMatrix.gibbs_trace_deficit_bounds"
+        },
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalMatrixEnvelope.lean",
+          "name": "ThermalMatrix.gibbs_trace_bandwidth_of_interval"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "No thermodynamic-limit theorem or replacement of bandwidth by local assumptions in this formal package",
+        "Literature novelty is unestablished; the spectral-measure, Jensen and endpoint-envelope techniques are established methods"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "thermal-unitary-upper-saturation",
+      "title": "Actual two-level unitary saturation of the upper envelope",
+      "package": "thermal_envelope",
+      "result_status": "proved_within_stated_scope",
+      "statement": "The actual two-level Gibbs state and unitary U_r with diagonal sqrt(1-r) and off-diagonal i sqrt(r) satisfy R=1, V=r Omega^2 and Q=1-r+r sech(beta Omega/2), attaining the upper bandwidth envelope for every normalized moment in [0,Omega^2].",
+      "assumptions": [
+        "Real beta, real r with 0<=r<=1, and actual two-level Hamiltonian diag(-Omega/2,Omega/2)",
+        "The equality identity requires Omega nonzero; the positive-bandwidth interpretation uses Omega>0",
+        "Unitarity, squared-entry intensities, actual Gibbs responses and equality are all derived in Lean"
+      ],
+      "lean_declarations": [
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalEnvelopeSharpness.lean",
+          "name": "ThermalMatrix.mixedUnitaryProbe_mem"
+        },
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalEnvelopeSharpness.lean",
+          "name": "ThermalMatrix.mixed_unitary_matrix_moment"
+        },
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalEnvelopeSharpness.lean",
+          "name": "ThermalMatrix.mixed_unitary_matrix_overlap"
+        },
+        {
+          "package": "thermal_envelope",
+          "module": "ThermalEnvelopeSharpness.lean",
+          "name": "ThermalMatrix.mixed_unitary_matrix_saturates"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "No literature-priority determination",
+        "The upper-envelope equality family does not assert simultaneous attainment of the lower Jensen envelope at every fixed fourth moment"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "perturbed-same-gibbs-dynamics",
+      "title": "Perturbed static response in the Gibbs state of the same perturbed Hamiltonian",
+      "package": "perturbation",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For actual H+V evolution of Z5 at 3pi/4 and the actual Gibbs density of H+V, S >= max(0,sqrt(L(beta,v))-3pi sqrt(6)v)^2, where v=||V|| and L=8sech(|beta|v)+16sech(|beta|(2+v)). If |beta|<=1/2 and v<=1/100, S>=(373/100)^2>40/3, excluding the specified normalized bilinear orbit.",
+      "assumptions": [
+        "The displayed static six-site bounded nearest-neighbor Hamiltonian H; perturbation V is an arbitrary Hermitian 64-by-64 matrix",
+        "Both actual matrix-exponential evolution and actual normalized Gibbs density use exactly H+V",
+        "Any finite real beta for the general bound, including beta=0 and negative beta; physical positive T>=2 lies in the rational sufficient window",
+        "The perturbation hypothesis is the global Euclidean operator norm, not an unscaled per-bond allowance",
+        "Comparison uses original physical Z probes and original Jordan-Wigner Majoranas; no locality or parity assumption on V is necessary"
+      ],
+      "lean_declarations": [
+        {
+          "package": "perturbation",
+          "module": "DuhamelStability.lean",
+          "name": "PC3084.DuhamelStability.evolution_perturbation_bound"
+        },
+        {
+          "package": "perturbation",
+          "module": "PerturbedGibbs.lean",
+          "name": "PC3084.PerturbedGibbs.output_perturbed_gibbs_lower"
+        },
+        {
+          "package": "perturbation",
+          "module": "PerturbedDynamics.lean",
+          "name": "PC3084.PerturbedGibbs.perturbed_dynamical_gibbs_lower"
+        },
+        {
+          "package": "perturbation",
+          "module": "PerturbedDynamics.lean",
+          "name": "PC3084.PerturbedGibbs.perturbed_response_uniform_window"
+        },
+        {
+          "package": "perturbation",
+          "module": "PerturbedDynamics.lean",
+          "name": "PC3084.PerturbedGibbs.perturbed_not_bilinear"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "All-even-length dynamical transfer and corresponding thermal continuation remain written, not end-to-end Lean-formalized",
+        "No tolerance of fixed per-bond errors in a thermodynamic limit",
+        "No optimality claim for the conservative rational robustness window",
+        "No representation-independent nonintegrability or chaos theorem"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "all-size-low-degree-exact-distance",
+      "title": "All-size exact distance from lower Majorana degrees",
+      "package": "exact_distance",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For every N-qubit Hermitian unitary A anticommuting with every original local Z, dist(A,P_(N,d))=1 for every natural d<N. For N>=3, dist(A,Q_N)=1 and dist(A,O_N)=sqrt(2). These are literal operator-norm infimum distances with attained minima; an explicit all-X family instantiates the arbitrary-size result.",
+      "assumptions": [
+        "Fixed original Jordan-Wigner basis and Euclidean matrix operator norm",
+        "A-dagger=A, A^2=I, and A Z_j=-Z_j A for every physical local density; trace orthogonality is derived rather than assumed",
+        "P_(N,d) is the complex span of all ordered Majorana words of length <=d, including identity, linear terms, both parity sectors and repeated coordinates",
+        "Q_N is the complex span of identity and all degree-two words (the complete even quadratic space); O_N is precisely the real-orthogonal normalized bilinear orbit",
+        "The lower-degree theorem requires d<N; the quadratic-space and bilinear-orbit theorem requires N>=3"
+      ],
+      "lean_declarations": [
+        {
+          "package": "exact_distance",
+          "module": "LowDegreeSeparation.lean",
+          "name": "PC3084.ExactDistance.trace_lowDegreeSpace_zero"
+        },
+        {
+          "package": "exact_distance",
+          "module": "LowDegreeSeparation.lean",
+          "name": "PC3084.ExactDistance.lowDegreeSpace_infDist"
+        },
+        {
+          "package": "exact_distance",
+          "module": "LowDegreeSeparation.lean",
+          "name": "PC3084.ExactDistance.quadraticSpace_infDist"
+        },
+        {
+          "package": "exact_distance",
+          "module": "LowDegreeSeparation.lean",
+          "name": "PC3084.ExactDistance.bilinearOrbit_infDist"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticExactDistance.lean",
+          "name": "PC3084.ExactDistance.allX_lowDegree_infDist"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "This arbitrary-size geometric theorem does not itself formalize the prior all-size static transfer dynamics",
+        "No representation-independent approximation obstruction after simultaneously changing the Majorana representation and probes"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "static-six-site-exact-distances",
+      "title": "Exact class distances for the actual six-site static evolution",
+      "package": "exact_distance",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For A*=timeEvolution H Z5 (3pi/4), dist(A*,Q_6)=1, dist(A*,O_6)=sqrt(2), and dist(A*,P_(6,d))=1 for d<6. Zero minimizes the linear-space error; every physical local Z minimizes the bilinear-orbit error.",
+      "assumptions": [
+        "Actual displayed six-site engineered static Hamiltonian with local bond norms<=1 and exact time 3pi/4",
+        "The earlier verified literal matrix-exponential endpoint is used, not assumed as a new axiom",
+        "Fixed original Majorana coordinates; comparison coefficients may be arbitrary complex numbers without normalization or Hermiticity",
+        "Q_6 includes constants and bilinears; P_(6,2) additionally includes linear terms, while P_(6,5) contains all degrees through five",
+        "These matrix-distance statements are independent of temperature"
+      ],
+      "lean_declarations": [
+        {
+          "package": "exact_distance",
+          "module": "StaticExactDistance.lean",
+          "name": "PC3084.ExactDistance.static_quadratic_infDist"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticExactDistance.lean",
+          "name": "PC3084.ExactDistance.static_bilinear_infDist"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticExactDistance.lean",
+          "name": "PC3084.ExactDistance.static_lowDegree_infDist"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticExactDistance.lean",
+          "name": "PC3084.ExactDistance.static_density_minimizer"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "No all-size matrix-exponential transfer formalization in this package",
+        "The original XX/ZZ Hamiltonian has a rotated quadratic description with transformed probes; no chaos or representation-independent nonintegrability claim"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "perturbed-exact-class-distances",
+      "title": "Exact-distance robustness for actual perturbed static dynamics",
+      "package": "exact_distance",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For A_V=timeEvolution (H+V) Z5 (3pi/4), dist(A_V,Q_6) and dist(A_V,P_(6,d)), d<6, are at least 1-(3pi/2)||V||; dist(A_V,O_6) is at least sqrt(2)-(3pi/2)||V||. Positive-distance thresholds 2/(3pi) and 2sqrt(2)/(3pi) are formalized.",
+      "assumptions": [
+        "Arbitrary Hermitian V on the actual six-site Hilbert space; the original H and observation time are unchanged",
+        "Actual Duhamel evolution estimate is imported from the new perturbation package and connected to exact class distances",
+        "The norm is the global Euclidean operator norm of V; lower bounds may become nonpositive for larger perturbations",
+        "Class definitions and Majorana representation are fixed as in the exact-distance results; no Gibbs-state assumption is needed"
+      ],
+      "lean_declarations": [
+        {
+          "package": "exact_distance",
+          "module": "StaticRobustDistance.lean",
+          "name": "PC3084.ExactDistance.static_perturbed_quadratic_gap"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticRobustDistance.lean",
+          "name": "PC3084.ExactDistance.static_perturbed_bilinear_gap"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticRobustDistance.lean",
+          "name": "PC3084.ExactDistance.static_perturbed_lowDegree_gap"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticRobustDistance.lean",
+          "name": "PC3084.ExactDistance.static_perturbed_quadratic_positive"
+        },
+        {
+          "package": "exact_distance",
+          "module": "StaticRobustDistance.lean",
+          "name": "PC3084.ExactDistance.static_perturbed_bilinear_positive"
+        }
+      ],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "No size-independent fixed-per-bond disorder tolerance",
+        "Thermal response of H+V is a separate theorem in the perturbation package, not inferred from operator distance alone",
+        "No representation-independent nonintegrability or chaos claim"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "faithful-state-affinity-written",
+      "title": "Faithful-state affinity bound from logarithmic state difference",
+      "package": "thermal_written_extensions",
+      "result_status": "written_proof_complete",
+      "statement": "For positive-definite finite density matrices rho and sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L^2)/2 give Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Reversed binary states attain equality. Two complete written derivations are given, including a block-Hamiltonian reduction to the verified thermal theorem.",
+      "assumptions": [
+        "rho and sigma act on the same finite nonzero complex Hilbert space, are positive definite and have trace one",
+        "Principal Hermitian matrix logarithms and positive square roots; Euclidean operator norm",
+        "The proof uses either the standard two-basis spectral construction or the explicitly described direct-sum Gibbs/swap reduction",
+        "Complete written proof only; none of the new Lean modules formalizes this two-state extension"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "Lean formalization of the matrix logarithm/block-Gibbs reduction remains to be done",
+        "No singular-state extension is asserted",
+        "Literature novelty is unestablished"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "fourth-moment-envelope-written",
+      "title": "Bandwidth-free fourth-energy-moment envelope",
+      "package": "thermal_written_extensions",
+      "result_status": "written_proof_complete",
+      "statement": "Let I=R-Q, V be the symmetric thermal squared commutator moment, and W the corresponding squared double-commutator moment. For V>0, I>=(V^2/W)[1-sech((|beta|/2)sqrt(W/V))]. The bound is attained for every feasible positive (R,V,W) with V^2<=RW by a scaled two-level diagonal/flip unitary family.",
+      "assumptions": [
+        "Finite nonzero complex Hilbert space, Hermitian H, actual Gibbs density, arbitrary complex probe D and finite real beta",
+        "R=ReTr rho(D-dagger D+DD-dagger)/2, Q=ReTr(sqrt(rho) D-dagger sqrt(rho) D), V is the same symmetric response of [H,D], W that of [H,[H,D]]",
+        "V>0, hence R>0 and W>0; no energy-bandwidth hypothesis",
+        "Written convexity proof uses the cited standard Brownian interval-exit Laplace transform and size-biased Jensen; two-level saturation is derived in writing",
+        "This fourth-moment result has no Lean declaration in the delivered continuation"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Exploratory continuation of PC-003084 thermal and observable response theory",
+      "unproved_parent_questions": [
+        "Formal convexity of (1-sech(sqrt(y)))/y and the fourth-moment matrix bridge remain to be completed",
+        "A separate priority search has not established novelty",
+        "The old Jensen upper bound on I is not asserted to attain equality at every fixed fourth moment"
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",

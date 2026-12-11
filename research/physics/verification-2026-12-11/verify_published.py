@@ -15,6 +15,7 @@ import time
 FORMAL = Path('research/physics/PC-003084/continuations/2026-12-11-formal-completions')
 FINITE = Path('research/physics/PC-000253/finite-barrier-2026-12-11/lean')
 CONTINUATION = Path('research/physics/2026-12-11-rank-local-entropy')
+EXTENSIONS = Path('research/physics/2026-12-11-thermal-distance-robustness')
 MATHLIB_COMMIT = '56a005855ea17e0b0958f73ec801ae140b0a1679'
 
 
@@ -78,6 +79,26 @@ def main() -> int:
           '--include', str(repo/CONTINUATION/'sharp_rank/build/lib/lean'),
           '--include', str(repo/CONTINUATION/'local_witness/build/lib/lean')],
          CONTINUATION/'static_formal/static_verification.json'),
+        ('thermal_bandwidth_envelope', EXTENSIONS/'thermal_envelope/verify_thermal_envelope.py',
+         [*common, '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean')],
+         EXTENSIONS/'thermal_envelope/envelope_verification.json'),
+        ('perturbed_gibbs_dynamics', EXTENSIONS/'perturbation/verify_perturbed.py',
+         [*common, '--include', str(repo/FORMAL/'reproduction/build/lib/lean'),
+          '--include', str(repo/FORMAL/'rank_formal/build/lib/lean'),
+          '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'sharp_rank/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'local_witness/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'static_formal/build/lib/lean')],
+         EXTENSIONS/'perturbation/perturbed_verification.json'),
+        ('exact_observable_distances', EXTENSIONS/'exact_distance/verify_distance.py',
+         [*common, '--include', str(repo/FORMAL/'reproduction/build/lib/lean'),
+          '--include', str(repo/FORMAL/'rank_formal/build/lib/lean'),
+          '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'sharp_rank/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'local_witness/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'static_formal/build/lib/lean'),
+          '--include', str(repo/EXTENSIONS/'perturbation/build/lib/lean')],
+         EXTENSIONS/'exact_distance/distance_verification.json'),
     ]
     summary = {'lean_version': version, 'mathlib_commit': revision,
                'source_manifest_sha256': sha(package/'source_manifest.json'),

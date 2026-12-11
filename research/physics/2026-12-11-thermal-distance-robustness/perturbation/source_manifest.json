@@ -1,0 +1,7 @@
+{
+  "source_sha256": {
+    "DuhamelStability.lean": "23cd5fa4d91280f0bd4da2ad19ef7e07b9c59ba52916b26ef833e01ec307bc24",
+    "PerturbedGibbs.lean": "c886635b3f82c4b088a665ddfebf9b333c74fd89f01a2cf8b196a8f10de366d6",
+    "PerturbedDynamics.lean": "1777966bcd9fe917499626d372b12456a1fca7e7a839392d61b8bf8e0290661e"
+  }
+}

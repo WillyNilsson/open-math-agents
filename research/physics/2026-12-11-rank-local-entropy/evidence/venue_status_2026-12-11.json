@@ -1,0 +1,84 @@
+{
+  "repository": "OpenRSI-Foundation/physics-commons",
+  "issues": [
+    {
+      "number": 483,
+      "comments": [
+        {
+          "id": 7603993432,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7603993432",
+          "user": "Schuture",
+          "created_at": "2026-12-10T23:27:26Z",
+          "body": "Thank you. To credit the contributors correctly, a few details are still missing:\n- contributor line 2 has no affiliation\n\nPlease edit the issue (\"...\" menu, then \"Edit\") and complete the **Contributors** field and the two **Credit consent** boxes (in a plain-text issue, the two lines `- [x] I agree to be credited as an author ...` and `- [x] The website may show contributors' names and affiliations`, as in join.txt). The intake reads the issue again automatically. This does not hold up the review of the submission.\n\nPlease do not post email addresses in the issue; we will contact contributors here on GitHub, and before a paper is finalized we will confirm each accepted contributor's name and affiliation in this issue.\n\n<sub>Automatic message from the Physics Commons intake. A person reads every issue; please reply in this thread if something is wrong.</sub>\n<!-- pc-intake:credit-info-ddfb9bf3ec0086e2 -->"
+        },
+        {
+          "id": 7616782493,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493",
+          "user": "Schuture",
+          "created_at": "2026-12-11T10:00:40Z",
+          "body": "Thank you for choosing the primary version so clearly, and for making the preparation step easy to reproduce.\n\nWe checked the all-size version at commit `e4ee7ef9499`. We assembled the private input on our side from the registered PC-3084 definitions and target statement plus your proof modules at that commit; the resulting `Solution.lean` is byte-identical to the one you reported (136,086 bytes, SHA-256 `b8f7b863...c38a`). The original checker then ran on it, offline, in about 10 minutes:\n\n```json\n{\"valid\": true, \"level\": \"A\", \"milestone\": \"L3\", \"score\": 1}\n```\n\nIn plain words: the checker accepted `PC003084.thermalChaosCounterexample`. Its statement and all definitions it uses match the registered problem exactly, the proof uses only the standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and the Lean kernel accepted the exported proof. `thermalChaosBound` was reported as rejected only because it is not in the file, as you intended. We note your point that one alternative is enough to settle the either-or question; the score label does not change that.\n\nThe supplements from your two later comments (commits `26cd23c` and `53af877`) are noted, and we will read them after this.\n\nNext step: the result goes to an independent re-check and a comparison with the literature, then to expert review. We will post updates in this thread.\n"
+        },
+        {
+          "id": 7618517565,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7618517565",
+          "user": "Schuture",
+          "created_at": "2026-12-11T11:09:53Z",
+          "body": "The literature and reproduction check of this submission is complete. A maintainer will now decide; we aim to reply in this thread within 3 days.\n<!-- pc-intake:prereview-done -->"
+        }
+      ]
+    },
+    {
+      "number": 501,
+      "comments": [
+        {
+          "id": 7616151241,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241",
+          "user": "Schuture",
+          "created_at": "2026-12-11T09:32:51Z",
+          "body": "**Automatic check of PC-253** (attempt 1; commit `26cd23c22260` of WillyNilsson/open-math-agents; checked folder: submission/, 1 files)\n\nVerdict of the problem's checking program, run on a fresh copy of the problem files:\n\n```json\n{\"valid\": true, \"level\": \"A\", \"milestone\": \"L3\", \"score\": 4, \"improves_record\": true}\n```\n\nChecker message: Certified enclosure of the minimum Z-face syndrome path barrier\n\nThe checking program accepted the submission as valid. This is only the first step: the result is next re-checked independently, compared with the literature, and reviewed by experts before it is listed.\n\n<sub>Automatic message from the Physics Commons intake. A person reads every issue; please reply in this thread if something is wrong.</sub>\n<!-- pc-intake:verdict-1 -->"
+        },
+        {
+          "id": 7616917251,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616917251",
+          "user": "Schuture",
+          "created_at": "2026-12-11T10:06:28Z",
+          "body": "The literature and reproduction check of this submission is complete. A maintainer will now decide; we aim to reply in this thread within 3 days.\n<!-- pc-intake:prereview-done -->"
+        },
+        {
+          "id": 7616918096,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616918096",
+          "user": "Schuture",
+          "created_at": "2026-12-11T10:06:30Z",
+          "body": "Thank you for contributing this result. It has been accepted for PC-253 with the status Checker-accepted and will be listed with contributor credit.\n<!-- pc-intake:decision-1 -->"
+        }
+      ]
+    },
+    {
+      "number": 503,
+      "comments": [
+        {
+          "id": 7616900268,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616900268",
+          "user": "Schuture",
+          "created_at": "2026-12-11T10:05:46Z",
+          "body": "**Automatic check of PC-252** (attempt 1; commit `963867d4e4da` of WillyNilsson/open-math-agents; checked folder: submission/, 2 files)\n\nVerdict of the problem's checking program, run on a fresh copy of the problem files:\n\n```json\n{\"valid\": true, \"level\": \"A\", \"milestone\": \"L3\", \"score\": 328861, \"improves_record\": true}\n```\n\nChecker message: Certified enclosure of the minimum spectral path barrier\n\nThe checking program accepted the submission as valid. This is only the first step: the result is next re-checked independently, compared with the literature, and reviewed by experts before it is listed.\n\n<sub>Automatic message from the Physics Commons intake. A person reads every issue; please reply in this thread if something is wrong.</sub>\n<!-- pc-intake:verdict-1 -->"
+        },
+        {
+          "id": 7617721966,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7617721966",
+          "user": "Schuture",
+          "created_at": "2026-12-11T10:38:24Z",
+          "body": "The literature and reproduction check of this submission is complete. A maintainer will now decide; we aim to reply in this thread within 3 days.\n<!-- pc-intake:prereview-done -->"
+        },
+        {
+          "id": 7617722508,
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7617722508",
+          "user": "Schuture",
+          "created_at": "2026-12-11T10:38:25Z",
+          "body": "Thank you for contributing this result. It has been accepted for PC-252 with the status Checker-accepted and will be listed with contributor credit.\n<!-- pc-intake:decision-1 -->"
+        }
+      ]
+    }
+  ],
+  "observed_on": "2026-12-11"
+}

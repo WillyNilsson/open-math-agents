@@ -2,18 +2,29 @@
   "observed_on": "2026-12-11",
   "repository": "WillyNilsson/open-math-agents",
   "branch": "pc3084-lean-verification-20261210",
-  "source_commit": null,
-  "source_status": "locally_verified_awaiting_publication_and_hosted_rebuild",
+  "source_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
+  "source_status": "published_and_hosted_verified",
   "new_proof_modules": 20,
   "new_distinct_named_declarations": 279,
-  "note": "Counts include definitions and supporting lemmas. Written all-size and exact-distance results retain distinct status. This record will be updated after the exact-source hosted run.",
+  "note": "Counts include definitions and supporting lemmas. Hosted execution rebuilt the exact published sources and accepted all declaration audits. The all-size family and exact-distance consequences retain their stated written-proof status in this snapshot.",
   "frozen_build_files": 72,
   "aggregate_source_manifest_sha256": "585d586ce307bbc1e6076d41d9f9bed0e233abf92d1e6c5744d9e2ce41a20837",
   "hosted": {
-    "status": "not_run_for_this_snapshot"
+    "status": "passed",
+    "provider": "GitHub Actions",
+    "run_id": 48764459537,
+    "job_id": 149912482548,
+    "commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
+    "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48764459537",
+    "source_file_count": 72,
+    "new_proof_modules": 20,
+    "new_distinct_named_declarations": 279,
+    "evidence": "evidence/round6_hosted.json",
+    "log": "evidence/round6_hosted.log"
   },
   "credit": {
     "direction": "Willy Nilsson",
     "mathematics_code_formalization_internal_reviews": "ChatGPT"
-  }
+  },
+  "source_url": "https://github.com/WillyNilsson/open-math-agents/tree/1d8e71bf00ecafeca54b7cf68853c593a28329e6/research/physics/2026-12-11-rank-local-entropy"
 }

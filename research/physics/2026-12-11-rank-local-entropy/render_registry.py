@@ -55,7 +55,13 @@ def main():
         external = result['external_verification']
         verification = package['verification']
         if external['status'] == 'commons_checker_accepted':
-            status = f"[Commons checker: {external['level']} / {external['milestone']}]({external['evidence_url']}); expert review pending"
+            status = f"[Commons checker: {external['level']} / {external['milestone']}]({external['evidence_url']})"
+            if external.get('venue_decision') == 'accepted_with_status_Checker-accepted':
+                status += f"; [venue accepted as Checker-accepted]({external['decision_url']})"
+            elif external.get('venue_decision') == 'pending':
+                status += '; literature/reproduction check completed; maintainer decision pending'
+            else:
+                status += '; subsequent venue review status not recorded'
         else:
             status = verification['local']['status'].replace('_', ' ')
         hosted = verification['hosted']

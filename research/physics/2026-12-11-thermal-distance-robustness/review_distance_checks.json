@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "scope": "Independent exact Pauli trace and counterexample checks; random matrix norms are floating-point diagnostics",
+  "results": [
+    {
+      "n": 2,
+      "max_exact_quadratic_trace_overlap": 4.0,
+      "random_orbit_min_distance": null,
+      "random_complex_quadratic_min_distance": null,
+      "local_Z_attains_sqrt_two": true
+    },
+    {
+      "n": 3,
+      "max_exact_quadratic_trace_overlap": 0.0,
+      "random_orbit_min_distance": 1.8491610896776287,
+      "random_complex_quadratic_min_distance": 1.6159125666929475,
+      "local_Z_attains_sqrt_two": true
+    },
+    {
+      "n": 6,
+      "max_exact_quadratic_trace_overlap": 0.0,
+      "random_orbit_min_distance": 1.8744199027896105,
+      "random_complex_quadratic_min_distance": 1.654757809036549,
+      "local_Z_attains_sqrt_two": true
+    },
+    {
+      "cutoff_counterexample_n": 1,
+      "d_equals_n_full_word_in_span": {
+        "endpoint_choices": [
+          0
+        ],
+        "phase": "1"
+      }
+    },
+    {
+      "cutoff_counterexample_n": 2,
+      "d_equals_n_full_word_in_span": {
+        "endpoint_choices": [
+          1,
+          0
+        ],
+        "phase": "(-0-1j)"
+      }
+    },
+    {
+      "cutoff_counterexample_n": 3,
+      "d_equals_n_full_word_in_span": {
+        "endpoint_choices": [
+          0,
+          1,
+          0
+        ],
+        "phase": "(-0-1j)"
+      }
+    }
+  ]
+}

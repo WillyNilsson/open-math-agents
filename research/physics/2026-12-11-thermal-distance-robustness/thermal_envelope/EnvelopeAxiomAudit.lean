@@ -1,0 +1,26 @@
+import ThermalEnvelopeSharpness
+
+#print axioms ThermalOverlap.thermalFactor_zero
+#print axioms ThermalOverlap.cosh_scaled_secant
+#print axioms ThermalOverlap.finite_spectral_bandwidth_upper
+#print axioms ThermalOverlap.gibbsOverlap_bandwidth_upper
+#print axioms ThermalOverlap.gibbsOverlap_bandwidth_bounds
+#print axioms ThermalOverlap.mixedTwoLevelIntensity
+#print axioms ThermalOverlap.mixedTwoLevelIntensity_nonneg
+#print axioms ThermalOverlap.mixedTwoLevel_symmetricMass
+#print axioms ThermalOverlap.mixedTwoLevel_energyMoment
+#print axioms ThermalOverlap.mixedTwoLevel_exact_overlap
+#print axioms ThermalOverlap.mixedTwoLevel_upper_saturates
+#print axioms ThermalMatrix.matrix_gibbs_bandwidth_upper
+#print axioms ThermalMatrix.gibbs_trace_bandwidth_bounds
+#print axioms ThermalMatrix.gibbs_unitary_bandwidth_upper
+#print axioms ThermalMatrix.gibbs_trace_deficit_bounds
+#print axioms ThermalMatrix.gibbs_trace_bandwidth_of_interval
+#print axioms ThermalMatrix.mixedUnitaryProbe
+#print axioms ThermalMatrix.mixedUnitaryProbe_star_mul
+#print axioms ThermalMatrix.mixedUnitaryProbe_mem
+#print axioms ThermalMatrix.mixedUnitaryProbe_intensity
+#print axioms ThermalMatrix.mixed_unitary_matrix_response
+#print axioms ThermalMatrix.mixed_unitary_matrix_moment
+#print axioms ThermalMatrix.mixed_unitary_matrix_overlap
+#print axioms ThermalMatrix.mixed_unitary_matrix_saturates

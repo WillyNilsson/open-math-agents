@@ -1,0 +1,544 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "DuhamelStability.lean": "23cd5fa4d91280f0bd4da2ad19ef7e07b9c59ba52916b26ef833e01ec307bc24",
+    "PerturbedGibbs.lean": "c886635b3f82c4b088a665ddfebf9b333c74fd89f01a2cf8b196a8f10de366d6",
+    "PerturbedDynamics.lean": "1777966bcd9fe917499626d372b12456a1fca7e7a839392d61b8bf8e0290661e",
+    "PerturbedAxiomAudit.lean": "30efbc508fe8627460309873f67963b0bf4f2de01a99baf859fe72a7229e75a1"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "DuhamelStability.lean",
+      "exit_code": 0,
+      "seconds": 4.106,
+      "log": "logs/DuhamelStability.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "154bf29ea283709e99c0df5e20e77b4cfe7f0322ee27cf1ea63e54dae7ab4604"
+    },
+    {
+      "source": "PerturbedGibbs.lean",
+      "exit_code": 0,
+      "seconds": 7.165,
+      "log": "logs/PerturbedGibbs.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "b9608baed8b5ddf40878eec92b305656936b4044c6599f8b84667d251d9622ae"
+    },
+    {
+      "source": "PerturbedDynamics.lean",
+      "exit_code": 0,
+      "seconds": 6.367,
+      "log": "logs/PerturbedDynamics.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "be40badbbe6fc1b8929e1f90ed1663cade0fc8ecc6e044b950b33fe63725eeb9"
+    },
+    {
+      "source": "PerturbedAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 5.184,
+      "log": "logs/PerturbedAxiomAudit.log",
+      "log_sha256": "bd1740b4f31f5e4894ba208d43f6cbdf0945457972ea5b014cd2b7822b2b66ff",
+      "warnings": 0,
+      "olean_sha256": "6def838baee7f521966b76f23a2311fd92c28beba81b1ad38c0194e58631605c"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "PC3084.DuhamelStability.propagator",
+      "kind": "def",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.propagator_eq",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.propagator_zero",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.propagator_unitary",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.propagator_norm",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.propagator_derivative",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.propagator_derivative_left",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.product_path_derivative",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.propagator_perturbation_bound",
+      "kind": "theorem",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.evolution_eq",
+      "kind": "lemma",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.DuhamelStability.evolution_perturbation_bound",
+      "kind": "theorem",
+      "source": "DuhamelStability.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.sixDecidablePerturbed",
+      "kind": "instance",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.density",
+      "kind": "def",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.perturbed_isHermitian",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.density_positive",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.density_trace",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.affinity",
+      "kind": "def",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.channel_perturbation_norm",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.perturbed_channel_norm",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.first_two_channel_norm",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.affinity_lower_of_norm",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.affinity_lower",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.affinity_first_two_lower",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.response_channel",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.thermalLower",
+      "kind": "def",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.thermalLower_nonneg",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.output_perturbed_gibbs_lower",
+      "kind": "theorem",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.probes",
+      "kind": "def",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.probes_norm",
+      "kind": "lemma",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.sqrt_response_lower_of_error",
+      "kind": "theorem",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.response_lower_of_error",
+      "kind": "theorem",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.exceeds_budget_of_margin",
+      "kind": "theorem",
+      "source": "PerturbedGibbs.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.sixDecidablePerturbedDynamics",
+      "kind": "instance",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.evolved",
+      "kind": "def",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.evolved_output_error",
+      "kind": "theorem",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.perturbed_dynamical_gibbs_lower",
+      "kind": "theorem",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.cosh_tiny_bound",
+      "kind": "lemma",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.cosh_near_one_bound",
+      "kind": "lemma",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.thermalLower_rational",
+      "kind": "lemma",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.dynamical_loss_rational",
+      "kind": "lemma",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.perturbed_response_uniform_window",
+      "kind": "theorem",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.perturbed_exceeds_bilinear_budget",
+      "kind": "theorem",
+      "source": "PerturbedDynamics.lean"
+    },
+    {
+      "name": "PC3084.PerturbedGibbs.perturbed_not_bilinear",
+      "kind": "theorem",
+      "source": "PerturbedDynamics.lean"
+    }
+  ],
+  "declaration_count": 43,
+  "axioms": {
+    "PC3084.DuhamelStability.propagator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.propagator_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.propagator_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.propagator_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.propagator_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.propagator_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.propagator_derivative_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.product_path_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.propagator_perturbation_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.evolution_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.DuhamelStability.evolution_perturbation_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.perturbed_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.density_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.density_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.affinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.channel_perturbation_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.perturbed_channel_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.first_two_channel_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.affinity_lower_of_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.affinity_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.affinity_first_two_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.response_channel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.thermalLower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.thermalLower_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.output_perturbed_gibbs_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.probes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.probes_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.sqrt_response_lower_of_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.response_lower_of_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.exceeds_budget_of_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.evolved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.evolved_output_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.perturbed_dynamical_gibbs_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.cosh_tiny_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.cosh_near_one_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.thermalLower_rational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.dynamical_loss_rational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.perturbed_response_uniform_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.perturbed_exceeds_bilinear_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.perturbed_not_bilinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC3084.PerturbedGibbs.sixDecidablePerturbed": [],
+    "PC3084.PerturbedGibbs.sixDecidablePerturbedDynamics": []
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/AssemblyBridge.olean": "e7f743c616bd351767716e6223dcb6235652c55a7f9a79a2545ead116606ed12",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ChainPadding.olean": "85b5d1df5d16baea6eb0ae15c4730e91c72e037a93e3ae46b240065d48a91a3f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/CollectiveDensity.olean": "2bd19d13efac2bb3858c9ded06d798ffb99bc0031260031db0125261db3278c2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityCAR.olean": "83d8ff3bf789bf044945bda84221af99ac5dda67e2f7858909466a24609b26d0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/DensityDynamics.olean": "277c4827c558305117ebb2cc4b754cf8c7a1a552443477fd0abc50ac79eaf17a",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/EngineeredChain.olean": "aeef6e8659feab2b1986a53e7afa08167d7b3e034a63654149233f84aead60c0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ExplicitWindow.olean": "a8e59a50d8fbcec5144b848645849b4140db88151c028fba95963920f1b38dda",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FiniteDegreeBound.olean": "32a4df4d35ada86317b4a0816c03d4a0c772d071c50cc8a74e9532dd501d8a43",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/FullChainWindow.olean": "c5db2554f53436bf0e76c49149eb8351018c4833ecd7bca951a8a570c0e1e483",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/GrowthWindow.olean": "c971b5a476d6fb092ec7b276807e2d86d1d5dfe3e032b4ca42e7ff9f23a88dd6",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MajoranaAlgebra.olean": "9a7f64f800757e7426d935f6ddc3996fa955e2566dafaa9abb1e64686343d634",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/MatrixCore.olean": "99c5e30a89e4fd11c8e5c6258dead5074f726fd00a10dd127b86afeb032266bb",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OneParticleTransfer.olean": "7d09ee3f67a98d8805adccea25a43e4216f7cc88a22c293561872f73071120d8",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/OrthogonalSource.olean": "2ddc10b98afb9433fbfc9fea3127d177b715920275db12a81603d4ab444e3158",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ParityGibbs.olean": "4a577109ebc5f76e0d917b37cfe54c87fc7c3316e438c4f076a32e75f0f26b3e",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/PrerequisiteAxiomAudit.olean": "7fd8428f0ae92d21dbe16d02c0062cc9fd909601faae9e08ec8accc4c4c5e3b2",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QuadratureStrengthening.olean": "8a0feab35708e03aa815e07566c262ef476670ed8cda7bcca3a2bc5d2e329808",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/QubitConfiguration.olean": "13f649bf74477caa7ca9dc7d98ceda5041c5c11525d43051ce5f4636a1e988d1",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ReindexGibbs.olean": "b68d9b2c644da51bbef4c0845799358f2ae5b8a2b279fb325e4f9ab9934c257f",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/ScalarWindow.olean": "6453ead2b17fa6cd2b5bf004e910ee70d22d50cbcb893403e638144118061099",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinDynamics.olean": "8dbdc416f6abe0db46d0d158994218f9154131708ef116fcdd2fdc17e36329c3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinNorms.olean": "55f71d3dc2f6e8e09d6136c6fd7fcbafb0807455fc27ddd578f57dd7198f312d",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/SpinTransfer.olean": "ee2340ecb555fcce7ef67f1f1fbfc4c8cb989f80b3fe0569287c403e6c5c5ee3",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/StaticQuadraticDynamics.olean": "693efa02b1cc94f9d3ecff26bfc5ddf6b489662d9760eb4c691107c24a7f3d55",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/TransferWindow.olean": "5b3db01ab970350b9f41885a453bc22cf4c19ececcfb1fb1d6d2e1ec919cf916",
+    "/workspace/scratch/08c677675b19/round5_runtime/prereq_build/lib/lean/WeightedTransferODE.olean": "372dcc77025a8964d0b62c5def12ab89b8fe75d76e8025a1e086e22444ca3340",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243",
+    "/workspace/scratch/08c677675b19/round5/rank_formal/build/lib/lean/InteractingWitness.olean": "2a6eed625f76a1691987fc2579d2b2537c4ecf642e8cbf4ae2ba0a0e04f06c46",
+    "/workspace/scratch/08c677675b19/round5/rank_formal/build/lib/lean/QuenchAlgebra.olean": "ebbcf25f3dce0816db263d29df9151278709777b193feea50dd339394b3d19cb",
+    "/workspace/scratch/08c677675b19/round5/rank_formal/build/lib/lean/ResponseStability.olean": "af9aeddc46aa3ccecab8d3115999283d07edf05f4496ec8029d754f00f91ce53",
+    "/workspace/scratch/08c677675b19/round5/rank_formal/build/lib/lean/StabilityAxiomAudit.olean": "70513699d740e8e11c38c35745d2a0723080d3ec92883c3277c6759333038528",
+    "/workspace/scratch/08c677675b19/round5/rank_formal/build/lib/lean/WitnessAxiomAudit.olean": "107ee5846b9e523a23f55d8abd89dc8990b61cea2d5d935b59ad1a414775e372",
+    "/workspace/scratch/08c677675b19/round6/local_witness/build/lib/lean/LocalAxiomAudit.olean": "84c0dcc089e2609ca84cc557a5e50c68d7206adae29b63fad05cd1624eb8b92a",
+    "/workspace/scratch/08c677675b19/round6/local_witness/build/lib/lean/LocalPauliAlgebra.olean": "d0ccfdae3dcc5dc692382c8660a977073db7eed93c215cd7ba3f5ca7ff02f52d",
+    "/workspace/scratch/08c677675b19/round6/local_witness/build/lib/lean/LocalPropagator.olean": "c134824f93e75a82bb3d6376d736ecdbdf9877d66b754d63c3949649c38150db",
+    "/workspace/scratch/08c677675b19/round6/local_witness/build/lib/lean/LocalProtocol.olean": "15ba740c51b6a52799214312933ab55caa2d0c3a034580822542a0554ae50114",
+    "/workspace/scratch/08c677675b19/round6/local_witness/build/lib/lean/LocalSeparation.olean": "e3b8f494f162d11ad475ab5c625b48aff2d341a6db3525a59fa6c4bb5f0c2202",
+    "/workspace/scratch/08c677675b19/round6/local_witness/build/lib/lean/LocalSharpGap.olean": "fa04a135399d1120894d7723d12d650ea49225093b375009e480a22ac345bf6a",
+    "/workspace/scratch/08c677675b19/round6/local_witness/build/lib/lean/LocalThermal.olean": "6501dd2b8fdf3c6801877a89e49a93ce69371dea8837c8d622af254925a7b00c",
+    "/workspace/scratch/08c677675b19/round6/sharp_rank/build/lib/lean/ParityRankCorollaries.olean": "413cb7d1bc2e047a9337b06a1c6ccc20899ab1da8c036b8f6a9ea70dc6f26542",
+    "/workspace/scratch/08c677675b19/round6/sharp_rank/build/lib/lean/RankAxiomAudit.olean": "732d6a3b37afdcdbf98bb52fd5e338568207f410b9bd84eaf69071b0cdf931d8",
+    "/workspace/scratch/08c677675b19/round6/sharp_rank/build/lib/lean/RankReflection.olean": "e52e4e1a1fc30e24a6c155c857b5ad0f0ba36cb9b0180944c0b74d5abb37855b",
+    "/workspace/scratch/08c677675b19/round6/sharp_rank/build/lib/lean/RealMajoranaGeometry.olean": "1b5f9da15ccccd9e27eb53b33b097b2f806d6048095f13edf0cf082c40a7ae7d",
+    "/workspace/scratch/08c677675b19/round6/sharp_rank/build/lib/lean/SharpRankBudget.olean": "49cb2ad3cecd56eefdcbd625972c492a8a30aeacb999480ceb97b074eb8de48d",
+    "/workspace/scratch/08c677675b19/round6/static_formal/build/lib/lean/SpinFiveTransfer.olean": "58249f41b4027f974be9e585c3f3e5c707446093c089e5a93fb4469c15286b6a",
+    "/workspace/scratch/08c677675b19/round6/static_formal/build/lib/lean/StaticAxiomAudit.olean": "422d1f8a9fa7dd93e551c7705e55081995b2fc50e85f197fc0e64758a8671554",
+    "/workspace/scratch/08c677675b19/round6/static_formal/build/lib/lean/StaticClosure.olean": "e366969edd3d448e483a8511fbcc0ff3ee692f971c0e6734aaa9a0a77429eb53",
+    "/workspace/scratch/08c677675b19/round6/static_formal/build/lib/lean/StaticEvolution.olean": "dd331a42d92e83713e5576f6703b83a54b30381aeade26668754f981c8d9f1d3",
+    "/workspace/scratch/08c677675b19/round6/static_formal/build/lib/lean/StaticMain.olean": "8e2801e6923f3573728ffef14f1537c6c004be96135adf111b923a998eae68cd",
+    "/workspace/scratch/08c677675b19/round6/static_formal/build/lib/lean/StaticProperties.olean": "e19d1d7043e88e80570ea40104c78487e38b367adb3bd3e3e7c55e2a38812a90",
+    "/workspace/scratch/08c677675b19/round6/static_formal/build/lib/lean/StaticThermal.olean": "97cb36963f7fe76b0a47f5e59d76bb95ddb259c33d7b34c5be6c93b1ef834e75"
+  }
+}

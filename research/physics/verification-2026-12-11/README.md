@@ -12,10 +12,15 @@ the previously published trace inequality is also hash checked and rebuilt.
 The continuation adds the arbitrary-degree Majorana rank bound, the local
 driven witness, the finite spectral-counting/entropy equivalence, and the
 static six-site transfer with its same-Hamiltonian Gibbs response.
+The next continuation adds the sharp thermal bandwidth envelope, actual
+perturbed Gibbs dynamics, and exact distances from lower-degree Majorana
+spaces and the bilinear orbit. The distance package uses the newly built
+Duhamel estimate from the perturbation package.
 Component runners audit every named declaration with `#print axioms`; only
 `propext`, `Classical.choice`, and `Quot.sound` are accepted.
 
-`source_manifest.json` freezes the proof sources and component runners. Both
+`source_manifest.json` freezes 89 proof and build files, including the
+component runners, aggregate runner, runtime installer, and workflow. Both
 initial hash mismatches and source changes during compilation fail the build.
 The aggregate runner requires every component receipt to report success. It
 keeps full compiler/audit logs and machine-readable receipts as an Actions
@@ -26,6 +31,8 @@ and can also be started manually. It has read-only repository permissions.
 It uses no gated task files, no private checker, and no deployment credentials.
 Its outcome checks the displayed Lean statements; it is separate from Commons
 submission checking, expert review, and literature-priority assessment.
+Numerical diagnostics are reproduced separately using the commands in the
+individual packages; they are not stages of this Lean workflow.
 
 ## Run locally
 

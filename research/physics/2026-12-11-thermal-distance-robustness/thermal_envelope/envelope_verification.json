@@ -1,0 +1,311 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "source_sha256": {
+    "ThermalEnvelope.lean": "e2f0326eaa8978dd7b7387b8b2895d99d16d6ccbd39a94f4ff0da04677c1ed19",
+    "ThermalMatrixEnvelope.lean": "a902f0d8de3ca13e3beeb90175393b42d764de6b654f6bdfbc5b198058b49113",
+    "ThermalEnvelopeSharpness.lean": "5119b289c8fe138cb3d1fc188c1876434cf6f04e864254f02203bc7d2b290f4f",
+    "EnvelopeAxiomAudit.lean": "846524c21e498f91f5f4bfe4c0256d0b5eff9fbb66a617abcf78e35afbf628be"
+  },
+  "source_unchanged": true,
+  "fresh_build": true,
+  "source_token_scan": true,
+  "runs": [
+    {
+      "source": "ThermalEnvelope.lean",
+      "exit_code": 0,
+      "seconds": 6.491,
+      "log": "logs/ThermalEnvelope.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "4f5ebb76b35a394f21cedac8015699ce4a3036f2a904d93c3fed165c317a0498"
+    },
+    {
+      "source": "ThermalMatrixEnvelope.lean",
+      "exit_code": 0,
+      "seconds": 5.347,
+      "log": "logs/ThermalMatrixEnvelope.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "5a94f68c24bf4f3f054a983df88de002f1150f5a055c602be850a91cd4c71ce8"
+    },
+    {
+      "source": "ThermalEnvelopeSharpness.lean",
+      "exit_code": 0,
+      "seconds": 5.157,
+      "log": "logs/ThermalEnvelopeSharpness.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "ef397c6ebcf998dc39f26126dd78d0d1b8b5c3d07aac257f55d8648e5f1663fb"
+    },
+    {
+      "source": "EnvelopeAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 4.515,
+      "log": "logs/EnvelopeAxiomAudit.log",
+      "log_sha256": "3d96f94bc7df43727d05da4ab58b416ee0308d67ff9b399786159a19f2259cc3",
+      "warnings": 0,
+      "olean_sha256": "153af84a11236c965d889a391e21effdcb0724a4e37adacfc139d793c1fb11af"
+    }
+  ],
+  "declarations": [
+    {
+      "name": "ThermalOverlap.thermalFactor_zero",
+      "kind": "lemma",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.cosh_scaled_secant",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.finite_spectral_bandwidth_upper",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.gibbsOverlap_bandwidth_upper",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.gibbsOverlap_bandwidth_bounds",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.mixedTwoLevelIntensity",
+      "kind": "def",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.mixedTwoLevelIntensity_nonneg",
+      "kind": "lemma",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.mixedTwoLevel_symmetricMass",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.mixedTwoLevel_energyMoment",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.mixedTwoLevel_exact_overlap",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalOverlap.mixedTwoLevel_upper_saturates",
+      "kind": "theorem",
+      "source": "ThermalEnvelope.lean"
+    },
+    {
+      "name": "ThermalMatrix.matrix_gibbs_bandwidth_upper",
+      "kind": "theorem",
+      "source": "ThermalMatrixEnvelope.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_trace_bandwidth_bounds",
+      "kind": "theorem",
+      "source": "ThermalMatrixEnvelope.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_unitary_bandwidth_upper",
+      "kind": "theorem",
+      "source": "ThermalMatrixEnvelope.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_trace_deficit_bounds",
+      "kind": "theorem",
+      "source": "ThermalMatrixEnvelope.lean"
+    },
+    {
+      "name": "ThermalMatrix.gibbs_trace_bandwidth_of_interval",
+      "kind": "theorem",
+      "source": "ThermalMatrixEnvelope.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedUnitaryProbe",
+      "kind": "def",
+      "source": "ThermalEnvelopeSharpness.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedUnitaryProbe_star_mul",
+      "kind": "theorem",
+      "source": "ThermalEnvelopeSharpness.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedUnitaryProbe_mem",
+      "kind": "theorem",
+      "source": "ThermalEnvelopeSharpness.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixedUnitaryProbe_intensity",
+      "kind": "theorem",
+      "source": "ThermalEnvelopeSharpness.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixed_unitary_matrix_response",
+      "kind": "theorem",
+      "source": "ThermalEnvelopeSharpness.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixed_unitary_matrix_moment",
+      "kind": "theorem",
+      "source": "ThermalEnvelopeSharpness.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixed_unitary_matrix_overlap",
+      "kind": "theorem",
+      "source": "ThermalEnvelopeSharpness.lean"
+    },
+    {
+      "name": "ThermalMatrix.mixed_unitary_matrix_saturates",
+      "kind": "theorem",
+      "source": "ThermalEnvelopeSharpness.lean"
+    }
+  ],
+  "declaration_count": 24,
+  "axioms": {
+    "ThermalOverlap.thermalFactor_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.cosh_scaled_secant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.finite_spectral_bandwidth_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.gibbsOverlap_bandwidth_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.gibbsOverlap_bandwidth_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.mixedTwoLevelIntensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.mixedTwoLevelIntensity_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.mixedTwoLevel_symmetricMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.mixedTwoLevel_energyMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.mixedTwoLevel_exact_overlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalOverlap.mixedTwoLevel_upper_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.matrix_gibbs_bandwidth_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_trace_bandwidth_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_unitary_bandwidth_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_trace_deficit_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.gibbs_trace_bandwidth_of_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedUnitaryProbe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedUnitaryProbe_star_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedUnitaryProbe_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixedUnitaryProbe_intensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixed_unitary_matrix_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixed_unitary_matrix_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixed_unitary_matrix_overlap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThermalMatrix.mixed_unitary_matrix_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "dependency_oleans": {
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/DiagonalThermalMatrix.olean": "23d60e335b15e7e31b8faaf4a733303a033d11cc3e68f87adf0a8ffbfddae305",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/GibbsMatrixBound.olean": "1a9ac41fc3b54fc624d0cc03bf3311464cf707b7994422d6cb112e6103c063ce",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalGibbs.olean": "f95f54780f094d3e6bb4b2b6006eafb3b67601945163580f715f3fbe2e1be612",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixAxiomAudit.olean": "6af998f0f67abd3bafc955b63cbc5e5e93d7d64b9dd81ab41996852670dad0d5",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalMatrixSharpness.olean": "ac091443f8634b90680d1759ee261cfed65306bb1084411bf23f7ba454164e10",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalScalar.olean": "14ab7ad6937de80a6da118199e8cfb8def6bd065a9155153424830fa40825e6c",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/ThermalUnitaryBound.olean": "85ef91e4bfe8997ed8a73109da6795fcebbb12d3e75e01cca156506ae8aeb7fd",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "/workspace/scratch/08c677675b19/round5/thermal_matrix/build/lib/lean/UnitaryThermalMatrix.olean": "f8bfa4d0eeb9e4e81a29c8e11502e9a4f223a55f0b6257632912dd11cd521243"
+  }
+}
