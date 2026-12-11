@@ -1,0 +1,128 @@
+{
+  "status": "all exact source-architecture checks passed",
+  "cycle_lemma": [
+    {
+      "n": 3,
+      "patterns": 26,
+      "minimum_edge_square_sum": 2
+    },
+    {
+      "n": 5,
+      "patterns": 242,
+      "minimum_edge_square_sum": 2
+    },
+    {
+      "n": 7,
+      "patterns": 2186,
+      "minimum_edge_square_sum": 2
+    },
+    {
+      "n": 9,
+      "patterns": 19682,
+      "minimum_edge_square_sum": 2
+    }
+  ],
+  "architectures": [
+    {
+      "name": "five_cycle",
+      "n": 5,
+      "trace": "1",
+      "selected_rate": "4",
+      "worst_rate": "2/5",
+      "diagonal": [
+        "1/5",
+        "1/5",
+        "1/5",
+        "1/5",
+        "1/5"
+      ],
+      "witness": [
+        -1,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "patterns": 242,
+      "independent_two_site_channel_terms": 5
+    },
+    {
+      "name": "complete_four_via_four_triangles",
+      "n": 4,
+      "trace": "1",
+      "selected_rate": "4",
+      "worst_rate": "1/2",
+      "diagonal": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "witness": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "patterns": 80,
+      "independent_two_site_channel_terms": 12
+    },
+    {
+      "name": "three_by_three_periodic_grid",
+      "n": 9,
+      "trace": "1",
+      "selected_rate": "4",
+      "worst_rate": "2/9",
+      "diagonal": [
+        "1/9",
+        "1/9",
+        "1/9",
+        "1/9",
+        "1/9",
+        "1/9",
+        "1/9",
+        "1/9",
+        "1/9"
+      ],
+      "witness": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "patterns": 19682,
+      "independent_two_site_channel_terms": 18
+    },
+    {
+      "name": "bow_tie_sharp_obstruction",
+      "n": 5,
+      "trace": "1",
+      "selected_rate": "4",
+      "worst_rate": "1/3",
+      "diagonal": [
+        "1/3",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6"
+      ],
+      "witness": [
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "patterns": 242,
+      "independent_two_site_channel_terms": 6
+    }
+  ],
+  "bipartite_four_cycle_worst_rate": "0",
+  "bow_tie_upper_bound": "d <= 2 min(1/4-b,2b) <= 1/3",
+  "scope": "finite exact examples; all-size proof is written, not Lean; no outcome-selection or PC-308 solution"
+}

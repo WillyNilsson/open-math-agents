@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-12-11T14:45:36.869863+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "checks": [
+    {
+      "script": "strong_cp/verify_sharp_cutoff.py",
+      "source_sha256": "dfbd68062897f234eecd740ef116058ca0cc87de6d11e633feb17b01f5efb0d6",
+      "exit_code": 0,
+      "log": "verification/strong_cp_verify_sharp_cutoff.txt",
+      "log_sha256": "93b294a8db582e4fdd92123786a2663c40e72466ea6390da2b3b3a1e7e261ca7"
+    },
+    {
+      "script": "yang_mills/verify_matrix_gap_envelope.py",
+      "source_sha256": "1323f7af21f5515dfd1bad1ccf61a2a8a5d7959962a50740906901c2463363d2",
+      "exit_code": 0,
+      "log": "verification/yang_mills_verify_matrix_gap_envelope.txt",
+      "log_sha256": "fb002a5774802aea2b76897318262df06f4fa043512c0390ecd7d78ae9d78cbf"
+    },
+    {
+      "script": "measurement/verify_local_sources.py",
+      "source_sha256": "1e7c70052dd8e541b929906a9427f6839c40355a782ce5cb22c1d0549274a28b",
+      "exit_code": 0,
+      "log": "verification/measurement_verify_local_sources.txt",
+      "log_sha256": "e5ce97f9b3db86d97867626c42d323af09ec1c2d3050c48d70629bf3557a0e68"
+    },
+    {
+      "script": "measurement/verify_full_dynamics.py",
+      "source_sha256": "e3bb53db6a3331de52a72eb44c7cf73b24e34c809c58261afb001959ef199e22",
+      "exit_code": 0,
+      "log": "verification/measurement_verify_full_dynamics.txt",
+      "log_sha256": "ed570d4532d7ef232b2cc14adfb225caa23c724ad26d1227c6f3342958da6eaa"
+    },
+    {
+      "script": "vacuum/verify_radion_completion.py",
+      "source_sha256": "a3e2c50ec513d05878ac48cf6752d6fdfc1491b6198d78073a8f2540eab977c0",
+      "exit_code": 0,
+      "log": "verification/vacuum_verify_radion_completion.txt",
+      "log_sha256": "b35acf23403591444578e4008f0e05442e19cf508664423f70e1d2467fb00977"
+    },
+    {
+      "script": "glass/verify_fast_swap.py",
+      "source_sha256": "c3fd407d5960962d253371ef3e638e8bde1886cb3a2bca7ec52a3f88e66edc8c",
+      "exit_code": 0,
+      "log": "verification/glass_verify_fast_swap.txt",
+      "log_sha256": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409"
+    }
+  ],
+  "result_sha256": {
+    "glass/fast_swap_results.json": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da",
+    "vacuum/radion_completion_results.json": "7490eb7fc75cfcd245acf99fe5ee1f51d870c25e1e97b80aa8ef58f09c41d55d",
+    "measurement/local_sources_results.json": "e5ce97f9b3db86d97867626c42d323af09ec1c2d3050c48d70629bf3557a0e68",
+    "measurement/full_dynamics_results.json": "4a2bf79a62dba28db1cd6e3cdb9f1703dc0338a9ab9b9a4d45f2184867bf7f15",
+    "yang_mills/matrix_gap_results.json": "fb002a5774802aea2b76897318262df06f4fa043512c0390ecd7d78ae9d78cbf",
+    "strong_cp/sharp_cutoff_results.json": "c7fa1e9bfccea270cfa26c35cf61f6224cd57aa19f3d4ad92c1cf15f7259928e"
+  },
+  "scope": "Six reproducibility checks of stated model results; zero landmark completions certified.",
+  "formal_proof_assistant": "Not used for this continuation; unrelated FCC Lean checks are separate."
+}

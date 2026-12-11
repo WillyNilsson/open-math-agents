@@ -1,0 +1,139 @@
+{
+  "status": "all exact matrix identities and positivity certificates passed",
+  "scope": "spectral-semigroup inference; not Yang--Mills or a continuum field theory",
+  "observable_count": 2,
+  "matched_times_over_tau": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "moments_noncommute": true,
+  "base_transfer_eigenvalues": [
+    "1/5",
+    "2/5",
+    "3/5",
+    "4/5"
+  ],
+  "base_joint_Krylov_determinant": "1/125",
+  "generalized_characteristic_polynomial": "(5*z - 4)*(5*z - 3)*(5*z - 2)*(5*z - 1)/625",
+  "sharp_minimum_compatible_transfer_norm": "4/5",
+  "compatible_gap_interval_times_tau": "[0, log(5/4)]",
+  "base_positive_principal_minors": {
+    "H0": [
+      "1",
+      "1",
+      "1/625",
+      "1/15625"
+    ],
+    "H1": [
+      "1/2",
+      "126/625",
+      "1/6250",
+      "24/9765625"
+    ],
+    "H0_minus_H1": [
+      "1/2",
+      "126/625",
+      "1/6250",
+      "24/9765625"
+    ]
+  },
+  "tail_interval": [
+    "9/10",
+    "1"
+  ],
+  "tail_mass_per_normalized_observable": "1/1000000",
+  "tail_has_atom_at_1": false,
+  "tail_scalar_moments": [
+    "1",
+    "19/20",
+    "271/300",
+    "3439/4000"
+  ],
+  "residual_positive_principal_minors": {
+    "R1": [
+      "9999981/20000000",
+      "80639620000361/400000000000000",
+      "767768216676913329907/4800000000000000000000000",
+      "1273629081397962743069865412681/518400000000000000000000000000000000"
+    ],
+    "c_R0_minus_R1": [
+      "8000001/20000000",
+      "44640016000001/400000000000000",
+      "337927372641850666667/4800000000000000000000000",
+      "348374456308364321849731200001/518400000000000000000000000000000000"
+    ]
+  },
+  "residual_transfer_spectrum_certificate": "0 < J < 9/10 in the R0 inner product",
+  "residual_joint_Krylov_determinant": "1",
+  "matched_matrix_moments": [
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    [
+      [
+        "1/2",
+        "-11/50"
+      ],
+      [
+        "-11/50",
+        "1/2"
+      ]
+    ],
+    [
+      [
+        "3/10",
+        "-11/50"
+      ],
+      [
+        "-11/50",
+        "423/1250"
+      ]
+    ],
+    [
+      [
+        "1/5",
+        "-23/125"
+      ],
+      [
+        "-23/125",
+        "161/625"
+      ]
+    ]
+  ],
+  "later_time_display": [
+    {
+      "time_over_tau": 4,
+      "old_C11_decimal": "0.1416000000000000",
+      "new_C11_decimal": "0.1416000477570317",
+      "tail_C11_decimal": "8.190200000000000e-7"
+    },
+    {
+      "time_over_tau": 20,
+      "old_C11_decimal": "0.002891446906398966",
+      "new_C11_decimal": "0.002891886670789387",
+      "tail_C11_decimal": "4.240861956516608e-7"
+    },
+    {
+      "time_over_tau": 100,
+      "old_C11_decimal": "5.092589940837849e-11",
+      "new_C11_decimal": "9.905845502221869e-8",
+      "tail_C11_decimal": "9.900753413277239e-8"
+    }
+  ],
+  "boundary_exception_Hankel_determinant": "0",
+  "analytic_steps_not_formally_checked": [
+    "matrix polynomial spectral realization",
+    "density/joint cyclicity",
+    "continuous tail support and compression norm",
+    "full sharp-envelope theorem"
+  ]
+}

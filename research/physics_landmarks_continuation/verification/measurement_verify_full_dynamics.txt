@@ -1,0 +1,56 @@
+{
+  "status": "exact effective-generator identities and floating dynamical diagnostics passed",
+  "spins": 3,
+  "diagonal_interaction": "13/100 Z0Z1 + 7/100 Z1Z2 + 3/100 Z0",
+  "h": [
+    "31/100",
+    "27/100",
+    "19/100"
+  ],
+  "classical_single_flip_rates": [
+    "2883/10000",
+    "2187/10000",
+    "1083/10000"
+  ],
+  "exact_common_dephasing_gap": "2/3",
+  "commutator_norm_upper_for_display": 1.5828316685399326,
+  "finite_noise_population_difference_at_kappa_2_time_2": 0.0028233204019651515,
+  "spectral_diagnostics": [
+    {
+      "covariance": "independent",
+      "kappa": 1,
+      "peripheral_eigenvalues": 1,
+      "numerical_spectral_gap": 0.3566895097926936,
+      "analytic_gap_lower_bound": 0.0018695776279180824
+    },
+    {
+      "covariance": "independent",
+      "kappa": 16,
+      "peripheral_eigenvalues": 1,
+      "numerical_spectral_gap": 0.013552384209285263,
+      "analytic_gap_lower_bound": 0.0003414187745441926
+    },
+    {
+      "covariance": "independent_triangle_edge_sources",
+      "kappa": 1,
+      "peripheral_eigenvalues": 1,
+      "numerical_spectral_gap": 0.3506742008346539,
+      "analytic_gap_lower_bound": 0.0007712659357742366
+    },
+    {
+      "covariance": "independent_triangle_edge_sources",
+      "kappa": 16,
+      "peripheral_eigenvalues": 1,
+      "numerical_spectral_gap": 0.013552385208502871,
+      "analytic_gap_lower_bound": 8.952657124572785e-05
+    }
+  ],
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "scope": "effective-generator identities exact in SymPy; exponentials and eigenvalues floating diagnostics; all-size uniform error and long-time result are written proofs; no PC-308 resolution"
+}
+Comparisons: 48
+Largest-kappa errors: [{'covariance': 'independent', 'initial': 'record', 'full_HS_error': 0.004664054072821659, 'population_error': 3.1418191163444954e-05}, {'covariance': 'independent', 'initial': 'coherent_cat', 'full_HS_error': 0.0032184216540386283, 'population_error': 2.2519472883480782e-05}, {'covariance': 'independent_triangle_edge_sources', 'initial': 'record', 'full_HS_error': 0.004664097074347167, 'population_error': 3.449329817383231e-05}, {'covariance': 'independent_triangle_edge_sources', 'initial': 'coherent_cat', 'full_HS_error': 0.0032184527698593686, 'population_error': 2.4648704543079715e-05}]

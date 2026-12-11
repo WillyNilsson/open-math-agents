@@ -1,0 +1,11 @@
+{
+  "output": "/workspace/scratch/b7886e546d9a/landmark_round2/vacuum/radion_completion_results.json",
+  "certified_density_threshold": [
+    "382.94",
+    "384"
+  ],
+  "accepted_interval_cells": 149,
+  "m_radion_over_Hvac": "353.562662733184904621104",
+  "rho_peak_over_V0": "382.9467078044518945434539",
+  "vacuum_barrier_delta_phi_over_M4": "0.04284862308623853496062904"
+}
