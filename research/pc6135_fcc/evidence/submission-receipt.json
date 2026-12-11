@@ -1,0 +1,19 @@
+{
+  "issue_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/510",
+  "issue_number": 510,
+  "issue_state": "open",
+  "created_at": "2026-12-11T13:04:40Z",
+  "claim": "partial result",
+  "requested_review": "preliminary correctness, prior-art and problem-scope review",
+  "review_verdict": null,
+  "accepted_as_full_solution": false,
+  "full_raw_trajectory_available": false,
+  "materials_commit": "77a3bdb4ec440f7edf3625abc2d50d9c96ae0705",
+  "proof_source_commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
+  "successful_ci_run": 48787457952,
+  "supporting_lean_theorems": 30,
+  "publication_route": "authorized signed-in GitHub browser after integration write returned HTTP 403",
+  "public_author": "WillyNilsson",
+  "project_direction": "Willy Nilsson",
+  "mathematics_and_code": "ChatGPT / GPT-6 Astra Pro"
+}

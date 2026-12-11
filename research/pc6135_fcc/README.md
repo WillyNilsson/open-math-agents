@@ -28,7 +28,7 @@ The finite-range corollary has an explicit potential formula. The infinite attra
 | Supporting Lean theorems | All 30 compiled and axiom audited at `a44c019a04e0baa3f2fc650af68061ec8a00770f`, including the three deletion-budget lemmas |
 | Full analytic theorem in Lean | Not formalized |
 | Official PC-6135 checker | Not run; registry scopes it to planar 12–6 Lennard–Jones crystallization |
-| Physics Commons acceptance | Not claimed; preliminary partial-result review is being prepared |
+| Physics Commons submission | [Issue #510](https://github.com/OpenRSI-Foundation/physics-commons/issues/510) is open as a partial-result preliminary review request; no acceptance or review verdict yet |
 
 The [successful CI run](https://github.com/WillyNilsson/open-math-agents/actions/runs/48787457952) and [generated receipt](evidence/lean-verification.json) identify the exact proof sources and dependency versions. [LEAN_SCOPE.md](LEAN_SCOPE.md) explains what the supporting formalization proves. The audit rejects missing theorem names and nonstandard axioms; no crystallization theorem is inserted as an axiom.
 
@@ -57,3 +57,5 @@ Lean `v4.35.0`, Mathlib and GitHub Actions dependencies are pinned. CI reruns on
 
 Source package SHA-256: `9a780d8b598a87ff91199ec8d784992f5d280717f4f8b7bc3423090d2a512443`. See [PROVENANCE.json](PROVENANCE.json), [log.md](log.md) and [LICENSES.md](LICENSES.md).
 
+
+The posted issue body is archived in [SUBMISSION.md](SUBMISSION.md), and its publication receipt is in [evidence/submission-receipt.json](evidence/submission-receipt.json). The submission pins the review materials to commit `77a3bdb4ec440f7edf3625abc2d50d9c96ae0705`; this later status update does not alter the theorem or formal sources.

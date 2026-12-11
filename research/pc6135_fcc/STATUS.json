@@ -19,7 +19,12 @@
     "source_hashes_match_current_files": true
   },
   "submission": {
-    "status": "preparing_preliminary_review",
+    "status": "submitted_for_preliminary_review",
+    "issue_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/510",
+    "issue_number": 510,
+    "issue_state": "open",
+    "review_verdict": null,
+    "accepted_as_full_solution": false,
     "full_raw_trajectory_available": false
   },
   "novelty": "bounded_prior_art_comparison_no_priority_claim",
