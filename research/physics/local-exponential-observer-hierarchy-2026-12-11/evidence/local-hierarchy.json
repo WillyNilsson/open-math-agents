@@ -1,0 +1,42 @@
+{
+  "full_spin_checks": [
+    {
+      "cells": 4,
+      "qubits": 6,
+      "first_order": 4,
+      "sector_count": 4,
+      "transfer_time": 9.42477796076938,
+      "gauge_error": 7.850462293418876e-17,
+      "spectral_error": 4.773959005888173e-15,
+      "witness_error": 5.118320803327469e-14,
+      "arbitrary_word_checks": 72,
+      "largest_low_order_difference": 1.2213241756093729e-15
+    },
+    {
+      "cells": 5,
+      "qubits": 8,
+      "first_order": 8,
+      "sector_count": 8,
+      "transfer_time": 12.566370614359172,
+      "gauge_error": 2.3714374201337736e-16,
+      "spectral_error": 2.9976021664879227e-15,
+      "witness_error": 9.49196729842112e-14,
+      "arbitrary_word_checks": 72,
+      "largest_low_order_difference": 3.342213888644167e-16
+    },
+    {
+      "cells": 6,
+      "qubits": 10,
+      "first_order": 16,
+      "sector_count": 16,
+      "transfer_time": 15.707963267948966,
+      "gauge_error": 3.55715613020066e-16,
+      "spectral_error": 2.4424906541753444e-15,
+      "witness_error": 1.7500157854414521e-13,
+      "arbitrary_word_checks": 72,
+      "largest_low_order_difference": 8.514767981676412e-16
+    }
+  ],
+  "one_particle_transfer_sizes": 29,
+  "scope": "Floating-point local container diagnostics; all-size proof is analytic."
+}

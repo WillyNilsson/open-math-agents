@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "L": 3,
+      "qubits": 6,
+      "M": 4,
+      "lower_bound_rounds": 2,
+      "first_distinguishing_round": 3,
+      "forward_protocol_operator_error": 3.888698782207335e-14,
+      "random_ancilla_protocols": 5,
+      "max_reduced_ancilla_difference": 3.6088919696935627e-16
+    },
+    {
+      "L": 4,
+      "qubits": 8,
+      "M": 8,
+      "lower_bound_rounds": 4,
+      "first_distinguishing_round": 5,
+      "forward_protocol_operator_error": 1.36702445353847e-13,
+      "random_ancilla_protocols": 5,
+      "max_reduced_ancilla_difference": 2.22718037414893e-16
+    },
+    {
+      "L": 5,
+      "qubits": 10,
+      "M": 16,
+      "lower_bound_rounds": 8,
+      "first_distinguishing_round": 9,
+      "forward_protocol_operator_error": 1.2793980932504844e-12,
+      "random_ancilla_protocols": 5,
+      "max_reduced_ancilla_difference": 3.3308805356651594e-16
+    }
+  ],
+  "scope": "Numeric local container sector-matrix diagnostics only; exact bound and protocol are analytic."
+}
