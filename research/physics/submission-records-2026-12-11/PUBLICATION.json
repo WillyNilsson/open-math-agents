@@ -1,0 +1,81 @@
+{
+  "record_date": "2026-12-11",
+  "research_commit": "53af8776c44e9d8d5f9b883ea7dde71bb316575f",
+  "materialized_certificate_commit": "963867d4e4dae71bb12dcd0bde85f8102f5da093",
+  "research_tree_verification": {
+    "sha": "53af8776c44e9d8d5f9b883ea7dde71bb316575f",
+    "checked": 115,
+    "mismatches": []
+  },
+  "materialized_input_files": [
+    {
+      "path": "research/physics/PC-000252/spectral-barrier-2026-12-11/submission/certificate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2df033ee5dc8add476b191afafd8cbb320ec9b6f",
+      "size": 45,
+      "url": "https://api.github.com/repos/WillyNilsson/open-math-agents/git/blobs/2df033ee5dc8add476b191afafd8cbb320ec9b6f"
+    },
+    {
+      "path": "research/physics/PC-000252/spectral-barrier-2026-12-11/submission/vectors.u32le",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4008afaab124bbfaf9fe73e19b9e99598be68c58",
+      "size": 33554432,
+      "url": "https://api.github.com/repos/WillyNilsson/open-math-agents/git/blobs/4008afaab124bbfaf9fe73e19b9e99598be68c58"
+    }
+  ],
+  "publication_workflow": {
+    "run_id": 48754195122,
+    "job_id": 149877297529,
+    "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48754195122",
+    "conclusion": "success",
+    "purpose": "Restore and commit exact hash-verified certificate inputs; not a Lean proof-checking run"
+  },
+  "formal_verification": {
+    "lean_version": "4.35.0",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "new_source_modules": 10,
+    "distinct_named_declarations": 200,
+    "standard_axioms_only": true,
+    "compiled_locally": true
+  },
+  "submissions": {
+    "pc252": {
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503",
+      "title": "[PC-252] Solution: Certified spectral barrier below 0.329J for the 27-qubit cube",
+      "created_at": "2026-12-11T09:31:57Z",
+      "fields_verified": 10,
+      "all_fields_match": true,
+      "hosted_check": "queued",
+      "intake_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616158268",
+      "local_checker": {
+        "valid": true,
+        "level": "A",
+        "milestone": "L3",
+        "score": 328861,
+        "barrier_lower": 327593,
+        "barrier_upper": 328861
+      }
+    },
+    "pc253": {
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501",
+      "hosted_check": "queued",
+      "intake_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7615431172"
+    },
+    "pc3084": {
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
+      "primary_commit": "e4ee7ef9499085cac56f6cb5eaff0f0af7210df6",
+      "primary_selection_comment": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7615261557",
+      "formal_supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616157313",
+      "formal_supplement_body_exact_match": true,
+      "hosted_check": "awaiting maintainer private assembly and original-checker run"
+    }
+  },
+  "external_acceptance_reported": false,
+  "credit": {
+    "direction": "Willy Nilsson",
+    "mathematics_code_formalization_internal_reviews": "ChatGPT"
+  }
+}
+
