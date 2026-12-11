@@ -1,0 +1,63 @@
+import TraceBound
+import DensityCAR
+import DensityDynamics
+import CollectiveDensity
+import QuadratureStrengthening
+
+#print axioms PC3084.TraceBound.hsSq_nonneg
+#print axioms PC3084.TraceBound.hsSq_eq_sum
+#print axioms PC3084.TraceBound.hsSq_conjTranspose
+#print axioms PC3084.TraceBound.hsSq_mul_le
+#print axioms PC3084.TraceBound.hsSq_mul_right_le
+#print axioms PC3084.TraceBound.re_trace_inner_le
+#print axioms PC3084.TraceBound.regularized_trace_le
+#print axioms PC3084.TraceBound.normalized_regularized_trace_le
+#print axioms PC3084.TraceBound.density_regularized_trace_le
+#print axioms PC3084.CollectiveDensity.linearAnnihilator_anti
+#print axioms PC3084.CollectiveDensity.linearAnnihilator_mixed
+#print axioms PC3084.CollectiveDensity.linearAnnihilator_star
+#print axioms PC3084.CollectiveDensity.linearAnnihilator_car
+#print axioms PC3084.CollectiveDensity.car_contraction
+#print axioms PC3084.CollectiveDensity.linearAnnihilator_norm_le
+#print axioms PC3084.CollectiveDensity.annihilator_norm_le
+#print axioms PC3084.CollectiveDensity.occupation_comm_annihilator
+#print axioms PC3084.CollectiveDensity.occupation_comm_creator
+#print axioms PC3084.CollectiveDensity.occupation_commutator_identity
+#print axioms PC3084.CollectiveDensity.densityCommutator_identity
+#print axioms PC3084.CollectiveDensity.densityCommutator_norm_le
+#print axioms PC3084.CollectiveDensity.sum_densityCommutator_norm_sq_le
+#print axioms PC3084.CollectiveDensity.occupation_onSite
+#print axioms PC3084.CollectiveDensity.oneQubit_density
+#print axioms PC3084.CollectiveDensity.densityOf_annihilator
+#print axioms PC3084.CollectiveDensity.secondQuantized_isHermitian
+#print axioms PC3084.CollectiveDensity.timeEvolution_one
+#print axioms PC3084.CollectiveDensity.timeEvolution_mul
+#print axioms PC3084.CollectiveDensity.timeEvolution_smul
+#print axioms PC3084.CollectiveDensity.timeEvolution_sub
+#print axioms PC3084.CollectiveDensity.timeEvolution_densityOf
+#print axioms PC3084.CollectiveDensity.propagator_mul_star
+#print axioms PC3084.CollectiveDensity.row_norm_sq_of_mul_star
+#print axioms PC3084.CollectiveDensity.propagator_row_normalized
+#print axioms PC3084.CollectiveDensity.quadratic_density_evolution
+#print axioms PC3084.CollectiveDensity.physicalDensityCommutator_eq
+#print axioms PC3084.CollectiveDensity.quadratic_density_collective_norm_bound
+#print axioms PC3084.CollectiveDensity.physicalDensityCommutator_norm_le
+#print axioms PC3084.CollectiveDensity.densityResponse_le_transition_probability
+#print axioms PC3084.CollectiveDensity.normalized_factor_collective_bound
+#print axioms PC3084.CollectiveDensity.quadratic_density_all_targets_bound
+#print axioms PC3084.CollectiveDensity.quadratic_density_average_bound
+#print axioms PC3084.CollectiveDensity.star_mul_eq_norm_sq
+#print axioms PC3084.CollectiveDensity.mul_star_eq_norm_sq
+#print axioms PC3084.CollectiveDensity.pair_quadrature_norm
+#print axioms PC3084.CollectiveDensity.densityOf_factorization
+#print axioms PC3084.CollectiveDensity.densityOf_isHermitian
+#print axioms PC3084.CollectiveDensity.annihilator_density_comm
+#print axioms PC3084.CollectiveDensity.creator_density_comm
+#print axioms PC3084.CollectiveDensity.quadrature_density_comm_norms
+#print axioms PC3084.CollectiveDensity.densityCommutator_norm_le_four
+#print axioms PC3084.CollectiveDensity.annihilator_sq_zero
+#print axioms PC3084.CollectiveDensity.linearAnnihilator_sq_zero
+#print axioms PC3084.CollectiveDensity.physicalDensityCommutator_norm_le_four
+#print axioms PC3084.CollectiveDensity.densityResponse_le_sixteen_transition_probability
+#print axioms PC3084.CollectiveDensity.quadratic_density_all_targets_bound_sixteen
+#print axioms PC3084.CollectiveDensity.quadratic_density_average_bound_sixteen

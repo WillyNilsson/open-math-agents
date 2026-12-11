@@ -1,0 +1,33 @@
+{
+  "main_theorem": "PC3084.CollectiveDensity.quadratic_density_all_targets_bound_sixteen",
+  "average_theorem": "PC3084.CollectiveDensity.quadratic_density_average_bound_sixteen",
+  "pair_theorem": "PC3084.CollectiveDensity.densityResponse_le_sixteen_transition_probability",
+  "all_targets_bound": 16,
+  "average_bound": "16/n",
+  "pair_bound": "16 * |exp(-i*t*h)[i,j]|^2",
+  "hamiltonian": "The explicit Jordan-Wigner/Fock matrix dGamma(h) = sum_ij h[i,j] c_i^dagger c_j.",
+  "h_scope": "Every finite Hermitian complex one-particle matrix; diagonal terms and complex hopping allowed.",
+  "states": "Every positive semidefinite full-Fock-space matrix rho with complex trace equal to 1, including singular matrices.",
+  "regularization": "Re trace(CFC.sqrt rho * D^dagger * CFC.sqrt rho * D), canonical positive square root.",
+  "time": "Every real time.",
+  "probes": "One fixed source on-site Pauli-Z and the sum over all on-site Pauli-Z target probes.",
+  "derived_not_assumed": [
+    "concrete CAR",
+    "density/Pauli-Z identification",
+    "actual matrix-exponential dynamics",
+    "unitary propagator row normalization",
+    "quadrature commutator norm",
+    "density-matrix trace inequality"
+  ],
+  "not_claimed": [
+    "general local spin probe average",
+    "pairing/Bogoliubov dynamics",
+    "interacting fermion dynamics",
+    "optimality of 16 for all states and finite sizes",
+    "exact pairwise 16*p*(1-p) operator-norm identity"
+  ],
+  "named_declarations_audited": 57,
+  "frozen_originals_changed": false,
+  "public_submission_made_by_this_workstream": false,
+  "receipt_sha256": "b7bc1110a3b53a5340bd6f4b71b164ec723227ea53ecde0ab0686da01b405bf8"
+}

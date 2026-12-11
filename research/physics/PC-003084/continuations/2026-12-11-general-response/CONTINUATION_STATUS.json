@@ -1,0 +1,16 @@
+{
+  "date_stockholm": "2026-12-11",
+  "original_submission_commit": "59ac4e4084cba843a5591224c73bc580f4380b82",
+  "original_submission_changed": false,
+  "new_registered_target_check": false,
+  "formal_density_bound": 16,
+  "formal_density_declarations": 57,
+  "formal_scalar_declarations": 9,
+  "finite_thermal_identity": "Complete written proof and diagnostics; not Lean formalized",
+  "pairing_and_finite_degree": "Complete written proofs; not Lean formalized",
+  "homogeneous_chain": "Four remaining uniform asymptotic/assembly obligations",
+  "original_hosted_acceptance": "Not observed; maintainer preparation route pending at last issue read",
+  "landmark_work": "Separate attributed known-code benchmark and written channel obstruction, not a landmark solution",
+  "proof_sources_match_successful_audits": true,
+  "numerical_assertions": 3723
+}

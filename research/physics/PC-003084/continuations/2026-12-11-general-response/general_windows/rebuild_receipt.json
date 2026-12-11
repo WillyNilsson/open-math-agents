@@ -1,0 +1,72 @@
+{
+  "scope": "Public scalar tangent-window estimates only",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "threads": 1,
+  "official_comparator": false,
+  "modules": [
+    {
+      "module": "TransferWindow",
+      "exit_code": 0,
+      "seconds": 3.569,
+      "source_sha256": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4",
+      "log_sha256": "e9d2795bcbd226101c8a8b4df7bf8386cbf1042209d0c73f167537b465678bb8"
+    },
+    {
+      "module": "TangentWindow",
+      "exit_code": 0,
+      "seconds": 2.373,
+      "source_sha256": "627c5cc6e0d56bad88cd2dc3b6c9e43d1da05786fe22e31f30c440a25b8caad3",
+      "log_sha256": "05098d6fe9f06633c63961595b0865776fd736f1265cd5e6f8196404199e11ed",
+      "axiom_audit": {
+        "PC3084.TangentWindow.tangent_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.scaled_tangent_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.log_profile_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.relative_error_of_log_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.exponential_profile_fit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.exponential_profile_uniform_fit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.absolute_time_factorization": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.inverse_size_prefactor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PC3084.TangentWindow.uniform_relative_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "audit_passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,264 @@
+{
+  "source": "https://github.com/OpenRSI-Foundation/openrsi-physics/blob/ad3b4bbf2bda0bf6ddfcd244c38c269f23b724f5/data/commons_founding.json",
+  "blob_sha": "235dd4bc72494b24b84271e7c87b444fcc0a6a2b",
+  "generated_field": "2026-12-04T11:44:02Z",
+  "snapshot_note": "Compact metadata only. The existing local full public catalog matched the live Git tree blob SHA. Full statements were not copied into this exploration package.",
+  "landmarks": [
+    {
+      "id": "PC-000002",
+      "no": 2,
+      "title": "Strong CP problem",
+      "field": "high_energy",
+      "sub": "beyond-the-standard-model",
+      "status": "disputed",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://www.slac.stanford.edu/pubs/slacpubs/10500/slac-pub-10698.pdf",
+        "https://arxiv.org/abs/2510.18951",
+        "https://arxiv.org/abs/2609.00620",
+        "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-axions.pdf",
+        "https://en.wikipedia.org/wiki/Strong_CP_problem",
+        "https://arxiv.org/abs/hep-ph/0607268",
+        "https://arxiv.org:443/pdf/hep-ph/0607268",
+        "https://arxiv.org/abs/2001.07152",
+        "https://arxiv.org:443/pdf/2510.18951",
+        "https://arxiv.org:443/pdf/2609.00620",
+        "https://en.wikipedia.org/wiki/Theta_vacuum"
+      ]
+    },
+    {
+      "id": "PC-000004",
+      "no": 4,
+      "title": "A consistent, testable quantum theory of gravity",
+      "field": "gravitation",
+      "sub": "quantum-gravity",
+      "status": "open",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://arxiv.org:443/html/gr-qc/0108040",
+        "https://arxiv.org/abs/2302.13047"
+      ]
+    },
+    {
+      "id": "PC-000005",
+      "no": 5,
+      "title": "Black hole information paradox",
+      "field": "gravitation",
+      "sub": "black-hole-information-and-holography",
+      "status": "partially_resolved",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://arxiv.org:443/html/2006.06872",
+        "https://www.nature.com/articles/s42254-026-00942-9?error=cookies_not_supported&code=53d7ff7f-356a-4f1e-92b8-0e12e004faf9",
+        "https://en.wikipedia.org/wiki/Black_hole_information_paradox"
+      ]
+    },
+    {
+      "id": "PC-000100",
+      "no": 100,
+      "title": "Fundamental composition of dark matter",
+      "field": "cosmology",
+      "sub": "dark-matter",
+      "status": "open",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C800A87C106EB4E98CB6666723439577/S1539299600006134a.pdf/dark-matter-in-the-universe.pdf",
+        "https://arxiv.org:443/pdf/2609.02823",
+        "https://arxiv.org/abs/2209.13128",
+        "https://arxiv.org/abs/2310.20472",
+        "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+        "https://arxiv.org/abs/2211.09978",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000107",
+      "no": 107,
+      "title": "Physical origin of late-time cosmic acceleration",
+      "field": "cosmology",
+      "sub": "dark-energy-and-expansion",
+      "status": "open",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://ar5iv.labs.arxiv.org/html/astro-ph/9808133",
+        "https://arxiv.org:443/pdf/astro-ph/0609591",
+        "https://arxiv.org:443/pdf/2503.14738",
+        "https://arxiv.org/abs/2211.09978",
+        "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-dark-energy.pdf",
+        "https://link.springer.com/article/10.1007/s11433-026-3116-4?error=cookies_not_supported&code=99bf7750-de5e-4472-91b9-8cc82900ef61"
+      ]
+    },
+    {
+      "id": "PC-000109",
+      "no": 109,
+      "title": "Cosmological constant problem",
+      "field": "cosmology",
+      "sub": "dark-energy-and-expansion",
+      "status": "open",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://doi.org/10.1103/revmodphys.61.1",
+        "https://users.camk.edu.pl/akr/zeldoedibiopap.grg.pdf",
+        "https://arxiv.org:443/pdf/2604.08659",
+        "https://arxiv.org/abs/2101.11620"
+      ]
+    },
+    {
+      "id": "PC-000112",
+      "no": 112,
+      "title": "Origin of the cosmic baryon asymmetry",
+      "field": "cosmology",
+      "sub": "inflation-and-the-early-universe",
+      "status": "open",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://arxiv.org/abs/2211.11084",
+        "https://inspirehep.net/files/41dd6153cd8d6ed52686f50be26284e5"
+      ]
+    },
+    {
+      "id": "PC-000141",
+      "no": 141,
+      "title": "Yang–Mills existence and mass gap",
+      "field": "mathematical_physics",
+      "sub": "quantum-field-theory-and-gauge-theory",
+      "status": "partially_resolved",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+        "https://arxiv.org:443/pdf/2606.19362",
+        "https://raw.githubusercontent.com/yang-mills-group/YM/main/docs/assessment-1.pdf",
+        "https://zenodo.org/records/23823141",
+        "https://raw.githubusercontent.com/yang-mills-group/submissions/main/docs/assessments/november-4-assessment.pdf",
+        "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+        "https://www.nature.com/articles/s42254-025-00909-2?error=cookies_not_supported&code=192f8ec7-092d-495b-b830-b7576a797069"
+      ]
+    },
+    {
+      "id": "PC-000308",
+      "no": 308,
+      "title": "The quantum measurement problem",
+      "field": "quantum_physics",
+      "sub": "foundations-and-interpretation",
+      "status": "disputed",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-29",
+      "sources": [
+        "https://physicsworld.com/a/against-measurement-john-bell-on-our-continuing-struggles-with-quantum-mechanics/",
+        "https://arxiv.org:443/pdf/2502.19278",
+        "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf"
+      ]
+    },
+    {
+      "id": "PC-000435",
+      "no": 435,
+      "title": "Microscopic pairing mechanism of high-temperature cuprate superconductors",
+      "field": "condensed_matter",
+      "sub": "superconductivity",
+      "status": "partially_resolved",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-12-05",
+      "sources": [
+        "https://doi.org/10.1088/0034-4885/62/1/002",
+        "https://www.nature.com/articles/s41567-026-03454-6?error=cookies_not_supported&code=35dded8a-b198-4a4a-93b7-6254b0841f54",
+        "https://www.nature.com/articles/s41567-026-03351-y?error=cookies_not_supported&code=51257efc-6191-4be3-8d5e-41ca955fb13c",
+        "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf",
+        "https://arxiv.org/abs/2611.16430"
+      ]
+    },
+    {
+      "id": "PC-000713",
+      "no": 713,
+      "title": "Three-dimensional Navier–Stokes existence, smoothness and breakdown",
+      "field": "fluid_dynamics",
+      "sub": "regularity-of-fluid-equations",
+      "status": "solved",
+      "verification": "lean",
+      "tier": "landmark",
+      "evidence": "E2",
+      "checked": "2026-12-05",
+      "sources": [
+        "https://warwick.ac.uk/fac/sci/maths/people/staff/james_robinson/lf/leray.pdf",
+        "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+        "https://arxiv.org/abs/2610.08144",
+        "https://arxiv.org/abs/2611.06869",
+        "https://github.com/openai/NavierStokesAndEuler",
+        "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/main/paper/finite-time-blow-up-navier-stokes.pdf",
+        "https://arxiv.org/abs/2611.31565",
+        "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness",
+        "https://raw.githubusercontent.com/hol-light-family/Navier_Stokes/79d276e1d8403379157b230dc8a77c5c2966788e/doc/REPORT.md",
+        "https://raw.githubusercontent.com/hol-light-family/Navier_Stokes/79d276e1d8403379157b230dc8a77c5c2966788e/src/ns_statement.ml",
+        "https://www.claymath.org/news/millennium-prize-problems-update/",
+        "https://www.claymath.org/news/navier-stokes-announcement/"
+      ]
+    },
+    {
+      "id": "PC-000911",
+      "no": 911,
+      "title": "Nature of the glass transition",
+      "field": "condensed_matter",
+      "sub": "glasses-and-disorder",
+      "status": "open",
+      "verification": "expert",
+      "tier": "landmark",
+      "evidence": "E3",
+      "checked": "2026-11-30",
+      "sources": [
+        "https://arxiv.org/abs/1011.2578",
+        "https://doi.org/10.1103/revmodphys.78.953",
+        "https://arxiv.org/abs/2208.05866",
+        "https://paddyroyall.github.io/padrus/img/publications/2018/royallRaceToBottomJPCM2018.pdf"
+      ]
+    },
+    {
+      "id": "PC-000964",
+      "no": 964,
+      "title": "Unforced 3D incompressible Navier–Stokes smoothness on ℝ³",
+      "field": "fluid_dynamics",
+      "sub": "regularity-of-fluid-equations",
+      "status": "disputed",
+      "verification": "lean",
+      "tier": "landmark",
+      "evidence": "E2",
+      "checked": "2026-12-05",
+      "sources": [
+        "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+        "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/main/paper/finite-time-blow-up-navier-stokes.pdf",
+        "https://arxiv.org:443/pdf/2208.12101",
+        "https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_R3",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/main/README.md"
+      ]
+    }
+  ]
+}

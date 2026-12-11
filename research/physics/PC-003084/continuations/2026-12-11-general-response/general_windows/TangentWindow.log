@@ -1,0 +1,15 @@
+TangentWindow.lean:52:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TangentWindow.lean:52:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PC3084.TangentWindow.tangent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.scaled_tangent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.log_profile_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.relative_error_of_log_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.exponential_profile_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.exponential_profile_uniform_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.absolute_time_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.inverse_size_prefactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3084.TangentWindow.uniform_relative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

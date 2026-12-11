@@ -1,0 +1,138 @@
+{
+  "status": "Lean compilation and complete named-declaration axiom audit passed",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "scope": "Attributed three-qutrit code: Gram normalization, matrix embedding, all three one-share marginals, and exact recovery from shares 0 and 1. No physical black-hole theorem or diamond-norm theorem is certified here.",
+  "declaration_count": 28,
+  "declarations": {
+    "LandmarkExploration.LocalThermalCode.Q": [],
+    "LandmarkExploration.LocalThermalCode.Triple": [],
+    "LandmarkExploration.LocalThermalCode.q_univ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_cases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_neg_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_neg_two": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_three": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_four": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_zero_ne_two": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_one_ne_two": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_two_ne_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.q_two_ne_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.encoding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.encode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.encode_eq_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.encoding_gram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.marginal0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.marginal1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.marginal2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.marginal0_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.marginal1_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.marginal2_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.decode01": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.decoded_entry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.recover01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.recover01_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LandmarkExploration.LocalThermalCode.local_thermal_and_recoverable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_sha256": "bb3792ddb6a7132404a67125fa63c38301e16deca400466d06ccbe4c0f344ad6",
+  "seconds": 11.885
+}

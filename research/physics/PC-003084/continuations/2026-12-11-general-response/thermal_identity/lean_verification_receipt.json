@@ -1,0 +1,23 @@
+{
+  "status": "Lean compilation and complete declaration axiom audit passed",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "scope": "See exact theorem statements; this does not verify the thermal Gaussian identity or the homogeneous-chain asymptotic theorem",
+  "theorems": [
+    "hsSq_nonneg",
+    "hsSq_eq_sum",
+    "hsSq_conjTranspose",
+    "hsSq_mul_le",
+    "hsSq_mul_right_le",
+    "re_trace_inner_le",
+    "regularized_trace_le",
+    "normalized_regularized_trace_le",
+    "density_regularized_trace_le"
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "seconds": 5.815,
+  "source_sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e"
+}

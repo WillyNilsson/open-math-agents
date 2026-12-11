@@ -1,0 +1,116 @@
+{
+  "status": "All numerical assertions passed; not Lean verification",
+  "scope": "General complex affine bilinear identity, real beta and real split exponent; density commutator constants; arbitrary-state norm and average bounds; actual quadratic pairing dynamics and Majorana collective bound",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "seconds": 0.849,
+  "groups": {
+    "affine_bilinear": {
+      "cases": 1350,
+      "maximum_absolute_error": 9.250436870147374e-13,
+      "maximum_scaled_error": 1.197700367051391e-14
+    },
+    "empty_fock": {
+      "cases": 1,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "matrix_unit_gram": {
+      "cases": 729,
+      "maximum_absolute_error": 1.1102230246251565e-16,
+      "maximum_scaled_error": 1.1102230246251565e-16
+    },
+    "operator_commutator": {
+      "cases": 189,
+      "maximum_absolute_error": 2.4073019315629575e-13,
+      "maximum_scaled_error": 2.4073019315629575e-13
+    },
+    "density_correlator": {
+      "cases": 189,
+      "maximum_absolute_error": 9.992019418893404e-15,
+      "maximum_scaled_error": 9.992019418893404e-15
+    },
+    "exact_operator_norm": {
+      "cases": 189,
+      "maximum_absolute_error": 1.3811174426336947e-13,
+      "maximum_scaled_error": 7.063539080221971e-14
+    },
+    "thermal_positive_lower_bound": {
+      "cases": 189,
+      "maximum_absolute_error": 6.217248937900877e-15,
+      "maximum_scaled_error": 5.412337245047638e-15
+    },
+    "infinite_temperature": {
+      "cases": 63,
+      "maximum_absolute_error": 7.105427357601008e-15,
+      "maximum_scaled_error": 7.105427357601008e-15
+    },
+    "sum_operator_norms": {
+      "cases": 18,
+      "maximum_absolute_error": 1.7763568394002505e-14,
+      "maximum_scaled_error": 7.105427357601002e-15
+    },
+    "arbitrary_state_collective": {
+      "cases": 72,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "arbitrary_state_trace_bound": {
+      "cases": 252,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "arbitrary_state_nonnegative": {
+      "cases": 252,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "pairing_Hermitian": {
+      "cases": 5,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "Majorana_evolution": {
+      "cases": 15,
+      "maximum_absolute_error": 5.0784822269021355e-14,
+      "maximum_scaled_error": 5.0784822269021355e-14
+    },
+    "pairing_source_evolution": {
+      "cases": 15,
+      "maximum_absolute_error": 5.0465362308377587e-14,
+      "maximum_scaled_error": 5.0465362308377587e-14
+    },
+    "Majorana_commutator": {
+      "cases": 45,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "Majorana_commutator_norm": {
+      "cases": 45,
+      "maximum_absolute_error": 8.881784197001252e-16,
+      "maximum_scaled_error": 2.846992012562293e-16
+    },
+    "pairing_point_bound": {
+      "cases": 45,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "pairing_collective_operator_bound": {
+      "cases": 15,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    },
+    "pairing_thermal_collective_bound": {
+      "cases": 45,
+      "maximum_absolute_error": 0.0,
+      "maximum_scaled_error": 0.0
+    }
+  },
+  "excluded_canonical_countercheck": {
+    "literal": 1.0,
+    "inapplicable_Gaussian_prediction": 1.5
+  },
+  "source_sha256": "e5a494d38a8d566d1dc570122c84905a4f21acc573ccb7fa9a17ac547302b1e1",
+  "results_sha256": "cf1f1d55b406f95e4fd1afd6d9f49f302ccf2ff72fe224361ba3b23c48b5968c"
+}

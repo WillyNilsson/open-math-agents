@@ -1,0 +1,678 @@
+{
+  "scope": "Actual finite Fock-space density responses for arbitrary density matrices",
+  "bound": 16,
+  "coarse_bound_also_verified": 64,
+  "official_task_package_included": false,
+  "passed": true,
+  "threads": 1,
+  "runner_sha256": "a8248a202276b1ee59991acec340dba50e90cba9dabd8a419bf239fe13529dec",
+  "modules": [
+    {
+      "module": "TraceBound",
+      "exit_code": 0,
+      "seconds": 3.147,
+      "source_sha256": "3a070eef09a92bd77a4b3bcfa9e43f490c30f5286208a9f340bd60b1b1272f3e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0"
+    },
+    {
+      "module": "DensityCAR",
+      "exit_code": 0,
+      "seconds": 4.986,
+      "source_sha256": "a8fd7e32086ca895221f73fbdde3892ccc212441bdb9937c6a387d2aada3ace2",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "83d8ff3bf789bf044945bda84221af99ac5dda67e2f7858909466a24609b26d0"
+    },
+    {
+      "module": "DensityDynamics",
+      "exit_code": 0,
+      "seconds": 2.824,
+      "source_sha256": "6f1081ac8e2c35ccd94e6f91eb188c10e7c0ea692b0a688db08a9cea024b8b9e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "277c4827c558305117ebb2cc4b754cf8c7a1a552443477fd0abc50ac79eaf17a"
+    },
+    {
+      "module": "CollectiveDensity",
+      "exit_code": 0,
+      "seconds": 2.772,
+      "source_sha256": "b9a9bae099b05dfa1cbc54cfaab9dc4b7b799ee82778f16567823cee33d5b031",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "2bd19d13efac2bb3858c9ded06d798ffb99bc0031260031db0125261db3278c2"
+    },
+    {
+      "module": "QuadratureStrengthening",
+      "exit_code": 0,
+      "seconds": 3.732,
+      "source_sha256": "85e5d0f1991e4f4f6e9a2544eb16b2680c6d3c4b030a17daca197afe372b3a41",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "8a0feab35708e03aa815e07566c262ef476670ed8cda7bcca3a2bc5d2e329808"
+    },
+    {
+      "module": "CollectiveAxiomAudit",
+      "exit_code": 0,
+      "seconds": 2.271,
+      "source_sha256": "9405dfdad8197e91cce534feeb9f3c061d357dde12f66d7ff5446958a365fda5",
+      "log_sha256": "c0dd6f088c33d0ed574b4ae2ae7239eecca377695c86b96abbfd223231b530ba",
+      "olean_sha256": "f8174fe6e17d2c7480af22827e4e1b10246a77480ec2f2cb0154f4c68c6d20e3"
+    }
+  ],
+  "frozen_public_source_sha256": {
+    "MatrixCore": "d5267569e37192ce380649b4a35fd06b0e336f21b2c3fff48faee4fac2d9a754",
+    "GrowthWindow": "d7c0c33b13fd5c92ce667c7e8673cb5b1ab2e3795a7bdafff877f13c6f79fd84",
+    "TransferWindow": "7bf5b38af9ed9d1b817fd8e0346f6a96c957d9643436bb1904181dfc58c3b3a4",
+    "ScalarWindow": "2d706619deffaf852391784f343801604111335212d6d008cefc0c423b7bb307",
+    "ExplicitWindow": "15cde149585206fe39ce1d1650aa4e23a80a00b0602f70a58cb13390ae6c64fc",
+    "ParityGibbs": "fbd13ed7b1388caf40393a5dffc0f38267ae472a4d4f7379101cf3326a3fb4db",
+    "SpinTransfer": "65bbbbb7deb7e1fe03e1802a3057bd3c3b0570b1944556196db91e4008d25583",
+    "SpinNorms": "90c2155775f83da6c300a8fd2c941964b9edcb0c6989ddff45c4f5bab1e1aa2f",
+    "OneParticleTransfer": "cb9f6daabfe0ba64b7d53e73c44540b1138913b91f1fc25b34d777072c5e7fde",
+    "WeightedTransferODE": "62c21d42b690f9fda4ab0805ae2e4a330ecb3b16209dc676e69002004b99316b",
+    "SpinDynamics": "a7c0dfe594b9c92d6016555548857b4144340061ab28bcc04b7e6a1404fb0270",
+    "EngineeredChain": "25159f60de20067c0fc6dc5e3f7029958644d38999884145b51480ffadb7ff36",
+    "AssemblyBridge": "586b87bcb3266fb51bf739b5ba5c56ec49b89ca874ef6cbec40524489620f803",
+    "QubitConfiguration": "9a9648656ee8edf768d5d21f8fc5f7cfb555cdd7ac97331c91321e8cda03730e",
+    "ReindexGibbs": "ce48fcee4e325ecaac3d06eae7a547a99d31ad86b80848cee53960c4e685e278",
+    "ChainPadding": "bbb685d813d9dc513cabbc365c6778bf9339b009c731368271f6e41e37d79d07",
+    "FullChainWindow": "24315948e171f705858043f6c5b90a36d6d28e2b0f643ed37a5bfa6de32eb3a4"
+  },
+  "prerequisite_receipt_sha256": "3326e873c505cae9dce61be24684e99411622e0923cb5b3e7522acd19abd1808",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "declaration_inventory": {
+    "TraceBound": [
+      {
+        "name": "PC3084.TraceBound.hsSq_nonneg",
+        "kind": "lemma",
+        "line": 25
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_eq_sum",
+        "kind": "lemma",
+        "line": 29
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_conjTranspose",
+        "kind": "lemma",
+        "line": 44
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_mul_le",
+        "kind": "lemma",
+        "line": 48
+      },
+      {
+        "name": "PC3084.TraceBound.hsSq_mul_right_le",
+        "kind": "lemma",
+        "line": 59
+      },
+      {
+        "name": "PC3084.TraceBound.re_trace_inner_le",
+        "kind": "lemma",
+        "line": 67
+      },
+      {
+        "name": "PC3084.TraceBound.regularized_trace_le",
+        "kind": "theorem",
+        "line": 84
+      },
+      {
+        "name": "PC3084.TraceBound.normalized_regularized_trace_le",
+        "kind": "theorem",
+        "line": 99
+      },
+      {
+        "name": "PC3084.TraceBound.density_regularized_trace_le",
+        "kind": "theorem",
+        "line": 106
+      }
+    ],
+    "DensityCAR": [
+      {
+        "name": "PC3084.CollectiveDensity.linearAnnihilator_anti",
+        "kind": "lemma",
+        "line": 28
+      },
+      {
+        "name": "PC3084.CollectiveDensity.linearAnnihilator_mixed",
+        "kind": "lemma",
+        "line": 35
+      },
+      {
+        "name": "PC3084.CollectiveDensity.linearAnnihilator_star",
+        "kind": "lemma",
+        "line": 43
+      },
+      {
+        "name": "PC3084.CollectiveDensity.linearAnnihilator_car",
+        "kind": "theorem",
+        "line": 47
+      },
+      {
+        "name": "PC3084.CollectiveDensity.car_contraction",
+        "kind": "theorem",
+        "line": 57
+      },
+      {
+        "name": "PC3084.CollectiveDensity.linearAnnihilator_norm_le",
+        "kind": "theorem",
+        "line": 69
+      },
+      {
+        "name": "PC3084.CollectiveDensity.annihilator_norm_le",
+        "kind": "theorem",
+        "line": 74
+      },
+      {
+        "name": "PC3084.CollectiveDensity.occupation_comm_annihilator",
+        "kind": "lemma",
+        "line": 81
+      },
+      {
+        "name": "PC3084.CollectiveDensity.occupation_comm_creator",
+        "kind": "lemma",
+        "line": 92
+      },
+      {
+        "name": "PC3084.CollectiveDensity.occupation_commutator_identity",
+        "kind": "theorem",
+        "line": 104
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityCommutator_identity",
+        "kind": "theorem",
+        "line": 116
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityCommutator_norm_le",
+        "kind": "theorem",
+        "line": 128
+      },
+      {
+        "name": "PC3084.CollectiveDensity.sum_densityCommutator_norm_sq_le",
+        "kind": "theorem",
+        "line": 157
+      }
+    ],
+    "DensityDynamics": [
+      {
+        "name": "PC3084.CollectiveDensity.occupation_onSite",
+        "kind": "lemma",
+        "line": 13
+      },
+      {
+        "name": "PC3084.CollectiveDensity.oneQubit_density",
+        "kind": "lemma",
+        "line": 24
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityOf_annihilator",
+        "kind": "theorem",
+        "line": 30
+      },
+      {
+        "name": "PC3084.CollectiveDensity.secondQuantized_isHermitian",
+        "kind": "theorem",
+        "line": 38
+      },
+      {
+        "name": "PC3084.CollectiveDensity.timeEvolution_one",
+        "kind": "lemma",
+        "line": 47
+      },
+      {
+        "name": "PC3084.CollectiveDensity.timeEvolution_mul",
+        "kind": "lemma",
+        "line": 51
+      },
+      {
+        "name": "PC3084.CollectiveDensity.timeEvolution_smul",
+        "kind": "lemma",
+        "line": 63
+      },
+      {
+        "name": "PC3084.CollectiveDensity.timeEvolution_sub",
+        "kind": "lemma",
+        "line": 68
+      },
+      {
+        "name": "PC3084.CollectiveDensity.timeEvolution_densityOf",
+        "kind": "theorem",
+        "line": 73
+      },
+      {
+        "name": "PC3084.CollectiveDensity.propagator_mul_star",
+        "kind": "theorem",
+        "line": 83
+      },
+      {
+        "name": "PC3084.CollectiveDensity.row_norm_sq_of_mul_star",
+        "kind": "lemma",
+        "line": 92
+      },
+      {
+        "name": "PC3084.CollectiveDensity.propagator_row_normalized",
+        "kind": "theorem",
+        "line": 103
+      },
+      {
+        "name": "PC3084.CollectiveDensity.quadratic_density_evolution",
+        "kind": "theorem",
+        "line": 109
+      },
+      {
+        "name": "PC3084.CollectiveDensity.physicalDensityCommutator_eq",
+        "kind": "theorem",
+        "line": 123
+      },
+      {
+        "name": "PC3084.CollectiveDensity.quadratic_density_collective_norm_bound",
+        "kind": "theorem",
+        "line": 135
+      }
+    ],
+    "CollectiveDensity": [
+      {
+        "name": "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le",
+        "kind": "theorem",
+        "line": 21
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityResponse_le_transition_probability",
+        "kind": "theorem",
+        "line": 32
+      },
+      {
+        "name": "PC3084.CollectiveDensity.normalized_factor_collective_bound",
+        "kind": "theorem",
+        "line": 46
+      },
+      {
+        "name": "PC3084.CollectiveDensity.quadratic_density_all_targets_bound",
+        "kind": "theorem",
+        "line": 60
+      },
+      {
+        "name": "PC3084.CollectiveDensity.quadratic_density_average_bound",
+        "kind": "theorem",
+        "line": 72
+      }
+    ],
+    "QuadratureStrengthening": [
+      {
+        "name": "PC3084.CollectiveDensity.star_mul_eq_norm_sq",
+        "kind": "lemma",
+        "line": 17
+      },
+      {
+        "name": "PC3084.CollectiveDensity.mul_star_eq_norm_sq",
+        "kind": "lemma",
+        "line": 21
+      },
+      {
+        "name": "PC3084.CollectiveDensity.pair_quadrature_norm",
+        "kind": "lemma",
+        "line": 24
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityOf_factorization",
+        "kind": "lemma",
+        "line": 43
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityOf_isHermitian",
+        "kind": "lemma",
+        "line": 60
+      },
+      {
+        "name": "PC3084.CollectiveDensity.annihilator_density_comm",
+        "kind": "lemma",
+        "line": 65
+      },
+      {
+        "name": "PC3084.CollectiveDensity.creator_density_comm",
+        "kind": "lemma",
+        "line": 79
+      },
+      {
+        "name": "PC3084.CollectiveDensity.quadrature_density_comm_norms",
+        "kind": "lemma",
+        "line": 89
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityCommutator_norm_le_four",
+        "kind": "theorem",
+        "line": 118
+      },
+      {
+        "name": "PC3084.CollectiveDensity.annihilator_sq_zero",
+        "kind": "lemma",
+        "line": 145
+      },
+      {
+        "name": "PC3084.CollectiveDensity.linearAnnihilator_sq_zero",
+        "kind": "lemma",
+        "line": 151
+      },
+      {
+        "name": "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le_four",
+        "kind": "theorem",
+        "line": 165
+      },
+      {
+        "name": "PC3084.CollectiveDensity.densityResponse_le_sixteen_transition_probability",
+        "kind": "theorem",
+        "line": 179
+      },
+      {
+        "name": "PC3084.CollectiveDensity.quadratic_density_all_targets_bound_sixteen",
+        "kind": "theorem",
+        "line": 193
+      },
+      {
+        "name": "PC3084.CollectiveDensity.quadratic_density_average_bound_sixteen",
+        "kind": "theorem",
+        "line": 204
+      }
+    ]
+  },
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axiom_audit": {
+    "requested": 57,
+    "audited": 57,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "PC3084.TraceBound.hsSq_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_eq_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_conjTranspose": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_mul_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.hsSq_mul_right_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.re_trace_inner_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.normalized_regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.TraceBound.density_regularized_trace_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_anti": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_mixed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.car_contraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.annihilator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_comm_annihilator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_comm_creator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_commutator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityCommutator_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityCommutator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.sum_densityCommutator_norm_sq_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.occupation_onSite": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.oneQubit_density": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityOf_annihilator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.secondQuantized_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_sub": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.timeEvolution_densityOf": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.propagator_mul_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.row_norm_sq_of_mul_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.propagator_row_normalized": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.physicalDensityCommutator_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_collective_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityResponse_le_transition_probability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.normalized_factor_collective_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_all_targets_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.star_mul_eq_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.mul_star_eq_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.pair_quadrature_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityOf_factorization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityOf_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.annihilator_density_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.creator_density_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadrature_density_comm_norms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityCommutator_norm_le_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.annihilator_sq_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.linearAnnihilator_sq_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.physicalDensityCommutator_norm_le_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.densityResponse_le_sixteen_transition_probability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_all_targets_bound_sixteen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.CollectiveDensity.quadratic_density_average_bound_sixteen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "forbidden_dependencies": {},
+    "missing": [],
+    "unexpected": [],
+    "source_drift": []
+  }
+}
