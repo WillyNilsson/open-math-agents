@@ -19,3 +19,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/check_protocol.py
 The two scripts generate JSON evidence. Direct local container tests passed; the included initial evidence is floating-point diagnostic output. The proof does not depend on these tests. The full physical theorem is not yet a completely machine-checked Lean theorem. See [VERIFICATION.md](VERIFICATION.md).
 
 Related established literature examined: Godsil et al., Number-Theoretic Nature of Communication in Quantum Spin Systems, https://arxiv.org/abs/1201.4822 (path pretty-good transfer); Zhang and Sarovar, Quantum Hamiltonian Identification from Measurement Time Traces, https://doi.org/10.1103/PhysRevLett.113.080401 (restricted-observable system identification); Ringbauer et al., Multi-time quantum correlations with no spatial analog, https://doi.org/10.1038/s41534-018-0086-y. These are relevant background, not a determination that the exact combined theorem is new.
+
+## Additional completions
+
+[TIME_BOUND.md](TIME_BOUND.md) proves a total unknown-evolution-time lower bound: T≥(1−2ε)M/(πg)−|β|/2 for discrimination error ε<1/2, even allowing global model-independent controls. The 280 diagnostic comparisons passed. The general noncommutative Laurent word and exact Clifford endpoint-witness Lean modules are now verified in the private CI and copied to lean/ with the pinned toolchain. See VERIFICATION.md for scope.

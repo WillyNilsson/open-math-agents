@@ -1,6 +1,6 @@
 name = "physics_research"
 version = "0.1.0"
-defaultTargets = ["OrbitComplexity", "ShiftedFourier", "WordDimension"]
+defaultTargets = ["OrbitComplexity","ShiftedFourier","WordDimension","CorrelationHierarchy","RingWitness","ParityThermal"]
 
 [[require]]
 name = "mathlib"
@@ -16,3 +16,12 @@ name = "ShiftedFourier"
 
 [[lean_lib]]
 name = "WordDimension"
+
+[[lean_lib]]
+name = "CorrelationHierarchy"
+
+[[lean_lib]]
+name = "RingWitness"
+
+[[lean_lib]]
+name = "ParityThermal"

@@ -1,6 +1,13 @@
 import ShiftedFourier
 import WordDimension
+import RingWitness
+import ParityThermal
 #print axioms PhysicsResearch.MomentHierarchy.shifted_harmonic
 #print axioms PhysicsResearch.MomentHierarchy.shifted_fourier_features
 #print axioms PhysicsResearch.MomentHierarchy.first_harmonic_difference
 #print axioms PhysicsResearch.WordDimension.finite_word_equivalence
+#print axioms PhysicsResearch.Hierarchy.probe_evolution
+#print axioms PhysicsResearch.Hierarchy.ring_lower_order_equal
+#print axioms PhysicsResearch.Hierarchy.ring_witness_operator
+#print axioms PhysicsResearch.Hierarchy.exact_ring_hierarchy
+#print axioms PhysicsResearch.Hierarchy.parity_conditioned_l1_bound

@@ -1,0 +1,6 @@
+import LocalHierarchyWords
+import LocalHierarchyWitness
+#print axioms PhysicsResearch.LocalHierarchy.shifted_operator_words
+#print axioms PhysicsResearch.LocalHierarchy.shifted_state_words
+#print axioms PhysicsResearch.LocalHierarchy.exact_shifted_swap_witness
+#print axioms PhysicsResearch.LocalHierarchy.shifted_swap_opposites

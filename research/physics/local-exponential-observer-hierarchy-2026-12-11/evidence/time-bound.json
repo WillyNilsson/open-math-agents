@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "L": 3,
+      "M": 4,
+      "delta_H": 0.4033837563615602,
+      "bound_pi_over_M": 0.7853981633974483,
+      "max_Gibbs_ratio": 0.5007478490357811,
+      "max_evolution_ratio": 0.9994679000842558,
+      "checks": 40
+    },
+    {
+      "L": 4,
+      "M": 8,
+      "delta_H": 0.20692453446220727,
+      "bound_pi_over_M": 0.39269908169872414,
+      "max_Gibbs_ratio": 0.5009227637734297,
+      "max_evolution_ratio": 0.9994643108459779,
+      "checks": 80
+    },
+    {
+      "L": 5,
+      "M": 16,
+      "delta_H": 0.10373159101349477,
+      "bound_pi_over_M": 0.19634954084936207,
+      "max_Gibbs_ratio": 0.5009845486325768,
+      "max_evolution_ratio": 0.9994668071371015,
+      "checks": 160
+    }
+  ],
+  "scope": "Numeric local container checks only."
+}
