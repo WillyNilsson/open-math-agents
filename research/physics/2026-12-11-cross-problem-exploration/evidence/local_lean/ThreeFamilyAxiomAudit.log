@@ -1,0 +1,22 @@
+'CrossProblemExploration.ThreeFamily.Q' does not depend on any axioms
+'CrossProblemExploration.ThreeFamily.Pair' does not depend on any axioms
+'CrossProblemExploration.ThreeFamily.Quad' does not depend on any axioms
+'CrossProblemExploration.ThreeFamily.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.gram01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.gram02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.gram03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.gram12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.gram13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.gram23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.marginal01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.marginal02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.marginal03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.marginal12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.marginal13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.marginal23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.three_family_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProblemExploration.ThreeFamily.entropy_pattern_obstructs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

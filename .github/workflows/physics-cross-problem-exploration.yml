@@ -1,0 +1,67 @@
+name: Replay cross-problem physics exploration
+
+on:
+  push:
+    branches:
+      - pc3084-lean-verification-20261210
+    paths:
+      - .github/workflows/physics-cross-problem-exploration.yml
+      - research/physics/2026-12-11-cross-problem-exploration/verify_exploration.py
+      - research/physics/2026-12-11-cross-problem-exploration/area_law/*.py
+      - research/physics/2026-12-11-cross-problem-exploration/billiards/check_billiard_linearization.py
+      - research/physics/2026-12-11-cross-problem-exploration/qcd_and_heat/diagnose_phase_oracle.py
+      - research/physics/2026-12-11-cross-problem-exploration/qcd_and_heat/fourier/check_lifts.py
+      - research/physics/2026-12-11-cross-problem-exploration/independent_review/*.py
+      - research/physics/2026-12-11-cross-problem-exploration/magnet/verify_zero_orbit.py
+      - research/physics/2026-12-11-cross-problem-exploration/**/*.lean
+      - research/physics/2026-12-11-cross-problem-exploration/**/source_manifest.json
+      - research/physics/2026-12-11-cross-problem-exploration/source_manifest.json
+      - research/physics/2026-12-11-cross-problem-exploration/requirements.txt
+      - research/physics/2026-12-11-cross-problem-exploration/magnet/new_bulk_direction.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: physics-cross-problem-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'WillyNilsson/open-math-agents' && github.ref == 'refs/heads/pc3084-lean-verification-20261210'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PCEXPLORATION_PACKAGE: research/physics/2026-12-11-cross-problem-exploration
+      LEAN_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install checksum-verified Lean and pinned Mathlib
+        run: bash research/physics/verification-2026-12-11/install_runtime.sh "$RUNNER_TEMP/physics-cross-runtime"
+      - name: Install pinned diagnostic packages
+        run: |
+          python3 -m venv "$RUNNER_TEMP/physics-cross-python"
+          "$RUNNER_TEMP/physics-cross-python/bin/python" -m pip install -r "$PCEXPLORATION_PACKAGE/requirements.txt"
+      - name: Replay exact identities, diagnostics, and Lean audit
+        run: |
+          "$RUNNER_TEMP/physics-cross-python/bin/python" "$PCEXPLORATION_PACKAGE/verify_exploration.py" \
+            --runtime-root "$RUNNER_TEMP/physics-cross-runtime" \
+            --output "$GITHUB_WORKSPACE/physics-cross-verification-output"
+      - name: Retain logs and receipts
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: physics-cross-verification-${{ github.sha }}
+          path: |
+            physics-cross-verification-output/*.json
+            physics-cross-verification-output/logs
+            physics-cross-verification-output/lean/*.json
+            physics-cross-verification-output/lean/logs
+            physics-cross-verification-output/lean/ThreeFamilyAxiomAudit.lean
+          if-no-files-found: warn
+          retention-days: 30

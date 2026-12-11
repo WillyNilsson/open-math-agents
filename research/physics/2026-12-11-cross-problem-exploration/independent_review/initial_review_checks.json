@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "reviewed_source_sha256": {
+    "area_scout/ThreeFamilyObstruction.lean": "3efe06d0cf0298f8c034f4073425c51951ca1bb9d54404eb4759594f82c72b9a",
+    "area_scout/check_three_families.py": "84a7ab0e006318a0bf90757d443a99b203631f2b81d5028a617851c44193f1a2",
+    "area_scout/AREA_LAW_ROUTE_AUDIT.md": "8e8b8294e7d05c1d503cd5b820576aef4fb754b128aaa03cb3bafdeeac33f9f7",
+    "area_scout/sources/00-introduction.tex": "92ff9dc112c5d93cfb73145849ec91c927ab5614070facff211f89de424b0bb7",
+    "area_scout/sources/08-scanner.tex": "e2f0a67c6eb77ed1b0b8c986187919b3fe07ddcd26c135385b8c6240f7821a39",
+    "area_scout/sources/09-amplification.tex": "5ab2605bf2b52b14f35c87afa89f7361537d6cafff49cf1878492f10191059a9",
+    "area_scout/sources/10-geometry.tex": "12f2e65d840c7d1a807a64775ac8c046ae1cdedbc9adf0ebe9604aa60bee4767",
+    "formal_scout/BIRKHOFF_REDUCTION.md": "09eec45b831e5ef28adb3fc2e9ea28c631f65808e843af259ee257c49c0e3fb4",
+    "formal_scout/check_billiard_linearization.py": "b248aafa25ddacaa4136f0e7b2852a246df081cbd40cdcda3a8496ee50bb2b4c",
+    "formal_scout/sources/birkhoff_02-analytic.tex": "7e5e013195b884d90ec1a5104ef30bd01d85cfe79e8fb57bdf019253bfd9ac88",
+    "formal_scout/sources/companion_analytic.tex": "e10e8ac91e54862c96af99501e28ffea25bb22b91cc76ffc9023578da904611b"
+  },
+  "area": {
+    "passed": true,
+    "status": "exact finite arithmetic",
+    "pair_projection_determinants": [
+      {
+        "coordinates": [
+          0,
+          1
+        ],
+        "determinant_mod3": 1
+      },
+      {
+        "coordinates": [
+          0,
+          2
+        ],
+        "determinant_mod3": 1
+      },
+      {
+        "coordinates": [
+          0,
+          3
+        ],
+        "determinant_mod3": 2
+      },
+      {
+        "coordinates": [
+          1,
+          2
+        ],
+        "determinant_mod3": 2
+      },
+      {
+        "coordinates": [
+          1,
+          3
+        ],
+        "determinant_mod3": 2
+      },
+      {
+        "coordinates": [
+          2,
+          3
+        ],
+        "determinant_mod3": 1
+      }
+    ],
+    "marginals_checked": 16,
+    "I_B_Aj_in_units_log3": [
+      0,
+      0,
+      0
+    ],
+    "TC_in_units_log3": 2,
+    "DTC_in_units_log3": 4,
+    "cube_row_cases": 192,
+    "outer_row_exponents": {
+      "3": "99999/50000",
+      "4": "299997/100000",
+      "5": "99999/25000",
+      "6": "99999/20000",
+      "7": "299997/50000"
+    }
+  },
+  "billiard": {
+    "passed": true,
+    "status": "numerical diagnostic only",
+    "quadrature_nodes": 64,
+    "epsilon_difference_step": 3e-05,
+    "normalization": "u=epsilon*cos(q*x)-log(I0(epsilon))",
+    "rows": [
+      {
+        "q": 3,
+        "forcing_max_absolute_error": 2.8112416838865784e-09,
+        "mesh_derivative_max_relative_error": 1.414083467605249e-09,
+        "predicted_max_mesh_derivative": 4.5
+      },
+      {
+        "q": 4,
+        "forcing_max_absolute_error": 1.7115460160255225e-09,
+        "mesh_derivative_max_relative_error": 1.4494311306734176e-09,
+        "predicted_max_mesh_derivative": 6.4
+      },
+      {
+        "q": 7,
+        "forcing_max_absolute_error": 6.124822871100832e-10,
+        "mesh_derivative_max_relative_error": 1.351678472853261e-09,
+        "predicted_max_mesh_derivative": 10.5
+      },
+      {
+        "q": 16,
+        "forcing_max_absolute_error": 1.1671497102128114e-10,
+        "mesh_derivative_max_relative_error": 1.1621047527055062e-09,
+        "predicted_max_mesh_derivative": 24.094117647058823
+      }
+    ]
+  },
+  "lean_fresh_build_performed_in_this_review": false
+}

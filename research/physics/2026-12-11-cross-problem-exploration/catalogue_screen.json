@@ -1,0 +1,2147 @@
+{
+  "retrieved_on": "2026-12-11",
+  "source": "https://github.com/OpenRSI-Foundation/openrsi-physics/blob/main/data/commons_founding.json",
+  "source_blob_sha": "d2e87be58171659c87ff0433c083f5bcbcb787f3",
+  "generated": "2026-12-04T11:44:02Z",
+  "all_problem_count": 1953,
+  "tier_status_counts": {
+    "research_frontier/open": 847,
+    "landmark/disputed": 3,
+    "grand_challenge/open": 52,
+    "landmark/open": 6,
+    "landmark/partially_resolved": 3,
+    "research_frontier/disputed": 163,
+    "grand_challenge/partially_resolved": 62,
+    "research_frontier/partially_resolved": 693,
+    "open_problem/partially_resolved": 36,
+    "grand_challenge/disputed": 12,
+    "open_problem/open": 62,
+    "open_problem/disputed": 10,
+    "grand_challenge/equivalent": 2,
+    "research_frontier/solved": 1,
+    "landmark/solved": 1
+  },
+  "high_tier_count": 141,
+  "high_tier_marked_partial": 65,
+  "scope_note": "Catalogue screening is not a full audit of every primary proof. Inspection depths record actual work. Community progress can supersede catalogue labels.",
+  "problems": [
+    {
+      "id": "PC-000002",
+      "title": "Strong CP problem",
+      "field": "high_energy",
+      "tier": "landmark",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.slac.stanford.edu/pubs/slacpubs/10500/slac-pub-10698.pdf",
+        "https://arxiv.org/abs/2510.18951",
+        "https://arxiv.org/abs/2609.00620",
+        "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-axions.pdf",
+        "https://en.wikipedia.org/wiki/Strong_CP_problem",
+        "https://arxiv.org/abs/hep-ph/0607268",
+        "https://arxiv.org:443/pdf/hep-ph/0607268",
+        "https://arxiv.org/abs/2001.07152",
+        "https://arxiv.org:443/pdf/2510.18951",
+        "https://arxiv.org:443/pdf/2609.00620",
+        "https://en.wikipedia.org/wiki/Theta_vacuum"
+      ]
+    },
+    {
+      "id": "PC-000003",
+      "title": "Origin of the Hubble constant tension",
+      "field": "cosmology",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1303.5076",
+        "https://arxiv.org/abs/1604.01424",
+        "https://arxiv.org/abs/2112.04510",
+        "https://arxiv.org/abs/2510.23823",
+        "https://arxiv.org/abs/2512.07281",
+        "https://arxiv.org/abs/2607.08654",
+        "https://arxiv.org/abs/2103.01183"
+      ]
+    },
+    {
+      "id": "PC-000004",
+      "title": "A consistent, testable quantum theory of gravity",
+      "field": "gravitation",
+      "tier": "landmark",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/html/gr-qc/0108040",
+        "https://arxiv.org/abs/2302.13047"
+      ]
+    },
+    {
+      "id": "PC-000005",
+      "title": "Black hole information paradox",
+      "field": "gravitation",
+      "tier": "landmark",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_and_source_review",
+      "source_urls": [
+        "https://arxiv.org:443/html/2006.06872",
+        "https://www.nature.com/articles/s42254-026-00942-9?error=cookies_not_supported&code=53d7ff7f-356a-4f1e-92b8-0e12e004faf9",
+        "https://en.wikipedia.org/wiki/Black_hole_information_paradox"
+      ]
+    },
+    {
+      "id": "PC-000007",
+      "title": "Weak cosmic censorship for asymptotically flat vacuum gravity",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.physics.umd.edu/grt/taj/675e/Penrose-collapse.pdf",
+        "https://arxiv.org:443/html/1912.08478",
+        "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.284.pdf"
+      ]
+    },
+    {
+      "id": "PC-000008",
+      "title": "Strong cosmic censorship with a locally square-integrable connection",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1710.01722",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/paper.pdf",
+        "https://ems.press/content/serial-article-files/50049"
+      ]
+    },
+    {
+      "id": "PC-000015",
+      "title": "Final state conjecture for the asymptotically flat Einstein vacuum equations",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://web.math.princeton.edu/~seri/papers/gws-2006-3.pdf",
+        "https://ems.press/content/serial-article-files/50049"
+      ]
+    },
+    {
+      "id": "PC-000021",
+      "title": "BKL behavior near generic vacuum spacelike singularities",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.277.pdf",
+        "https://arxiv.org:443/html/2408.12427",
+        "https://ems.press/content/serial-article-files/50049"
+      ]
+    },
+    {
+      "id": "PC-000023",
+      "title": "Spacetime Penrose inequality for general asymptotically flat initial data",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/0910.4785",
+        "https://arxiv.org/abs/2610.20559",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/Spacetime-Penrose-inequalities-enclosing-area-charge-and-rigidity-October-5-2026/paper.pdf",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/The-spacetime-Penrose-inequality-and-enclosing-area-September-27-2026/paper.pdf",
+        "https://zenodo.org/api/records/24322453/files/spacetime-penrose-mixed-horizons.pdf/content"
+      ]
+    },
+    {
+      "id": "PC-000039",
+      "title": "A four-dimensional de Sitter string compactification with parametric control",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2403.07065",
+        "https://arxiv.org:443/pdf/1804.01120",
+        "https://arxiv.org:443/pdf/2506.04059",
+        "https://arxiv.org:443/pdf/2603.25797"
+      ]
+    },
+    {
+      "id": "PC-000050",
+      "title": "Physical mechanism of the Sun's cyclic large-scale magnetic field",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2001.10665",
+        "https://link.springer.com/article/10.1007/s11214-023-00980-0?error=cookies_not_supported&code=21112da8-7b10-4d6c-b845-daf85981e3db",
+        "https://www.nature.com/articles/s41586-024-07315-1?error=cookies_not_supported&code=c41b881c-01fe-4bc8-b695-400004311b39",
+        "https://www.nature.com/articles/s41598-025-34336-1?error=cookies_not_supported&code=0bc44ade-150d-48bd-ad49-4b3d47f6e87d",
+        "https://link.springer.com/article/10.1007/s11214-023-00980-0?error=cookies_not_supported&code=21112da8-7b10-4d6c-b845-daf85981e3db",
+        "https://www.nature.com/articles/s41550-026-02794-w?error=cookies_not_supported&code=323b905c-cfde-40e8-aab5-bd412d878522"
+      ]
+    },
+    {
+      "id": "PC-000051",
+      "title": "Energy deposition that maintains the hot solar corona",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2305.17146",
+        "https://link.springer.com/article/10.1007/s11207-006-0055-z?error=cookies_not_supported&code=f8cf5c64-5fbd-47df-a246-3f04461cb492",
+        "https://assets-eu.researchsquare.com/files/rs-6684973/v1_covered_667c3c5c-d463-45e4-884d-3ae2a1830e33.pdf",
+        "https://www.nature.com/articles/s41550-025-02690-9?error=cookies_not_supported&code=f6898d71-709c-4ce3-87bc-ce566ba976ac",
+        "https://ntrs.nasa.gov/api/citations/20250004978/downloads/Dolliou_etal_2025_arXiv.pdf",
+        "https://www.nature.com/articles/s41467-026-72082-8?error=cookies_not_supported&code=fbb8341c-b586-4e5f-8edb-e31cd419e4bf",
+        "https://en.wikipedia.org/wiki/Solar_corona"
+      ]
+    },
+    {
+      "id": "PC-000054",
+      "title": "Launching, collimation, and matter content of astrophysical relativistic jets",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1205.0549",
+        "https://arxiv.org/abs/1812.06025",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000063",
+      "title": "Core-collapse supernova explosion mechanism",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/0903.3378",
+        "https://arxiv.org/abs/2009.14157",
+        "https://arxiv.org/abs/2009.14157",
+        "https://arxiv.org/abs/2502.14836",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000064",
+      "title": "Progenitor systems of Type Ia supernovae",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://adsabs.harvard.edu/pdf/1995PASP..107.1019B",
+        "https://arxiv.org/abs/1111.4492",
+        "https://nuclearsciencefuture.org/wp-content/uploads/2024/03/23-G06476-2024-LRP-8.5x11-pcg-v1.5-3.14.24.pdf",
+        "https://arxiv.org:443/html/2412.01766"
+      ]
+    },
+    {
+      "id": "PC-000068",
+      "title": "Sources and composition of the highest-energy cosmic rays",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1808.03579",
+        "https://www.physics.rutgers.edu/colloq/ginzburg.pdf",
+        "https://arxiv.org/abs/2504.11985",
+        "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-cosmic-rays.pdf",
+        "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf"
+      ]
+    },
+    {
+      "id": "PC-000100",
+      "title": "Fundamental composition of dark matter",
+      "field": "cosmology",
+      "tier": "landmark",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C800A87C106EB4E98CB6666723439577/S1539299600006134a.pdf/dark-matter-in-the-universe.pdf",
+        "https://arxiv.org:443/pdf/2609.02823",
+        "https://arxiv.org/abs/2209.13128",
+        "https://arxiv.org/abs/2310.20472",
+        "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+        "https://arxiv.org/abs/2211.09978",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000107",
+      "title": "Physical origin of late-time cosmic acceleration",
+      "field": "cosmology",
+      "tier": "landmark",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/astro-ph/9808133",
+        "https://arxiv.org:443/pdf/astro-ph/0609591",
+        "https://arxiv.org:443/pdf/2503.14738",
+        "https://arxiv.org/abs/2211.09978",
+        "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-dark-energy.pdf",
+        "https://link.springer.com/article/10.1007/s11433-026-3116-4?error=cookies_not_supported&code=99bf7750-de5e-4472-91b9-8cc82900ef61"
+      ]
+    },
+    {
+      "id": "PC-000109",
+      "title": "Cosmological constant problem",
+      "field": "cosmology",
+      "tier": "landmark",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1103/revmodphys.61.1",
+        "https://users.camk.edu.pl/akr/zeldoedibiopap.grg.pdf",
+        "https://arxiv.org:443/pdf/2604.08659",
+        "https://arxiv.org/abs/2101.11620"
+      ]
+    },
+    {
+      "id": "PC-000112",
+      "title": "Origin of the cosmic baryon asymmetry",
+      "field": "cosmology",
+      "tier": "landmark",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2211.11084",
+        "https://inspirehep.net/files/41dd6153cd8d6ed52686f50be26284e5"
+      ]
+    },
+    {
+      "id": "PC-000113",
+      "title": "Physical mechanism and observational tests of primordial inflation",
+      "field": "cosmology",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2211.09978",
+        "https://ar5iv.labs.arxiv.org/html/0811.3919",
+        "https://ar5iv.labs.arxiv.org/html/hep-ph/9807278",
+        "https://inspirehep.net/files/8cd59e3c073074fb5078a8e1e33798e8",
+        "https://ccwww.kek.jp/pdg/2026/reviews/rpp2026-rev-inflation.pdf"
+      ]
+    },
+    {
+      "id": "PC-000118",
+      "title": "Discrepant determinations of the Hubble constant",
+      "field": "cosmology",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_and_source_review",
+      "source_urls": [
+        "https://arxiv.org/abs/1604.01424",
+        "https://eprints.whiterose.ac.uk/id/eprint/240623/1/aa57993-25.pdf",
+        "https://inspirehep.net/api/literature/3214196",
+        "https://inspirehep.net/api/literature/3173185",
+        "https://arxiv.org/pdf/2203.06142v1"
+      ]
+    },
+    {
+      "id": "PC-000141",
+      "title": "Yang–Mills existence and mass gap",
+      "field": "mathematical_physics",
+      "tier": "landmark",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+        "https://arxiv.org:443/pdf/2606.19362",
+        "https://raw.githubusercontent.com/yang-mills-group/YM/main/docs/assessment-1.pdf",
+        "https://zenodo.org/records/23823141",
+        "https://raw.githubusercontent.com/yang-mills-group/submissions/main/docs/assessments/november-4-assessment.pdf",
+        "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+        "https://www.nature.com/articles/s42254-025-00909-2?error=cookies_not_supported&code=192f8ec7-092d-495b-b830-b7576a797069"
+      ]
+    },
+    {
+      "id": "PC-000142",
+      "title": "Rigorous construction of an interacting four-dimensional quantum field theory",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/html/1503.03822",
+        "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+        "https://arxiv.org:443/pdf/2606.19362",
+        "https://raw.githubusercontent.com/yang-mills-group/YM/main/docs/assessment-1.pdf",
+        "https://souravchatterjee.su.domains/beam-simons-2026-trans.pdf",
+        "https://arxiv.org:443/html/1203.3991"
+      ]
+    },
+    {
+      "id": "PC-000143",
+      "title": "Naturalness of the electroweak scale",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/html/0801.2562",
+        "https://arxiv.org:443/html/2611.14370",
+        "https://arxiv.org/abs/2209.13128"
+      ]
+    },
+    {
+      "id": "PC-000144",
+      "title": "Strong CP problem in quantum chromodynamics",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "equivalent",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/hep-ph/0607268",
+        "https://arxiv.org:443/pdf/2510.18951",
+        "https://arxiv.org:443/pdf/2609.00620"
+      ]
+    },
+    {
+      "id": "PC-000145",
+      "title": "Origin of neutrino mass and Dirac or Majorana nature",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2211.08641",
+        "https://arxiv.org:443/pdf/hep-ph/9910357",
+        "https://arxiv.org:443/abs/2606.17132",
+        "https://nuclearsciencefuture.org/wp-content/uploads/2024/03/23-G06476-2024-LRP-8.5x11-pcg-v1.5-3.14.24.pdf"
+      ]
+    },
+    {
+      "id": "PC-000146",
+      "title": "Continuum color confinement in pure Yang–Mills theory",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2211.05772",
+        "https://arxiv.org:443/pdf/2606.19362",
+        "https://zenodo.org/records/23823141",
+        "https://souravchatterjee.su.domains/beam-simons-2026-trans.pdf"
+      ]
+    },
+    {
+      "id": "PC-000148",
+      "title": "Grand unification of the Standard Model gauge interactions",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1103/physrevlett.32.438",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics",
+        "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-guts.pdf",
+        "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf"
+      ]
+    },
+    {
+      "id": "PC-000178",
+      "title": "The strong CP problem and the physical QCD vacuum angle",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "equivalent",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/hep-ph/0607268",
+        "https://arxiv.org/abs/2001.07152",
+        "https://arxiv.org/abs/2510.18951",
+        "https://en.wikipedia.org/wiki/Theta_vacuum"
+      ]
+    },
+    {
+      "id": "PC-000186",
+      "title": "The sign problem in lattice QCD at nonzero baryon density",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_and_source_review",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/1005.0539",
+        "https://ar5iv.labs.arxiv.org/html/2604.24290",
+        "https://link.springer.com/article/10.1140/epjs/s11734-026-02518-1?error=cookies_not_supported&code=33199053-7ec7-49a0-af44-8148ea7ca09d"
+      ]
+    },
+    {
+      "id": "PC-000189",
+      "title": "The quark, gluon and orbital contributions to the proton spin",
+      "field": "nuclear",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/hep-ph/9603249",
+        "https://nuclearsciencefuture.org/wp-content/uploads/2024/03/23-G06476-2024-LRP-8.5x11-pcg-v1.5-3.14.24.pdf",
+        "https://en.wikipedia.org/wiki/Proton_spin_crisis"
+      ]
+    },
+    {
+      "id": "PC-000194",
+      "title": "Existence and location of the QCD critical endpoint",
+      "field": "nuclear",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/hep-ph/9806219",
+        "https://ar5iv.labs.arxiv.org/html/2604.06434",
+        "https://link.springer.com/article/10.1140/epjs/s11734-026-02518-1?error=cookies_not_supported&code=33199053-7ec7-49a0-af44-8148ea7ca09d",
+        "https://nuclearsciencefuture.org/wp-content/uploads/2024/03/23-G06476-2024-LRP-8.5x11-pcg-v1.5-3.14.24.pdf"
+      ]
+    },
+    {
+      "id": "PC-000199",
+      "title": "Cold dense-matter equation of state and neutron-star core phases",
+      "field": "nuclear",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/2405.01141",
+        "https://ar5iv.labs.arxiv.org/html/2607.25854",
+        "https://en.wikipedia.org/wiki/Neutron_star"
+      ]
+    },
+    {
+      "id": "PC-000205",
+      "title": "Connecting collective nuclear structure to low-energy QCD",
+      "field": "nuclear",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1910.07961",
+        "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1581854/full",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000208",
+      "title": "Astrophysical sources and relative yields of r-process elements",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1210.1320",
+        "https://arxiv.org:443/pdf/2605.23554",
+        "https://arxiv.org:443/pdf/2605.23554",
+        "https://link.springer.com/article/10.1140/epja/s10050-026-01865-w?error=cookies_not_supported&code=c83dc8f9-42ea-463f-ac00-ad34d18c052b"
+      ]
+    },
+    {
+      "id": "PC-000233",
+      "title": "Scaling fault-tolerant quantum computation on physical hardware",
+      "field": "quantum_information",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2210.15844",
+        "https://arxiv.org:443/pdf/quant-ph/9605011",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics",
+        "https://arxiv.org:443/pdf/2603.04584",
+        "https://arxiv.org:443/pdf/2609.12146",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000235",
+      "title": "Do BQP and BPP differ without oracles?",
+      "field": "quantum_information",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://people.eecs.berkeley.edu/~vazirani/pubs/bv.pdf",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics",
+        "https://arxiv.org:443/pdf/1907.09415",
+        "https://www.cl.cam.ac.uk/teaching/2324/QuantComp/Quantum_Computing_Lecture_12_2024.pdf"
+      ]
+    },
+    {
+      "id": "PC-000236",
+      "title": "Quantum PCP conjecture for local Hamiltonians",
+      "field": "quantum_information",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1309.7495",
+        "https://arxiv.org:443/pdf/2610.04952"
+      ]
+    },
+    {
+      "id": "PC-000254",
+      "title": "Von Neumann area law for gapped lattice ground states beyond one dimension",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "calculation_and_source_review",
+      "source_urls": [
+        "https://arxiv.org/pdf/0808.3773",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/paper.pdf"
+      ]
+    },
+    {
+      "id": "PC-000308",
+      "title": "The quantum measurement problem",
+      "field": "quantum_physics",
+      "tier": "landmark",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://physicsworld.com/a/against-measurement-john-bell-on-our-continuing-struggles-with-quantum-mechanics/",
+        "https://arxiv.org:443/pdf/2502.19278",
+        "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf"
+      ]
+    },
+    {
+      "id": "PC-000312",
+      "title": "Origin of the thermodynamic arrow of time",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf",
+        "https://plato.stanford.edu/archives/sum2026/entries/time-thermo/",
+        "https://plato.stanford.edu/archives/sum2026/entries/time-thermo/"
+      ]
+    },
+    {
+      "id": "PC-000328",
+      "title": "Relational time and probabilities in canonical quantum gravity",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/gr-qc/9210011",
+        "https://scoap3-prod-backend.s3.cern.ch/media/files/90471/10.1007/JHEP12%282024%29028_a.pdf",
+        "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.587083/full",
+        "https://arxiv.org/abs/2609.22890",
+        "https://en.wikipedia.org/wiki/Problem_of_time"
+      ]
+    },
+    {
+      "id": "PC-000342",
+      "title": "Does quantum superposition survive at increasing mechanical macroscopicity?",
+      "field": "quantum_physics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1410.0270",
+        "https://www.nature.com/articles/s41586-025-09917-9?error=cookies_not_supported&code=51a24823-adcb-47b0-a87c-e6fea8d703cf",
+        "https://doi.org/10.1088/1367-2630/aaece4",
+        "https://www.nature.com/articles/s41586-025-09917-9?error=cookies_not_supported&code=51a24823-adcb-47b0-a87c-e6fea8d703cf"
+      ]
+    },
+    {
+      "id": "PC-000435",
+      "title": "Microscopic pairing mechanism of high-temperature cuprate superconductors",
+      "field": "condensed_matter",
+      "tier": "landmark",
+      "status": "partially_resolved",
+      "checked": "2026-12-05",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1088/0034-4885/62/1/002",
+        "https://www.nature.com/articles/s41567-026-03454-6?error=cookies_not_supported&code=35dded8a-b198-4a4a-93b7-6254b0841f54",
+        "https://www.nature.com/articles/s41567-026-03351-y?error=cookies_not_supported&code=51257efc-6191-4be3-8d5e-41ca955fb13c",
+        "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf",
+        "https://arxiv.org/abs/2611.16430"
+      ]
+    },
+    {
+      "id": "PC-000436",
+      "title": "A room-temperature superconductor at atmospheric pressure",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://par.nsf.gov/servlets/purl/10295404",
+        "https://arxiv.org/abs/2208.00854",
+        "https://doi.org/10.1073/pnas.2536178123",
+        "https://arxiv.org/abs/2208.00854",
+        "https://doi.org/10.1073/pnas.2520324123",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000437",
+      "title": "Does an equilibrium ideal glass transition underlie dynamical arrest?",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1063/1.4795539",
+        "https://www.nature.com/articles/s42254-026-00940-x?error=cookies_not_supported&code=1db6d45d-5234-4407-a341-51e172197549"
+      ]
+    },
+    {
+      "id": "PC-000457",
+      "title": "Stability of a direct continuous Néel-to-valence-bond-solid transition on the square lattice",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/pdf/cond-mat/0311326",
+        "https://arxiv.org/pdf/cond-mat/0611343",
+        "https://arxiv.org/pdf/2405.06607",
+        "https://scipost.org/SciPostPhys.17.1.010/pdf"
+      ]
+    },
+    {
+      "id": "PC-000464",
+      "title": "Finite-temperature ideal glass transition in supercooled liquids",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1142/9789811273926_0011",
+        "https://arxiv.org/abs/2507.03590"
+      ]
+    },
+    {
+      "id": "PC-000474",
+      "title": "Controlled non-Abelian braiding in an intrinsic two-dimensional topological phase",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/0707.1889",
+        "https://arxiv.org/abs/2305.03766",
+        "https://arxiv.org:443/pdf/2608.12897",
+        "https://arxiv.org/abs/2610.12645",
+        "https://doi.org/10.1103/mmhn-1c2c"
+      ]
+    },
+    {
+      "id": "PC-000572",
+      "title": "Exponential localization of the planar Anderson model at any positive disorder",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/2511.04380",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/016-anderson-planar-localization.md",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/Pure-Point-Spectrum-for-the-Two-Dimensional-Anderson-Model-at-Every-Positive-Disorder-September-23-2026/paper.pdf",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/research/solution_reviews/2026-10-13-openai-crosscheck/README.md"
+      ]
+    },
+    {
+      "id": "PC-000573",
+      "title": "Linear mean-square displacement at fixed weak disorder in the 3D Anderson model",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/303-anderson-fixed-disorder-diffusion.md",
+        "https://web.ma.utexas.edu/mp_arc/e/00-78.latex",
+        "https://arxiv.org:443/pdf/2506.06468",
+        "https://arxiv.org:443/pdf/2506.06468",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/303-anderson-fixed-disorder-diffusion.md"
+      ]
+    },
+    {
+      "id": "PC-000579",
+      "title": "Sharp three-dimensional Lieb–Thirring constant for the eigenvalue sum",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/2007.09326",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/018-lieb-thirring-three-dimensional.md",
+        "https://arxiv.org:443/pdf/2609.10478",
+        "https://arxiv.org:443/pdf/2203.06051",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/018-lieb-thirring-three-dimensional.md",
+        "https://arxiv.org:443/pdf/2203.06051"
+      ]
+    },
+    {
+      "id": "PC-000588",
+      "title": "Body-centered-cubic Wigner crystallization in three-dimensional jellium",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.5802/crphys.249",
+        "https://arxiv.org:443/html/2610.29732",
+        "https://arxiv.org:443/html/2610.29732",
+        "https://open-quantum-problems.vercel.app/p/B19"
+      ]
+    },
+    {
+      "id": "PC-000606",
+      "title": "Quantum unique ergodicity in negative curvature",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.math.tau.ac.il/~rudnick/papers/Rudnick-Sarnak-eigenstates.pdf",
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n1-p05.pdf",
+        "https://arxiv.org:443/pdf/1906.08923",
+        "https://arxiv.org:443/pdf/2505.02339",
+        "https://arxiv.org:443/pdf/2103.08093"
+      ]
+    },
+    {
+      "id": "PC-000613",
+      "title": "Unregularized three-dimensional Coulomb mean-field limit",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_and_source_review",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1502.04608",
+        "https://arxiv.org:443/pdf/2608.04104",
+        "https://link.springer.com/article/10.1007/s10955-026-03687-y?error=cookies_not_supported&code=cdb18e72-e331-408f-8c77-8c5fab7da57e",
+        "https://ems.press/content/serial-article-files/52877",
+        "https://link.springer.com/article/10.1007/s10955-026-03687-y?error=cookies_not_supported&code=cdb18e72-e331-408f-8c77-8c5fab7da57e"
+      ]
+    },
+    {
+      "id": "PC-000625",
+      "title": "Exact zero-field free energy of the simple-cubic Ising ferromagnet",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-05",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/html/2205.12357",
+        "https://en.wikipedia.org/wiki/Ising_model",
+        "https://arxiv.org:443/pdf/2110.11233",
+        "https://arxiv.org:443/pdf/2202.03136",
+        "https://arxiv.org:443/html/2205.12357",
+        "https://arxiv.org:443/pdf/2611.14577",
+        "https://arxiv.org/abs/2611.37518",
+        "https://arxiv.org/abs/2612.02396"
+      ]
+    },
+    {
+      "id": "PC-000637",
+      "title": "Chordal SLE₈⁄₃ limit of planar critical self-avoiding walks",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/math/0204277",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6364616/"
+      ]
+    },
+    {
+      "id": "PC-000663",
+      "title": "Thermodynamic stability of many-body localization in the random-field Heisenberg chain",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2403.07111",
+        "https://arxiv.org/abs/2506.04834",
+        "https://doi.org/10.1088/1367-2630/adedae",
+        "https://arxiv.org/abs/2604.12464"
+      ]
+    },
+    {
+      "id": "PC-000664",
+      "title": "Strong diagonal eigenstate thermalization for local interacting Hamiltonians",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1810.00888",
+        "https://arxiv.org:443/pdf/2304.04213",
+        "https://en.wikipedia.org/wiki/Eigenstate_thermalization_hypothesis",
+        "https://arxiv.org:443/pdf/2403.12330"
+      ]
+    },
+    {
+      "id": "PC-000667",
+      "title": "Global smoothness for the periodic hard-sphere Boltzmann equation",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/2204.06401",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/074-inhomogeneous-boltzmann-regularity.md",
+        "https://raw.githubusercontent.com/MColbrook/AIM/24edaadc6bb272737d8da0745c662c992db07b22/research/solutions/366-cutoff-boltzmann-rapid-decay/paper/main.pdf",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/Nonuniqueness-for-the-periodic-hard-sphere-Boltzmann-equation-September-23-2026/paper.pdf",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/Nonuniqueness-with-local-conservation-for-the-hard-sphere-Boltzmann-equation-October-5-2026/paper.pdf",
+        "https://arxiv.org:443/pdf/2610.12093"
+      ]
+    },
+    {
+      "id": "PC-000668",
+      "title": "Global classical continuation of the inhomogeneous Coulomb Landau equation",
+      "field": "plasma",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://www.numdam.org/item/10.1016/j.anihpc.2020.04.004.pdf",
+        "https://arxiv.org:443/pdf/2309.15690",
+        "https://arxiv.org:443/pdf/2605.20426",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/297-landau-coulomb-inhomogeneous.md"
+      ]
+    },
+    {
+      "id": "PC-000671",
+      "title": "Nonlinear Landau kinetic limit of weakly interacting Newtonian particles",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1905.05021",
+        "https://arxiv.org:443/pdf/2408.03597",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/150-newton-landau-weak-coupling.md"
+      ]
+    },
+    {
+      "id": "PC-000681",
+      "title": "Finiteness of planar Newtonian central configurations for fixed masses",
+      "field": "nonlinear_dynamics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf",
+        "https://hexagonmath.org/pdf/2611.00394v1",
+        "https://hexagonmath.org/pdf/2611.00377v1",
+        "https://raw.githubusercontent.com/MColbrook/AIM/main/problems/130-finite-planar-central-configurations.md"
+      ]
+    },
+    {
+      "id": "PC-000684",
+      "title": "Hilbert’s sixteenth problem: uniform finiteness of limit cycles",
+      "field": "nonlinear_dynamics",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://sgol.pub/S0273-0979-02-00946-1.pdf",
+        "https://arxiv.org:443/pdf/2610.12218",
+        "https://raw.githubusercontent.com/openai/math/main/lean/docs/143.md",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf"
+      ]
+    },
+    {
+      "id": "PC-000713",
+      "title": "Three-dimensional Navier–Stokes existence, smoothness and breakdown",
+      "field": "fluid_dynamics",
+      "tier": "landmark",
+      "status": "solved",
+      "checked": "2026-12-05",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://warwick.ac.uk/fac/sci/maths/people/staff/james_robinson/lf/leray.pdf",
+        "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+        "https://arxiv.org/abs/2610.08144",
+        "https://arxiv.org/abs/2611.06869",
+        "https://github.com/openai/NavierStokesAndEuler",
+        "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/main/paper/finite-time-blow-up-navier-stokes.pdf",
+        "https://arxiv.org/abs/2611.31565",
+        "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness",
+        "https://raw.githubusercontent.com/hol-light-family/Navier_Stokes/79d276e1d8403379157b230dc8a77c5c2966788e/doc/REPORT.md",
+        "https://raw.githubusercontent.com/hol-light-family/Navier_Stokes/79d276e1d8403379157b230dc8a77c5c2966788e/src/ns_statement.ml",
+        "https://www.claymath.org/news/millennium-prize-problems-update/",
+        "https://www.claymath.org/news/navier-stokes-announcement/"
+      ]
+    },
+    {
+      "id": "PC-000716",
+      "title": "Finite-time singularity from smooth unforced three-dimensional Euler data",
+      "field": "fluid_dynamics",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/2509.14185",
+        "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+        "https://arxiv.org/abs/2610.08144",
+        "https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf",
+        "https://cims.nyu.edu/~tristanb/cc.pdf",
+        "https://github.com/openai/NavierStokesAndEuler"
+      ]
+    },
+    {
+      "id": "PC-000748",
+      "title": "Fuel confinement and sustained net electricity from controlled fusion",
+      "field": "plasma",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.nationalacademies.org/read/25991/chapter/5",
+        "https://lmf.llnl.gov/science/achieving-fusion-ignition",
+        "https://www.energy.gov/documents/fusion-science-and-technology-roadmap",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-000777",
+      "title": "A physically plausible route from early-Earth chemistry to evolvable protocells",
+      "field": "biophysics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-29",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1101/cshperspect.a002212",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2926753/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615569/",
+        "https://link.springer.com/article/10.1007/s11084-026-09753-5?error=cookies_not_supported&code=b809fe68-3c4b-4ee1-9801-78c8de20b8e4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615569/",
+        "https://en.wikipedia.org/wiki/Abiogenesis"
+      ]
+    },
+    {
+      "id": "PC-000814",
+      "title": "Equilibrium climate sensitivity to a doubling of atmospheric CO₂",
+      "field": "interdisciplinary",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-29",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://courses.washington.edu/efuture/Charney_climate_1979.pdf",
+        "https://doi.org/10.1126/sciadv.aea0731",
+        "https://acp.copernicus.org/articles/24/2679/2024/",
+        "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter07.pdf",
+        "https://en.wikipedia.org/wiki/Climate_sensitivity"
+      ]
+    },
+    {
+      "id": "PC-000875",
+      "title": "Practical quantum computational advantage on scientifically or industrially useful problems",
+      "field": "quantum_information",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.22331/q-2018-08-06-79",
+        "https://arxiv.org:443/html/2503.14696",
+        "https://arxiv.org:443/pdf/2603.03496",
+        "https://arxiv.org/abs/2208.02199"
+      ]
+    },
+    {
+      "id": "PC-000878",
+      "title": "Macroscopic persistence of quantum superpositions versus objective collapse and macrorealism",
+      "field": "quantum_physics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1410.0270",
+        "https://arxiv.org:443/pdf/1304.5133",
+        "https://arxiv.org/abs/2203.04231",
+        "https://arxiv.org/abs/2507.21211"
+      ]
+    },
+    {
+      "id": "PC-000882",
+      "title": "Observation of Hawking radiation from a gravitational horizon",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics",
+        "https://arxiv.org/abs/2206.02672",
+        "https://en.wikipedia.org/wiki/Hawking_radiation"
+      ]
+    },
+    {
+      "id": "PC-000892",
+      "title": "Spacetime variations of dimensionless fundamental physical constants",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2410.07281",
+        "https://doi.org/10.1140/epjqt/s40507-022-00130-5"
+      ]
+    },
+    {
+      "id": "PC-000893",
+      "title": "Sources of charge–parity violation beyond the Standard Model",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1303.2371",
+        "https://arxiv.org:443/pdf/2212.11841"
+      ]
+    },
+    {
+      "id": "PC-000894",
+      "title": "Biophysical mechanism of animal magnetoreception",
+      "field": "biophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.ks.uiuc.edu/Research/magsense/RITZ2000.pdf",
+        "https://doi.org/10.1126/science.ady2486",
+        "https://www.nature.com/articles/s41586-021-03618-9?error=cookies_not_supported&code=8fc39bbd-cc5f-44b4-8692-e8401fc8cfab",
+        "https://doi.org/10.1152/physrev.00032.2025",
+        "https://ora.ox.ac.uk/objects/uuid%3Afb50ba12-a45f-41db-954c-d349f819a7c7/files/rmw22v750j"
+      ]
+    },
+    {
+      "id": "PC-000904",
+      "title": "Identifying spin-liquid ground states in frustrated two-dimensional magnets",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1905.07040",
+        "https://arxiv.org:443/pdf/2602.14892"
+      ]
+    },
+    {
+      "id": "PC-000905",
+      "title": "Critical theories of Anderson localization transitions",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/hep-th/9905054",
+        "https://arxiv.org/abs/2306.07340",
+        "https://arxiv.org/abs/2107.06414",
+        "https://arxiv.org/abs/2606.21679",
+        "https://arxiv.org:443/pdf/2404.00660",
+        "https://arxiv.org/abs/0707.4378"
+      ]
+    },
+    {
+      "id": "PC-000908",
+      "title": "Microscopic theory of strange-metal transport",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2205.12979",
+        "https://arxiv.org/abs/2611.22985",
+        "https://arxiv.org/abs/2107.07802"
+      ]
+    },
+    {
+      "id": "PC-000911",
+      "title": "Nature of the glass transition",
+      "field": "condensed_matter",
+      "tier": "landmark",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1011.2578",
+        "https://doi.org/10.1103/revmodphys.78.953",
+        "https://arxiv.org/abs/2208.05866",
+        "https://paddyroyall.github.io/padrus/img/publications/2018/royallRaceToBottomJPCM2018.pdf"
+      ]
+    },
+    {
+      "id": "PC-000964",
+      "title": "Unforced 3D incompressible Navier–Stokes smoothness on ℝ³",
+      "field": "fluid_dynamics",
+      "tier": "landmark",
+      "status": "disputed",
+      "checked": "2026-12-05",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+        "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/main/paper/finite-time-blow-up-navier-stokes.pdf",
+        "https://arxiv.org:443/pdf/2208.12101",
+        "https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_R3",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf",
+        "https://raw.githubusercontent.com/tristanbuckmaster/navier-stokes/main/README.md"
+      ]
+    },
+    {
+      "id": "PC-000976",
+      "title": "Quasi-local energy and momentum in general relativity",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://doi.org/10.12942/lrr-2009-4",
+        "https://arxiv.org/abs/0804.1174",
+        "https://archive.intlpress.com/site/pub/files/_fulltext/journals/bpam/2024/0001/0002/BPAM-2024-0001-0002-a002.pdf",
+        "https://arxiv.org/abs/2308.01202"
+      ]
+    },
+    {
+      "id": "PC-000988",
+      "title": "Swampland criteria for consistent quantum gravity",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/hep-th/0509212",
+        "https://arxiv.org/abs/hep-th/0601001",
+        "https://arxiv.org/abs/2102.01111",
+        "https://arxiv.org/abs/2201.08380"
+      ]
+    },
+    {
+      "id": "PC-001001",
+      "title": "Particle acceleration at relativistic collisionless shocks",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1301.5333",
+        "https://arxiv.org/abs/1506.02034",
+        "https://arxiv.org/abs/2401.02392",
+        "https://arxiv.org:443/html/2601.19135"
+      ]
+    },
+    {
+      "id": "PC-001018",
+      "title": "Cold baryonic QCD pressure between nuclear and perturbative densities",
+      "field": "nuclear",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/0912.1856",
+        "https://arxiv.org/abs/2410.19678",
+        "https://ar5iv.labs.arxiv.org/html/2111.05350",
+        "https://arxiv.org/abs/2607.04624",
+        "https://ar5iv.labs.arxiv.org/html/2303.02579"
+      ]
+    },
+    {
+      "id": "PC-001028",
+      "title": "Phase diagram of strongly interacting QCD matter at high baryon density",
+      "field": "nuclear",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1103/physrevd.58.096007",
+        "https://arxiv.org:443/pdf/1903.09121",
+        "https://nuclearsciencefuture.org/wp-content/uploads/2024/03/23-G06476-2024-LRP-8.5x11-pcg-v1.5-3.14.24.pdf",
+        "https://arxiv.org/abs/1005.4814"
+      ]
+    },
+    {
+      "id": "PC-001031",
+      "title": "Particle identity of cosmological cold dark matter",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/hep-ph/0404175",
+        "https://arxiv.org/abs/2211.11084",
+        "https://arxiv.org:443/pdf/2504.10607"
+      ]
+    },
+    {
+      "id": "PC-001038",
+      "title": "Polynomial-cost classical simulation of cold baryon-dense lattice QCD",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "calculation_and_source_review",
+      "source_urls": [
+        "https://doi.org/10.1103/physrevd.58.096007",
+        "https://arxiv.org/abs/2604.19649",
+        "https://doi.org/10.1103/physrevlett.94.170201",
+        "https://arxiv.org/abs/2604.24290",
+        "https://nuclearsciencefuture.org/wp-content/uploads/2024/03/23-G06476-2024-LRP-8.5x11-pcg-v1.5-3.14.24.pdf",
+        "https://arxiv.org/abs/1005.4814"
+      ]
+    },
+    {
+      "id": "PC-001051",
+      "title": "Does quantum polynomial time contain NP?",
+      "field": "quantum_information",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/quant-ph/9701001",
+        "https://arxiv.org:443/pdf/1907.09415",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-001068",
+      "title": "Bohigas–Giannoni–Schmit conjecture for two-point spectral correlations",
+      "field": "quantum_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.52.1",
+        "https://arxiv.org/abs/2610.09869",
+        "https://hal.science/hal-03841764v1/preview/Randomvariance.pdf",
+        "https://plato.stanford.edu/archives/sum2026/entries/chaos/quantum-chaos.html",
+        "https://openquantumproblems.com/p/M9"
+      ]
+    },
+    {
+      "id": "PC-001108",
+      "title": "Microscopic pairing mechanisms of unconventional superconductors",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1126/science.1200181",
+        "https://doi.org/10.1103/revmodphys.84.1383",
+        "https://www.nature.com/articles/s41467-025-56883-x?error=cookies_not_supported&code=6ce0098d-ea1c-475f-abf2-91aadd3801e9",
+        "https://doi.org/10.1080/00018732.2017.1331615",
+        "https://www.nature.com/articles/s41567-024-02656-0?error=cookies_not_supported&code=04d3e1bc-77fb-48a3-899c-887c9ac8b2b7"
+      ]
+    },
+    {
+      "id": "PC-001134",
+      "title": "Microscopic derivation of Fourier’s law for a mechanical heat conductor",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "calculation_and_source_review",
+      "source_urls": [
+        "https://arxiv.org/abs/math-ph/0002052",
+        "https://arxiv.org/abs/2507.11319",
+        "https://doi.org/10.1007/s00222-026-01429-1",
+        "https://clopen.solutions/OP-00573/"
+      ]
+    },
+    {
+      "id": "PC-001135",
+      "title": "Polynomial variance improvement for undirected lattice first-passage percolation",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1511.03262",
+        "https://arxiv.org:443/html/2604.01214"
+      ]
+    },
+    {
+      "id": "PC-001138",
+      "title": "Effective upper bounds for planar polynomial limit cycles",
+      "field": "nonlinear_dynamics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://sgol.pub/S0273-0979-02-00946-1.pdf",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf",
+        "https://www.mathnet.ru/php/archive.phtml?jrnid=rm&option_lang=eng&paperid=10227&wshow=paper"
+      ]
+    },
+    {
+      "id": "PC-001140",
+      "title": "Dense Arnold diffusion on regular energy levels of analytic nearly integrable systems",
+      "field": "nonlinear_dynamics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/2103.03847",
+        "https://doi.org/10.4213/rm10261e",
+        "https://web.mat.upc.edu/amadeu.delshams/articles/DelshamsZ2025CMP.pdf"
+      ]
+    },
+    {
+      "id": "PC-001151",
+      "title": "Predicting turbulent electron heat flux in tokamak cores",
+      "field": "plasma",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2112.10391",
+        "https://www.osti.gov/pages/servlets/purl/1869941",
+        "https://doi.org/10.1088/1741-4326/ad8ced",
+        "https://arxiv.org:443/pdf/2410.12016",
+        "https://arxiv.org:443/pdf/2609.13451"
+      ]
+    },
+    {
+      "id": "PC-001152",
+      "title": "Physical causes of solar grand minima and recoveries",
+      "field": "astrophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/pdf/1012.5513",
+        "https://arxiv.org:443/pdf/1307.5751",
+        "https://arxiv.org:443/pdf/2305.17188",
+        "https://arxiv.org:443/pdf/2409.09775",
+        "https://arxiv.org:443/pdf/2604.16183"
+      ]
+    },
+    {
+      "id": "PC-001161",
+      "title": "Predicting protein equilibrium conformations and their populations from sequence",
+      "field": "biophysics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://aiichironakano.github.io/cs653/Lewis-BioEmu-Science25.pdf",
+        "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=3c6d4237-6b64-42a4-ade0-9837b4dcd082",
+        "https://arxiv.org:443/pdf/2608.02866",
+        "https://www.nature.com/articles/s41467-024-51801-z?error=cookies_not_supported&code=b2dfa7ea-2e3c-4a85-af6b-0e4e9ee13711",
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      ]
+    },
+    {
+      "id": "PC-001297",
+      "title": "Dominant kinetic dissipation mechanisms across weakly collisional plasma turbulence regimes",
+      "field": "plasma",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1038/s41467-024-52125-8",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4394677/",
+        "https://arxiv.org/abs/2402.12829",
+        "https://arxiv.org/abs/2610.24296",
+        "https://ar5iv.labs.arxiv.org/html/2507.19436"
+      ]
+    },
+    {
+      "id": "PC-001507",
+      "title": "Existence of metastable four-dimensional de Sitter vacua in quantum gravity",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2211.05772",
+        "https://doi.org/10.1103/physrevd.111.086015",
+        "https://arxiv.org:443/html/2506.04059",
+        "https://doi.org/10.1007/s10714-026-03538-x"
+      ]
+    },
+    {
+      "id": "PC-001592",
+      "title": "Weinstein conjecture on periodic Reeb orbits for closed contact manifolds of dimension at least five",
+      "field": "nonlinear_dynamics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org:443/html/2512.05523",
+        "https://arxiv.org/abs/2605.12958"
+      ]
+    },
+    {
+      "id": "PC-001677",
+      "title": "Complete classification of four-dimensional stationary globally hyperbolic electrovacuum black holes",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1205.6112",
+        "https://arxiv.org/abs/2611.16853",
+        "https://arxiv.org/abs/2305.07329"
+      ]
+    },
+    {
+      "id": "PC-001685",
+      "title": "Nonlinear instability of four-dimensional global vacuum anti-de Sitter spacetime",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/1109.1825",
+        "https://arxiv.org/abs/1505.04793",
+        "https://ar5iv.labs.arxiv.org/html/2604.12118"
+      ]
+    },
+    {
+      "id": "PC-001894",
+      "title": "Fundamental upper bound on the superconducting critical temperature in condensed matter",
+      "field": "condensed_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://doi.org/10.1088/1361-648x/ac2864",
+        "https://arxiv.org/abs/2406.08129",
+        "https://arxiv.org/abs/2407.12922",
+        "https://arxiv.org/abs/2406.08129"
+      ]
+    },
+    {
+      "id": "PC-001973",
+      "title": "Axiomatic analyticity and crossing symmetry of scattering amplitudes for general kinematics, secondary sheets, and multiparticle processes",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2203.02421",
+        "https://arxiv.org/abs/2310.12199",
+        "https://arxiv.org/abs/2306.05395"
+      ]
+    },
+    {
+      "id": "PC-001988",
+      "title": "Uniqueness of the 125 GeV Higgs boson versus existence of extended scalar sectors",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1204.3369",
+        "https://arxiv.org/abs/2211.11084",
+        "https://arxiv.org/abs/2503.19983"
+      ]
+    },
+    {
+      "id": "PC-001992",
+      "title": "Dynamical origin of electroweak symmetry breaking and the negative Higgs squared-mass parameter",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2211.11084",
+        "https://arxiv.org/abs/2503.19983"
+      ]
+    },
+    {
+      "id": "PC-002477",
+      "title": "Complete dynamical stabilization of the string dilaton and compact extra dimensions compatible with Equivalence Principle bounds",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/hep-th/9401069",
+        "https://arxiv.org/abs/2406.13751",
+        "https://arxiv.org/abs/2410.07281"
+      ]
+    },
+    {
+      "id": "PC-002486",
+      "title": "Selection of the observed vacuum among string flux compactifications",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/hep-th/0302219",
+        "https://arxiv.org/abs/2410.07281"
+      ]
+    },
+    {
+      "id": "PC-002802",
+      "title": "Sharp constant in the fermionic kinetic-energy inequality (γ = 1 Lieb–Thirring conjecture)",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2007.09326",
+        "https://arxiv.org/abs/2609.10478",
+        "https://arxiv.org/abs/2610.30887"
+      ]
+    },
+    {
+      "id": "PC-002808",
+      "title": "Pólya's conjecture on Dirichlet Laplacian eigenvalues of Euclidean domains",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_and_source_review",
+      "source_urls": [
+        "https://arxiv.org/abs/2007.09326",
+        "https://arxiv.org/abs/2507.04307"
+      ]
+    },
+    {
+      "id": "PC-002815",
+      "title": "Birkhoff's conjecture on C^2-smooth convex planar billiards with a caustic collar",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "calculation_and_source_review",
+      "source_urls": [
+        "https://arxiv.org/abs/2502.01291",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026/paper.pdf"
+      ]
+    },
+    {
+      "id": "PC-002950",
+      "title": "Existence of multiple pure states or a finite-field phase transition in high-dimensional Edwards-Anderson Ising spin glasses",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/1407.4136",
+        "https://arxiv.org/abs/2301.04112",
+        "https://arxiv.org/abs/2406.13071",
+        "https://arxiv.org/abs/2510.27507"
+      ]
+    },
+    {
+      "id": "PC-002954",
+      "title": "Nienhuis critical curve and CLE_kappa scaling limit for the hexagonal-lattice loop O(n) model",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/2001.11977",
+        "https://arxiv.org/abs/2306.01527",
+        "https://arxiv.org/abs/2508.20917"
+      ]
+    },
+    {
+      "id": "PC-003000",
+      "title": "String Universality for consistent quantum gravity effective field theories",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-11-30",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/2212.06187",
+        "https://ar5iv.labs.arxiv.org/html/0906.0987",
+        "https://arxiv.org/abs/2102.01111"
+      ]
+    },
+    {
+      "id": "PC-003052",
+      "title": "Microscopic origin and regime dependence of super-Arrhenius barriers in fragile liquids",
+      "field": "soft_matter",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://doi.org/10.1103/revmodphys.83.587",
+        "https://arxiv.org/abs/2610.36071",
+        "https://arxiv.org/abs/2603.05209"
+      ]
+    },
+    {
+      "id": "PC-003084",
+      "title": "Thermal chaos bound for a large-N scrambling window without real-time factorization",
+      "field": "quantum_physics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_and_source_review",
+      "source_urls": [
+        "https://arxiv.org/abs/2303.07386",
+        "https://arxiv.org/abs/2611.20958"
+      ]
+    },
+    {
+      "id": "PC-003228",
+      "title": "Existence of diverging correlation length scales in supercooled liquids",
+      "field": "soft_matter",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://doi.org/10.1103/revmodphys.83.587",
+        "https://doi.org/10.1038/s41467-019-09512-3",
+        "https://arxiv.org/abs/2609.05159",
+        "https://doi.org/10.1038/s42254-026-00940-x"
+      ]
+    },
+    {
+      "id": "PC-003261",
+      "title": "Timing of the onset of global plate tectonics and nature of pre-plate-tectonic mantle convection",
+      "field": "interdisciplinary",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2603.25232"
+      ]
+    },
+    {
+      "id": "PC-003299",
+      "title": "Exact sharp Lieb–Thirring constants L_{gamma,d} in dimensions d >= 2 for moment exponents 0 < gamma < 3/2",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/2007.09326",
+        "https://doi.org/10.1007/s00220-021-04039-5",
+        "https://arxiv.org/abs/2611.21347",
+        "https://arxiv.org/abs/2203.06051"
+      ]
+    },
+    {
+      "id": "PC-003458",
+      "title": "Classification of higher-dimensional asymptotically flat stationary vacuum black holes",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1306.2517",
+        "https://arxiv.org/abs/1812.08285",
+        "https://arxiv.org/abs/2510.02093",
+        "https://doi.org/10.1007/s10714-026-03584-5"
+      ]
+    },
+    {
+      "id": "PC-003483",
+      "title": "Late-time Kerr–Newman settling after nonspherical charged scalar collapse",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://www.physics.umd.edu/grt/taj/675e/Penrose-collapse.pdf",
+        "https://en.wikipedia.org/wiki/Final_state_conjecture",
+        "https://arxiv.org/abs/2211.15742",
+        "https://ar5iv.labs.arxiv.org/html/2606.28253",
+        "https://arxiv.org/abs/2505.17164",
+        "https://inspirehep.net/files/dae9bc13fb0758319859f1901ef66ed5"
+      ]
+    },
+    {
+      "id": "PC-003686",
+      "title": "Threefold classification conjecture for consistent classical gravitational S-matrices",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/1910.14392",
+        "https://arxiv.org/abs/2502.18033"
+      ]
+    },
+    {
+      "id": "PC-003801",
+      "title": "Existence of non-gravitational portal couplings and bosonic mediators between dark matter and the Standard Model",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2211.09978",
+        "https://arxiv.org/abs/2609.02823",
+        "https://arxiv.org/abs/2611.21719"
+      ]
+    },
+    {
+      "id": "PC-003929",
+      "title": "Microscopic quantum mechanical formulation of de Sitter space and its static patch",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/hep-th/0007146",
+        "https://arxiv.org/abs/hep-th/0106109",
+        "https://arxiv.org/abs/2508.10093",
+        "https://arxiv.org/abs/2607.29662",
+        "https://arxiv.org/abs/2609.19454"
+      ]
+    },
+    {
+      "id": "PC-003934",
+      "title": "Unconditional nonlinear stability of subextremal Kerr–de Sitter",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2509.05789",
+        "https://arxiv.org/abs/2508.06620",
+        "https://arxiv.org/abs/2609.40068",
+        "https://arxiv.org/abs/2606.28253"
+      ]
+    },
+    {
+      "id": "PC-003952",
+      "title": "Existence of a predictive interacting ultraviolet fixed point in asymptotically safe quantum gravity",
+      "field": "gravitation",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2004.06810",
+        "https://arxiv.org/abs/2609.22890"
+      ]
+    },
+    {
+      "id": "PC-004470",
+      "title": "Pure-state multiplicity in the low-temperature phase of short-range finite-dimensional Ising spin glasses",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2207.10208",
+        "https://arxiv.org/abs/2301.04112",
+        "https://arxiv.org/abs/2406.13071",
+        "https://arxiv.org/abs/2510.27507"
+      ]
+    },
+    {
+      "id": "PC-004479",
+      "title": "Existence and lower critical dimension of the finite-dimensional spin-glass phase in an external magnetic field",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "disputed",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2502.21089",
+        "https://arxiv.org/abs/2510.14446",
+        "https://arxiv.org/abs/2602.03488"
+      ]
+    },
+    {
+      "id": "PC-005581",
+      "title": "Finite-density singularity of the three-dimensional quantum uniform electron gas energy",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/1912.10424",
+        "https://arxiv.org/abs/2201.08743",
+        "https://arxiv.org/abs/1504.01153"
+      ]
+    },
+    {
+      "id": "PC-005688",
+      "title": "Convergence of critical two-dimensional Fortuin-Kasteleyn random-cluster interfaces to conformal loop ensembles for Q in (0, 4]",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/math/0609167",
+        "https://arxiv.org/abs/2610.08507",
+        "https://raw.githubusercontent.com/openai/math/main/preprints/Conformal-Limits-of-Critical-Square-Lattice-Random-Cluster-Interfaces-October-5-2026/paper.pdf",
+        "https://arxiv.org/abs/2410.06419",
+        "https://arxiv.org/abs/2611.00425"
+      ]
+    },
+    {
+      "id": "PC-005917",
+      "title": "Outer-scale versus tearing-reversal-scale localization of magnetic energy in the saturated small-scale MHD dynamo",
+      "field": "plasma",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2010.00699",
+        "https://arxiv.org/abs/2201.07757"
+      ]
+    },
+    {
+      "id": "PC-005923",
+      "title": "Statistical thermodynamics and collisionless relaxation of turbulent non-Maxwellian plasmas",
+      "field": "plasma",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_and_source_review",
+      "source_urls": [
+        "https://arxiv.org/abs/2010.00699",
+        "https://arxiv.org/abs/2409.01742",
+        "https://arxiv.org/abs/2310.18211"
+      ]
+    },
+    {
+      "id": "PC-005946",
+      "title": "Smooth C^r-closing problem for vector fields on compact manifolds (r >= 2)",
+      "field": "nonlinear_dynamics",
+      "tier": "grand_challenge",
+      "status": "partially_resolved",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/1305.6058",
+        "https://arxiv.org/abs/0811.1089",
+        "https://arxiv.org/abs/1508.07542",
+        "https://arxiv.org/abs/2512.05523"
+      ]
+    },
+    {
+      "id": "PC-006135",
+      "title": "Zero-temperature crystallization for generic classical pair potentials",
+      "field": "mathematical_physics",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "target_read",
+      "source_urls": [
+        "https://arxiv.org/abs/1504.01153",
+        "https://arxiv.org/abs/2502.16639",
+        "https://arxiv.org/abs/2604.19239"
+      ]
+    },
+    {
+      "id": "PC-006239",
+      "title": "Inevitability of perturbative ultraviolet divergences in all point-like supergravity theories",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2210.03146",
+        "https://arxiv.org/abs/2304.07392",
+        "https://arxiv.org/abs/2503.01648"
+      ]
+    },
+    {
+      "id": "PC-006402",
+      "title": "Replica symmetry breaking versus droplet, TNT, and chaotic-pairs order in the three-dimensional Edwards-Anderson spin glass",
+      "field": "statistical",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/cond-mat/0002055",
+        "https://arxiv.org/abs/cond-mat/9906076",
+        "https://arxiv.org/abs/2610.20491"
+      ]
+    },
+    {
+      "id": "PC-006472",
+      "title": "Physical selection of initial data for past-incomplete inflationary regions",
+      "field": "cosmology",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/gr-qc/0110012",
+        "https://arxiv.org/abs/2508.08747"
+      ]
+    },
+    {
+      "id": "PC-006582",
+      "title": "Empirical consistency of the three-generation CKM description of quark flavour",
+      "field": "high_energy",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2503.21570",
+        "https://arxiv.org/abs/2610.17653"
+      ]
+    },
+    {
+      "id": "PC-006826",
+      "title": "Experimentally realizing high-temperature conventional superconductivity in an ambient-pressure hydride",
+      "field": "materials",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-01",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://arxiv.org/abs/2406.09538",
+        "https://doi.org/10.1103/8b43-4dvw",
+        "https://arxiv.org/abs/2608.15745",
+        "https://doi.org/10.1103/hkx1-lytx"
+      ]
+    },
+    {
+      "id": "PC-090002",
+      "title": "Zauner's conjecture: SIC-POVMs in every dimension",
+      "field": "quantum_information",
+      "tier": "grand_challenge",
+      "status": "open",
+      "checked": "2026-12-05",
+      "inspection_depth": "catalogue_screen",
+      "source_urls": [
+        "https://hexagonmath.org/2610.00186v1",
+        "https://hexagonmath.org/pdf/2610.00186v1",
+        "https://arxiv.org/abs/2609.21892",
+        "https://arxiv.org/abs/2501.03970",
+        "https://arxiv.org/abs/2609.39192",
+        "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000040-v1.json",
+        "https://arxiv.org/abs/2612.04533",
+        "https://arxiv.org/abs/2610.13168",
+        "https://arxiv.org/abs/2611.01524",
+        "https://arxiv.org/abs/2002.03233",
+        "https://arxiv.org/abs/quant-ph/0310075"
+      ]
+    }
+  ]
+}

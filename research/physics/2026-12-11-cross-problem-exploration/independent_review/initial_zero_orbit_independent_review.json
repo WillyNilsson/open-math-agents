@@ -1,0 +1,89 @@
+{
+  "status": "independent_exact_algebra_pass",
+  "input_sha256": "7b721de0435cede5eb1dd1ae6340d6d4250a257c90e6f256e012fb4ab6ddda40",
+  "positive_seed_terms": 288,
+  "negative_seed_terms": 288,
+  "difference_terms": 576,
+  "exact_seed_relation": "negative = g(positive), g(x,y,z)=(y,1-x,1-z)",
+  "physical_symmetry_cosets": 32,
+  "orbit_normalization": "4/32=1/8",
+  "normalization_checks": [
+    "A(Q)=D",
+    "A(planar triangle)=B/2",
+    "A(vertical exchange)=V"
+  ],
+  "spans_of_every_image": [
+    [
+      3,
+      3,
+      1
+    ]
+  ],
+  "all_even_periods_at_least_four": "injective because every coordinate span is strictly less than 4",
+  "changed_under_dimer_swap": [
+    2,
+    3
+  ],
+  "exact_swap_difference_witnesses": {
+    "2": {
+      "word": [
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          2,
+          0,
+          "X"
+        ]
+      ],
+      "coefficient": "3/64"
+    },
+    "3": {
+      "word": [
+        [
+          -1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ]
+      ],
+      "coefficient": "-3/64"
+    }
+  },
+  "five_dimer_six_pauli_words": 432,
+  "scope": "Exact local algebra, geometry and zero orbit; no PSD or target ground-state certificate."
+}

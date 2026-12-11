@@ -1,0 +1,133 @@
+{
+  "scope": "Frozen mathematical notes, exact data, and bounded verification sources; optional numerical search and publication metadata are separate.",
+  "files": [
+    {
+      "path": "area_law/AREA_LAW_ROUTE_AUDIT.md",
+      "sha256": "8e8b8294e7d05c1d503cd5b820576aef4fb754b128aaa03cb3bafdeeac33f9f7"
+    },
+    {
+      "path": "area_law/ThreeFamilyObstruction.lean",
+      "sha256": "3efe06d0cf0298f8c034f4073425c51951ca1bb9d54404eb4759594f82c72b9a"
+    },
+    {
+      "path": "area_law/check_three_families.py",
+      "sha256": "ba2324bf8e542c3fdaa26e3259df86d6c660ca928a38d9494fd72ee90275c134"
+    },
+    {
+      "path": "area_law/source_manifest.json",
+      "sha256": "2d194c77039c0f8325da6d81facd2901da9260bd2585f1a6e37cf06d23e18717"
+    },
+    {
+      "path": "area_law/three_family_diagnostics.json",
+      "sha256": "5addd887054f2d573fe4524c5eacfcae424b60fefdb8527c76da1db8dbead15d"
+    },
+    {
+      "path": "area_law/verify_lean.py",
+      "sha256": "61550c79aff0ac7492709ff91db7b24ab655f099cba00031d5485b05c444fa6a"
+    },
+    {
+      "path": "billiards/BIRKHOFF_REDUCTION.md",
+      "sha256": "09eec45b831e5ef28adb3fc2e9ea28c631f65808e843af259ee257c49c0e3fb4"
+    },
+    {
+      "path": "billiards/REDACTED_RESEARCH_LOG.md",
+      "sha256": "0553cfdf9c6eee4c237f257e9d3f778422c965cdab749ae2417bb05191818863"
+    },
+    {
+      "path": "billiards/SOURCES.md",
+      "sha256": "3420fe629788240c0a7701098d9814b8e47d6b8ac94564cd9c8184131cb65b7f"
+    },
+    {
+      "path": "billiards/TRIAGE.md",
+      "sha256": "3aca5a73b03ed7bcfb0b7d180489e1464e68276612728d5d46957e641a0aeb0c"
+    },
+    {
+      "path": "billiards/billiard_linearization_diagnostics.json",
+      "sha256": "cbc47c6014e17f98fe661aa99a7ebe0bb254428b12ed34d5151f345cde118b78"
+    },
+    {
+      "path": "billiards/check_billiard_linearization.py",
+      "sha256": "d6f8f0e35c17cd6743e9a3b580af4bd07b52f714efffc20cfa9ccf71ec4d0a6d"
+    },
+    {
+      "path": "catalogue_screen.json",
+      "sha256": "11556bec62db4cbf2630c2de052df0ed5960ffc220116762c9386b2726e4d209"
+    },
+    {
+      "path": "independent_review/REVIEW.md",
+      "sha256": "7a0a3ac9142dd8ac61c5d7aea926b630301b85e72f317acdf1289fb8174c6fff"
+    },
+    {
+      "path": "independent_review/REVIEW_ZERO_ORBIT.md",
+      "sha256": "9c528449e55a3a9cfbb7ce8854b713ba2383b8a1626d6a702c0dfe0de1c6a727"
+    },
+    {
+      "path": "independent_review/audit_checks.py",
+      "sha256": "ea49cb3b07628f95f3bf52c835a98b1d1c03622b16f0db7bf6ce898ae3551195"
+    },
+    {
+      "path": "independent_review/check_zero_orbit_independent.py",
+      "sha256": "97a32f5184c8d0dd1c728101e21a31dd492e569083585322084f1c8aaff10701"
+    },
+    {
+      "path": "independent_review/initial_review_checks.json",
+      "sha256": "51f134d7f5ee09f3a45bc956e6e5101cc41c6ac520efd7fc417b5a78135979e4"
+    },
+    {
+      "path": "independent_review/initial_zero_orbit_independent_review.json",
+      "sha256": "3917884e95280d5c62143157b33bb63ad0abc72a01c43135ec054f3d5b51b9ef"
+    },
+    {
+      "path": "independent_review/zero_orbit_independent_review.json",
+      "sha256": "ead6d78b745ca64ac060f22f10eb8018933dce9f59a87103c40fa7dc472390aa"
+    },
+    {
+      "path": "magnet/new_bulk_direction.json",
+      "sha256": "67798758e19c519f38d7c58ae633d00c07b6a5154a8a60ca86251505a519fea8"
+    },
+    {
+      "path": "magnet/verify_zero_orbit.py",
+      "sha256": "881aecd62a421156d8c0fb96f3fdffacc36ae49864be5ff8a90b792dddfe4945"
+    },
+    {
+      "path": "magnet/zero_orbit_verification.json",
+      "sha256": "7eacc3d73f19e4c5370fa764c58be0b3b5e0dfb7e59c9a5140ac08a8b5d086a5"
+    },
+    {
+      "path": "qcd_and_heat/PHASE_ORACLE.md",
+      "sha256": "e6a459ba1a077803483ed38e6869df87042a3eac19bf3204d805b8b270c78364"
+    },
+    {
+      "path": "qcd_and_heat/SHORTLIST.md",
+      "sha256": "4ff31322088ab3b1a387c14f2568a23af615cbf3c405333de6177ab6f7f0f4b1"
+    },
+    {
+      "path": "qcd_and_heat/diagnose_phase_oracle.py",
+      "sha256": "fed2a8e8ca9dc08777733254a0785ce339a27eb80f5b76cefd9aefd10f9944c7"
+    },
+    {
+      "path": "qcd_and_heat/fourier/HAMILTONIAN_LIFT_AUDIT.md",
+      "sha256": "488f6937dae813484cfe9a9e7f4a6c2d12d8c1b2cd7e18ced605bd59d9bfbbad"
+    },
+    {
+      "path": "qcd_and_heat/fourier/check_lifts.py",
+      "sha256": "0a58c2f57ccd79719442d782d098dd43236a37cba9f2563e412ed0cc31145c41"
+    },
+    {
+      "path": "qcd_and_heat/fourier/lift_checks.json",
+      "sha256": "c7f84621f966a908e72467a6ec6ce8378ba6791395f17f9a8537dca59e5f7678"
+    },
+    {
+      "path": "qcd_and_heat/phase_oracle_diagnostic.json",
+      "sha256": "d9e96926beffac22fbfc042a456638f600bfa41f9f04c16f14b58522f76c1c11"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9abe8aadbc601f831aae83fb77bc2b4fddf89adb9d2d12117dc5894aca4b8726"
+    },
+    {
+      "path": "verify_exploration.py",
+      "sha256": "6add6d8ad17dd4cf42d9939d61d612047bf464b2e3f1797132da875e50e66c9f"
+    }
+  ]
+}

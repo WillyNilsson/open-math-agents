@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "sympy_version": "1.14.0",
+  "scope": "finite exact symbolic checks; general theorems are written proofs",
+  "magnetic_like_energy_derivative": "0",
+  "zero_section_flow_matches": true,
+  "zero_section_hamiltonian": "0",
+  "added_original_energy_normal_velocity": [
+    "-x",
+    "-y",
+    "-v",
+    "-w",
+    "0"
+  ],
+  "cubic_product_ansatz_coefficients": 35,
+  "forbidden_mixed_coefficients": 16,
+  "constraint_rank": 16,
+  "pure_factor_kernel_dimension": 19,
+  "naive_magnetic_clock_jacobi_defect": "-cos(c)",
+  "conditional_velocity_mean": "0",
+  "conditional_velocity_variance": "T/m",
+  "density_envelope_optimal_variance": "r**2/d",
+  "one_dimensional_relative_tube_0_1_bound": "0.053771272115365188844"
+}
