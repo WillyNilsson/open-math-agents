@@ -1,3 +1,7 @@
+## Continuation status
+
+This report records an earlier audit snapshot. The final manuscript adds the deletion-and-remainder extension proved in DELETION_EXTENSION.md, which removes the earlier separation restriction for o(N)-excess configurations. Formal-verification outcomes are recorded separately by commit; any earlier pending-build statement below is historical.
+
 # Independent geometry audit of the PC-6135 candidate
 
 Date: 2026-12-11. Reviewer: a separately delegated ChatGPT agent. This is an independent pass by another model instance, not independent human peer review.

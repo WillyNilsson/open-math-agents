@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail-closed audit of every theorem declared in the two scoped Lean modules."""
+"""Fail-closed audit of every theorem declared in the three scoped Lean modules."""
 import hashlib
 import json
 import os

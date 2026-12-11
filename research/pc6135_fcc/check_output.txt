@@ -1,0 +1,11 @@
+OFFICIAL PHYSICS COMMONS CHECKER: NOT RUN.
+The registry scopes its checker to planar 12–6 Lennard–Jones crystallization.
+This engineered three-dimensional family is outside that scoped target.
+
+CUSTOM EXACT CHECKS: passed.
+- evidence/geometry.log: original exact Gram/root/packing arithmetic.
+- evidence/extensions.json: wider well-width constants and ideal-HCP gap.
+- evidence/eth_exact_checks.json: separate elementary ETH diagnostics.
+
+CUSTOM LEAN: compilation currently in progress; final receipt will identify its commit.
+The finite Lean certificates and conditional energy lemmas do not constitute a formal proof of the complete crystallization theorem.

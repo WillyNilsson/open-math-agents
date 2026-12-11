@@ -3,6 +3,13 @@ on:
   push:
     branches:
       - research/pc6135-fcc-audit-20261211
+    paths:
+      - .github/workflows/pc6135.yml
+      - research/pc6135_fcc/**/*.lean
+      - research/pc6135_fcc/**/*.py
+      - research/pc6135_fcc/lean-toolchain
+      - research/pc6135_fcc/lakefile.toml
+      - research/pc6135_fcc/lake-manifest.json
   workflow_dispatch:
 permissions:
   contents: read
@@ -47,6 +54,7 @@ jobs:
           set -o pipefail
           python3 verify_geometry.py 2>&1 | tee evidence/geometry.log
           if test -f verify_extensions.py; then python3 verify_extensions.py 2>&1 | tee evidence/extensions.log; fi
+          python3 other_challenges/verify_eth_obstructions.py | tee evidence/eth_exact_checks.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

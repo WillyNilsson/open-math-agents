@@ -27,6 +27,7 @@ the following hold.
 3. Every sequence of finite minimizers has particle-centered translates with a subsequence converging locally to a rotated FCC lattice.
 4. For every fixed radius \(R>0\) and tolerance \(\eta>0\), all but \(O_{R,\eta}(N^{2/3})\) particle centers have local environments within tolerance \(\eta\) of some rotated FCC environment, in the precise continuous local metric defined below.
 5. The bulk energy per particle of ideal HCP at nearest-neighbor distance one is strictly greater than \(e_*+1/25\). This compares the specified ideal HCP geometry with the specified FCC geometry; it does not address all possible relaxed HCP strains.
+6. For arbitrary configurations of distinct points satisfying \(E_V(X_N)-e_N=o(N)\), without a separation assumption, the fraction of bad local environments tends to zero at every fixed radius and tolerance, and a particle-centered subsequence has an unscaled local FCC limit. More generally, the number of bad anchors in any finite configuration is at most a constant times \(E_V(X)-|X|e_*\).
 
 Only the effective prescription uses rationality of \(w\). The existence and geometric statements extend to arbitrary real \(0<w\le1/100\) by selecting the positive compactness gaps non-effectively.
 
@@ -236,13 +237,26 @@ K\le343+64\left(\frac{24}{3\cdot3^3}+\frac2{5\cdot3^5}\right)
 
 Indeed, 343 nearby cubes each contribute at most \(M\). A cube offset with sup norm \(k\ge4\) is at distance at least \((k-1)/2\ge3/2>b\), so its contribution is at most \(64M/k^6\); there are \(24k^2+2\) such cubes. Integral bounds for the decreasing powers give (6).
 
-For a configuration with \(E_V(X)\le e_N+1\), the signed incident energy \(L_x\) is at most one: moving \(x\) to infinity gives the comparison \(e_N\le E_V(X)-L_x\). In a maximally occupied cell,
+First, stability follows directly by deletion, without presupposing a finite infimum. If a configuration has a pair at distance at most \(a\), then some particle has signed incident energy at least 74. For a maximally occupied cell with \(M\ge2\),
+
+\[
+L_x\ge800(M-1)-KM>437M-800\ge74.
+\]
+
+If \(M=1\), an endpoint of an offending pair has \(L_x\ge800-K>437\). Delete such a particle whenever an offending pair remains. The bound (6) applies to each current configuration, so every deletion lowers the energy by at least 74. The procedure stops with a nonempty separated subset \(Y\). Writing \(m=|X\setminus Y|\), telescoping and (5) give
+
+\[
+E_V(X)-|X|e_*\ge\frac12D(Y)+(74-e_*)m\ge0.
+\tag{6a}
+\]
+
+In particular \(e_N\) is finite. For a configuration with \(E_V(X)\le e_N+1\), the signed incident energy \(L_x\) is at most one: moving \(x\) to infinity gives the comparison \(e_N\le E_V(X)-L_x\). In a maximally occupied cell,
 
 \[
 1\ge L_x\ge800(M-1)-KM.
 \]
 
-This is impossible for \(M\ge2\), since \(800-2K>1\). Thus every cell has at most one particle. Any pair at distance at most \(a\) would then give \(L_x\ge800-K>1\), also impossible. All such near-minimizers are separated. Applying (5) to a minimizing sequence proves \(e_N\ge Ne_*\) and hence stability.
+This is impossible for \(M\ge2\), since \(800-2K>1\). Thus every cell has at most one particle. Any pair at distance at most \(a\) would then give \(L_x\ge800-K>1\), also impossible. All such near-minimizers are separated.
 
 Finite attainment follows by induction. With smaller minimizers already attained, placing any two of them sufficiently far apart makes every cross interaction strictly negative. Thus \(e_N<e_k+e_{N-k}\) for every nontrivial split. A minimizing sequence can be subsequenced so each pair distance either converges finitely or diverges. Its bounded-distance classes cannot split into two or more groups: cross energies would vanish and give an energy at least a split infimum, contradicting strict subadditivity. Up to translation the sequence is bounded. Separation and continuity give a limiting minimizer.
 
@@ -347,25 +361,60 @@ This independently checks a concrete competitor and explains how the pair-distan
 Run `python3 verify_extensions.py`. It checks the width endpoint and exact threshold margin; the cell-packing bound; all finite Gram cases by rational matrix inversion; adjacent-star determinants; the HCP shell table; and the rational HCP gap. It does not certify the cited spherical-code result or the infinite-dimensional analytic proof. No novelty or full physical-relevance conclusion follows from these checks alone.
 
 
-## 7. Extension to asymptotically minimizing configurations
+## 7. Arbitrary configurations and subextensive excess energy
 
-Suppose X_N is a-separated and
+No separation assumption is needed on the input configuration in this section. Apply the deletion construction in Section 4, and write
 
-    E(X_N)-e_N = o(N).
+\[
+G(X)=E_V(X)-|X|e_*,\quad Z=X\setminus Y,\quad m=|Z|.
+\]
 
-The upper bound for e_N gives E(X_N)-N e_* = o(N). Therefore D(X_N) = o(N), and the previous bound gives
+The exact budget (6a) implies
 
-    #Bad_(R,epsilon)(X_N) = o(N)
+\[
+D(Y)\le2G(X),\qquad m\le\frac{G(X)}{74-e_*}.
+\tag{11}
+\]
 
-for every fixed R,epsilon.
+For fixed \(R,\eta>0\), use precisely the weighted local metric \(\Delta_R\) from Section 5, which is also defined for unseparated finite configurations. A retained center has the same weighted local measure in \(X\) and \(Y\) unless a deleted point lies within distance \(R+1\). For each deleted point, the number of nearby retained centers is at most \(B(R+1)\), because \(Y\) is separated. This bound applies even though deleted points can be arbitrarily close to one another. With \(S=4(R+2)+4\), equations (8) and (11) give
 
-There is also a particle-centered FCC subsequential limit. Write q_N = max(D(X_N),1)/N, which tends to zero, and choose R_N = q_N^(-1/6). Then R_N tends to infinity and
+\[
+\begin{split}
+\#\operatorname{Bad}_{R,\eta}(X)
+&\le\frac{B(S)}{\delta(R,\eta)}D(Y)+[1+B(R+1)]m\\
+&\le\left[\frac{2B(S)}{\delta(R,\eta)}+
+\frac{1+B(R+1)}{74-e_*}\right]G(X).
+\end{split}
+\tag{12}
+\]
 
-    B(R_N) D(X_N)/N = O(q_N^(1/2) + q_N) -> 0.
+The term \(m\) counts deleted centers themselves. Thus every sequence of arbitrary configurations with \(|X_N|=N\) and \(E_V(X_N)-e_N=o(N)\) has only \(o(N)\) bad anchors at each fixed radius and tolerance, since (7) gives \(G(X_N)=o(N)\).
 
-Averaging and local compactness now repeat Section 7 of the candidate, giving the FCC limit.
+There is also a particle-centered FCC subsequential limit. For the separated remainders put \(D_N=D(Y_N)\), \(m_N=|Z_N|\), and \(n_N=|Y_N|\). Equation (11) implies \(D_N=o(N)\), \(m_N=o(N)\), and \(n_N\sim N\). Set
 
-The separation hypothesis here is essential to the proof supplied. It is automatic for E(X_N)-e_N <= 1, including exact minimizers. For a general o(N) excess that can grow unboundedly, the original one-particle argument does not imply global a-separation. No such unqualified extension is claimed.
+\[
+q_N=\frac{\max\{D_N+m_N,1\}}{n_N},\qquad R_N=q_N^{-1/6}.
+\]
+
+For a retained center \(y\), let
+
+\[
+F_N(y)=\sum_{\substack{p\in Y_N\\|p-y|\le R_N}}d_p(Y_N)
++\#\{z\in Z_N:|z-y|\le R_N\}.
+\]
+
+Each defect and each deleted point is counted by at most \(B(R_N)\) retained centers. Therefore
+
+\[
+\frac1{n_N}\sum_{y\in Y_N}F_N(y)
+\le B(R_N)\frac{D_N+m_N}{n_N}
+=O(q_N+q_N^{1/2})\longrightarrow0.
+\tag{13}
+\]
+
+Choose a retained center \(x_N\) with score no larger than this average. For all sufficiently large \(N\), the score is less than one. Its deleted-point term is a nonnegative integer and must vanish. Hence \(X_N-x_N\) and \(Y_N-x_N\) agree throughout the growing ball of radius \(R_N\), and the local defect sum there tends to zero. Compactness of the separated remainders gives a nonempty local limit; continuity of \(g_w\) makes every limiting defect zero. Rigidity forces that limit to be \(Q\Lambda\). Agreement on growing balls gives the same local limit for the original, potentially unseparated configurations.
+
+This is stability under subextensive energy errors of configurations. The interaction itself remains in the specified engineered family.
 
 ## 8. Robustness and its limits
 
@@ -377,7 +426,7 @@ This is a substantial infinite-dimensional cone, but is not an open neighborhood
 
 ### Why arbitrary small perturbations need a new argument
 
-All shell derivatives of the constructed V vanish. For the energy per particle of a uniformly dilated FCC lattice,
+The first radial derivative V' vanishes at every FCC shell radius. For the energy per particle of a uniformly dilated FCC lattice,
 
     e(lambda) = (1/2) sum_(p in Lambda\{0}) V(lambda |p|),
 
@@ -409,7 +458,7 @@ Sources actually consulted in this audit:
 
 - Bachoc and Vallentin, New upper bounds for kissing numbers from semidefinite programming, JAMS 21 (2008), 909–924. https://arxiv.org/pdf/math/0608426
 - Blanc and Lewin, The crystallization conjecture: a review (2015). https://arxiv.org/abs/1504.01153 and https://arxiv.org/html/1504.01153v2
-- Suto, Ground state at high density (2006). https://arxiv.org/abs/math-ph/0608041 and https://arxiv.org/pdf/math-ph/0608041
+- Sütő, From bcc to fcc: interplay between oscillating long-range and repulsive short-range forces (2006). https://arxiv.org/abs/math-ph/0608041 and https://arxiv.org/pdf/math-ph/0608041
 - Kreutz and Ziereis, Emergence of rigid polycrystals from atomistic systems with general interactions (2026). https://arxiv.org/abs/2604.19239 and https://arxiv.org/html/2604.19239v1
 - Physics Commons current registry, blob 235dd4bc72494b24b84271e7c87b444fcc0a6a2b. https://github.com/OpenRSI-Foundation/openrsi-physics/blob/main/data/commons_founding.json
 - Physics Commons submission instructions. https://github.com/OpenRSI-Foundation/openrsi-physics/blob/main/join.txt

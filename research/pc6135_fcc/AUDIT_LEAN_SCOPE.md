@@ -1,3 +1,7 @@
+## Continuation status
+
+This report records an earlier audit snapshot. The final manuscript adds the deletion-and-remainder extension proved in DELETION_EXTENSION.md, which removes the earlier separation restriction for o(N)-excess configurations. Formal-verification outcomes are recorded separately by commit; any earlier pending-build statement below is historical.
+
 # FCC Lean scope review
 
 No incorrect finite count, sign, or mathematical implication was found in the two modules. The conditional energy and defect inequalities have the correct factors of two. The widened spherical-code expression is algebraically correct and the cell/covering constants remain valid for a = 0.99.

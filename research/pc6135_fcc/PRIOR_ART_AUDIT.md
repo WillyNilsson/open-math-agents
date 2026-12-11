@@ -28,7 +28,7 @@ The preprint dates to 2014 and the journal article to 2015. The “2018” in th
 
 **Comparison:** encoding enough angular rigidity through radial distance-shell constraints could be a meaningful new ingredient. This would establish a different, finely constrained pair-only class; it would not automatically remove the angular term throughout Flatley–Theil's original class.
 
-### Bétermin–Šamaj–Travěnec 2025: status context, not a new 3D result
+### Šamaj–Travěnec 2025: status context, not a new 3D result
 
 This paper studies equidistant and bipartite one-dimensional configurations at fixed density. Its introduction states that general three-dimensional crystallization for radial pair potentials is unproved and distinguishes unrestricted crystallization from lattice-restricted fixed-density optimization. [B, introduction]
 
@@ -56,7 +56,7 @@ The older Blanc–Lewin review also makes clear why fixed-density optimization a
 - **[S1]** A. Sütő, *Crystalline ground states for classical particles*, Physical Review Letters **95**, 265501 (2005). [Full text](https://arxiv.org/pdf/math-ph/0508004).
 - **[S2]** A. Sütő, *From bcc to fcc: interplay between oscillating long-range and repulsive short-range forces*, Physical Review B **74**, 104117 (2006). [Full text, v3](https://arxiv.org/pdf/math-ph/0608041). Particularly printed pages 2–5, theorem (iii), strict-positivity qualification before equation (16), and FCC claim after equation (18).
 - **[F]** L. Flatley and F. Theil, *Face-centered cubic crystallization of atomistic configurations*, Archive for Rational Mechanics and Analysis **218**, 363–416 (2015), [DOI](https://doi.org/10.1007/s00205-015-0862-1). [2014 preprint record](https://arxiv.org/abs/1407.0692); [full text hosted at Warwick](https://wrap.warwick.ac.uk/id/eprint/108478/3/WRAP-face-centered-cubic-crystallization-atomistic-configurations-Theil-2018.pdf); [repository metadata](https://wrap.warwick.ac.uk/id/eprint/108478/).
-- **[B]** L. Bétermin, L. Šamaj and I. Travěnec, *Equidistant versus bipartite ground states for 1D classical fluids at fixed particle density* (2025). [Full text](https://arxiv.org/html/2502.16639v2); [DOI](https://doi.org/10.1007/s13324-025-01076-4).
+- **[B]** L. Šamaj and I. Travěnec, *Equidistant versus bipartite ground states for 1D classical fluids at fixed particle density* (2025). [Full text](https://arxiv.org/html/2502.16639v2); [DOI](https://doi.org/10.1007/s13324-025-01076-4).
 - **[K1]** L. Kreutz and T. Ziereis, *Emergence of rigid polycrystals from atomistic systems with general interactions* (April 2026). [Author-deposited record](https://cvgmt.sns.it/paper/7670/); [full text](https://cvgmt.sns.it/document/10898/). Section 2.1 assumptions (E1)–(E10); appendix A for examples.
 - **[K2]** L. Kreutz and T. Ziereis, *The charge dependent hard-sphere model: Polycrystals as low-energy configurations* (September 2026). [Author-deposited record](https://cvgmt.sns.it/paper/7988/); [full text](https://cvgmt.sns.it/document/11265/).
 - **[R]** X. Blanc and M. Lewin, *The crystallization conjecture: a review* (2015). [Full text](https://arxiv.org/pdf/1504.01153).

@@ -30,3 +30,7 @@ import FCCGramBridge
 #print axioms PC6135.integer_square_two_coordinate_bound
 #print axioms PC6135.normSq_two_mem_roots
 #print axioms PC6135.mem_roots_iff_normSq_two
+
+#print axioms PC6135.deletion_energy_budget
+#print axioms PC6135.deletion_count_budget
+#print axioms PC6135.retained_defect_budget

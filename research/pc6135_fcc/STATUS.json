@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "problem": "PC-6135",
+  "claim": "engineered_3d_fcc_candidate_partial_result",
+  "written_proof": "complete_candidate_with_arbitrary_oN_excess_extension",
+  "independent_human_review": false,
+  "full_analytic_theorem_formalized": false,
+  "official_checker": {
+    "status": "not_run",
+    "scope": "planar 12-6 Lennard-Jones crystallization",
+    "candidate_in_scope": false
+  },
+  "lean_support": {
+    "last_successful_theorems": 27,
+    "commit": "ef6daed12ea0afdce3d80b94a8a71e171f16bd96",
+    "run_id": 48785941910,
+    "additional_deletion_lemmas_pending": 3
+  },
+  "submission": {
+    "status": "preparing_preliminary_review",
+    "full_raw_trajectory_available": false
+  },
+  "novelty": "bounded_prior_art_comparison_no_priority_claim",
+  "potential_robustness": "shell_preserving_nonnegative_additions_only_no_unrestricted_open_class",
+  "other_targets": {
+    "PC-664": "exploratory_obstructions_and_finite_matrix_certificate_no_strong_ETH_model",
+    "PC-625": "no_new_solution",
+    "PC-3686": "no_new_solution"
+  }
+}

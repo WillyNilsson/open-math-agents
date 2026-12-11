@@ -49,4 +49,24 @@ theorem covering_and_path_constants :
     (1:ℝ)/2 < (99/100)^2 ∧ (3:ℝ)/4 < (99/100)^2 ∧
     (27:ℝ)/2 < 16 := by norm_num
 
+theorem deletion_energy_budget (N m e D E EY : ℝ)
+    (hdrop : EY+74*m ≤ E)
+    (hseparated : (N-m)*e+D/2 ≤ EY) :
+    N*e+D/2+(74-e)*m ≤ E := by
+  nlinarith
+
+theorem deletion_count_budget (N m e D E : ℝ)
+    (he : e ≤ 0) (hm : 0 ≤ m) (hD : 0 ≤ D)
+    (hbudget : N*e+D/2+(74-e)*m ≤ E) :
+    74*m ≤ E-N*e := by
+  have hprod := mul_nonpos_of_nonpos_of_nonneg he hm
+  nlinarith
+
+theorem retained_defect_budget (N m e D E : ℝ)
+    (he : e ≤ 0) (hm : 0 ≤ m)
+    (hbudget : N*e+D/2+(74-e)*m ≤ E) :
+    D ≤ 2*(E-N*e) := by
+  have hprod := mul_nonpos_of_nonpos_of_nonneg he hm
+  nlinarith
+
 end PC6135

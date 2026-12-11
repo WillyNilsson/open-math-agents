@@ -13,6 +13,9 @@ This is a factual research activity summary, not a complete conversation export.
 9. Added actual matrix determinant/adjugate identities and exhaustive integer root-list coverage to the formalization. Verification outcome is recorded separately with its commit.
 10. Explored PC-664. Derived exact mixture and translation-cat obstructions to insufficient local ETH certificates and a finite-matrix certificate criterion. Exact checks for even chain lengths 4 through 18 passed. No concrete model satisfying strong ETH was found. PC-625 and PC-3686 remain exploratory; no full solution claimed.
 11. Checked transcript-export availability. The browser host policy denied observing ChatGPT pages; no workaround was attempted. The required complete grand-challenge trajectory remains unavailable.
+12. The second GitHub Actions run (48785941910, commit ef6daed12ea0afdce3d80b94a8a71e171f16bd96) succeeded. All 27 declared supporting Lean theorems compiled and passed the axiom audit. Downloaded the generated artifact and retained the commit-specific receipt.
+13. Derived a deletion-and-remainder argument that removes the separation assumption from the o(N)-excess extension. Each removal costs at least 74 in energy; the resulting budget controls both retained defects and deleted particles. Two separate ChatGPT audits checked its signs, packing argument and growing-radius subsequence. Integrated the result into Sections 4 and 7 of the manuscript and corrected 'all shell derivatives' to the required first-derivative statement.
+14. Added three conditional deletion-budget lemmas to Lean. Narrowed automatic CI triggers to formal sources, executable verifiers and their dependency/workflow configuration, so documentation-only changes do not rerun the proof checks. Added the ETH diagnostic script to the exact-arithmetic step.
 
 Reproduction commands (from this directory):
 

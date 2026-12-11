@@ -9,5 +9,8 @@
   "first_public_commit": "353430dfda66c53ae396110a601d51a9d0d06cd8",
   "first_ci_run": 48784946597,
   "first_ci_conclusion": "failure: FCCFinite compiled; FCCBounds.tail_absorption tactic needed equality rewriting",
-  "full_chat_trajectory_available": false
+  "full_chat_trajectory_available": false,
+  "first_successful_ci_run": 48785941910,
+  "first_successful_ci_commit": "ef6daed12ea0afdce3d80b94a8a71e171f16bd96",
+  "first_successful_ci_theorems": 27
 }

@@ -1,3 +1,7 @@
+## Continuation status
+
+This report records an earlier audit snapshot. The final manuscript adds the deletion-and-remainder extension proved in DELETION_EXTENSION.md, which removes the earlier separation restriction for o(N)-excess configurations. Formal-verification outcomes are recorded separately by commit; any earlier pending-build statement below is historical.
+
 # Independent analysis audit of the PC-6135 FCC candidate
 
 Date: 2026-12-11. Scope: Sections 3–8 of the recovered candidate, conditional on its geometric Lemmas 1–4. This is a mathematical audit by a separate ChatGPT agent, not an external referee report or a compiled formal proof.
