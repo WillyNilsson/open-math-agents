@@ -1,6 +1,7 @@
 import FCCFinite
 import FCCBounds
 import FCCGramBridge
+import FCCRealBridge
 
 #print axioms PC6135.input_count
 #print axioms PC6135.inner_input_count
@@ -34,3 +35,20 @@ import FCCGramBridge
 #print axioms PC6135.deletion_energy_budget
 #print axioms PC6135.deletion_count_budget
 #print axioms PC6135.retained_defect_budget
+
+#print axioms PC6135.real_norm_nonnegative
+#print axioms PC6135.real_norm_add
+#print axioms PC6135.real_norm_sub
+#print axioms PC6135.real_gram_determinant
+#print axioms PC6135.real_gram_adjugate_identity
+#print axioms PC6135.real_gramDet_eq_square
+#print axioms PC6135.real_root_code_equation
+#print axioms PC6135.real_integer_inner_range
+#print axioms PC6135.positive_inner_inputs_are_gram_inputs
+#print axioms PC6135.real_independent_basis_mem_gramInputs
+#print axioms PC6135.real_root_mem_candidates
+#print axioms PC6135.real_cramer_coordinates
+#print axioms PC6135.real_inner_coordinates_injective
+#print axioms PC6135.real_candidate_card_table
+#print axioms PC6135.twelve_codes_force_det_four
+#print axioms PC6135.twelve_real_roots_force_det_four
