@@ -1,0 +1,9 @@
+# Verification status
+
+Previous QutritRoute, ChargeSelection and BoundarySymmetry passed clean private CI workflow 48814619269 (365 distinct audited declarations, only propext, Classical.choice and Quot.sound).
+
+The corrected new block/potential workflow 48827119890 failed; no completed audit is claimed. See private CI logs.
+
+The current numerical workflow 48827119889 passed, including scripts/explicit_qutrit.py. Independent local runs with explicit integer sparse dtype passed 105 exact modular full-matrix trace checks through L=7 (dimension 4374), 15 arbitrary-precision integer trace checks and 20 finite-temperature sign/spectrum diagnostics through L=5. Independent control_rank.py passed exact ranks 143,286,1295 and rational cubic traces through L=7. See evidence/summary.json. These tests are checks, not all-size proofs.
+
+The copied Lean files target the actual block multiplication, triangular powers, prefix trace recurrence, integer route/potential and modular charge selection. The full physical tensor assembly, homogeneous word expansion and trace identification, finite-temperature complex-time proof and entire simultaneous-control theorem are written proofs, not wholly Lean formalized. The extracted public project has not separately undergone CI. No independent peer review or priority determination.

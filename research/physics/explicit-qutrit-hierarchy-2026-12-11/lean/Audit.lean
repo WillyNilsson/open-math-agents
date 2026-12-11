@@ -1,0 +1,15 @@
+import QutritRoute
+import ChargeSelection
+import BoundarySymmetry
+import QutritPotential
+import QutritCarryBlocks
+#print axioms PhysicsResearch.QutritRoute.common_canonical_endpoint
+#print axioms PhysicsResearch.ChargeSelection.graded_word_trace_zero
+#print axioms PhysicsResearch.BoundarySymmetry.global_eigenphase_local_nilpotent
+#print axioms PhysicsResearch.BoundarySymmetry.boundary_intertwiner_factorization
+#print axioms PhysicsResearch.QutritRoute.directed_potential_drop
+#print axioms PhysicsResearch.QutritRoute.closed_potential_count
+#print axioms PhysicsResearch.QutritBlocks.carry_block_identity
+#print axioms PhysicsResearch.QutritBlocks.even_carry_block_trace
+#print axioms PhysicsResearch.QutritBlocks.mixed_top_trace
+#print axioms PhysicsResearch.QutritBlocks.prefix_even_trace_recursion

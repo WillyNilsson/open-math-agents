@@ -1,0 +1,62 @@
+{
+  "exact_modular_full_matrix_trace_checks": 105,
+  "arbitrary_precision_integer_trace_checks": 15,
+  "thermal_sign_checks": 20,
+  "maximum_qutrit_count_modular": 7,
+  "maximum_matrix_dimension_modular": 4374,
+  "independent_matrix_diagnostics_ci": 48827119889,
+  "control_rank_checks": [
+    {
+      "L": 1,
+      "ancilla": true,
+      "models": 1,
+      "rank": 143,
+      "target": 143
+    },
+    {
+      "L": 1,
+      "ancilla": true,
+      "models": 2,
+      "rank": 286,
+      "target": 286
+    },
+    {
+      "L": 2,
+      "ancilla": true,
+      "models": 1,
+      "rank": 1295,
+      "target": 1295
+    }
+  ],
+  "cubic_trace_checks": [
+    {
+      "L": 1,
+      "value": "13/54"
+    },
+    {
+      "L": 2,
+      "value": "8/27"
+    },
+    {
+      "L": 3,
+      "value": "8/27"
+    },
+    {
+      "L": 4,
+      "value": "8/27"
+    },
+    {
+      "L": 5,
+      "value": "8/27"
+    },
+    {
+      "L": 6,
+      "value": "8/27"
+    },
+    {
+      "L": 7,
+      "value": "8/27"
+    }
+  ],
+  "scope": "Actual local checks; the complete all-size proof is written, not inferred from examples."
+}
