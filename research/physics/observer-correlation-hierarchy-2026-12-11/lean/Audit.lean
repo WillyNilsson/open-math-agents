@@ -1,0 +1,6 @@
+import ShiftedFourier
+import WordDimension
+#print axioms PhysicsResearch.MomentHierarchy.shifted_harmonic
+#print axioms PhysicsResearch.MomentHierarchy.shifted_fourier_features
+#print axioms PhysicsResearch.MomentHierarchy.first_harmonic_difference
+#print axioms PhysicsResearch.WordDimension.finite_word_equivalence
