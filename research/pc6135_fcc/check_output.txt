@@ -1,11 +1,378 @@
 OFFICIAL PHYSICS COMMONS CHECKER: NOT RUN.
-The registry scopes its checker to planar 12–6 Lennard–Jones crystallization.
+The registry scopes its checker to planar 12-6 Lennard-Jones crystallization.
 This engineered three-dimensional family is outside that scoped target.
 
-CUSTOM EXACT CHECKS: passed.
-- evidence/geometry.log: original exact Gram/root/packing arithmetic.
-- evidence/extensions.json: wider well-width constants and ideal-HCP gap.
-- evidence/eth_exact_checks.json: separate elementary ETH diagnostics.
+CUSTOM VERIFICATION: SUCCESS
+Proof-source commit: a44c019a04e0baa3f2fc650af68061ec8a00770f
+Workflow run: https://github.com/WillyNilsson/open-math-agents/actions/runs/48787457952
+30 supporting Lean theorems compiled and axiom audited; no nonstandard axioms.
+The full analytic crystallization theorem is not formalized.
 
-CUSTOM LEAN: compilation currently in progress; final receipt will identify its commit.
-The finite Lean certificates and conditional energy lemmas do not constitute a formal proof of the complete crystallization theorem.
+----- FULL GENERATED OUTPUT: evidence/toolchain.txt -----
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+----- FULL GENERATED OUTPUT: evidence/mathlib-revision.txt -----
+56a005855ea17e0b0958f73ec801ae140b0a1679
+
+----- FULL GENERATED OUTPUT: evidence/build.log -----
+✔ [9047/9052] Built FCCFinite (4.4s)
+⚠ [9049/9052] Built FCCBounds (5.5s)
+warning: FCCBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9051/9052] Built FCCGramBridge (5.6s)
+warning: FCCGramBridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FCCGramBridge.lean:34:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FCCGramBridge.lean:34:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FCCGramBridge.lean:52:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FCCGramBridge.lean:52:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FCCGramBridge.lean:76:28: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (9052 jobs).
+
+----- FULL GENERATED OUTPUT: evidence/axioms.log -----
+'PC6135.input_count' does not depend on any axioms
+'PC6135.inner_input_count' does not depend on any axioms
+'PC6135.positive_case_count' does not depend on any axioms
+'PC6135.complete_gram_count_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.determinant_multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.d3_root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.d3_distance_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.shared_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.all_adjacent_star_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.propagation_basis_det' does not depend on any axioms
+'PC6135.two_d3_basis_determinants' does not depend on any axioms
+'PC6135.first_seven_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.tail_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.defect_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.bad_anchor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.occupancy_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.widened_spherical_code_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_interaction_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.covering_and_path_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.gram_det_eq_gramDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.gram_adjugate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.adjQuadratic_eq_adjugate_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.gram_mul_explicit_adjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.explicit_adjugate_mul_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.integer_square_two_coordinate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.normSq_two_mem_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.mem_roots_iff_normSq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.deletion_energy_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.deletion_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.retained_defect_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+----- FULL GENERATED OUTPUT: evidence/geometry.log -----
+PASS: neighbor-direction squared chord lower bound 997/1001
+PASS: all positive definite Gram cases: {4: Counter({12: 16}), 6: Counter({8: 6}), 8: Counter({6: 1})}
+PASS: FCC root star, basis and adjacent-star propagation for all 12 directions
+PASS: FCC shell counts (squared radii 1..7): [12, 6, 24, 12, 24, 8, 48]
+PASS: exact cell-packing interaction bound K < 439913/1215 < 363
+PASS: covering and propagation radius constants
+All exact finite arithmetic checks passed.
+Not checked: external Tammes theorem, analytic proof, quantifier elimination for delta_j, or novelty.
+
+----- FULL GENERATED OUTPUT: evidence/extensions.log -----
+{
+  "status": "all finite exact checks passed",
+  "width_endpoint": "1/100",
+  "direction_dot_upper": "105/202",
+  "cited_spherical_code_threshold": "209/400",
+  "threshold_margin": "109/40400",
+  "negative_interaction_K_upper": "439913/1215",
+  "gram_cases": {
+    "4": {
+      "12": 16
+    },
+    "6": {
+      "8": 6
+    },
+    "8": {
+      "6": 1
+    }
+  },
+  "hcp_shell_counts": {
+    "1": 12,
+    "2": 6,
+    "8/3": 2,
+    "3": 18,
+    "11/3": 12,
+    "4": 6
+  },
+  "hcp_defect_uniform_rational_lower_bound": "2/25",
+  "hcp_defect_at_width_1_over_100_decimal_bracket_for_display": [
+    0.08152571162785884,
+    0.08152571246539675
+  ],
+  "hcp_defect_at_width_1_over_100_exact_bracket": [
+    "696471606758309662694423305025159123/8542968750000000000000000000000000000",
+    "2089414841740109769116042430265477369/25628906250000000000000000000000000000"
+  ],
+  "unchecked": [
+    "cited spherical-code theorem",
+    "compactness and quantifier elimination",
+    "smooth tail construction",
+    "existence and thermodynamic-limit proof",
+    "novelty and physical relevance"
+  ]
+}
+
+----- FULL GENERATED OUTPUT: evidence/eth_exact_checks.json -----
+{
+  "status": "all exact checks passed",
+  "systems": [
+    {
+      "N": 4,
+      "shell_dimension": 6,
+      "momentum_zero_dimension": 2,
+      "unrestricted_microcanonical_ZZ": "-1/3",
+      "momentum_zero_microcanonical_ZZ": "-1/2",
+      "witness_ZZ": "0",
+      "same_sector_discrepancy": "1/2",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        }
+      ]
+    },
+    {
+      "N": 6,
+      "shell_dimension": 20,
+      "momentum_zero_dimension": 4,
+      "unrestricted_microcanonical_ZZ": "-1/5",
+      "momentum_zero_microcanonical_ZZ": "-1/3",
+      "witness_ZZ": "1/3",
+      "same_sector_discrepancy": "2/3",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        },
+        {
+          "block_sites": 2,
+          "trace_norm": "2/3"
+        }
+      ]
+    },
+    {
+      "N": 8,
+      "shell_dimension": 70,
+      "momentum_zero_dimension": 10,
+      "unrestricted_microcanonical_ZZ": "-1/7",
+      "momentum_zero_microcanonical_ZZ": "-1/5",
+      "witness_ZZ": "1/2",
+      "same_sector_discrepancy": "7/10",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        },
+        {
+          "block_sites": 2,
+          "trace_norm": "1/2"
+        },
+        {
+          "block_sites": 3,
+          "trace_norm": "1"
+        }
+      ]
+    },
+    {
+      "N": 10,
+      "shell_dimension": 252,
+      "momentum_zero_dimension": 26,
+      "unrestricted_microcanonical_ZZ": "-1/9",
+      "momentum_zero_microcanonical_ZZ": "-9/65",
+      "witness_ZZ": "3/5",
+      "same_sector_discrepancy": "48/65",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        },
+        {
+          "block_sites": 2,
+          "trace_norm": "2/5"
+        },
+        {
+          "block_sites": 3,
+          "trace_norm": "4/5"
+        },
+        {
+          "block_sites": 4,
+          "trace_norm": "6/5"
+        }
+      ]
+    },
+    {
+      "N": 12,
+      "shell_dimension": 924,
+      "momentum_zero_dimension": 80,
+      "unrestricted_microcanonical_ZZ": "-1/11",
+      "momentum_zero_microcanonical_ZZ": "-1/10",
+      "witness_ZZ": "2/3",
+      "same_sector_discrepancy": "23/30",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        },
+        {
+          "block_sites": 2,
+          "trace_norm": "1/3"
+        },
+        {
+          "block_sites": 3,
+          "trace_norm": "2/3"
+        },
+        {
+          "block_sites": 4,
+          "trace_norm": "1"
+        },
+        {
+          "block_sites": 5,
+          "trace_norm": "4/3"
+        }
+      ]
+    },
+    {
+      "N": 14,
+      "shell_dimension": 3432,
+      "momentum_zero_dimension": 246,
+      "unrestricted_microcanonical_ZZ": "-1/13",
+      "momentum_zero_microcanonical_ZZ": "-23/287",
+      "witness_ZZ": "5/7",
+      "same_sector_discrepancy": "228/287",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        },
+        {
+          "block_sites": 2,
+          "trace_norm": "2/7"
+        },
+        {
+          "block_sites": 3,
+          "trace_norm": "4/7"
+        },
+        {
+          "block_sites": 4,
+          "trace_norm": "6/7"
+        },
+        {
+          "block_sites": 5,
+          "trace_norm": "8/7"
+        },
+        {
+          "block_sites": 6,
+          "trace_norm": "10/7"
+        }
+      ]
+    },
+    {
+      "N": 16,
+      "shell_dimension": 12870,
+      "momentum_zero_dimension": 810,
+      "unrestricted_microcanonical_ZZ": "-1/15",
+      "momentum_zero_microcanonical_ZZ": "-11/162",
+      "witness_ZZ": "3/4",
+      "same_sector_discrepancy": "265/324",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        },
+        {
+          "block_sites": 2,
+          "trace_norm": "1/4"
+        },
+        {
+          "block_sites": 3,
+          "trace_norm": "1/2"
+        },
+        {
+          "block_sites": 4,
+          "trace_norm": "3/4"
+        },
+        {
+          "block_sites": 5,
+          "trace_norm": "1"
+        },
+        {
+          "block_sites": 6,
+          "trace_norm": "5/4"
+        },
+        {
+          "block_sites": 7,
+          "trace_norm": "3/2"
+        }
+      ]
+    },
+    {
+      "N": 18,
+      "shell_dimension": 48620,
+      "momentum_zero_dimension": 2704,
+      "unrestricted_microcanonical_ZZ": "-1/17",
+      "momentum_zero_microcanonical_ZZ": "-10/169",
+      "witness_ZZ": "7/9",
+      "same_sector_discrepancy": "1273/1521",
+      "reduced_state_checks": [
+        {
+          "block_sites": 1,
+          "trace_norm": "0"
+        },
+        {
+          "block_sites": 2,
+          "trace_norm": "2/9"
+        },
+        {
+          "block_sites": 3,
+          "trace_norm": "4/9"
+        },
+        {
+          "block_sites": 4,
+          "trace_norm": "2/3"
+        },
+        {
+          "block_sites": 5,
+          "trace_norm": "8/9"
+        },
+        {
+          "block_sites": 6,
+          "trace_norm": "10/9"
+        },
+        {
+          "block_sites": 7,
+          "trace_norm": "4/3"
+        },
+        {
+          "block_sites": 8,
+          "trace_norm": "14/9"
+        }
+      ]
+    }
+  ],
+  "certificate": {
+    "H": "Z",
+    "A": "X",
+    "B_plus": "Y/2",
+    "B_minus": "-Y/2",
+    "epsilon": 0,
+    "residuals": "identically zero",
+    "scope": "finite-matrix identity only"
+  }
+}
+

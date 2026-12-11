@@ -11,10 +11,12 @@
     "candidate_in_scope": false
   },
   "lean_support": {
-    "last_successful_theorems": 27,
-    "commit": "ef6daed12ea0afdce3d80b94a8a71e171f16bd96",
-    "run_id": 48785941910,
-    "additional_deletion_lemmas_pending": 3
+    "status": "compiled_and_axiom_audited",
+    "theorems": 30,
+    "commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
+    "run_id": 48787457952,
+    "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48787457952",
+    "source_hashes_match_current_files": true
   },
   "submission": {
     "status": "preparing_preliminary_review",

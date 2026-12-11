@@ -1,0 +1,143 @@
+{
+  "commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
+  "run_id": "48787457952",
+  "status": "compiled_and_axiom_audited",
+  "scope": "Finite arithmetic and conditional algebraic lemmas only; not full crystallization theorem.",
+  "audited_theorems": {
+    "PC6135.adjQuadratic_eq_adjugate_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.all_adjacent_star_generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.bad_anchor_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_interaction_constants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.complete_gram_count_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.covering_and_path_constants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.d3_distance_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.d3_root_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.defect_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.deletion_count_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.deletion_energy_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.determinant_multiplicities": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.explicit_adjugate_mul_gram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.first_seven_shells": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.gram_adjugate_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.gram_det_eq_gramDet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.gram_mul_explicit_adjugate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.inner_input_count": [],
+    "PC6135.input_count": [],
+    "PC6135.integer_square_two_coordinate_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.mem_roots_iff_normSq_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.normSq_two_mem_roots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.occupancy_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.positive_case_count": [],
+    "PC6135.propagation_basis_det": [],
+    "PC6135.retained_defect_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.shared_neighbors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.tail_absorption": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.two_d3_basis_determinants": [],
+    "PC6135.widened_spherical_code_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sha256": {
+    "FCCFinite.lean": "2076e77c6bc4b44c4cdd66ae5249202f39f01d9b94a510a1d2528db2f5368bb0",
+    "FCCBounds.lean": "2fc84b62568bfe7870308c83c4a58395c9a98217b59ea5666232a56e33d45e76",
+    "FCCGramBridge.lean": "e538d5117eb8461435d53b74de3bb799fcf8ade13cbb7a403849ee19ebeb606b"
+  }
+}

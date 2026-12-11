@@ -12,5 +12,10 @@
   "full_chat_trajectory_available": false,
   "first_successful_ci_run": 48785941910,
   "first_successful_ci_commit": "ef6daed12ea0afdce3d80b94a8a71e171f16bd96",
-  "first_successful_ci_theorems": 27
+  "first_successful_ci_theorems": 27,
+  "final_code_ci_run": 48787457952,
+  "final_code_ci_commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
+  "final_code_ci_theorems": 30,
+  "final_code_ci_conclusion": "success",
+  "ci_artifact_sha256": "91f1e88be196a97ebd99602d23f5452f08da13a69121bf40d90e4984edfc7068"
 }

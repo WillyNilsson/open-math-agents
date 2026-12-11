@@ -25,13 +25,12 @@ The finite-range corollary has an explicit potential formula. The infinite attra
 |---|---|
 | Written theorem | Complete candidate proof; separate ChatGPT audits found no fatal gap |
 | Original and independent exact geometry checks | Passed; rational arithmetic, Gram cases, packing constants, HCP enumeration and gap |
-| First successful Lean run | 27 supporting theorems compiled and axiom audited at `ef6daed12ea0afdce3d80b94a8a71e171f16bd96` |
-| Three additional deletion lemmas | Await the next commit-specific workflow receipt |
+| Supporting Lean theorems | All 30 compiled and axiom audited at `a44c019a04e0baa3f2fc650af68061ec8a00770f`, including the three deletion-budget lemmas |
 | Full analytic theorem in Lean | Not formalized |
 | Official PC-6135 checker | Not run; registry scopes it to planar 12–6 Lennard–Jones crystallization |
 | Physics Commons acceptance | Not claimed; preliminary partial-result review is being prepared |
 
-The [first successful CI run](https://github.com/WillyNilsson/open-math-agents/actions/runs/48785941910) and [generated receipt](evidence/lean-verification-27.json) identify the exact proof sources and dependency versions. [LEAN_SCOPE.md](LEAN_SCOPE.md) explains what the supporting formalization proves. The audit rejects missing theorem names and nonstandard axioms; no crystallization theorem is inserted as an axiom.
+The [successful CI run](https://github.com/WillyNilsson/open-math-agents/actions/runs/48787457952) and [generated receipt](evidence/lean-verification.json) identify the exact proof sources and dependency versions. [LEAN_SCOPE.md](LEAN_SCOPE.md) explains what the supporting formalization proves. The audit rejects missing theorem names and nonstandard axioms; no crystallization theorem is inserted as an axiom.
 
 ## Reproduce the checks
 

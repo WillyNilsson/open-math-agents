@@ -27,3 +27,5 @@ lake exe cache get
 lake build
 python3 audit_lean.py
 ```
+
+15. Final proof-source CI run 48787457952 at commit a44c019a04e0baa3f2fc650af68061ec8a00770f succeeded: all 30 supporting Lean theorems compiled, the complete named-theorem axiom audit passed, and the original geometry, independent geometry/HCP and ETH diagnostic checks passed. Downloaded the generated artifact, verified its SHA-256, and checked that every formal source hash in the receipt matches the current files. Full generated outputs are preserved under evidence and in check_output.txt.

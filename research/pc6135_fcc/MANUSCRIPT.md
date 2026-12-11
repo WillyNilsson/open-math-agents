@@ -31,6 +31,8 @@ the following hold.
 
 Only the effective prescription uses rationality of \(w\). The existence and geometric statements extend to arbitrary real \(0<w\le1/100\) by selecting the positive compactness gaps non-effectively.
 
+The limiting FCC counting measure is nonzero and locally finite. Its full translation-period group is exactly \(Q\Lambda\): every lattice translation is a period, and every period must take the atom at zero to another lattice atom. This group is a rank-three lattice.
+
 The external geometric input is the published spherical-code bound
 
 \[
