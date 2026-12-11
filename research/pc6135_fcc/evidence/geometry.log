@@ -1,0 +1,8 @@
+PASS: neighbor-direction squared chord lower bound 997/1001
+PASS: all positive definite Gram cases: {4: Counter({12: 16}), 6: Counter({8: 6}), 8: Counter({6: 1})}
+PASS: FCC root star, basis and adjacent-star propagation for all 12 directions
+PASS: FCC shell counts (squared radii 1..7): [12, 6, 24, 12, 24, 8, 48]
+PASS: exact cell-packing interaction bound K < 439913/1215 < 363
+PASS: covering and propagation radius constants
+All exact finite arithmetic checks passed.
+Not checked: external Tammes theorem, analytic proof, quantifier elimination for delta_j, or novelty.

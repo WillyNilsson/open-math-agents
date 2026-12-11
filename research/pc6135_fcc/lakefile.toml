@@ -1,6 +1,6 @@
 name = "pc6135_fcc"
 version = "0.1.0"
-defaultTargets = ["FCCFinite", "FCCBounds"]
+defaultTargets = ["FCCFinite", "FCCBounds", "FCCGramBridge"]
 
 [[require]]
 name = "mathlib"
@@ -14,3 +14,6 @@ name = "FCCFinite"
 [[lean_lib]]
 name = "FCCBounds"
 
+
+[[lean_lib]]
+name = "FCCGramBridge"

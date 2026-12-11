@@ -1,0 +1,43 @@
+{
+  "status": "all finite exact checks passed",
+  "width_endpoint": "1/100",
+  "direction_dot_upper": "105/202",
+  "cited_spherical_code_threshold": "209/400",
+  "threshold_margin": "109/40400",
+  "negative_interaction_K_upper": "439913/1215",
+  "gram_cases": {
+    "4": {
+      "12": 16
+    },
+    "6": {
+      "8": 6
+    },
+    "8": {
+      "6": 1
+    }
+  },
+  "hcp_shell_counts": {
+    "1": 12,
+    "2": 6,
+    "8/3": 2,
+    "3": 18,
+    "11/3": 12,
+    "4": 6
+  },
+  "hcp_defect_uniform_rational_lower_bound": "2/25",
+  "hcp_defect_at_width_1_over_100_decimal_bracket_for_display": [
+    0.08152571162785884,
+    0.08152571246539675
+  ],
+  "hcp_defect_at_width_1_over_100_exact_bracket": [
+    "696471606758309662694423305025159123/8542968750000000000000000000000000000",
+    "2089414841740109769116042430265477369/25628906250000000000000000000000000000"
+  ],
+  "unchecked": [
+    "cited spherical-code theorem",
+    "compactness and quantifier elimination",
+    "smooth tail construction",
+    "existence and thermodynamic-limit proof",
+    "novelty and physical relevance"
+  ]
+}

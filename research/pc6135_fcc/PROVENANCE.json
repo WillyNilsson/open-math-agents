@@ -1,0 +1,13 @@
+{
+  "source_package": "PC6135_FCC_research_2026-12-11.zip",
+  "source_sha256": "9a780d8b598a87ff91199ec8d784992f5d280717f4f8b7bc3423090d2a512443",
+  "source_bytes": 18690,
+  "registry_blob": "235dd4bc72494b24b84271e7c87b444fcc0a6a2b",
+  "date": "2026-12-11",
+  "research_direction": "Willy Nilsson",
+  "mathematics_and_code": "ChatGPT, GPT-6 Astra Pro with parallel agent audits",
+  "first_public_commit": "353430dfda66c53ae396110a601d51a9d0d06cd8",
+  "first_ci_run": 48784946597,
+  "first_ci_conclusion": "failure: FCCFinite compiled; FCCBounds.tail_absorption tactic needed equality rewriting",
+  "full_chat_trajectory_available": false
+}

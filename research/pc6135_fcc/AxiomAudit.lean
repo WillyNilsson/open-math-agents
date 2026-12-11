@@ -1,5 +1,6 @@
 import FCCFinite
 import FCCBounds
+import FCCGramBridge
 
 #print axioms PC6135.input_count
 #print axioms PC6135.inner_input_count
@@ -20,3 +21,12 @@ import FCCBounds
 #print axioms PC6135.widened_spherical_code_margin
 #print axioms PC6135.cell_interaction_constants
 #print axioms PC6135.covering_and_path_constants
+
+#print axioms PC6135.gram_det_eq_gramDet
+#print axioms PC6135.gram_adjugate_eq
+#print axioms PC6135.adjQuadratic_eq_adjugate_form
+#print axioms PC6135.gram_mul_explicit_adjugate
+#print axioms PC6135.explicit_adjugate_mul_gram
+#print axioms PC6135.integer_square_two_coordinate_bound
+#print axioms PC6135.normSq_two_mem_roots
+#print axioms PC6135.mem_roots_iff_normSq_two

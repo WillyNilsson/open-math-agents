@@ -1,0 +1,237 @@
+{
+  "retrieved": "2026-12-11",
+  "registry_blob_sha": "235dd4bc72494b24b84271e7c87b444fcc0a6a2b",
+  "problems": [
+    {
+      "id": "PC-000625",
+      "no": 625,
+      "title": "Exact zero-field free energy of the simple-cubic Ising ferromagnet",
+      "summary": "Does the zero-field simple-cubic Ising ferromagnet admit an exact analytic representation of its bulk free energy across all positive temperatures?",
+      "statement": "Place an Ising spin σᵢ ∈ {−1, +1} at each site of a simple-cubic lattice with uniform ferromagnetic coupling J > 0 on every unordered nearest-neighbor pair ⟨i, j⟩ and zero external magnetic field. On a periodic L × L × L cube, let Z_L(β) = ∑_σ exp(βJ ∑_⟨i,j⟩ σᵢσⱼ) at inverse temperature β > 0, and let f(β) = −β⁻¹ lim_{L→∞} L⁻³ log Z_L(β) be the bulk free energy per spin. Derive and prove an exact analytic representation of f(β) across the full positive temperature axis—comparable to Onsager's finite-dimensional integral formula for the square lattice (for instance, a closed-form integral or holonomic/D-finite characterization satisfying the thermodynamic boundary-independence, series-expansion, and critical-point requirements)—or rigorously prove that the bulk partition function per spin cannot be represented within the class of D-finite (holonomic) functions.",
+      "field": "statistical",
+      "sub": "phase-transitions-and-spin-models",
+      "also": [
+        "mathematical_physics",
+        "condensed_matter"
+      ],
+      "tags": [
+        "Ising model",
+        "partition function",
+        "transfer matrix",
+        "series expansion"
+      ],
+      "type": "computational_prediction",
+      "status": "open",
+      "recently_solved": false,
+      "year": 1944,
+      "evidence": "E3",
+      "tier": "grand_challenge",
+      "checked": "2026-12-05",
+      "sources": [
+        {
+          "title": "What does it take to solve the 3D Ising model?Minimal necessary conditions for a valid solution",
+          "venue": "Entropy",
+          "year": 2022,
+          "url": "https://arxiv.org:443/html/2205.12357",
+          "role": "posed"
+        },
+        {
+          "title": "Ising model",
+          "venue": "Wikipedia",
+          "year": 2026,
+          "url": "https://en.wikipedia.org/wiki/Ising_model",
+          "role": "posed"
+        },
+        {
+          "venue": "Symmetry",
+          "year": 2021,
+          "url": "https://arxiv.org:443/pdf/2110.11233",
+          "role": "progress"
+        },
+        {
+          "venue": "Symmetry",
+          "year": 2023,
+          "url": "https://arxiv.org:443/pdf/2202.03136",
+          "role": "progress"
+        },
+        {
+          "title": "What does it take to solve the 3D Ising model?Minimal necessary conditions for a valid solution",
+          "venue": "Entropy",
+          "year": 2022,
+          "url": "https://arxiv.org:443/html/2205.12357",
+          "role": "restated as open"
+        },
+        {
+          "venue": "arXiv preprint",
+          "year": 2026,
+          "url": "https://arxiv.org:443/pdf/2611.14577",
+          "role": "restated as open"
+        },
+        {
+          "title": "Tu, anisotropic non-D-finiteness",
+          "url": "https://arxiv.org/abs/2611.37518",
+          "role": "progress"
+        },
+        {
+          "title": "Li, Li, Qi and Sun, Theorem 4.1",
+          "url": "https://arxiv.org/abs/2612.02396",
+          "role": "progress"
+        }
+      ],
+      "checker": "Lean statement",
+      "verification": "lean",
+      "status_note": "Theorem 4.1 of the 1 December 2026 preprint by Li, Li, Qi and Sun claims that the isotropic simple-cubic Ising partition function per spin is non-D-finite in v = tanh(βJ). The claim remains unconfirmed. Tu’s earlier result concerns generic anisotropic couplings. The all-temperature free-energy formula and D-finiteness of the pressure remain open."
+    },
+    {
+      "id": "PC-000664",
+      "no": 664,
+      "title": "Strong diagonal eigenstate thermalization for local interacting Hamiltonians",
+      "summary": "Can a concrete translation-invariant short-range spin model, or verifiable local rules, provably make every bulk eigenstate approach local thermal averages?",
+      "statement": "Consider a sequence of translation-invariant quantum spin systems on finite boxes Λ_L = {1, …, L}^d with periodic boundary conditions and a fixed finite-range local interaction Hamiltonian H_L. Strong diagonal eigenstate thermalization on interior bulk energy shells requires that, for every bounded local observable A supported on a finite region independent of L, every interior bulk energy density e, and every resolved symmetry sector of H_L, the worst-case eigenstate discrepancy sup |⟨ψ|A|ψ⟩ − ⟨A⟩_{mc,L}(e)|—taken over all normalized energy eigenstates |ψ⟩ of H_L in that sector with eigenvalue E ∈ I_L = [L^d(e − δ_L), L^d(e + δ_L)]—vanishes as L → ∞ (where δ_L → 0 slowly enough that I_L contains exponentially many eigenstates and ⟨A⟩_{mc,L}(e) is the microcanonical average over I_L). Because standard nonintegrability (such as chaotic level statistics or absence of local conserved charges) still permits counterexamples with exact mid-spectrum quantum many-body scars or Hilbert-space fragmentation, can one either prove strong diagonal ETH on bulk energy shells for a concrete deterministic translation-invariant finite-range spin Hamiltonian, or establish explicit verifiable conditions on the local interaction terms that rule out nonthermal bulk eigenstates and guarantee this uniform limit?",
+      "field": "statistical",
+      "sub": "quantum-thermalization",
+      "also": [
+        "quantum_physics",
+        "condensed_matter",
+        "mathematical_physics"
+      ],
+      "tags": [
+        "quantum thermalization",
+        "local Hamiltonians",
+        "microcanonical ensemble",
+        "quantum chaos",
+        "spin chains"
+      ],
+      "type": "conjecture",
+      "status": "open",
+      "recently_solved": false,
+      "year": 2010,
+      "evidence": "E3",
+      "tier": "grand_challenge",
+      "checked": "2026-11-29",
+      "sources": [
+        {
+          "venue": "Physical Review Letters",
+          "year": 2019,
+          "url": "https://arxiv.org:443/pdf/1810.00888",
+          "role": "posed"
+        },
+        {
+          "venue": "Communications in Mathematical Physics",
+          "year": 2023,
+          "url": "https://arxiv.org:443/pdf/2304.04213",
+          "role": "posed"
+        },
+        {
+          "title": "Wikipedia contributors, \"Eigenstate thermalization hypothesis\", Wikipedia, The Free Encyclopedia (accessed 2026-11-29)",
+          "url": "https://en.wikipedia.org/wiki/Eigenstate_thermalization_hypothesis",
+          "role": "posed"
+        },
+        {
+          "year": 2024,
+          "url": "https://arxiv.org:443/pdf/2403.12330",
+          "role": "restated as open"
+        }
+      ],
+      "checker": "Lean statement",
+      "verification": "lean"
+    },
+    {
+      "id": "PC-003686",
+      "no": 3686,
+      "title": "Threefold classification conjecture for consistent classical gravitational S-matrices",
+      "summary": "Fix a flat spacetime dimension 4≤D≤10 in which the three reference gravitational sectors can be compared.",
+      "statement": "Fix a flat spacetime dimension 4≤D≤10 in which the three reference gravitational sectors can be compared. A classical gravitational S-matrix is the complete set of tree scattering amplitudes of the minimal consistent classical sector containing the massless graviton, with amplitudes meromorphic apart from their particle poles. The sector must close under factorization at every multiplicity, with physical positive-norm intermediate states, vacuum stability, positive energy and causal, Lorentz-invariant dynamics. Classify these sectors up to equivalence of their canonically normalized tree amplitudes, testing whether the only classes are pure Einstein gravity, the universal closed gravitational sector of Type II (also realized in Type I) and the universal heterotic gravitational sector. A counterexample must provide an all-point sector satisfying the consistency conditions. If the separate Regge-growth bound is used as a premise, impose it at fixed nonsingular physical momentum transfer for every normalized external polarization and distinguish the conditional result.",
+      "field": "high_energy",
+      "sub": "strings-amplitudes-and-quantum-gravity",
+      "also": [
+        "gravitation",
+        "mathematical_physics"
+      ],
+      "tags": [
+        "classical Regge growth",
+        "graviton scattering",
+        "S-matrix bootstrap",
+        "Virasoro-Shapiro amplitude",
+        "heterotic string theory",
+        "quantum gravity swampland"
+      ],
+      "type": "conjecture",
+      "status": "open",
+      "recently_solved": false,
+      "year": 2019,
+      "evidence": "E3",
+      "tier": "grand_challenge",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "title": "Classifying and constraining local four photon and four graviton S-matrices",
+          "venue": "JHEP 02 (2020) 114",
+          "year": 2019,
+          "url": "https://arxiv.org/abs/1910.14392",
+          "role": "posed"
+        },
+        {
+          "title": "Analysis of s-t symmetric classical S-matrices",
+          "venue": "JHEP 05 (2026) 027",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2502.18033",
+          "role": "restated as open"
+        }
+      ],
+      "verification": "expert"
+    },
+    {
+      "id": "PC-006135",
+      "no": 6135,
+      "title": "Zero-temperature crystallization for generic classical pair potentials",
+      "summary": "Fix d = 2 or 3 and consider identical classical particles in free space with energy E_N = Σ_{i<j} V(|x_i−x_j|).",
+      "statement": "Fix d = 2 or 3 and consider identical classical particles in free space with energy E_N = Σ_{i<j} V(|x_i−x_j|). Assume V is smooth on (0,∞), has a repulsive core and an attractive well, tends to zero at infinity, and is stable in the sense E_N ≥ −CN. For interactions admitting finite-N minimizers, find explicit sufficient conditions on V that give crystallization for a family of smooth, physically relevant pair potentials beyond the existing restricted classes. Require that for every sequence of exact minimizers one can choose centers at particles, translate those centers to the origin, and extract a subsequence for which the unscaled counting measures converge locally weakly to a nonzero, locally finite counting measure whose full translation-period group is a rank-d lattice. The limiting crystal may have several particles per unit cell.",
+      "field": "mathematical_physics",
+      "sub": "coulomb-systems-and-atoms",
+      "also": [
+        "statistical",
+        "condensed_matter"
+      ],
+      "tags": [
+        "crystallization conjecture",
+        "pair potentials",
+        "ground states",
+        "symmetry breaking",
+        "Bravais lattices"
+      ],
+      "type": "conjecture",
+      "status": "open",
+      "recently_solved": false,
+      "year": 1968,
+      "evidence": "E3",
+      "tier": "grand_challenge",
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "title": "The Crystallization Conjecture: A Review",
+          "venue": "EMS Surveys in Mathematical Sciences, EMS, 2015",
+          "year": 2015,
+          "url": "https://arxiv.org/abs/1504.01153",
+          "role": "posed"
+        },
+        {
+          "title": "Equidistant versus bipartite ground states for 1D classical fluids at fixed particle density",
+          "venue": "Analysis and Mathematical Physics 15(88), 2025",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2502.16639",
+          "role": "restated as open"
+        },
+        {
+          "title": "Emergence of rigid Polycrystals from atomistic Systems with general Interactions",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2604.19239",
+          "role": "restated as open"
+        }
+      ],
+      "checker": "checker for a scoped milestone",
+      "verification": "lean",
+      "checker_scope": "Particle-centered, full-rank local crystallization of exact free-space minimizers for the planar 12–6 Lennard–Jones potential."
+    }
+  ]
+}

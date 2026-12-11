@@ -9,6 +9,7 @@ theorem tail_absorption (N D T base tail E e : ℝ)
     (htail : tail ≤ N*T + D)
     (hE : E = base - tail/2)
     (he : e = -6-T/2) : N*e + D/2 ≤ E := by
+  rw [hE, he]
   nlinarith
 
 theorem defect_budget (N D E e C : ℝ)

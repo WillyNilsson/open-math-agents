@@ -9,7 +9,7 @@ from pathlib import Path
 
 evidence = Path('evidence')
 evidence.mkdir(exist_ok=True)
-sources = [Path('FCCFinite.lean'), Path('FCCBounds.lean')]
+sources = [Path('FCCFinite.lean'), Path('FCCBounds.lean'), Path('FCCGramBridge.lean')]
 declared = {'PC6135.' + n for p in sources for n in re.findall(r'^theorem (\w+)', p.read_text(), re.M)}
 wanted = set(re.findall(r'^#print axioms (\S+)\s*$', Path('AxiomAudit.lean').read_text(), re.M))
 assert declared == wanted, (declared-wanted, wanted-declared)

@@ -1,0 +1,44 @@
+# Selected verbatim build/error lines, not the complete CI log
+# Complete run: https://github.com/WillyNilsson/open-math-agents/actions/runs/48784946597
+
+2026-12-11T12:44:12.5669256Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2026-12-11T12:44:12.5710557Z 56a005855ea17e0b0958f73ec801ae140b0a1679
+2026-12-11T12:44:17.1658132Z ✔ [9047/9050] Built FCCFinite (3.9s)
+2026-12-11T12:44:20.6693549Z ✖ [9049/9050] Building FCCBounds (3.6s)
+2026-12-11T12:44:20.6694256Z warning: FCCBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+2026-12-11T12:44:20.6699390Z trace: .> LEAN_PATH=<repository>/research/pc6135_fcc/.lake/packages/Cli/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/batteries/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/Qq/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/aesop/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/proofwidgets/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/importGraph/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/LeanSearchClient/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/plausible/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/packages/mathlib/.lake/build/lib/lean:<repository>/research/pc6135_fcc/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean <repository>/research/pc6135_fcc/FCCBounds.lean -o <repository>/research/pc6135_fcc/.lake/build/lib/lean/FCCBounds.olean -i <repository>/research/pc6135_fcc/.lake/build/lib/lean/FCCBounds.ilean -c <repository>/research/pc6135_fcc/.lake/build/ir/FCCBounds.c --setup <repository>/research/pc6135_fcc/.lake/build/ir/FCCBounds.setup.json --json
+2026-12-11T12:44:20.6704324Z error: FCCBounds.lean:12:2: linarith failed to find a contradiction
+2026-12-11T12:44:20.6704778Z N D T base tail E e : ℝ
+2026-12-11T12:44:20.6705056Z hbase : -6 * N + D ≤ base
+2026-12-11T12:44:20.6705306Z htail : tail ≤ N * T + D
+2026-12-11T12:44:20.6705567Z hE : E = base - tail / 2
+2026-12-11T12:44:20.6705833Z he : e = -6 - T / 2
+2026-12-11T12:44:20.6706381Z a✝ : E < N * e + D / 2
+2026-12-11T12:44:20.6706668Z ⊢ False
+2026-12-11T12:44:20.6707032Z failed
+2026-12-11T12:44:20.6707306Z Some required targets logged failures:
+2026-12-11T12:44:20.6707572Z - FCCBounds
+2026-12-11T12:44:20.6707802Z error: build failed
+2026-12-11T12:44:20.7014582Z ##[error]Process completed with exit code 1.
+2026-12-11T12:44:20.7223835Z ##[group]Run set -o pipefail
+2026-12-11T12:44:20.7224181Z [36;1mset -o pipefail[0m
+2026-12-11T12:44:20.7224495Z [36;1mpython3 verify_geometry.py 2>&1 | tee evidence/geometry.log[0m
+2026-12-11T12:44:20.7225112Z [36;1mif test -f verify_extensions.py; then python3 verify_extensions.py 2>&1 | tee evidence/extensions.log; fi[0m
+2026-12-11T12:44:20.7246707Z shell: /usr/bin/bash -e {0}
+2026-12-11T12:44:20.7247240Z ##[endgroup]
+2026-12-11T12:44:20.7499110Z PASS: neighbor-direction squared chord lower bound 997/1001
+2026-12-11T12:44:20.7499633Z PASS: all positive definite Gram cases: {4: Counter({12: 16}), 6: Counter({8: 6}), 8: Counter({6: 1})}
+2026-12-11T12:44:20.7500196Z PASS: FCC root star, basis and adjacent-star propagation for all 12 directions
+2026-12-11T12:44:20.7500720Z PASS: FCC shell counts (squared radii 1..7): [12, 6, 24, 12, 24, 8, 48]
+2026-12-11T12:44:20.7501086Z PASS: exact cell-packing interaction bound K < 439913/1215 < 363
+2026-12-11T12:44:20.7501543Z PASS: covering and propagation radius constants
+2026-12-11T12:44:20.7501838Z All exact finite arithmetic checks passed.
+2026-12-11T12:44:20.7502233Z Not checked: external Tammes theorem, analytic proof, quantifier elimination for delta_j, or novelty.
+2026-12-11T12:44:20.7654455Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-11T12:44:20.7654823Z with:
+2026-12-11T12:44:20.7655031Z   name: pc6135-evidence
+2026-12-11T12:44:20.7655270Z   path: research/pc6135_fcc/evidence/
+2026-12-11T12:44:20.7655615Z   retention-days: 90
+2026-12-11T12:44:20.7655851Z   if-no-files-found: warn
+2026-12-11T12:44:20.7656098Z   compression-level: 6
+2026-12-11T12:44:20.7656312Z   overwrite: false
