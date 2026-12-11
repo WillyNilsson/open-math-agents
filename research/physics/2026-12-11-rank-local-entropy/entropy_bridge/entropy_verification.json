@@ -1,0 +1,285 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "manifest_sha256": "d16ebd6486ee9a3fa5334375ff55750dbc683b13b2ce5d3531391269625596da",
+  "source_modules": 4,
+  "named_declarations": 44,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "fresh_project_build": true,
+  "source_drift": false,
+  "source_scan_passed": true,
+  "compilations": [
+    {
+      "module": "SpectralCounting",
+      "exit_code": 0,
+      "seconds": 3.934,
+      "source_sha256": "ddbeee7c4affb7e458c611ec39b32e4b3718a5e4e4ae6156f88c633c1d621c52",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log": "verification_logs/SpectralCounting.log",
+      "olean_sha256": "3545bb6e31a3106dc27d0986127d5087bd86c788c5de4928f6c09dda3d2fdcf1"
+    },
+    {
+      "module": "RenyiCounting",
+      "exit_code": 0,
+      "seconds": 2.772,
+      "source_sha256": "5961ae9afd3390cdfcff6088a1464e4a2544b4a1b70b965683e5f2a33d2f8dd5",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log": "verification_logs/RenyiCounting.log",
+      "olean_sha256": "c8a844e93f71e3a4fd7208ecdb6a8df42811a8602094af5ef2e6d10c8e6eb384"
+    },
+    {
+      "module": "FiniteSpectrum",
+      "exit_code": 0,
+      "seconds": 2.486,
+      "source_sha256": "61b5a768a9611b66461193bbe654c6e736c62ebceadac251352f3724cd9c9dbd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log": "verification_logs/FiniteSpectrum.log",
+      "olean_sha256": "37d1e0c62d456dce3c43727227ac6bdb773e68c556c02d42d0ca26f3d6b65644"
+    },
+    {
+      "module": "CountingConverse",
+      "exit_code": 0,
+      "seconds": 3.375,
+      "source_sha256": "9b85243c147f81a1535d1f1014c2dc70946dcbf529c1f3ffe3ff6a7cbdabb227",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log": "verification_logs/CountingConverse.log",
+      "olean_sha256": "3f34745aa1b84e0a0b8a5c009ad079710b50302e1bb0f9456059fef7567004e0"
+    },
+    {
+      "module": "EntropyAxiomAudit",
+      "exit_code": 0,
+      "seconds": 1.969,
+      "source_sha256": "51c9a73b2c9234cfdfb9be5d9e479fadb98d8b98380d36642a48da3b887f1554",
+      "log_sha256": "f2f1e6504dc35886ee6d974b89696e1e90051602c77bd5219cab1fadc6a697b9",
+      "log": "verification_logs/EntropyAxiomAudit.log",
+      "olean_sha256": "be26f590cde31ee58caa2f0da5321921e0568e2ee20451e665b719ca55701434"
+    }
+  ],
+  "axiom_results": {
+    "SpectralCounting.countBelow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.cutoffExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countBelow_eq_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sum_cutoffExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.integrable_cutoffExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.integral_cutoffExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.integrable_countBelow_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.laplace_counting_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countBelow_eq_zero_of_nonpos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sum_exp_le_of_count_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sqrt_affine_majorant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sum_exp_le_of_sqrt_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.cubic_affine_majorant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.twoThirds_affine_majorant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sum_exp_le_of_twoThirds_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countAtMost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countAtMost_eq_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countBelow_le_countAtMost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyiEntropy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.spectralEnergy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.probability_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.spectralEnergy_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.partition_eq_exp_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.partition_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyi_le_of_sqrt_count_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyi_le_of_sqrt_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyi_le_of_twoThirds_count_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyi_le_of_twoThirds_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyi_le_of_inclusive_sqrt_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyi_le_of_inclusive_twoThirds_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countPositive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sum_positive_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countPositive_eq_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.positive_support_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sum_positive_support_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.renyiEntropy_positive_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.finite_spectrum_renyi_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.finite_spectrum_renyi_twoThirds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countAtMost_le_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countAtMost_le_renyi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.countPositive_le_renyi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.exists_index_sqrt_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.sqrt_count_of_uniform_renyi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SpectralCounting.uniform_sqrt_counting_iff_inverse_index_entropy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

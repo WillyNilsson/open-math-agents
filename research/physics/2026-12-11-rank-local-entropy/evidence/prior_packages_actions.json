@@ -1,0 +1,69 @@
+{
+  "workflow_run": 48758509612,
+  "job_id": 149892056707,
+  "commit": "ef7895d98cfda1c65020d439c4b18611c3865979",
+  "conclusion": "success",
+  "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48758509612",
+  "artifact": {
+    "id": 16509835247,
+    "name": "physics-proof-verification-ef7895d98cfda1c65020d439c4b18611c3865979",
+    "size_in_bytes": 57557,
+    "url": "https://api.github.com/repos/WillyNilsson/open-math-agents/actions/artifacts/16509835247",
+    "archive_download_url": "https://api.github.com/repos/WillyNilsson/open-math-agents/actions/artifacts/16509835247/zip",
+    "expired": false,
+    "created_at": "2026-12-11T09:57:58Z",
+    "expires_at": "2027-01-10T09:57:58Z",
+    "updated_at": "2026-12-11T09:57:58Z",
+    "digest": "sha256:b918eab9ecde68c2756ae7b1903569238c430277480cea9d908d40cb82646d38",
+    "workflow_run": {
+      "id": 48758509612,
+      "repository_id": 1474239775,
+      "head_repository_id": 1474239775,
+      "head_branch": "pc3084-lean-verification-20261210",
+      "head_sha": "ef7895d98cfda1c65020d439c4b18611c3865979"
+    }
+  },
+  "summary": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "source_manifest_sha256": "382f70de1c25c010981b9c824da01ef55a7833dbcc31f3e47bc5540139259433",
+    "source_file_count": 44,
+    "repository_commit": "ef7895d98cfda1c65020d439c4b18611c3865979",
+    "stages": [
+      {
+        "name": "prerequisites",
+        "exit_code": 0,
+        "passed": true,
+        "seconds": 74.46,
+        "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/reproduction/prerequisite_verification.json",
+        "receipt_sha256": "bb7c281dcb10de82d7cd11029a1aade92faa08cc8162c0895e0bd21bd044d288"
+      },
+      {
+        "name": "response",
+        "exit_code": 0,
+        "passed": true,
+        "seconds": 11.797,
+        "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/stability_verification.json",
+        "receipt_sha256": "29896a66525ca67f27d5ed5499c74fa94c15a788aa6f9744dc55f2ddf120e2d6"
+      },
+      {
+        "name": "thermal",
+        "exit_code": 0,
+        "passed": true,
+        "seconds": 32.457,
+        "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/thermal_matrix_verification.json",
+        "receipt_sha256": "413caaaa7333f7159880aac22aa4dfc749e36ec382f0944024c3dd4e4298b953"
+      },
+      {
+        "name": "finite_barrier",
+        "exit_code": 0,
+        "passed": true,
+        "seconds": 4.086,
+        "receipt": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/pc253_verification.json",
+        "receipt_sha256": "2596e04c7d32e0264feb08235661829d206d1057532758d726d5b168d00af3ca"
+      }
+    ],
+    "passed": true,
+    "source_drift": []
+  }
+}

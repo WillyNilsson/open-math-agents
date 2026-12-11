@@ -14,6 +14,7 @@ import time
 
 FORMAL = Path('research/physics/PC-003084/continuations/2026-12-11-formal-completions')
 FINITE = Path('research/physics/PC-000253/finite-barrier-2026-12-11/lean')
+CONTINUATION = Path('research/physics/2026-12-11-rank-local-entropy')
 MATHLIB_COMMIT = '56a005855ea17e0b0958f73ec801ae140b0a1679'
 
 
@@ -60,6 +61,23 @@ def main() -> int:
         ('finite_barrier', FINITE/'verify_pc253.py',
          ['--lean-binary', str(lean), '--dependency-root', str(runtime/'packages')],
          FINITE/'pc253_verification.json'),
+        ('arbitrary_rank', CONTINUATION/'sharp_rank/verify_sharp_rank.py',
+         [*common, '--prerequisite-build', str(repo/FORMAL/'reproduction/build/lib/lean')],
+         CONTINUATION/'sharp_rank/rank_verification.json'),
+        ('local_driven_witness', CONTINUATION/'local_witness/verify_local_witness.py',
+         [*common, '--include', str(repo/FORMAL/'reproduction/build/lib/lean'),
+          '--include', str(repo/FORMAL/'rank_formal/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'sharp_rank/build/lib/lean')],
+         CONTINUATION/'local_witness/local_verification.json'),
+        ('spectral_entropy', CONTINUATION/'entropy_bridge/verify_entropy.py',
+         common, CONTINUATION/'entropy_bridge/entropy_verification.json'),
+        ('static_local_witness', CONTINUATION/'static_formal/verify_static_witness.py',
+         [*common, '--include', str(repo/FORMAL/'reproduction/build/lib/lean'),
+          '--include', str(repo/FORMAL/'rank_formal/build/lib/lean'),
+          '--include', str(repo/FORMAL/'thermal_matrix/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'sharp_rank/build/lib/lean'),
+          '--include', str(repo/CONTINUATION/'local_witness/build/lib/lean')],
+         CONTINUATION/'static_formal/static_verification.json'),
     ]
     summary = {'lean_version': version, 'mathlib_commit': revision,
                'source_manifest_sha256': sha(package/'source_manifest.json'),

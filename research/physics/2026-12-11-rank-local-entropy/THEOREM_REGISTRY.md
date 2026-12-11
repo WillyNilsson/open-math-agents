@@ -1,0 +1,30 @@
+# Theorem and submission registry
+
+Status recorded 2026-12-11. This table is generated from `THEOREM_REGISTRY.json`, which records exact assumptions, theorem names, source hashes, evidence links and unresolved broader questions.
+
+| Result | Stated scope | Verification |
+|---|---|---|
+| [Finite-degree parity response bound](sharp_rank/README.md) | S_rho(A) <= sum_j \|\|[A,Z_j]\|\|^2 <= 4k(2-k/N), where A is the phase-normalized product of k orthonormal real Majorana fields. For k=2r: S<=16r(1-r/N). | lean verified |
+| [Nearest-neighbor driven response witness](local_witness/README.md) | Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U† Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3. | lean verified |
+| [Square-root spectral counting to Renyi entropy](entropy_bridge/README.md) | If N(x)=#{i:p_i>0,-log p_i<=x}<=exp(A+B sqrt(x)) for all x>=0, then E_alpha<=2A+2log2+B^2/alpha for0<alpha<=1/2. | lean verified |
+| [Two-thirds spectral counting to Renyi entropy](entropy_bridge/README.md) | N(x)<=exp(A+B x^(2/3)) for x>=0 implies E_alpha<=2A+2log2+32B^3/(27alpha^2) for0<alpha<=1/2. | lean verified |
+| [Uniform spectral-counting/entropy equivalence](entropy_bridge/README.md) | For arbitrary families with varying finite dimensions, a common square-root counting envelope exists iff a common E_alpha<=C+D/alpha bound exists on0<alpha<=1/2. The converse gives N(x)<=exp(C+2D+2sqrt(D)sqrt(x)). | lean verified |
+| [Sharp finite thermal overlap bound](https://github.com/WillyNilsson/open-math-agents/tree/53af8776c44e9d8d5f9b883ea7dde71bb316575f/research/physics/PC-003084/continuations/2026-12-11-formal-completions/README.md) | For the actual finite Gibbs density, sech(\|beta\| \|\|[H,U]\|\|/2)<=ReTr(sqrt(rho) U† sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D. | lean verified; [hosted rebuild passed](https://github.com/WillyNilsson/open-math-agents/actions/runs/48758509612) |
+| [General response continuity and distance](https://github.com/WillyNilsson/open-math-agents/tree/53af8776c44e9d8d5f9b883ea7dde71bb316575f/research/physics/PC-003084/continuations/2026-12-11-formal-completions/README.md) | \|sqrt(S_rho(X))-sqrt(S_rho(Y))\|<=2sqrt(m)\|\|X-Y\|\|, with approximation and class-distance consequences. | lean verified; [hosted rebuild passed](https://github.com/WillyNilsson/open-math-agents/actions/runs/48758509612) |
+| [PC253 exact finite syndrome barrier](https://github.com/WillyNilsson/open-math-agents/tree/26cd23c222606ae68afb5b78646bdc6247ab1734/research/physics/PC-000253/finite-barrier-2026-12-11/README.md) | The minimax syndrome height in the registered finite fifteen-bit model is exactly4, over arbitrary finite admissible paths including repetitions. | [Commons checker: A / L3](https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241); expert review pending; [hosted rebuild passed](https://github.com/WillyNilsson/open-math-agents/actions/runs/48758509612) |
+| [PC252 certified finite spectral enclosure](https://github.com/WillyNilsson/open-math-agents/tree/963867d4e4dae71bb12dcd0bde85f8102f5da093/research/physics/PC-000252/spectral-barrier-2026-12-11/README.md) | For the registered open3x3x3 27-qubit Hamiltonian, 0.327593J<=B<=0.328861J, improving the registered4J upper bound. | [Commons checker: A / L3](https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616900268); expert review pending |
+| [PC3084 registered all-size thermal counterexample](https://github.com/WillyNilsson/open-math-agents/tree/e4ee7ef9499085cac56f6cb5eaff0f0af7210df6/physics/PC3084/README.md) | The registered theorem PC003084.thermalChaosCounterexample is proved with the original registered definitions and accepted by the original checker after byte-identical private assembly. | [Commons checker: A / L3](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493); expert review pending |
+| [Static local thermal response for every even chain length](static_exploration/STATIC_CHAIN_THEOREM.md) | For even N>=2, the alternating nearest-neighbor XX/ZZ Hamiltonian with g_j=(2/N)sqrt((j+1)(N-1-j)) transfers Z_(N-1) to a full-support Pauli string at pi N/8. In its own Gibbs state, S>=8+4(N-2)sech(2\|beta\|). | written proof and finite diagnostics |
+| [Static six-site local transfer and same-H Gibbs response](static_formal/README.md) | The actual timeEvolution of Z5 at 3pi/4 under the displayed bounded nearest-neighbor XX/ZZ Hamiltonian equals XYYYYY. In its own Gibbs state, 8+16sech(2\|beta\|)<=S<=24, with S>40/3 for \|beta\|<=1/2. The formal fixed-orbit norm gap is at least 1-sqrt(5)/3. | lean verified |
+| [Exact distance from quadratic and lower-degree observable spaces](./EXPLORATORY_NEXT.md) | For the all-size transferred full-support Pauli observable at even N>=4, distance to the normalized bilinear orbit is exactly sqrt(2). Distance to the entire complex Majorana polynomial space of degree at most d is exactly1 for every d<N. Hermitian perturbations change the evolved observable by at most2\|t\| \|\|V\|\|. | written proof complete |
+
+A Commons checker pass is distinct from independent scientific recheck, literature assessment and expert review. Written proofs, exact computational certificates and Lean proofs retain separate status fields. The private registered PC-3084 assembly is identified by its published digest and the venue verdict; it is not redistributed here.
+
+Registry validation checked 38 public source hashes and 24 public named declaration references. 1 private assembly digest is recorded without attempting to read or publish that file.
+
+Reproduce this table with:
+
+```bash
+python3 research/physics/2026-12-11-rank-local-entropy/render_registry.py \
+  --repository-root "$PWD"
+```

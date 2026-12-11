@@ -11,6 +11,9 @@ on:
       - research/physics/PC-003084/**/verify*.py
       - research/physics/PC-000253/**.lean
       - research/physics/PC-000253/**/verify*.py
+      - research/physics/2026-12-11-rank-local-entropy/**/*.lean
+      - research/physics/2026-12-11-rank-local-entropy/**/*.py
+      - research/physics/2026-12-11-rank-local-entropy/**/source_manifest.json
   workflow_dispatch:
 
 permissions:

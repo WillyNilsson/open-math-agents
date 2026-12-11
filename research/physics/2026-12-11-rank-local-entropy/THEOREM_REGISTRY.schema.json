@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "THEOREM_REGISTRY.schema.json",
+  "title": "Static physics theorem registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "observed_on",
+    "packages",
+    "results",
+    "status_definitions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "observed_on": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "sources",
+          "verification"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "sha256",
+                "kind"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "kind": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "verification": {
+            "type": "object",
+            "required": [
+              "local",
+              "hosted"
+            ]
+          }
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "package",
+          "statement",
+          "assumptions",
+          "lean_declarations",
+          "unproved_parent_questions",
+          "external_verification"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "package": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "assumptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "lean_declarations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "package",
+                "module",
+                "name"
+              ],
+              "properties": {
+                "package": {
+                  "type": "string"
+                },
+                "module": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "unproved_parent_questions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "external_verification": {
+            "type": "object",
+            "required": [
+              "status",
+              "expert_review",
+              "novelty_review"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

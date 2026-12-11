@@ -5,10 +5,13 @@ checks out Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679`, download
 that revision's public library cache, and rebuilds the public project sources.
 Project proof outputs are removed before each component is compiled.
 
-The initial inventory covers the 26 earlier prerequisite modules, the three
+The prerequisite inventory covers the 26 earlier prerequisite modules, the three
 interacting-witness/response-continuity modules, the two scalar and five matrix
 thermal modules, and the two PC-253 finite-barrier modules. The bundled copy of
 the previously published trace inequality is also hash checked and rebuilt.
+The continuation adds the arbitrary-degree Majorana rank bound, the local
+driven witness, the finite spectral-counting/entropy equivalence, and the
+static six-site transfer with its same-Hamiltonian Gibbs response.
 Component runners audit every named declaration with `#print axioms`; only
 `propext`, `Classical.choice`, and `Quot.sound` are accepted.
 

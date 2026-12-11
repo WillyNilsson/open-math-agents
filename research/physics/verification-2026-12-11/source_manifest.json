@@ -3,6 +3,118 @@
   "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
   "files": [
     {
+      "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/CountingConverse.lean",
+      "sha256": "9b85243c147f81a1535d1f1014c2dc70946dcbf529c1f3ffe3ff6a7cbdabb227"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/FiniteSpectrum.lean",
+      "sha256": "61b5a768a9611b66461193bbe654c6e736c62ebceadac251352f3724cd9c9dbd"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/RenyiCounting.lean",
+      "sha256": "5961ae9afd3390cdfcff6088a1464e4a2544b4a1b70b965683e5f2a33d2f8dd5"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/SpectralCounting.lean",
+      "sha256": "ddbeee7c4affb7e458c611ec39b32e4b3718a5e4e4ae6156f88c633c1d621c52"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/source_manifest.json",
+      "sha256": "d16ebd6486ee9a3fa5334375ff55750dbc683b13b2ce5d3531391269625596da"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/verify_entropy.py",
+      "sha256": "4d765f68d407c785a6b6457528b6eba17240064605df09a80483db98e72c5396"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/LocalPauliAlgebra.lean",
+      "sha256": "b85384ebc22b27fba4b118a9a5068a3c6dc1fbb27a9b08e9fb9c01787fe8007c"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/LocalPropagator.lean",
+      "sha256": "865c4d127f7465c009663d76202a990e9f1d680910de8917ef74b73dc1e3eee3"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/LocalProtocol.lean",
+      "sha256": "9e97a152a4ae8a1bd8725f108f8a9f8afdc5a4fad637e91255db119346405651"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/LocalSeparation.lean",
+      "sha256": "e26c043b757feb39413e0b9883020260bcdde84494057fbbccdc831a6a77faf1"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/LocalSharpGap.lean",
+      "sha256": "a764dc375afb8daae632e847e56262d5042f93b831d14dbd30ce8c1d9f50bb9e"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/LocalThermal.lean",
+      "sha256": "63c5967bd1467f9bb4b94150a5dc277c7927c1e3fa86875fe03bd7ecb83053cb"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/source_manifest.json",
+      "sha256": "7cf7b0f25afe1a59d6af64f6f5a4589ed11146c0d70558a9fd68757dc03e3be9"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/local_witness/verify_local_witness.py",
+      "sha256": "6e16f29921981e3ad3fb7f099895c0e3d4b87c3ee384b3c6939b55cda2d9f6e3"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/ParityRankCorollaries.lean",
+      "sha256": "97428a3434926e6ce682bec2e4dd48389b18615c73a91d595f3ce8eae394beef"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/RankReflection.lean",
+      "sha256": "a3020732cec8859f85d690b64593840b768539fe87b14e14551403d6dfe2706a"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/RealMajoranaGeometry.lean",
+      "sha256": "0aa7ee00e8a83b6cba5411141b7a05049e671b624d78abdb1343049c55994e00"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/SharpRankBudget.lean",
+      "sha256": "23c6394d9403b5eeb030ff13e3ace9b079e8fac9a73328f7ef3407da2ac1fe90"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/source_manifest.json",
+      "sha256": "d3f969a5c0f29e331a67930a7a8217eb682cd88f0c2684e7a995a331b4f0a725"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/verify_sharp_rank.py",
+      "sha256": "150d7dde4cd31bb0d13ebbdf7ae3379e860ddc15f882efd6a0df001a78c897c6"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/SpinFiveTransfer.lean",
+      "sha256": "5249fbb761b70a718f84e10affe93a4980b9469ff51039325c98f41d9d975121"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/StaticClosure.lean",
+      "sha256": "192912939348fae80c35fc0f0aaf117e1c530748ef7713b905377e392b3b1176"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/StaticEvolution.lean",
+      "sha256": "52b15cf95b50e45facfba7298bbd7602f9c9a6fdad0d6681e67302dcad71e568"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/StaticMain.lean",
+      "sha256": "caa48d0b597062ec473cff100bd959dd655cd409d8368ad364e6b45edc76400f"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/StaticProperties.lean",
+      "sha256": "5bccafcc4a3c5f4d598f65a873ced2f469965c1ce7b7adf97b73836811dd3235"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/StaticThermal.lean",
+      "sha256": "62e8743b2eaf5de898d06513ad2df1c803490d1f15225e47240c6aaf46e81f4d"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/source_manifest.json",
+      "sha256": "dadce327d0af55142daf161cd2e37be3cc583fa494af10534da896c420c33a79"
+    },
+    {
+      "path": "research/physics/2026-12-11-rank-local-entropy/static_formal/verify_static_witness.py",
+      "sha256": "8ff36d28f5c13d62b16559654d417991b1f2cf39ccbafeebdbbf9345909c348d"
+    },
+    {
       "path": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/CutBound.lean",
       "sha256": "7d9448fca3ffae401b6a1a40f218e0a73e3b20ec4a82bf4a3353f29299078bd3"
     },

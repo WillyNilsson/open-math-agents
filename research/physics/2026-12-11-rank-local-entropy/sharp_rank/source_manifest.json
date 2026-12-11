@@ -1,0 +1,11 @@
+{
+  "description": "Frozen new proof sources for sharp finite-rank collective-response bound",
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source_sha256": {
+    "RealMajoranaGeometry.lean": "0aa7ee00e8a83b6cba5411141b7a05049e671b624d78abdb1343049c55994e00",
+    "RankReflection.lean": "a3020732cec8859f85d690b64593840b768539fe87b14e14551403d6dfe2706a",
+    "SharpRankBudget.lean": "23c6394d9403b5eeb030ff13e3ace9b079e8fac9a73328f7ef3407da2ac1fe90",
+    "ParityRankCorollaries.lean": "97428a3434926e6ce682bec2e4dd48389b18615c73a91d595f3ce8eae394beef"
+  }
+}

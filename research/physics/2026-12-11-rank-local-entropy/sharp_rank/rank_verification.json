@@ -1,0 +1,1030 @@
+{
+  "passed": true,
+  "threads": 1,
+  "source_modules": [
+    "RealMajoranaGeometry",
+    "RankReflection",
+    "SharpRankBudget",
+    "ParityRankCorollaries"
+  ],
+  "runner_sha256": "150d7dde4cd31bb0d13ebbdf7ae3379e860ddc15f882efd6a0df001a78c897c6",
+  "runs": [
+    {
+      "module": "RealMajoranaGeometry",
+      "exit_code": 0,
+      "seconds": 5.285,
+      "source_sha256": "0aa7ee00e8a83b6cba5411141b7a05049e671b624d78abdb1343049c55994e00",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "1b5f9da15ccccd9e27eb53b33b097b2f806d6048095f13edf0cf082c40a7ae7d"
+    },
+    {
+      "module": "RankReflection",
+      "exit_code": 0,
+      "seconds": 2.878,
+      "source_sha256": "a3020732cec8859f85d690b64593840b768539fe87b14e14551403d6dfe2706a",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "e52e4e1a1fc30e24a6c155c857b5ad0f0ba36cb9b0180944c0b74d5abb37855b"
+    },
+    {
+      "module": "SharpRankBudget",
+      "exit_code": 0,
+      "seconds": 4.486,
+      "source_sha256": "23c6394d9403b5eeb030ff13e3ace9b079e8fac9a73328f7ef3407da2ac1fe90",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "49cb2ad3cecd56eefdcbd625972c492a8a30aeacb999480ceb97b074eb8de48d"
+    },
+    {
+      "module": "ParityRankCorollaries",
+      "exit_code": 0,
+      "seconds": 2.98,
+      "source_sha256": "97428a3434926e6ce682bec2e4dd48389b18615c73a91d595f3ce8eae394beef",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0,
+      "olean_sha256": "413cb7d1bc2e047a9337b06a1c6ccc20899ab1da8c036b8f6a9ea70dc6f26542"
+    },
+    {
+      "module": "RankAxiomAudit",
+      "exit_code": 0,
+      "seconds": 2.988,
+      "source_sha256": "a3afc4cdf53131b148e689f5c960bae20c0919dfcae0dc88219c8fc5577efa33",
+      "log_sha256": "c448ceb94ee7fc5ec900cb3dfbbb91c27d688ad5d662897f668d47a5305d9ec7",
+      "warnings": 0,
+      "olean_sha256": "732d6a3b37afdcdbf98bb52fd5e338568207f410b9bd84eaf69071b0cdf931d8"
+    }
+  ],
+  "source_manifest_sha256": "d3f969a5c0f29e331a67930a7a8217eb682cd88f0c2684e7a995a331b4f0a725",
+  "source_sha256": {
+    "RealMajoranaGeometry.lean": "0aa7ee00e8a83b6cba5411141b7a05049e671b624d78abdb1343049c55994e00",
+    "RankReflection.lean": "a3020732cec8859f85d690b64593840b768539fe87b14e14551403d6dfe2706a",
+    "SharpRankBudget.lean": "23c6394d9403b5eeb030ff13e3ace9b079e8fac9a73328f7ef3407da2ac1fe90",
+    "ParityRankCorollaries.lean": "97428a3434926e6ce682bec2e4dd48389b18615c73a91d595f3ce8eae394beef"
+  },
+  "declaration_inventory": {
+    "RealMajoranaGeometry": [
+      {
+        "name": "PC3084.SharpRank.Coord",
+        "kind": "abbrev",
+        "line": 10
+      },
+      {
+        "name": "PC3084.SharpRank.Vec",
+        "kind": "abbrev",
+        "line": 11
+      },
+      {
+        "name": "PC3084.SharpRank.dot",
+        "kind": "def",
+        "line": 13
+      },
+      {
+        "name": "PC3084.SharpRank.gamma",
+        "kind": "def",
+        "line": 15
+      },
+      {
+        "name": "PC3084.SharpRank.dot_comm",
+        "kind": "lemma",
+        "line": 18
+      },
+      {
+        "name": "PC3084.SharpRank.dot_add_left",
+        "kind": "lemma",
+        "line": 20
+      },
+      {
+        "name": "PC3084.SharpRank.dot_add_right",
+        "kind": "lemma",
+        "line": 22
+      },
+      {
+        "name": "PC3084.SharpRank.dot_sub_left",
+        "kind": "lemma",
+        "line": 24
+      },
+      {
+        "name": "PC3084.SharpRank.dot_sub_right",
+        "kind": "lemma",
+        "line": 26
+      },
+      {
+        "name": "PC3084.SharpRank.dot_smul_left",
+        "kind": "lemma",
+        "line": 28
+      },
+      {
+        "name": "PC3084.SharpRank.dot_smul_right",
+        "kind": "lemma",
+        "line": 30
+      },
+      {
+        "name": "PC3084.SharpRank.dot_self_nonneg",
+        "kind": "lemma",
+        "line": 32
+      },
+      {
+        "name": "PC3084.SharpRank.dot_self_eq_sum_sq",
+        "kind": "lemma",
+        "line": 34
+      },
+      {
+        "name": "PC3084.SharpRank.dot_sum_left",
+        "kind": "lemma",
+        "line": 36
+      },
+      {
+        "name": "PC3084.SharpRank.dot_sum_right",
+        "kind": "lemma",
+        "line": 40
+      },
+      {
+        "name": "PC3084.SharpRank.encode_add",
+        "kind": "lemma",
+        "line": 45
+      },
+      {
+        "name": "PC3084.SharpRank.encode_smul",
+        "kind": "lemma",
+        "line": 50
+      },
+      {
+        "name": "PC3084.SharpRank.linearAnnihilator_add",
+        "kind": "lemma",
+        "line": 55
+      },
+      {
+        "name": "PC3084.SharpRank.linearAnnihilator_smul",
+        "kind": "lemma",
+        "line": 58
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_add",
+        "kind": "lemma",
+        "line": 61
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_smul",
+        "kind": "lemma",
+        "line": 64
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_zero",
+        "kind": "lemma",
+        "line": 71
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_neg",
+        "kind": "lemma",
+        "line": 73
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_sub",
+        "kind": "lemma",
+        "line": 75
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_sum",
+        "kind": "lemma",
+        "line": 77
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_isHermitian",
+        "kind": "lemma",
+        "line": 84
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_car",
+        "kind": "lemma",
+        "line": 86
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_sq",
+        "kind": "lemma",
+        "line": 91
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_norm_sq",
+        "kind": "lemma",
+        "line": 98
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_norm_one",
+        "kind": "lemma",
+        "line": 105
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_sq_one",
+        "kind": "lemma",
+        "line": 109
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_anticommute",
+        "kind": "lemma",
+        "line": 111
+      },
+      {
+        "name": "PC3084.SharpRank.proj",
+        "kind": "def",
+        "line": 118
+      },
+      {
+        "name": "PC3084.SharpRank.Orthonormal",
+        "kind": "def",
+        "line": 121
+      },
+      {
+        "name": "PC3084.SharpRank.orthonormal_self",
+        "kind": "lemma",
+        "line": 124
+      },
+      {
+        "name": "PC3084.SharpRank.dot_proj_right",
+        "kind": "lemma",
+        "line": 126
+      },
+      {
+        "name": "PC3084.SharpRank.dot_proj_left",
+        "kind": "lemma",
+        "line": 129
+      },
+      {
+        "name": "PC3084.SharpRank.proj_selfAdjoint",
+        "kind": "lemma",
+        "line": 132
+      },
+      {
+        "name": "PC3084.SharpRank.dot_family_proj",
+        "kind": "lemma",
+        "line": 138
+      },
+      {
+        "name": "PC3084.SharpRank.proj_idempotent",
+        "kind": "lemma",
+        "line": 143
+      },
+      {
+        "name": "PC3084.SharpRank.proj_add",
+        "kind": "lemma",
+        "line": 147
+      },
+      {
+        "name": "PC3084.SharpRank.proj_smul",
+        "kind": "lemma",
+        "line": 150
+      },
+      {
+        "name": "PC3084.SharpRank.proj_cross_orthogonal",
+        "kind": "lemma",
+        "line": 153
+      },
+      {
+        "name": "PC3084.SharpRank.proj_pythagoras",
+        "kind": "lemma",
+        "line": 158
+      },
+      {
+        "name": "PC3084.SharpRank.proj_norm_sq",
+        "kind": "lemma",
+        "line": 164
+      },
+      {
+        "name": "PC3084.SharpRank.dot_basis_right",
+        "kind": "lemma",
+        "line": 169
+      },
+      {
+        "name": "PC3084.SharpRank.dot_basis_self",
+        "kind": "lemma",
+        "line": 172
+      }
+    ],
+    "RankReflection": [
+      {
+        "name": "PC3084.SharpRank.product",
+        "kind": "def",
+        "line": 11
+      },
+      {
+        "name": "PC3084.SharpRank.product_zero",
+        "kind": "lemma",
+        "line": 14
+      },
+      {
+        "name": "PC3084.SharpRank.product_succ",
+        "kind": "lemma",
+        "line": 15
+      },
+      {
+        "name": "PC3084.SharpRank.orthonormal_tail",
+        "kind": "lemma",
+        "line": 17
+      },
+      {
+        "name": "PC3084.SharpRank.orthonormal_head_tail",
+        "kind": "lemma",
+        "line": 21
+      },
+      {
+        "name": "PC3084.SharpRank.product_norm_le",
+        "kind": "lemma",
+        "line": 24
+      },
+      {
+        "name": "PC3084.SharpRank.product_mul_star",
+        "kind": "lemma",
+        "line": 30
+      },
+      {
+        "name": "PC3084.SharpRank.product_star_mul",
+        "kind": "lemma",
+        "line": 41
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_reflection",
+        "kind": "lemma",
+        "line": 45
+      },
+      {
+        "name": "PC3084.SharpRank.proj_succ",
+        "kind": "lemma",
+        "line": 55
+      },
+      {
+        "name": "PC3084.SharpRank.dot_head_tail_proj",
+        "kind": "lemma",
+        "line": 58
+      },
+      {
+        "name": "PC3084.SharpRank.reflection_step",
+        "kind": "lemma",
+        "line": 62
+      },
+      {
+        "name": "PC3084.SharpRank.product_conjugates_field",
+        "kind": "theorem",
+        "line": 71
+      },
+      {
+        "name": "PC3084.SharpRank.product_conjugates_bilinear",
+        "kind": "lemma",
+        "line": 93
+      }
+    ],
+    "SharpRankBudget": [
+      {
+        "name": "PC3084.SharpRank.gamma_split",
+        "kind": "lemma",
+        "line": 10
+      },
+      {
+        "name": "PC3084.SharpRank.gamma_reflected_split",
+        "kind": "lemma",
+        "line": 15
+      },
+      {
+        "name": "PC3084.SharpRank.bilinear_conjugation_difference",
+        "kind": "theorem",
+        "line": 22
+      },
+      {
+        "name": "PC3084.SharpRank.comm_norm_le_conjugation_difference",
+        "kind": "lemma",
+        "line": 42
+      },
+      {
+        "name": "PC3084.SharpRank.bilinear_comm_norm_bound",
+        "kind": "theorem",
+        "line": 56
+      },
+      {
+        "name": "PC3084.SharpRank.pairWeight",
+        "kind": "def",
+        "line": 74
+      },
+      {
+        "name": "PC3084.SharpRank.pairWeight_nonneg",
+        "kind": "lemma",
+        "line": 78
+      },
+      {
+        "name": "PC3084.SharpRank.pairWeight_le_two",
+        "kind": "lemma",
+        "line": 81
+      },
+      {
+        "name": "PC3084.SharpRank.density_comm_sq_le_pairWeight",
+        "kind": "theorem",
+        "line": 91
+      },
+      {
+        "name": "PC3084.SharpRank.pairWeight_sum",
+        "kind": "lemma",
+        "line": 131
+      },
+      {
+        "name": "PC3084.SharpRank.collective_norm_rank_bound",
+        "kind": "theorem",
+        "line": 143
+      },
+      {
+        "name": "PC3084.SharpRank.all_state_rank_bound",
+        "kind": "theorem",
+        "line": 173
+      }
+    ],
+    "ParityRankCorollaries": [
+      {
+        "name": "PC3084.SharpRank.product_field_sign",
+        "kind": "lemma",
+        "line": 10
+      },
+      {
+        "name": "PC3084.SharpRank.parityPhase",
+        "kind": "def",
+        "line": 30
+      },
+      {
+        "name": "PC3084.SharpRank.paritySource",
+        "kind": "def",
+        "line": 34
+      },
+      {
+        "name": "PC3084.SharpRank.parityPhase_norm",
+        "kind": "lemma",
+        "line": 37
+      },
+      {
+        "name": "PC3084.SharpRank.paritySource_zero",
+        "kind": "lemma",
+        "line": 41
+      },
+      {
+        "name": "PC3084.SharpRank.paritySource_succ",
+        "kind": "lemma",
+        "line": 43
+      },
+      {
+        "name": "PC3084.SharpRank.paritySource_field_sign",
+        "kind": "lemma",
+        "line": 48
+      },
+      {
+        "name": "PC3084.SharpRank.paritySource_isHermitian",
+        "kind": "theorem",
+        "line": 56
+      },
+      {
+        "name": "PC3084.SharpRank.paritySource_mul_star",
+        "kind": "lemma",
+        "line": 73
+      },
+      {
+        "name": "PC3084.SharpRank.paritySource_sq",
+        "kind": "theorem",
+        "line": 80
+      },
+      {
+        "name": "PC3084.SharpRank.phased_product_comm_norm",
+        "kind": "lemma",
+        "line": 84
+      },
+      {
+        "name": "PC3084.SharpRank.phased_collective_norm_rank_bound",
+        "kind": "theorem",
+        "line": 88
+      },
+      {
+        "name": "PC3084.SharpRank.phased_all_state_rank_bound",
+        "kind": "theorem",
+        "line": 95
+      },
+      {
+        "name": "PC3084.SharpRank.parity_observable_and_rank_bound",
+        "kind": "theorem",
+        "line": 107
+      },
+      {
+        "name": "PC3084.SharpRank.even_parity_all_state_bound",
+        "kind": "theorem",
+        "line": 116
+      },
+      {
+        "name": "PC3084.SharpRank.orthogonal_rows_family",
+        "kind": "lemma",
+        "line": 126
+      },
+      {
+        "name": "PC3084.SharpRank.orthogonal_parity_all_state_bound",
+        "kind": "theorem",
+        "line": 135
+      },
+      {
+        "name": "PC3084.SharpRank.rotated_bilinear_all_state_bound",
+        "kind": "theorem",
+        "line": 145
+      }
+    ]
+  },
+  "declaration_count": 91,
+  "source_token_scan_passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "prerequisite_oleans": {
+    "AssemblyBridge.olean": "e7f743c616bd351767716e6223dcb6235652c55a7f9a79a2545ead116606ed12",
+    "ChainPadding.olean": "85b5d1df5d16baea6eb0ae15c4730e91c72e037a93e3ae46b240065d48a91a3f",
+    "CollectiveDensity.olean": "2bd19d13efac2bb3858c9ded06d798ffb99bc0031260031db0125261db3278c2",
+    "DensityCAR.olean": "83d8ff3bf789bf044945bda84221af99ac5dda67e2f7858909466a24609b26d0",
+    "DensityDynamics.olean": "277c4827c558305117ebb2cc4b754cf8c7a1a552443477fd0abc50ac79eaf17a",
+    "EngineeredChain.olean": "aeef6e8659feab2b1986a53e7afa08167d7b3e034a63654149233f84aead60c0",
+    "ExplicitWindow.olean": "a8e59a50d8fbcec5144b848645849b4140db88151c028fba95963920f1b38dda",
+    "FiniteDegreeBound.olean": "32a4df4d35ada86317b4a0816c03d4a0c772d071c50cc8a74e9532dd501d8a43",
+    "FullChainWindow.olean": "c5db2554f53436bf0e76c49149eb8351018c4833ecd7bca951a8a570c0e1e483",
+    "GrowthWindow.olean": "c971b5a476d6fb092ec7b276807e2d86d1d5dfe3e032b4ca42e7ff9f23a88dd6",
+    "MajoranaAlgebra.olean": "9a7f64f800757e7426d935f6ddc3996fa955e2566dafaa9abb1e64686343d634",
+    "MatrixCore.olean": "99c5e30a89e4fd11c8e5c6258dead5074f726fd00a10dd127b86afeb032266bb",
+    "OneParticleTransfer.olean": "7d09ee3f67a98d8805adccea25a43e4216f7cc88a22c293561872f73071120d8",
+    "OrthogonalSource.olean": "2ddc10b98afb9433fbfc9fea3127d177b715920275db12a81603d4ab444e3158",
+    "ParityGibbs.olean": "4a577109ebc5f76e0d917b37cfe54c87fc7c3316e438c4f076a32e75f0f26b3e",
+    "PrerequisiteAxiomAudit.olean": "7fd8428f0ae92d21dbe16d02c0062cc9fd909601faae9e08ec8accc4c4c5e3b2",
+    "QuadratureStrengthening.olean": "8a0feab35708e03aa815e07566c262ef476670ed8cda7bcca3a2bc5d2e329808",
+    "QubitConfiguration.olean": "13f649bf74477caa7ca9dc7d98ceda5041c5c11525d43051ce5f4636a1e988d1",
+    "ReindexGibbs.olean": "b68d9b2c644da51bbef4c0845799358f2ae5b8a2b279fb325e4f9ab9934c257f",
+    "ScalarWindow.olean": "6453ead2b17fa6cd2b5bf004e910ee70d22d50cbcb893403e638144118061099",
+    "SpinDynamics.olean": "8dbdc416f6abe0db46d0d158994218f9154131708ef116fcdd2fdc17e36329c3",
+    "SpinNorms.olean": "55f71d3dc2f6e8e09d6136c6fd7fcbafb0807455fc27ddd578f57dd7198f312d",
+    "SpinTransfer.olean": "ee2340ecb555fcce7ef67f1f1fbfc4c8cb989f80b3fe0569287c403e6c5c5ee3",
+    "StaticQuadraticDynamics.olean": "693efa02b1cc94f9d3ecff26bfc5ddf6b489662d9760eb4c691107c24a7f3d55",
+    "TraceBound.olean": "d61fcb9c7e2c041ee1b1e35c3530644e58343be6423187a4289bcc419a8c1ef0",
+    "TransferWindow.olean": "5b3db01ab970350b9f41885a453bc22cf4c19ececcfb1fb1d6d2e1ec919cf916",
+    "WeightedTransferODE.olean": "372dcc77025a8964d0b62c5def12ab89b8fe75d76e8025a1e086e22444ca3340"
+  },
+  "audit_source_sha256": "a3afc4cdf53131b148e689f5c960bae20c0919dfcae0dc88219c8fc5577efa33",
+  "axiom_audit": {
+    "requested": 91,
+    "audited": 91,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "PC3084.SharpRank.Vec": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_add_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_add_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_sub_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_sub_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_smul_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_smul_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_self_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_self_eq_sum_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_sum_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_sum_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.encode_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.encode_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.linearAnnihilator_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.linearAnnihilator_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_neg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_sub": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_norm_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_sq_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_anticommute": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.Orthonormal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.orthonormal_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_proj_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_proj_left": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_selfAdjoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_family_proj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_idempotent": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_smul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_cross_orthogonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_pythagoras": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_basis_right": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_basis_self": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.orthonormal_tail": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.orthonormal_head_tail": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_mul_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_star_mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_reflection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.proj_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.dot_head_tail_proj": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.reflection_step": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_conjugates_field": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_conjugates_bilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_split": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.gamma_reflected_split": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.bilinear_conjugation_difference": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.comm_norm_le_conjugation_difference": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.bilinear_comm_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.pairWeight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.pairWeight_nonneg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.pairWeight_le_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.density_comm_sq_le_pairWeight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.pairWeight_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.collective_norm_rank_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.all_state_rank_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.product_field_sign": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.parityPhase": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.paritySource": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.parityPhase_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.paritySource_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.paritySource_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.paritySource_field_sign": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.paritySource_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.paritySource_mul_star": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.paritySource_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.phased_product_comm_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.phased_collective_norm_rank_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.phased_all_state_rank_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.parity_observable_and_rank_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.even_parity_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.orthogonal_rows_family": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.orthogonal_parity_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.rotated_bilinear_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.SharpRank.Coord": []
+    },
+    "forbidden_dependencies": {},
+    "missing": [],
+    "unexpected": [],
+    "source_drift": []
+  }
+}

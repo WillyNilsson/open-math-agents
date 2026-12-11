@@ -1,0 +1,915 @@
+{
+  "$schema": "THEOREM_REGISTRY.schema.json",
+  "schema_version": 1,
+  "observed_on": "2026-12-11",
+  "record_kind": "Verified theorem and submission registry",
+  "integration_note": "Public source paths are relative to the repository. New package source hashes identify this snapshot; PUBLICATION.json records the final immutable publication and hosted run.",
+  "status_definitions": {
+    "local_verification": "A source/certificate check run by the project in its local environment.",
+    "hosted_verification": "A public GitHub Actions rebuild of exact source snapshots. This is separate from Commons checking.",
+    "external_checker": "The original registered Commons checker run by the venue.",
+    "expert_review": "Human scientific review, independent recheck and literature assessment, not inferred from checker success."
+  },
+  "toolchain": {
+    "lean": "4.35.0",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "packages": [
+    {
+      "id": "rank_degree",
+      "repository_directory": "research/physics/2026-12-11-rank-local-entropy/sharp_rank",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "RealMajoranaGeometry.lean",
+          "sha256": "0aa7ee00e8a83b6cba5411141b7a05049e671b624d78abdb1343049c55994e00",
+          "kind": "lean_source"
+        },
+        {
+          "path": "RankReflection.lean",
+          "sha256": "a3020732cec8859f85d690b64593840b768539fe87b14e14551403d6dfe2706a",
+          "kind": "lean_source"
+        },
+        {
+          "path": "SharpRankBudget.lean",
+          "sha256": "23c6394d9403b5eeb030ff13e3ace9b079e8fac9a73328f7ef3407da2ac1fe90",
+          "kind": "lean_source"
+        },
+        {
+          "path": "ParityRankCorollaries.lean",
+          "sha256": "97428a3434926e6ce682bec2e4dd48389b18615c73a91d595f3ce8eae394beef",
+          "kind": "lean_source"
+        }
+      ],
+      "audit_named_declarations": 91,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "rank_verification.json",
+          "receipt_sha256": "041b3d1bfbf618891eaf45f08129785f795a789535463aea1ef441ecfffa763a",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "d3f969a5c0f29e331a67930a7a8217eb682cd88f0c2684e7a995a331b4f0a725",
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "not_run_for_this_snapshot",
+          "note": "The reviewed ef7895 workflow predates these new modules; root must replace this only after a new successful run."
+        }
+      }
+    },
+    {
+      "id": "local_protocol",
+      "repository_directory": "research/physics/2026-12-11-rank-local-entropy/local_witness",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "LocalPauliAlgebra.lean",
+          "sha256": "b85384ebc22b27fba4b118a9a5068a3c6dc1fbb27a9b08e9fb9c01787fe8007c",
+          "kind": "lean_source"
+        },
+        {
+          "path": "LocalProtocol.lean",
+          "sha256": "9e97a152a4ae8a1bd8725f108f8a9f8afdc5a4fad637e91255db119346405651",
+          "kind": "lean_source"
+        },
+        {
+          "path": "LocalSeparation.lean",
+          "sha256": "e26c043b757feb39413e0b9883020260bcdde84494057fbbccdc831a6a77faf1",
+          "kind": "lean_source"
+        },
+        {
+          "path": "LocalPropagator.lean",
+          "sha256": "865c4d127f7465c009663d76202a990e9f1d680910de8917ef74b73dc1e3eee3",
+          "kind": "lean_source"
+        },
+        {
+          "path": "LocalThermal.lean",
+          "sha256": "63c5967bd1467f9bb4b94150a5dc277c7927c1e3fa86875fe03bd7ecb83053cb",
+          "kind": "lean_source"
+        },
+        {
+          "path": "LocalSharpGap.lean",
+          "sha256": "a764dc375afb8daae632e847e56262d5042f93b831d14dbd30ce8c1d9f50bb9e",
+          "kind": "lean_source"
+        }
+      ],
+      "audit_named_declarations": 77,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "local_verification.json",
+          "receipt_sha256": "b248556143782bdb9af0841ca804a713c10db925a788170966b78cdaab602a68",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "7cf7b0f25afe1a59d6af64f6f5a4589ed11146c0d70558a9fd68757dc03e3be9",
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "not_run_for_this_snapshot",
+          "note": "The reviewed ef7895 workflow predates these new modules; root must replace this only after a new successful run."
+        }
+      }
+    },
+    {
+      "id": "entropy_bridge",
+      "repository_directory": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "SpectralCounting.lean",
+          "sha256": "ddbeee7c4affb7e458c611ec39b32e4b3718a5e4e4ae6156f88c633c1d621c52",
+          "kind": "lean_source"
+        },
+        {
+          "path": "RenyiCounting.lean",
+          "sha256": "5961ae9afd3390cdfcff6088a1464e4a2544b4a1b70b965683e5f2a33d2f8dd5",
+          "kind": "lean_source"
+        },
+        {
+          "path": "FiniteSpectrum.lean",
+          "sha256": "61b5a768a9611b66461193bbe654c6e736c62ebceadac251352f3724cd9c9dbd",
+          "kind": "lean_source"
+        },
+        {
+          "path": "CountingConverse.lean",
+          "sha256": "9b85243c147f81a1535d1f1014c2dc70946dcbf529c1f3ffe3ff6a7cbdabb227",
+          "kind": "lean_source"
+        }
+      ],
+      "audit_named_declarations": 44,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "entropy_verification.json",
+          "receipt_sha256": "7a25abc91f25ef35808e65704fa3ee8242146906a46db9357c6d4b3cc25b85ba",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "d16ebd6486ee9a3fa5334375ff55750dbc683b13b2ce5d3531391269625596da",
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "not_run_for_this_snapshot",
+          "note": "The reviewed ef7895 workflow predates these new modules; root must replace this only after a new successful run."
+        }
+      }
+    },
+    {
+      "id": "previous_formal_extensions",
+      "repository_directory": "research/physics/PC-003084/continuations/2026-12-11-formal-completions",
+      "publication_commit": "53af8776c44e9d8d5f9b883ea7dde71bb316575f",
+      "sources": [
+        {
+          "path": "rank_formal/QuenchAlgebra.lean",
+          "sha256": "4d2ff476031d921fd8ce838e61c97b1b756e760e5de6f79c1f9875fbe36d0e38",
+          "kind": "lean_source"
+        },
+        {
+          "path": "rank_formal/InteractingWitness.lean",
+          "sha256": "aacb25d010461c8b6d22f91c8885893dbee736c4b6b32ca83d38f8f42dea1c20",
+          "kind": "lean_source"
+        },
+        {
+          "path": "rank_formal/ResponseStability.lean",
+          "sha256": "941b1eaa2695535e45e2742e23592c7bfbc65b3d756bd9ed39835422f52cb010",
+          "kind": "lean_source"
+        },
+        {
+          "path": "thermal_formal/ThermalScalar.lean",
+          "sha256": "c31056545ccf60a891a975945902a9da989464b29053a9dc88bfceee60eebecd",
+          "kind": "lean_source"
+        },
+        {
+          "path": "thermal_formal/ThermalGibbs.lean",
+          "sha256": "a45f7ac0c724c9fa1db90d066942bb0d93ce1da9d84b7a7a4dbd47a8590691db",
+          "kind": "lean_source"
+        },
+        {
+          "path": "thermal_matrix/DiagonalThermalMatrix.lean",
+          "sha256": "376d46c07ec1dc85034d550b080b2fdff9fb38ee81390384787a453e7eb38179",
+          "kind": "lean_source"
+        },
+        {
+          "path": "thermal_matrix/UnitaryThermalMatrix.lean",
+          "sha256": "2b559663f7abf7c6ffee6e3738ccebb6b982bf2bec370436f64e1baa04ad449c",
+          "kind": "lean_source"
+        },
+        {
+          "path": "thermal_matrix/GibbsMatrixBound.lean",
+          "sha256": "a19383ea305565f96ebb8d5d95616e2890b3899eb4fbc14b8a19a78ccace4a06",
+          "kind": "lean_source"
+        },
+        {
+          "path": "thermal_matrix/ThermalUnitaryBound.lean",
+          "sha256": "76543ffbcdb304874caa8441e6a92f1c0f576a28fbeb82a22f76b716cda204cd",
+          "kind": "lean_source"
+        },
+        {
+          "path": "thermal_matrix/ThermalMatrixSharpness.lean",
+          "sha256": "3cb14ec240f4117aee1f4b879060e2664dcd3131d6b1a3e354c53576738c66cb",
+          "kind": "lean_source"
+        }
+      ],
+      "audit_named_declarations": 200,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipts": [
+            "rank_formal/stability_verification.json",
+            "thermal_matrix/thermal_matrix_verification.json"
+          ],
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "passed",
+          "provider": "GitHub Actions",
+          "run_id": 48758509612,
+          "commit": "ef7895d98cfda1c65020d439c4b18611c3865979",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48758509612",
+          "stages": [
+            "response",
+            "thermal"
+          ],
+          "note": "Matrix audit also includes scalar/TraceBound dependencies; counts are not added as new declarations."
+        }
+      }
+    },
+    {
+      "id": "pc253_finite",
+      "repository_directory": "research/physics/PC-000253/finite-barrier-2026-12-11",
+      "publication_commit": "26cd23c222606ae68afb5b78646bdc6247ab1734",
+      "sources": [
+        {
+          "path": "lean/CutBound.lean",
+          "sha256": "7d9448fca3ffae401b6a1a40f218e0a73e3b20ec4a82bf4a3353f29299078bd3",
+          "kind": "lean_source"
+        },
+        {
+          "path": "lean/PC253Finite.lean",
+          "sha256": "265823fe92bf93aa0d6d2dabc751b4787c863bbd8c02f8710360d1ca224a4602",
+          "kind": "lean_source"
+        }
+      ],
+      "audit_named_declarations": 32,
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "lean/pc253_verification.json",
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "passed",
+          "provider": "GitHub Actions",
+          "run_id": 48758509612,
+          "commit": "ef7895d98cfda1c65020d439c4b18611c3865979",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48758509612",
+          "stages": [
+            "finite_barrier"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pc252_spectral",
+      "repository_directory": "research/physics/PC-000252/spectral-barrier-2026-12-11",
+      "publication_commit": "963867d4e4dae71bb12dcd0bde85f8102f5da093",
+      "sources": [
+        {
+          "path": "submission/certificate.json",
+          "kind": "certificate_metadata",
+          "sha256": "0a81a9e5cf1f537239c49767b545b408e713b176cce2dd18265d6a1129fdbd55"
+        },
+        {
+          "path": "submission/vectors.u32le",
+          "kind": "exact_integer_certificate",
+          "sha256": "0fdfe329d905f2ad9cc24c8dd7d6174a78e421ed11f7463f7f4217bf7c295cd9"
+        }
+      ],
+      "audit_named_declarations": 0,
+      "verification": {
+        "local": {
+          "status": "exact_checker_verified",
+          "receipt": "VERIFICATION.json",
+          "receipt_sha256": "b13ed752da759251c25675cd7dc6723fc3cba1632c511e8cdbda20a6ab0882a1",
+          "lean_formalized": false
+        },
+        "hosted": {
+          "status": "not_applicable",
+          "note": "Certificate materialization Actions run is not proof checking; external Commons check is tracked on the result."
+        }
+      }
+    },
+    {
+      "id": "pc3084_registered",
+      "repository_directory": "physics/PC3084",
+      "publication_commit": "e4ee7ef9499085cac56f6cb5eaff0f0af7210df6",
+      "sources": [
+        {
+          "path": "Solution.lean",
+          "kind": "private_generated_registered_target_assembly",
+          "sha256": "b8f7b863d0917b8917ba3ba0bcfc7a848d4a3f7264568ce3f11844145049c38a",
+          "bytes": 136086,
+          "publicly_redistributed": false
+        }
+      ],
+      "verification": {
+        "local": {
+          "status": "original_checker_verified",
+          "level": "A",
+          "milestone": "L3"
+        },
+        "hosted": {
+          "status": "not_applicable",
+          "note": "The registered-target assembly is checked by Commons externally, not by the public GitHub Actions source-subset rebuild."
+        }
+      }
+    },
+    {
+      "id": "static_even_family",
+      "repository_directory": "research/physics/2026-12-11-rank-local-entropy/static_exploration",
+      "publication_commit": null,
+      "sources": [
+        {
+          "path": "STATIC_CHAIN_THEOREM.md",
+          "sha256": "5f51cdd472815a99c87c7a020439ecab68e774dd2bd1dd3dddd20d1a6a195274",
+          "kind": "written_proof"
+        },
+        {
+          "path": "verify_static.py",
+          "sha256": "fe7182bba0eca2adb61c66f5ba81bbb87189949db4ebbdaebb6293ecf2f332f0",
+          "kind": "finite_diagnostic"
+        },
+        {
+          "path": "static_diagnostics.json",
+          "sha256": "0f9498c8a0f0e0f548c3a491288f3216892794ea2258573558df2f832bbe6f40",
+          "kind": "finite_diagnostic_receipt"
+        }
+      ],
+      "audit_named_declarations": 0,
+      "verification": {
+        "local": {
+          "status": "written_proof_and_finite_diagnostics",
+          "receipt": "static_diagnostics.json"
+        },
+        "hosted": {
+          "status": "not_run_for_this_snapshot"
+        }
+      }
+    },
+    {
+      "id": "static_six_site",
+      "repository_directory": "research/physics/2026-12-11-rank-local-entropy/static_formal",
+      "publication_commit": null,
+      "audit_named_declarations": 67,
+      "sources": [
+        {
+          "path": "SpinFiveTransfer.lean",
+          "sha256": "5249fbb761b70a718f84e10affe93a4980b9469ff51039325c98f41d9d975121",
+          "kind": "lean"
+        },
+        {
+          "path": "StaticClosure.lean",
+          "sha256": "192912939348fae80c35fc0f0aaf117e1c530748ef7713b905377e392b3b1176",
+          "kind": "lean"
+        },
+        {
+          "path": "StaticProperties.lean",
+          "sha256": "5bccafcc4a3c5f4d598f65a873ced2f469965c1ce7b7adf97b73836811dd3235",
+          "kind": "lean"
+        },
+        {
+          "path": "StaticEvolution.lean",
+          "sha256": "52b15cf95b50e45facfba7298bbd7602f9c9a6fdad0d6681e67302dcad71e568",
+          "kind": "lean"
+        },
+        {
+          "path": "StaticThermal.lean",
+          "sha256": "62e8743b2eaf5de898d06513ad2df1c803490d1f15225e47240c6aaf46e81f4d",
+          "kind": "lean"
+        },
+        {
+          "path": "StaticMain.lean",
+          "sha256": "caa48d0b597062ec473cff100bd959dd655cd409d8368ad364e6b45edc76400f",
+          "kind": "lean"
+        }
+      ],
+      "verification": {
+        "local": {
+          "status": "lean_verified",
+          "receipt": "static_verification.json",
+          "receipt_sha256": "cb47a74a6a7d5dd8edb973039218ef58c6a15f76feef8aadc95fcaec222eb019",
+          "manifest": "source_manifest.json",
+          "manifest_sha256": "dadce327d0af55142daf161cd2e37be3cc583fa494af10534da896c420c33a79",
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "hosted": {
+          "status": "not_run_for_this_snapshot"
+        }
+      }
+    },
+    {
+      "id": "observable_geometry",
+      "repository_directory": "research/physics/2026-12-11-rank-local-entropy",
+      "publication_commit": null,
+      "audit_named_declarations": 0,
+      "sources": [
+        {
+          "path": "EXPLORATORY_NEXT.md",
+          "sha256": "1a6a9c95c89e4e4c46ee511f08e177d94f633363db26075221fee1e9e932ac63",
+          "kind": "written_proof"
+        }
+      ],
+      "verification": {
+        "local": {
+          "status": "written_proof_complete",
+          "note": "Trace orthogonality and finite-dimensional Duhamel proof internally checked; no new Lean formalization."
+        },
+        "hosted": {
+          "status": "not_applicable"
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "rank-parity-response",
+      "title": "Finite-degree parity response bound",
+      "package": "rank_degree",
+      "result_status": "proved_within_stated_scope",
+      "statement": "S_rho(A) <= sum_j ||[A,Z_j]||^2 <= 4k(2-k/N), where A is the phase-normalized product of k orthonormal real Majorana fields. For k=2r: S<=16r(1-r/N).",
+      "assumptions": [
+        "N>0 finite qubit modes",
+        "k orthonormal real directions in R^(2N)",
+        "rho positive semidefinite and trace one; singular/nonthermal states allowed"
+      ],
+      "lean_declarations": [
+        {
+          "package": "rank_degree",
+          "module": "SharpRankBudget.lean",
+          "name": "PC3084.SharpRank.collective_norm_rank_bound"
+        },
+        {
+          "package": "rank_degree",
+          "module": "ParityRankCorollaries.lean",
+          "name": "PC3084.SharpRank.parity_observable_and_rank_bound"
+        },
+        {
+          "package": "rank_degree",
+          "module": "ParityRankCorollaries.lean",
+          "name": "PC3084.SharpRank.rotated_bilinear_all_state_bound"
+        }
+      ],
+      "parent_question": "PC-003084 supplementary response theory",
+      "unproved_parent_questions": [
+        "Lean saturation construction for the operator-norm sum remains absent",
+        "No optimality of the regularized all-state response bound is proved",
+        "No time-dependent quadratic Hamiltonian ODE bridge in these modules"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "local-two-body-response",
+      "title": "Nearest-neighbor driven response witness",
+      "package": "local_protocol",
+      "result_status": "proved_within_stated_scope",
+      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U\u2020 Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
+      "assumptions": [
+        "Six qubits; chronological pulses XX01,ZZ12,XX23,ZZ34,XX45",
+        "Actual matrix-exponential propagator; all generators Hermitian and total-parity preserving",
+        "Response24 holds in maximally mixed state and every positive-temperature Gibbs preparation of arbitrary real-coupling zero-field nearest-neighbor Ising Hprep",
+        "Preparation Hamiltonian differs from driven Hamiltonian sequence"
+      ],
+      "lean_declarations": [
+        {
+          "package": "local_protocol",
+          "module": "LocalProtocol.lean",
+          "name": "PC3084.LocalWitness.pulse_nearest_neighbor"
+        },
+        {
+          "package": "local_protocol",
+          "module": "LocalPropagator.lean",
+          "name": "PC3084.LocalWitness.output_eq_propagator"
+        },
+        {
+          "package": "local_protocol",
+          "module": "LocalThermal.lean",
+          "name": "PC3084.LocalWitness.local_thermal_collective"
+        },
+        {
+          "package": "local_protocol",
+          "module": "LocalSharpGap.lean",
+          "name": "PC3084.LocalWitness.local_sharp_distance"
+        }
+      ],
+      "parent_question": "PC-003084 supplementary response theory",
+      "unproved_parent_questions": [
+        "No chaos theorem",
+        "No scalable-family formalization",
+        "No optimal transfer-time claim",
+        "Comparison excludes a normalized bilinear orbit, not arbitrary quadratic linear combinations",
+        "A uniform spin rotation maps this XX/ZZ protocol to quadratic XX/YY dynamics with transformed probes; no representation-independent nonintegrability claim."
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "entropy-sqrt-counting",
+      "title": "Square-root spectral counting to Renyi entropy",
+      "package": "entropy_bridge",
+      "result_status": "proved_within_stated_scope",
+      "statement": "If N(x)=#{i:p_i>0,-log p_i<=x}<=exp(A+B sqrt(x)) for all x>=0, then E_alpha<=2A+2log2+B^2/alpha for0<alpha<=1/2.",
+      "assumptions": [
+        "Arbitrary finite p_i>=0 with sum_i p_i=1, including zeros",
+        "A>=0; B real",
+        "Actual finite moments and positive support; exact finite Laplace identity proved"
+      ],
+      "lean_declarations": [
+        {
+          "package": "entropy_bridge",
+          "module": "SpectralCounting.lean",
+          "name": "SpectralCounting.laplace_counting_identity"
+        },
+        {
+          "package": "entropy_bridge",
+          "module": "FiniteSpectrum.lean",
+          "name": "SpectralCounting.finite_spectrum_renyi_sqrt"
+        }
+      ],
+      "parent_question": "PC-005540",
+      "unproved_parent_questions": [
+        "Counting bound for actual interacting chain dynamics is not proved",
+        "No partial-trace or matrix spectral decomposition construction in this package"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "entropy-two-thirds-counting",
+      "title": "Two-thirds spectral counting to Renyi entropy",
+      "package": "entropy_bridge",
+      "result_status": "proved_within_stated_scope",
+      "statement": "N(x)<=exp(A+B x^(2/3)) for x>=0 implies E_alpha<=2A+2log2+32B^3/(27alpha^2) for0<alpha<=1/2.",
+      "assumptions": [
+        "Arbitrary finite normalized nonnegative spectrum, including zeros",
+        "A>=0 and B>=0"
+      ],
+      "lean_declarations": [
+        {
+          "package": "entropy_bridge",
+          "module": "FiniteSpectrum.lean",
+          "name": "SpectralCounting.finite_spectrum_renyi_twoThirds"
+        }
+      ],
+      "parent_question": "PC-005540",
+      "unproved_parent_questions": [
+        "No actual-chain spectral counting theorem or full driven PC5540 bound"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "entropy-uniform-equivalence",
+      "title": "Uniform spectral-counting/entropy equivalence",
+      "package": "entropy_bridge",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For arbitrary families with varying finite dimensions, a common square-root counting envelope exists iff a common E_alpha<=C+D/alpha bound exists on0<alpha<=1/2. The converse gives N(x)<=exp(C+2D+2sqrt(D)sqrt(x)).",
+      "assumptions": [
+        "Every family member is an arbitrary finite probability vector; zeros allowed",
+        "Common nonnegative counting constants, or common C>=0,D>0 entropy constants"
+      ],
+      "lean_declarations": [
+        {
+          "package": "entropy_bridge",
+          "module": "CountingConverse.lean",
+          "name": "SpectralCounting.countPositive_le_renyi"
+        },
+        {
+          "package": "entropy_bridge",
+          "module": "CountingConverse.lean",
+          "name": "SpectralCounting.sqrt_count_of_uniform_renyi"
+        },
+        {
+          "package": "entropy_bridge",
+          "module": "CountingConverse.lean",
+          "name": "SpectralCounting.uniform_sqrt_counting_iff_inverse_index_entropy"
+        }
+      ],
+      "parent_question": "PC-005540",
+      "unproved_parent_questions": [
+        "The equivalent dynamical counting/entropy condition for finite-range interacting chains remains open here"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "thermal-affinity",
+      "title": "Sharp finite thermal overlap bound",
+      "package": "previous_formal_extensions",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U\u2020 sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
+      "assumptions": [
+        "Finite nonzero complex Hilbert space",
+        "Arbitrary Hermitian H, real beta, and unitary U",
+        "Actual Gibbs matrix exponential and canonical positive square root"
+      ],
+      "lean_declarations": [
+        {
+          "package": "previous_formal_extensions",
+          "module": "thermal_matrix/GibbsMatrixBound.lean",
+          "name": "ThermalMatrix.gibbs_trace_moment_bounds"
+        },
+        {
+          "package": "previous_formal_extensions",
+          "module": "thermal_matrix/ThermalUnitaryBound.lean",
+          "name": "ThermalMatrix.gibbs_unitary_trace_bounds"
+        },
+        {
+          "package": "previous_formal_extensions",
+          "module": "thermal_matrix/ThermalMatrixSharpness.lean",
+          "name": "ThermalMatrix.two_level_operator_norm_saturates"
+        }
+      ],
+      "parent_question": "PC-003084 supplements",
+      "unproved_parent_questions": [
+        "No thermodynamic-limit theorem",
+        "Literature priority not established"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "response-continuity",
+      "title": "General response continuity and distance",
+      "package": "previous_formal_extensions",
+      "result_status": "proved_within_stated_scope",
+      "statement": "|sqrt(S_rho(X))-sqrt(S_rho(Y))|<=2sqrt(m)||X-Y||, with approximation and class-distance consequences.",
+      "assumptions": [
+        "Any finite positive semidefinite trace-one rho",
+        "m operator-norm-contractive targets",
+        "Arbitrary complex source and target matrices; singular/nonstationary states allowed"
+      ],
+      "lean_declarations": [
+        {
+          "package": "previous_formal_extensions",
+          "module": "rank_formal/ResponseStability.lean",
+          "name": "PC3084.ResponseStability.sqrt_response_lipschitz"
+        },
+        {
+          "package": "previous_formal_extensions",
+          "module": "rank_formal/ResponseStability.lean",
+          "name": "PC3084.ResponseStability.distance_lower_bound"
+        }
+      ],
+      "parent_question": "PC-003084 supplements",
+      "unproved_parent_questions": [
+        "No Hamiltonian-perturbation-to-source-distance theorem"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "pc253-finite-barrier",
+      "title": "PC253 exact finite syndrome barrier",
+      "package": "pc253_finite",
+      "result_status": "proved_within_stated_scope",
+      "statement": "The minimax syndrome height in the registered finite fifteen-bit model is exactly4, over arbitrary finite admissible paths including repetitions.",
+      "assumptions": [
+        "Specified fifteen-bit incidence/endpoint model",
+        "Single-bit physical transitions"
+      ],
+      "lean_declarations": [
+        {
+          "package": "pc253_finite",
+          "module": "lean/PC253Finite.lean",
+          "name": "PC253.minimaxBarrier_eq_four"
+        }
+      ],
+      "parent_question": "PC-000253",
+      "unproved_parent_questions": [
+        "Asymptotic self-correction and finite-temperature memory lifetime remain unresolved"
+      ],
+      "external_verification": {
+        "status": "commons_checker_accepted",
+        "level": "A",
+        "milestone": "L3",
+        "score": 4,
+        "evidence_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241",
+        "checked_commit": "26cd23c222606ae68afb5b78646bdc6247ab1734",
+        "expert_review": "pending",
+        "independent_recheck": "pending",
+        "novelty_review": "pending"
+      }
+    },
+    {
+      "id": "pc252-finite-spectral-barrier",
+      "title": "PC252 certified finite spectral enclosure",
+      "package": "pc252_spectral",
+      "result_status": "proved_within_stated_scope",
+      "statement": "For the registered open3x3x3 27-qubit Hamiltonian, 0.327593J<=B<=0.328861J, improving the registered4J upper bound.",
+      "assumptions": [
+        "Fixed finite lattice and registered sector-ground path model",
+        "Positive uint32 certificate checked using exact integer arithmetic"
+      ],
+      "lean_declarations": [],
+      "parent_question": "PC-000252",
+      "unproved_parent_questions": [
+        "No Lean formalization of this spectral certificate",
+        "Asymptotic self-correction and memory lifetime unresolved"
+      ],
+      "external_verification": {
+        "status": "commons_checker_accepted",
+        "level": "A",
+        "milestone": "L3",
+        "score": 328861,
+        "improves_record": true,
+        "evidence_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616900268",
+        "checked_commit": "963867d4e4dae71bb12dcd0bde85f8102f5da093",
+        "expert_review": "pending",
+        "independent_recheck": "pending",
+        "novelty_review": "pending"
+      }
+    },
+    {
+      "id": "pc3084-registered-counterexample",
+      "title": "PC3084 registered all-size thermal counterexample",
+      "package": "pc3084_registered",
+      "result_status": "proved_within_stated_scope",
+      "statement": "The registered theorem PC003084.thermalChaosCounterexample is proved with the original registered definitions and accepted by the original checker after byte-identical private assembly.",
+      "assumptions": [
+        "Precise registered selected-pair inverse-N small-signal exponential-window condition",
+        "All-size primary version e4ee7ef; engineered logarithmic active segment with spectators"
+      ],
+      "lean_declarations": [
+        {
+          "package": "pc3084_registered",
+          "module": "Solution.lean",
+          "name": "PC003084.thermalChaosCounterexample"
+        }
+      ],
+      "parent_question": "PC-003084",
+      "unproved_parent_questions": [
+        "Independent scientific recheck, literature comparison and expert review pending",
+        "Does not establish extensive chaotic scrambling or contradict MSS under its additional assumptions"
+      ],
+      "external_verification": {
+        "status": "commons_checker_accepted",
+        "level": "A",
+        "milestone": "L3",
+        "score": 1,
+        "evidence_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493",
+        "checked_commit": "e4ee7ef9499085cac56f6cb5eaff0f0af7210df6",
+        "expert_review": "pending",
+        "independent_recheck": "pending",
+        "novelty_review": "pending",
+        "registered_definitions_match": true,
+        "private_input_byte_identical": true
+      }
+    },
+    {
+      "id": "static-even-chain",
+      "title": "Static local thermal response for every even chain length",
+      "package": "static_even_family",
+      "result_status": "written_proof_complete",
+      "statement": "For even N>=2, the alternating nearest-neighbor XX/ZZ Hamiltonian with g_j=(2/N)sqrt((j+1)(N-1-j)) transfers Z_(N-1) to a full-support Pauli string at pi N/8. In its own Gibbs state, S>=8+4(N-2)sech(2|beta|).",
+      "assumptions": [
+        "Actual finite qubit Hamiltonian, each bond norm<=1, fixed real beta",
+        "Engineered size-dependent couplings; transfer time linear in N",
+        "Quadratic comparison fixes the original physical density probes and Majorana convention"
+      ],
+      "lean_declarations": [],
+      "parent_question": "PC-003084 supplementary response theory",
+      "unproved_parent_questions": [
+        "Universal even-N theorem is written, not Lean-formalized in this package",
+        "Uniform spin rotation maps XX/ZZ to quadratic XX/YY with transformed probes; no representation-independent nonintegrability or chaos claim",
+        "No optimal transfer-time or literature-priority result"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "static-six-site",
+      "title": "Static six-site local transfer and same-H Gibbs response",
+      "package": "static_six_site",
+      "result_status": "proved_within_stated_scope",
+      "statement": "The actual timeEvolution of Z5 at 3pi/4 under the displayed bounded nearest-neighbor XX/ZZ Hamiltonian equals XYYYYY. In its own Gibbs state, 8+16sech(2|beta|)<=S<=24, with S>40/3 for |beta|<=1/2. The formal fixed-orbit norm gap is at least 1-sqrt(5)/3.",
+      "assumptions": [
+        "Six qubits with exact displayed engineered couplings; every bond norm<=1",
+        "Real beta and the actual normalized exponential of the same Hamiltonian",
+        "Fixed original Z-density probes and original Jordan-Wigner Majorana convention"
+      ],
+      "lean_declarations": [
+        {
+          "package": "static_six_site",
+          "module": "StaticEvolution.lean",
+          "name": "PC3084.LocalStatic.static_exact_transfer"
+        },
+        {
+          "package": "static_six_site",
+          "module": "StaticMain.lean",
+          "name": "PC3084.LocalStatic.static_dynamical_gibbs_bounds"
+        },
+        {
+          "package": "static_six_site",
+          "module": "StaticMain.lean",
+          "name": "PC3084.LocalStatic.static_dynamical_exceeds_budget"
+        },
+        {
+          "package": "static_six_site",
+          "module": "StaticMain.lean",
+          "name": "PC3084.LocalStatic.static_at_temperature_two"
+        },
+        {
+          "package": "static_six_site",
+          "module": "StaticMain.lean",
+          "name": "PC3084.LocalStatic.static_dynamical_sharp_distance"
+        }
+      ],
+      "parent_question": "PC-003084 supplementary response theory",
+      "unproved_parent_questions": [
+        "Universal even-N transfer remains a separate written proof",
+        "Uniform spin rotation maps XX/ZZ to quadratic XX/YY with transformed probes; no representation-independent nonintegrability or chaos claim",
+        "Exact stronger observable distances are written separately, not yet Lean-formalized"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    },
+    {
+      "id": "observable-exact-distance",
+      "title": "Exact distance from quadratic and lower-degree observable spaces",
+      "package": "observable_geometry",
+      "result_status": "written_proof_complete",
+      "statement": "For the all-size transferred full-support Pauli observable at even N>=4, distance to the normalized bilinear orbit is exactly sqrt(2). Distance to the entire complex Majorana polynomial space of degree at most d is exactly1 for every d<N. Hermitian perturbations change the evolved observable by at most2|t| ||V||.",
+      "assumptions": [
+        "Fixed original Jordan-Wigner Majorana representation",
+        "Operator norm and normalized trace on the finite qubit Hilbert space",
+        "Arbitrary finite Hermitian H,V; initial observable norm<=1 for the perturbation estimate"
+      ],
+      "lean_declarations": [],
+      "parent_question": "Exploratory continuation of local-response construction",
+      "unproved_parent_questions": [
+        "These stronger exact distances and Duhamel consequences are complete written arguments, not new Lean proofs",
+        "No uniform fixed-per-bond perturbation tolerance as N grows",
+        "No same-H perturbed Gibbs-response bound, chaos theorem, or representation-independent nonintegrability claim"
+      ],
+      "external_verification": {
+        "status": "not_a_separate_challenge_submission",
+        "expert_review": "not_reported",
+        "novelty_review": "not_established"
+      }
+    }
+  ],
+  "credit": {
+    "direction": "Willy Nilsson",
+    "mathematics_formalization_implementation_internal_review": "ChatGPT"
+  }
+}

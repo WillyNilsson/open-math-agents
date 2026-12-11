@@ -1,0 +1,70 @@
+{
+  "lean": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sources": {
+    "SpectralCounting.lean": {
+      "sha256": "ddbeee7c4affb7e458c611ec39b32e4b3718a5e4e4ae6156f88c633c1d621c52",
+      "declarations": [
+        "SpectralCounting.countBelow",
+        "SpectralCounting.cutoffExp",
+        "SpectralCounting.countBelow_eq_card",
+        "SpectralCounting.sum_cutoffExp",
+        "SpectralCounting.integrable_cutoffExp",
+        "SpectralCounting.integral_cutoffExp",
+        "SpectralCounting.integrable_countBelow_exp",
+        "SpectralCounting.laplace_counting_identity",
+        "SpectralCounting.countBelow_eq_zero_of_nonpos",
+        "SpectralCounting.sum_exp_le_of_count_envelope",
+        "SpectralCounting.sqrt_affine_majorant",
+        "SpectralCounting.sum_exp_le_of_sqrt_count",
+        "SpectralCounting.cubic_affine_majorant",
+        "SpectralCounting.twoThirds_affine_majorant",
+        "SpectralCounting.sum_exp_le_of_twoThirds_count",
+        "SpectralCounting.countAtMost",
+        "SpectralCounting.countAtMost_eq_card",
+        "SpectralCounting.countBelow_le_countAtMost"
+      ]
+    },
+    "RenyiCounting.lean": {
+      "sha256": "5961ae9afd3390cdfcff6088a1464e4a2544b4a1b70b965683e5f2a33d2f8dd5",
+      "declarations": [
+        "SpectralCounting.renyiEntropy",
+        "SpectralCounting.spectralEnergy",
+        "SpectralCounting.probability_le_one",
+        "SpectralCounting.spectralEnergy_nonneg",
+        "SpectralCounting.partition_eq_exp_energy",
+        "SpectralCounting.partition_pos",
+        "SpectralCounting.renyi_le_of_sqrt_count_exact",
+        "SpectralCounting.renyi_le_of_sqrt_count",
+        "SpectralCounting.renyi_le_of_twoThirds_count_exact",
+        "SpectralCounting.renyi_le_of_twoThirds_count",
+        "SpectralCounting.renyi_le_of_inclusive_sqrt_count",
+        "SpectralCounting.renyi_le_of_inclusive_twoThirds_count"
+      ]
+    },
+    "FiniteSpectrum.lean": {
+      "sha256": "61b5a768a9611b66461193bbe654c6e736c62ebceadac251352f3724cd9c9dbd",
+      "declarations": [
+        "SpectralCounting.countPositive",
+        "SpectralCounting.sum_positive_support",
+        "SpectralCounting.countPositive_eq_support",
+        "SpectralCounting.positive_support_nonempty",
+        "SpectralCounting.sum_positive_support_probability",
+        "SpectralCounting.renyiEntropy_positive_support",
+        "SpectralCounting.finite_spectrum_renyi_sqrt",
+        "SpectralCounting.finite_spectrum_renyi_twoThirds"
+      ]
+    },
+    "CountingConverse.lean": {
+      "sha256": "9b85243c147f81a1535d1f1014c2dc70946dcbf529c1f3ffe3ff6a7cbdabb227",
+      "declarations": [
+        "SpectralCounting.countAtMost_le_partition",
+        "SpectralCounting.countAtMost_le_renyi",
+        "SpectralCounting.countPositive_le_renyi",
+        "SpectralCounting.exists_index_sqrt_envelope",
+        "SpectralCounting.sqrt_count_of_uniform_renyi",
+        "SpectralCounting.uniform_sqrt_counting_iff_inverse_index_entropy"
+      ]
+    }
+  }
+}

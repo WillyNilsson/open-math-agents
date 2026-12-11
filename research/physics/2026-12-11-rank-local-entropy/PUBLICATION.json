@@ -1,0 +1,19 @@
+{
+  "observed_on": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "pc3084-lean-verification-20261210",
+  "source_commit": null,
+  "source_status": "locally_verified_awaiting_publication_and_hosted_rebuild",
+  "new_proof_modules": 20,
+  "new_distinct_named_declarations": 279,
+  "note": "Counts include definitions and supporting lemmas. Written all-size and exact-distance results retain distinct status. This record will be updated after the exact-source hosted run.",
+  "frozen_build_files": 72,
+  "aggregate_source_manifest_sha256": "585d586ce307bbc1e6076d41d9f9bed0e233abf92d1e6c5744d9e2ce41a20837",
+  "hosted": {
+    "status": "not_run_for_this_snapshot"
+  },
+  "credit": {
+    "direction": "Willy Nilsson",
+    "mathematics_code_formalization_internal_reviews": "ChatGPT"
+  }
+}

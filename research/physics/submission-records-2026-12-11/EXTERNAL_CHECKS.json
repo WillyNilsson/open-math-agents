@@ -1,10 +1,29 @@
 {
   "recorded_date": "2026-12-11",
+  "meaning": "External problem-checker acceptance is recorded separately from pending independent, literature and expert review.",
+  "pc3084": {
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7616782493",
+    "comment_id": 7616782493,
+    "created_at": "2026-12-11T10:00:40Z",
+    "commit": "e4ee7ef9499085cac56f6cb5eaff0f0af7210df6",
+    "verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L3",
+      "score": 1
+    },
+    "target": "PC003084.thermalChaosCounterexample",
+    "registered_statement_and_definitions_match": true,
+    "byte_identical_private_assembly": true,
+    "lean_kernel_checked": true,
+    "standard_axioms_only": true,
+    "expert_review": "pending"
+  },
   "pc253": {
     "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/501#issuecomment-7616151241",
     "comment_id": 7616151241,
     "created_at": "2026-12-11T09:32:51Z",
-    "body": "**Automatic check of PC-253** (attempt 1; commit `26cd23c22260` of WillyNilsson/open-math-agents; checked folder: submission/, 1 files)\n\nVerdict of the problem's checking program, run on a fresh copy of the problem files:\n\n```json\n{\"valid\": true, \"level\": \"A\", \"milestone\": \"L3\", \"score\": 4, \"improves_record\": true}\n```\n\nChecker message: Certified enclosure of the minimum Z-face syndrome path barrier\n\nThe checking program accepted the submission as valid. This is only the first step: the result is next re-checked independently, compared with the literature, and reviewed by experts before it is listed.\n\n<sub>Automatic message from the Physics Commons intake. A person reads every issue; please reply in this thread if something is wrong.</sub>\n<!-- pc-intake:verdict-1 -->",
+    "commit": "26cd23c222606ae68afb5b78646bdc6247ab1734",
     "verdict": {
       "valid": true,
       "level": "A",
@@ -12,14 +31,22 @@
       "score": 4,
       "improves_record": true
     },
+    "scope": "Exact finite syndrome barrier",
     "expert_review": "pending"
   },
   "pc252": {
-    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503",
-    "hosted_check": "queued"
-  },
-  "pc3084": {
-    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
-    "hosted_check": "awaiting maintainer private input assembly and check"
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/503#issuecomment-7616900268",
+    "comment_id": 7616900268,
+    "created_at": "2026-12-11T10:05:46Z",
+    "commit": "963867d4e4dae71bb12dcd0bde85f8102f5da093",
+    "verdict": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L3",
+      "score": 328861,
+      "improves_record": true
+    },
+    "scope": "Registered finite 27-qubit spectral barrier enclosure",
+    "expert_review": "pending"
   }
 }

@@ -1,0 +1,404 @@
+﻿2026-12-11T09:54:18.9865943Z Current runner version: '2.338.2'
+2026-12-11T09:54:18.9895181Z ##[group]Runner Image Provisioner
+2026-12-11T09:54:18.9896503Z Hosted Compute Agent
+2026-12-11T09:54:18.9897307Z Version: 20261111.635
+2026-12-11T09:54:18.9898079Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-11T09:54:18.9899008Z Build Date: 2026-11-11T01:49:01Z
+2026-12-11T09:54:18.9900070Z Worker ID: {725d1bc0-6584-4611-b1d1-94dd5c0c7553}
+2026-12-11T09:54:18.9901024Z Region: eastus2
+2026-12-11T09:54:18.9901867Z Cloud: Azure
+2026-12-11T09:54:18.9902527Z ##[endgroup]
+2026-12-11T09:54:18.9904916Z ##[group]Operating System
+2026-12-11T09:54:18.9905712Z Ubuntu
+2026-12-11T09:54:18.9906356Z 26.04.1
+2026-12-11T09:54:18.9906970Z LTS
+2026-12-11T09:54:18.9907546Z ##[endgroup]
+2026-12-11T09:54:18.9908151Z ##[group]Runner Image
+2026-12-11T09:54:18.9908908Z Image: ubuntu-26.04
+2026-12-11T09:54:18.9909615Z Version: 20261129.15.1
+2026-12-11T09:54:18.9911266Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-11T09:54:18.9913402Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-11T09:54:18.9914605Z ##[endgroup]
+2026-12-11T09:54:18.9915867Z ##[group]GITHUB_TOKEN Permissions
+2026-12-11T09:54:18.9918221Z Contents: read
+2026-12-11T09:54:18.9918951Z Metadata: read
+2026-12-11T09:54:18.9919635Z ##[endgroup]
+2026-12-11T09:54:18.9922512Z Secret source: Actions
+2026-12-11T09:54:18.9923666Z Cache mode: write
+2026-12-11T09:54:18.9924801Z Prepare workflow directory
+2026-12-11T09:54:19.0355348Z Prepare all required actions
+2026-12-11T09:54:19.0440105Z Getting action download info
+2026-12-11T09:54:19.3292371Z Download action repository 'actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683' (SHA:11bd71901bbe5b1630ceea73d27597364c9af683)
+2026-12-11T09:54:19.4187781Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-11T09:54:19.6025657Z Complete job name: verify
+2026-12-11T09:54:19.6770456Z ##[group]Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+2026-12-11T09:54:19.6772143Z with:
+2026-12-11T09:54:19.6772716Z   persist-credentials: false
+2026-12-11T09:54:19.6773408Z   repository: WillyNilsson/open-math-agents
+2026-12-11T09:54:19.6776979Z   token: ***
+2026-12-11T09:54:19.6777348Z   ssh-strict: true
+2026-12-11T09:54:19.6777718Z   ssh-user: git
+2026-12-11T09:54:19.6778075Z   clean: true
+2026-12-11T09:54:19.6778448Z   sparse-checkout-cone-mode: true
+2026-12-11T09:54:19.6778877Z   fetch-depth: 1
+2026-12-11T09:54:19.6779226Z   fetch-tags: false
+2026-12-11T09:54:19.6779594Z   show-progress: true
+2026-12-11T09:54:19.6780196Z   lfs: false
+2026-12-11T09:54:19.6780544Z   submodules: false
+2026-12-11T09:54:19.6780916Z   set-safe-directory: true
+2026-12-11T09:54:19.6781573Z env:
+2026-12-11T09:54:19.6782007Z   PCVERIFY_PACKAGE: research/physics/verification-2026-12-11
+2026-12-11T09:54:19.6782546Z   LEAN_NUM_THREADS: 1
+2026-12-11T09:54:19.6782916Z ##[endgroup]
+2026-12-11T09:54:20.1036882Z Syncing repository: WillyNilsson/open-math-agents
+2026-12-11T09:54:20.1039358Z ##[group]Getting Git version info
+2026-12-11T09:54:20.1040576Z Working directory is '/home/runner/work/open-math-agents/open-math-agents'
+2026-12-11T09:54:20.1042243Z [command]/usr/bin/git version
+2026-12-11T09:54:20.1042815Z git version 2.56.1
+2026-12-11T09:54:20.1056700Z ##[endgroup]
+2026-12-11T09:54:20.1071052Z Temporarily overriding HOME='/home/runner/work/_temp/a60b79d1-f4e8-4825-8d19-86d8573a97fd' before making global git config changes
+2026-12-11T09:54:20.1073514Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T09:54:20.1078236Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/open-math-agents/open-math-agents
+2026-12-11T09:54:20.1154353Z Deleting the contents of '/home/runner/work/open-math-agents/open-math-agents'
+2026-12-11T09:54:20.1158986Z ##[group]Initializing the repository
+2026-12-11T09:54:20.1165363Z [command]/usr/bin/git init /home/runner/work/open-math-agents/open-math-agents
+2026-12-11T09:54:20.1254838Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-11T09:54:20.1256518Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-11T09:54:20.1257949Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-11T09:54:20.1259000Z hint: call:
+2026-12-11T09:54:20.1259551Z hint:
+2026-12-11T09:54:20.1260409Z hint: 	git config --global init.defaultBranch <name>
+2026-12-11T09:54:20.1261250Z hint:
+2026-12-11T09:54:20.1262048Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-11T09:54:20.1263352Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-11T09:54:20.1264376Z hint:
+2026-12-11T09:54:20.1264939Z hint: 	git branch -m <name>
+2026-12-11T09:54:20.1265599Z hint:
+2026-12-11T09:54:20.1266464Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-11T09:54:20.1268139Z Initialized empty Git repository in /home/runner/work/open-math-agents/open-math-agents/.git/
+2026-12-11T09:54:20.1274927Z [command]/usr/bin/git remote add origin https://github.com/WillyNilsson/open-math-agents
+2026-12-11T09:54:20.1328463Z ##[endgroup]
+2026-12-11T09:54:20.1329636Z ##[group]Disabling automatic garbage collection
+2026-12-11T09:54:20.1333125Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-11T09:54:20.1370473Z ##[endgroup]
+2026-12-11T09:54:20.1371201Z ##[group]Setting up auth
+2026-12-11T09:54:20.1377838Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T09:54:20.1418456Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T09:54:20.2210981Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T09:54:20.2240408Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T09:54:20.2483317Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-11T09:54:20.2520666Z ##[endgroup]
+2026-12-11T09:54:20.2521406Z ##[group]Fetching the repository
+2026-12-11T09:54:20.2527897Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ef7895d98cfda1c65020d439c4b18611c3865979:refs/remotes/origin/pc3084-lean-verification-20261210
+2026-12-11T09:54:26.2012531Z From https://github.com/WillyNilsson/open-math-agents
+2026-12-11T09:54:26.2014141Z  * [new ref]         ef7895d98cfda1c65020d439c4b18611c3865979 -> origin/pc3084-lean-verification-20261210
+2026-12-11T09:54:26.2015959Z ##[endgroup]
+2026-12-11T09:54:26.2016601Z ##[group]Determining the checkout info
+2026-12-11T09:54:26.2017514Z ##[endgroup]
+2026-12-11T09:54:26.2022374Z [command]/usr/bin/git sparse-checkout disable
+2026-12-11T09:54:26.2071925Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-11T09:54:26.2098303Z ##[group]Checking out the ref
+2026-12-11T09:54:26.2102037Z [command]/usr/bin/git checkout --progress --force -B pc3084-lean-verification-20261210 refs/remotes/origin/pc3084-lean-verification-20261210
+2026-12-11T09:54:26.9062697Z Switched to a new branch 'pc3084-lean-verification-20261210'
+2026-12-11T09:54:26.9066451Z branch 'pc3084-lean-verification-20261210' set up to track 'origin/pc3084-lean-verification-20261210'.
+2026-12-11T09:54:26.9110436Z ##[endgroup]
+2026-12-11T09:54:26.9172572Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T09:54:26.9197553Z ef7895d98cfda1c65020d439c4b18611c3865979
+2026-12-11T09:54:26.9212567Z ##[group]Removing auth
+2026-12-11T09:54:26.9214517Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T09:54:26.9246249Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T09:54:26.9494743Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T09:54:26.9522640Z http.https://github.com/.extraheader
+2026-12-11T09:54:26.9531055Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T09:54:26.9563977Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T09:54:26.9806667Z ##[endgroup]
+2026-12-11T09:54:26.9995844Z ##[group]Run bash "$PCVERIFY_PACKAGE/install_runtime.sh" "$RUNNER_TEMP/physics-proof-runtime"
+2026-12-11T09:54:26.9996475Z [36;1mbash "$PCVERIFY_PACKAGE/install_runtime.sh" "$RUNNER_TEMP/physics-proof-runtime"[0m
+2026-12-11T09:54:27.0030396Z shell: /usr/bin/bash -e {0}
+2026-12-11T09:54:27.0030630Z env:
+2026-12-11T09:54:27.0030893Z   PCVERIFY_PACKAGE: research/physics/verification-2026-12-11
+2026-12-11T09:54:27.0031176Z   LEAN_NUM_THREADS: 1
+2026-12-11T09:54:27.0031363Z ##[endgroup]
+2026-12-11T09:54:27.0255776Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-12-11T09:54:27.0256307Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-12-11T09:54:27.0256509Z 
+2026-12-11T09:54:27.0564648Z   0      0   0      0   0      0      0      0                              0
+2026-12-11T09:54:27.0565188Z   0      0   0      0   0      0      0      0                              0
+2026-12-11T09:54:27.0565748Z   0      0   0      0   0      0      0      0                              0
+2026-12-11T09:54:27.0566021Z 
+2026-12-11T09:54:28.0557938Z   0      0   0      0   0      0      0      0                              0
+2026-12-11T09:54:28.4887934Z  68 566.9M  68 390.4M   0      0 378.8M      0   00:01   00:01         390.4M
+2026-12-11T09:54:28.4888496Z 100 566.9M 100 566.9M   0      0 387.3M      0   00:01   00:01         390.4M
+2026-12-11T09:54:28.4888929Z 100 566.9M 100 566.9M   0      0 387.3M      0   00:01   00:01         390.4M
+2026-12-11T09:54:28.4889347Z 100 566.9M 100 566.9M   0      0 387.2M      0   00:01   00:01         390.4M
+2026-12-11T09:54:28.9124106Z lean-4.35.0-linux.tar.zst: OK
+2026-12-11T09:54:47.0460014Z From https://github.com/leanprover-community/mathlib4
+2026-12-11T09:54:47.0460503Z  * branch            56a005855ea17e0b0958f73ec801ae140b0a1679 -> FETCH_HEAD
+2026-12-11T09:54:47.6749906Z HEAD is now at 56a0058 chore: bump toolchain to v4.35.0 (#44806)
+2026-12-11T09:54:48.5283074Z info: plausible: materializing new dependency
+2026-12-11T09:54:48.6254199Z info: plausible: fetching revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24' from https://github.com/leanprover-community/plausible
+2026-12-11T09:54:49.0671825Z info: plausible: checking out revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24'
+2026-12-11T09:54:49.7589971Z info: LeanSearchClient: materializing new dependency
+2026-12-11T09:54:49.7867289Z info: LeanSearchClient: fetching revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372' from https://github.com/leanprover-community/LeanSearchClient
+2026-12-11T09:54:50.3218637Z info: LeanSearchClient: checking out revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372'
+2026-12-11T09:54:50.8388830Z info: importGraph: materializing new dependency
+2026-12-11T09:54:50.8549413Z info: importGraph: fetching revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93' from https://github.com/leanprover-community/import-graph
+2026-12-11T09:54:51.0561487Z info: importGraph: checking out revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93'
+2026-12-11T09:54:51.4371357Z info: proofwidgets: materializing new dependency
+2026-12-11T09:54:51.4537402Z info: proofwidgets: fetching revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04' from https://github.com/leanprover-community/ProofWidgets4
+2026-12-11T09:54:51.6742703Z info: proofwidgets: checking out revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04'
+2026-12-11T09:54:52.7329417Z info: aesop: materializing new dependency
+2026-12-11T09:54:52.7547205Z info: aesop: fetching revision '4a174c490d8707121c4a9290800489f105d85e07' from https://github.com/leanprover-community/aesop
+2026-12-11T09:54:52.9661091Z info: aesop: checking out revision '4a174c490d8707121c4a9290800489f105d85e07'
+2026-12-11T09:54:53.3859005Z info: Qq: materializing new dependency
+2026-12-11T09:54:53.4038149Z info: Qq: fetching revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8' from https://github.com/leanprover-community/quote4
+2026-12-11T09:54:53.8685324Z info: Qq: checking out revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8'
+2026-12-11T09:54:54.2356479Z info: batteries: materializing new dependency
+2026-12-11T09:54:54.2539160Z info: batteries: fetching revision '66e469188fe07963e5cf666c7d4433f45b8131c5' from https://github.com/leanprover-community/batteries
+2026-12-11T09:54:55.1053743Z info: batteries: checking out revision '66e469188fe07963e5cf666c7d4433f45b8131c5'
+2026-12-11T09:54:55.8569623Z info: Cli: materializing new dependency
+2026-12-11T09:54:55.8731107Z info: Cli: fetching revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8' from https://github.com/leanprover/lean4-cli
+2026-12-11T09:54:56.0596725Z info: Cli: checking out revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8'
+2026-12-11T09:54:56.8338506Z ✔ [1/5] Built Cache.Cli (244ms)
+2026-12-11T09:54:57.2336529Z ✔ [3/8] Built Cache.Lean (289ms)
+2026-12-11T09:54:57.9343276Z ✔ [5/8] Built Batteries.Tactic.OpenPrivate (647ms)
+2026-12-11T09:54:58.8352748Z ✔ [6/12] Built Cache.IO (961ms)
+2026-12-11T09:54:59.3358473Z ✔ [7/12] Built Cache.Hashing (456ms)
+2026-12-11T09:54:59.5361868Z ✔ [8/12] Built Cache.Env (245ms)
+2026-12-11T09:54:59.8356154Z ✔ [9/12] Built Cache.Infra (274ms)
+2026-12-11T09:55:00.1360562Z ✔ [10/12] Built Cache.Location (319ms)
+2026-12-11T09:55:01.4373699Z ✔ [11/15] Built Cache.Requests (1.3s)
+2026-12-11T09:55:01.7376976Z ✔ [12/19] Built Cache.Marker (317ms)
+2026-12-11T09:55:02.1381475Z ✔ [13/20] Built Cache.Upload.Curl (356ms)
+2026-12-11T09:55:02.4375629Z ✔ [14/20] Built Cache.Upload.Rclone (337ms)
+2026-12-11T09:55:02.7378810Z ✔ [16/42] Built Cache.Upload.Azure (289ms)
+2026-12-11T09:55:03.1383262Z ✔ [17/42] Built Cache.Query (381ms)
+2026-12-11T09:55:03.5388313Z ✔ [18/42] Built Cache.Upload.S3 (368ms)
+2026-12-11T09:55:03.6390454Z ✔ [19/42] Built Cache.Cli:c.o (97ms)
+2026-12-11T09:55:03.7392297Z ✔ [20/42] Built Cache.Lean:c.o (120ms)
+2026-12-11T09:55:04.5394206Z ✔ [21/42] Built Batteries.Tactic.OpenPrivate:c.o (778ms)
+2026-12-11T09:55:05.6472012Z ✔ [22/42] Built Cache.IO:c.o (1.1s)
+2026-12-11T09:55:06.0413565Z ✔ [23/42] Built Cache.Hashing:c.o (415ms)
+2026-12-11T09:55:06.1415042Z ✔ [24/42] Built Cache.Env:c.o (118ms)
+2026-12-11T09:55:06.3419178Z ✔ [25/42] Built Cache.Infra:c.o (133ms)
+2026-12-11T09:55:06.4421574Z ✔ [26/42] Built Cache.Location:c.o (184ms)
+2026-12-11T09:55:08.3422779Z ✔ [27/42] Built Cache.Requests:c.o (1.8s)
+2026-12-11T09:55:08.4424172Z ✔ [28/42] Built Cache.Marker:c.o (105ms)
+2026-12-11T09:55:08.5425884Z ✔ [29/42] Built Cache.Upload.Curl:c.o (144ms)
+2026-12-11T09:55:08.6426569Z ✔ [30/42] Built Cache.Upload.Azure:c.o (110ms)
+2026-12-11T09:55:08.8429593Z ✔ [31/42] Built Cache.Upload.Rclone:c.o (180ms)
+2026-12-11T09:55:09.0432074Z ✔ [32/42] Built Cache.Query:c.o (198ms)
+2026-12-11T09:55:09.2434269Z ✔ [33/42] Built Cache.Upload.S3:c.o (210ms)
+2026-12-11T09:55:09.6438527Z ✔ [34/42] Built Cache.Warning (371ms)
+2026-12-11T09:55:09.9441948Z ✔ [35/42] Built Cache.Upload.Defs (311ms)
+2026-12-11T09:55:10.1444567Z ✔ [36/42] Built Cache.Warning:c.o (227ms)
+2026-12-11T09:55:10.3447058Z ✔ [37/42] Built Cache.Upload.Defs:c.o (121ms)
+2026-12-11T09:55:10.5449623Z ✔ [38/42] Built Cache.Upload (289ms)
+2026-12-11T09:55:10.6451475Z ✔ [39/42] Built Cache.Upload:c.o (88ms)
+2026-12-11T09:55:11.3449601Z ✔ [40/42] Built Cache.Main (673ms)
+2026-12-11T09:55:12.0457982Z ✔ [41/42] Built Cache.Main:c.o (716ms)
+2026-12-11T09:55:12.6474913Z ✔ [42/42] Built cache:exe (542ms)
+2026-12-11T09:55:14.7867924Z Current branch: HEAD
+2026-12-11T09:55:14.7868393Z Using cache from origin: (some leanprover-community/mathlib4)
+2026-12-11T09:55:14.7870739Z Attempting to download 9031 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+2026-12-11T09:55:15.0008773Z 
+2026-12-11T09:55:15.1040370Z Downloaded: 1 file(s) [attempted 1/9031 = 0%, 332 KB/s]
+2026-12-11T09:55:15.2146760Z Downloaded: 183 file(s) [attempted 183/9031 = 2%, 910 KB/s]
+2026-12-11T09:55:15.3151408Z Downloaded: 378 file(s) [attempted 378/9031 = 4%, 500 KB/s]
+2026-12-11T09:55:15.4192823Z Downloaded: 486 file(s) [attempted 486/9031 = 5%, 267 KB/s]
+2026-12-11T09:55:15.5197594Z Downloaded: 688 file(s) [attempted 688/9031 = 7%, 945 KB/s]
+2026-12-11T09:55:15.6231008Z Downloaded: 884 file(s) [attempted 884/9031 = 9%, 5589 KB/s]
+2026-12-11T09:55:15.7228852Z Downloaded: 1057 file(s) [attempted 1057/9031 = 11%, 1831 KB/s]
+2026-12-11T09:55:15.8261457Z Downloaded: 1237 file(s) [attempted 1237/9031 = 13%, 3196 KB/s]
+2026-12-11T09:55:15.9246488Z Downloaded: 1408 file(s) [attempted 1408/9031 = 15%, 2152 KB/s]
+2026-12-11T09:55:16.0271124Z Downloaded: 1615 file(s) [attempted 1615/9031 = 17%, 1949 KB/s]
+2026-12-11T09:55:16.1259145Z Downloaded: 1747 file(s) [attempted 1747/9031 = 19%, 388 KB/s]
+2026-12-11T09:55:16.2343394Z Downloaded: 1884 file(s) [attempted 1884/9031 = 20%, 681 KB/s]
+2026-12-11T09:55:16.3322206Z Downloaded: 2063 file(s) [attempted 2063/9031 = 22%, 330 KB/s]
+2026-12-11T09:55:16.4323471Z Downloaded: 2252 file(s) [attempted 2252/9031 = 24%, 2545 KB/s]
+2026-12-11T09:55:16.5550985Z Downloaded: 2428 file(s) [attempted 2428/9031 = 26%, 4204 KB/s]
+2026-12-11T09:55:16.6540954Z Downloaded: 2619 file(s) [attempted 2619/9031 = 29%, 3886 KB/s]
+2026-12-11T09:55:16.7551298Z Downloaded: 2790 file(s) [attempted 2790/9031 = 30%, 7178 KB/s]
+2026-12-11T09:55:16.8601132Z Downloaded: 2960 file(s) [attempted 2960/9031 = 32%, 1583 KB/s]
+2026-12-11T09:55:16.9681748Z Downloaded: 3106 file(s) [attempted 3106/9031 = 34%, 1059 KB/s]
+2026-12-11T09:55:17.0696469Z Downloaded: 3236 file(s) [attempted 3236/9031 = 35%, 1824 KB/s]
+2026-12-11T09:55:17.1741068Z Downloaded: 3410 file(s) [attempted 3410/9031 = 37%, 183 KB/s]
+2026-12-11T09:55:17.2729503Z Downloaded: 3582 file(s) [attempted 3582/9031 = 39%, 5285 KB/s]
+2026-12-11T09:55:17.3801328Z Downloaded: 3745 file(s) [attempted 3745/9031 = 41%, 869 KB/s]
+2026-12-11T09:55:17.4810997Z Downloaded: 3903 file(s) [attempted 3903/9031 = 43%, 3003 KB/s]
+2026-12-11T09:55:17.5906662Z Downloaded: 4074 file(s) [attempted 4074/9031 = 45%, 1181 KB/s]
+2026-12-11T09:55:17.6945137Z Downloaded: 4223 file(s) [attempted 4223/9031 = 46%, 889 KB/s]
+2026-12-11T09:55:17.7934903Z Downloaded: 4374 file(s) [attempted 4374/9031 = 48%, 5271 KB/s]
+2026-12-11T09:55:17.8971024Z Downloaded: 4542 file(s) [attempted 4542/9031 = 50%, 213 KB/s]
+2026-12-11T09:55:17.9952197Z Downloaded: 4695 file(s) [attempted 4695/9031 = 51%, 132 KB/s]
+2026-12-11T09:55:18.1170951Z Downloaded: 4874 file(s) [attempted 4874/9031 = 53%, 5738 KB/s]
+2026-12-11T09:55:18.2232189Z Downloaded: 5054 file(s) [attempted 5054/9031 = 55%, 2224 KB/s]
+2026-12-11T09:55:18.3580968Z Downloaded: 5250 file(s) [attempted 5250/9031 = 58%, 538 KB/s]
+2026-12-11T09:55:18.4697733Z Downloaded: 5355 file(s) [attempted 5355/9031 = 59%, 6494 KB/s]
+2026-12-11T09:55:18.5709651Z Downloaded: 5510 file(s) [attempted 5510/9031 = 61%, 2005 KB/s]
+2026-12-11T09:55:18.6941464Z Downloaded: 5673 file(s) [attempted 5673/9031 = 62%, 550 KB/s]
+2026-12-11T09:55:18.7903420Z Downloaded: 5837 file(s) [attempted 5837/9031 = 64%, 3881 KB/s]
+2026-12-11T09:55:18.8931848Z Downloaded: 5979 file(s) [attempted 5979/9031 = 66%, 3808 KB/s]
+2026-12-11T09:55:18.9963302Z Downloaded: 6108 file(s) [attempted 6108/9031 = 67%, 2557 KB/s]
+2026-12-11T09:55:19.0992247Z Downloaded: 6297 file(s) [attempted 6297/9031 = 69%, 1153 KB/s]
+2026-12-11T09:55:19.2134798Z Downloaded: 6454 file(s) [attempted 6454/9031 = 71%, 2518 KB/s]
+2026-12-11T09:55:19.3314080Z Downloaded: 6632 file(s) [attempted 6632/9031 = 73%, 1456 KB/s]
+2026-12-11T09:55:19.4399188Z Downloaded: 6786 file(s) [attempted 6786/9031 = 75%, 344 KB/s]
+2026-12-11T09:55:19.5421015Z Downloaded: 6955 file(s) [attempted 6955/9031 = 77%, 3920 KB/s]
+2026-12-11T09:55:19.6402254Z Downloaded: 7183 file(s) [attempted 7183/9031 = 79%, 160 KB/s]
+2026-12-11T09:55:19.7401466Z Downloaded: 7329 file(s) [attempted 7329/9031 = 81%, 1801 KB/s]
+2026-12-11T09:55:19.8419501Z Downloaded: 7524 file(s) [attempted 7524/9031 = 83%, 944 KB/s]
+2026-12-11T09:55:19.9424707Z Downloaded: 7740 file(s) [attempted 7740/9031 = 85%, 642 KB/s]
+2026-12-11T09:55:20.0434682Z Downloaded: 7915 file(s) [attempted 7915/9031 = 87%, 1125 KB/s]
+2026-12-11T09:55:20.1686602Z Downloaded: 8138 file(s) [attempted 8138/9031 = 90%, 1207 KB/s]
+2026-12-11T09:55:20.2699208Z Downloaded: 8204 file(s) [attempted 8204/9031 = 90%, 2255 KB/s]
+2026-12-11T09:55:20.3721210Z Downloaded: 8415 file(s) [attempted 8415/9031 = 93%, 1867 KB/s]
+2026-12-11T09:55:20.4754622Z Downloaded: 8545 file(s) [attempted 8545/9031 = 94%, 3046 KB/s]
+2026-12-11T09:55:20.5750887Z Downloaded: 8705 file(s) [attempted 8705/9031 = 96%, 3150 KB/s]
+2026-12-11T09:55:20.6540823Z Downloaded: 8883 file(s) [attempted 8883/9031 = 98%, 4264 KB/s]
+2026-12-11T09:55:20.6567323Z Downloaded: 9031 file(s) [attempted 9031/9031 = 100%, 4264 KB/s]
+2026-12-11T09:55:20.6571548Z Still decompressing downloaded files...
+2026-12-11T09:55:54.6478810Z Decompressed 9031 file(s)
+2026-12-11T09:55:54.6479104Z Already decompressed 9031 file(s)
+2026-12-11T09:55:54.7550263Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2026-12-11T09:55:54.7593705Z 56a005855ea17e0b0958f73ec801ae140b0a1679
+2026-12-11T09:55:54.8395529Z ##[group]Run python3 "$PCVERIFY_PACKAGE/verify_published.py" \
+2026-12-11T09:55:54.8395970Z [36;1mpython3 "$PCVERIFY_PACKAGE/verify_published.py" \[0m
+2026-12-11T09:55:54.8396477Z [36;1m  --repository-root "$GITHUB_WORKSPACE" \[0m
+2026-12-11T09:55:54.8396967Z [36;1m  --runtime-root "$RUNNER_TEMP/physics-proof-runtime" \[0m
+2026-12-11T09:55:54.8397525Z [36;1m  --output "$GITHUB_WORKSPACE/physics-verification-output"[0m
+2026-12-11T09:55:54.8430279Z shell: /usr/bin/bash -e {0}
+2026-12-11T09:55:54.8430490Z env:
+2026-12-11T09:55:54.8430758Z   PCVERIFY_PACKAGE: research/physics/verification-2026-12-11
+2026-12-11T09:55:54.8431039Z   LEAN_NUM_THREADS: 1
+2026-12-11T09:55:54.8431222Z ##[endgroup]
+2026-12-11T09:55:54.8894786Z Verified 44 frozen proof/runner files
+2026-12-11T09:55:59.8640659Z SpinTransfer: exit 0, 4.844s
+2026-12-11T09:56:03.6377042Z OneParticleTransfer: exit 0, 3.772s
+2026-12-11T09:56:05.7069223Z ParityGibbs: exit 0, 2.068s
+2026-12-11T09:56:09.3300333Z SpinDynamics: exit 0, 3.622s
+2026-12-11T09:56:12.5522080Z SpinNorms: exit 0, 3.221s
+2026-12-11T09:56:16.4260917Z DensityCAR: exit 0, 3.873s
+2026-12-11T09:56:18.8519706Z DensityDynamics: exit 0, 2.419s
+2026-12-11T09:56:21.1240092Z TraceBound: exit 0, 2.269s
+2026-12-11T09:56:23.4061660Z CollectiveDensity: exit 0, 2.27s
+2026-12-11T09:56:26.4775302Z QuadratureStrengthening: exit 0, 3.07s
+2026-12-11T09:56:28.7975883Z MajoranaAlgebra: exit 0, 2.319s
+2026-12-11T09:56:31.6689663Z FiniteDegreeBound: exit 0, 2.87s
+2026-12-11T09:56:33.8386175Z OrthogonalSource: exit 0, 2.169s
+2026-12-11T09:56:37.0609096Z StaticQuadraticDynamics: exit 0, 3.221s
+2026-12-11T09:56:40.1843352Z MatrixCore: exit 0, 3.122s
+2026-12-11T09:56:42.5543610Z GrowthWindow: exit 0, 2.369s
+2026-12-11T09:56:45.4761712Z TransferWindow: exit 0, 2.921s
+2026-12-11T09:56:48.1474685Z ScalarWindow: exit 0, 2.67s
+2026-12-11T09:56:51.3697656Z ExplicitWindow: exit 0, 3.221s
+2026-12-11T09:56:54.9425978Z WeightedTransferODE: exit 0, 3.572s
+2026-12-11T09:56:56.9619476Z EngineeredChain: exit 0, 2.019s
+2026-12-11T09:56:59.4321237Z AssemblyBridge: exit 0, 2.469s
+2026-12-11T09:57:00.9513558Z QubitConfiguration: exit 0, 1.519s
+2026-12-11T09:57:03.4714729Z ReindexGibbs: exit 0, 2.519s
+2026-12-11T09:57:05.5409337Z ChainPadding: exit 0, 2.069s
+2026-12-11T09:57:07.4100288Z FullChainWindow: exit 0, 1.868s
+2026-12-11T09:57:09.3798073Z PrerequisiteAxiomAudit: exit 0, 1.968s
+2026-12-11T09:57:09.3812946Z Prerequisite audit 428/428; passed=True
+2026-12-11T09:57:21.1822147Z QuenchAlgebra.lean: PASS
+2026-12-11T09:57:21.1822537Z InteractingWitness.lean: PASS
+2026-12-11T09:57:21.1822784Z ResponseStability.lean: PASS
+2026-12-11T09:57:21.1823008Z StabilityAxiomAudit.lean: PASS
+2026-12-11T09:57:21.1823220Z Audit: 63/63 declarations; PASS
+2026-12-11T09:57:23.4421043Z TraceBound: exit 0, 2.168s
+2026-12-11T09:57:27.9168479Z ThermalScalar: exit 0, 4.474s
+2026-12-11T09:57:32.4922997Z ThermalGibbs: exit 0, 4.574s
+2026-12-11T09:57:34.9125921Z DiagonalThermalMatrix: exit 0, 2.419s
+2026-12-11T09:57:37.2834018Z UnitaryThermalMatrix: exit 0, 2.37s
+2026-12-11T09:57:42.3104205Z GibbsMatrixBound: exit 0, 5.026s
+2026-12-11T09:57:46.0855342Z ThermalUnitaryBound: exit 0, 3.774s
+2026-12-11T09:57:50.3100930Z ThermalMatrixSharpness: exit 0, 4.224s
+2026-12-11T09:57:53.6329084Z ThermalMatrixAxiomAudit: exit 0, 3.322s
+2026-12-11T09:57:53.6335602Z Axiom audit 147/147; passed=True
+2026-12-11T09:57:54.3873051Z CutBound: exit 0, 0.665s
+2026-12-11T09:57:56.6071719Z PC253Finite: exit 0, 2.219s
+2026-12-11T09:57:57.7243126Z PC253AxiomAudit: exit 0, 1.116s
+2026-12-11T09:57:57.7245716Z Axiom audit 32/32; passed=True
+2026-12-11T09:57:57.7343356Z {
+2026-12-11T09:57:57.7343808Z   "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+2026-12-11T09:57:57.7344459Z   "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+2026-12-11T09:57:57.7345063Z   "source_manifest_sha256": "382f70de1c25c010981b9c824da01ef55a7833dbcc31f3e47bc5540139259433",
+2026-12-11T09:57:57.7345940Z   "source_file_count": 44,
+2026-12-11T09:57:57.7346281Z   "repository_commit": "ef7895d98cfda1c65020d439c4b18611c3865979",
+2026-12-11T09:57:57.7346660Z   "stages": [
+2026-12-11T09:57:57.7346930Z     {
+2026-12-11T09:57:57.7347153Z       "name": "prerequisites",
+2026-12-11T09:57:57.7347464Z       "exit_code": 0,
+2026-12-11T09:57:57.7347716Z       "passed": true,
+2026-12-11T09:57:57.7347942Z       "seconds": 74.46,
+2026-12-11T09:57:57.7348520Z       "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/reproduction/prerequisite_verification.json",
+2026-12-11T09:57:57.7349388Z       "receipt_sha256": "bb7c281dcb10de82d7cd11029a1aade92faa08cc8162c0895e0bd21bd044d288"
+2026-12-11T09:57:57.7349989Z     },
+2026-12-11T09:57:57.7350171Z     {
+2026-12-11T09:57:57.7350370Z       "name": "response",
+2026-12-11T09:57:57.7350629Z       "exit_code": 0,
+2026-12-11T09:57:57.7350854Z       "passed": true,
+2026-12-11T09:57:57.7351072Z       "seconds": 11.797,
+2026-12-11T09:57:57.7351647Z       "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/stability_verification.json",
+2026-12-11T09:57:57.7352547Z       "receipt_sha256": "29896a66525ca67f27d5ed5499c74fa94c15a788aa6f9744dc55f2ddf120e2d6"
+2026-12-11T09:57:57.7352896Z     },
+2026-12-11T09:57:57.7353053Z     {
+2026-12-11T09:57:57.7353201Z       "name": "thermal",
+2026-12-11T09:57:57.7353371Z       "exit_code": 0,
+2026-12-11T09:57:57.7353534Z       "passed": true,
+2026-12-11T09:57:57.7353699Z       "seconds": 32.457,
+2026-12-11T09:57:57.7354124Z       "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/thermal_matrix_verification.json",
+2026-12-11T09:57:57.7354696Z       "receipt_sha256": "413caaaa7333f7159880aac22aa4dfc749e36ec382f0944024c3dd4e4298b953"
+2026-12-11T09:57:57.7355004Z     },
+2026-12-11T09:57:57.7355144Z     {
+2026-12-11T09:57:57.7355299Z       "name": "finite_barrier",
+2026-12-11T09:57:57.7355486Z       "exit_code": 0,
+2026-12-11T09:57:57.7355655Z       "passed": true,
+2026-12-11T09:57:57.7355820Z       "seconds": 4.086,
+2026-12-11T09:57:57.7356135Z       "receipt": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/pc253_verification.json",
+2026-12-11T09:57:57.7356583Z       "receipt_sha256": "2596e04c7d32e0264feb08235661829d206d1057532758d726d5b168d00af3ca"
+2026-12-11T09:57:57.7357131Z     }
+2026-12-11T09:57:57.7357272Z   ],
+2026-12-11T09:57:57.7357417Z   "passed": true,
+2026-12-11T09:57:57.7357588Z   "source_drift": []
+2026-12-11T09:57:57.7357751Z }
+2026-12-11T09:57:57.7492996Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-11T09:57:57.7493324Z with:
+2026-12-11T09:57:57.7493601Z   name: physics-proof-verification-ef7895d98cfda1c65020d439c4b18611c3865979
+2026-12-11T09:57:57.7493946Z   path: physics-verification-output
+2026-12-11T09:57:57.7494174Z   if-no-files-found: warn
+2026-12-11T09:57:57.7494365Z   retention-days: 30
+2026-12-11T09:57:57.7494539Z   compression-level: 6
+2026-12-11T09:57:57.7494715Z   overwrite: false
+2026-12-11T09:57:57.7494890Z   include-hidden-files: false
+2026-12-11T09:57:57.7495087Z env:
+2026-12-11T09:57:57.7495312Z   PCVERIFY_PACKAGE: research/physics/verification-2026-12-11
+2026-12-11T09:57:57.7495581Z   LEAN_NUM_THREADS: 1
+2026-12-11T09:57:57.7495751Z ##[endgroup]
+2026-12-11T09:57:57.8914544Z (node:3272) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T09:57:57.8915334Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T09:57:57.9052415Z With the provided path, there will be 65 files uploaded
+2026-12-11T09:57:57.9057525Z Artifact name is valid!
+2026-12-11T09:57:57.9057908Z Root directory input is valid!
+2026-12-11T09:57:58.3987902Z Beginning upload of artifact content to blob storage
+2026-12-11T09:57:58.6716948Z (node:3272) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-11T09:57:58.7275404Z Uploaded bytes 57557
+2026-12-11T09:57:58.7470749Z Finished uploading artifact content to blob storage!
+2026-12-11T09:57:58.7471535Z SHA256 digest of uploaded artifact zip is b918eab9ecde68c2756ae7b1903569238c430277480cea9d908d40cb82646d38
+2026-12-11T09:57:58.7480427Z Finalizing artifact upload
+2026-12-11T09:57:59.0839411Z Artifact physics-proof-verification-ef7895d98cfda1c65020d439c4b18611c3865979.zip successfully finalized. Artifact ID 16509835247
+2026-12-11T09:57:59.0840509Z Artifact physics-proof-verification-ef7895d98cfda1c65020d439c4b18611c3865979 has been successfully uploaded! Final size is 57557 bytes. Artifact ID is 16509835247
+2026-12-11T09:57:59.0844998Z Artifact download URL: https://github.com/WillyNilsson/open-math-agents/actions/runs/48758509612/artifacts/16509835247
+2026-12-11T09:57:59.1063268Z Post job cleanup.
+2026-12-11T09:57:59.1756964Z [command]/usr/bin/git version
+2026-12-11T09:57:59.1824300Z git version 2.56.1
+2026-12-11T09:57:59.1853676Z Temporarily overriding HOME='/home/runner/work/_temp/de63b061-8809-4f67-9af0-0e67e6ef8f53' before making global git config changes
+2026-12-11T09:57:59.1855044Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T09:57:59.1857649Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/open-math-agents/open-math-agents
+2026-12-11T09:57:59.1891104Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T09:57:59.1920508Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T09:57:59.2206092Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T09:57:59.2243424Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T09:57:59.3993814Z Cleaning up orphan processes
+2026-12-11T09:57:59.4332857Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
