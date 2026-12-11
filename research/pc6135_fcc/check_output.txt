@@ -1,24 +1,32 @@
-OFFICIAL PHYSICS COMMONS CHECKER: NOT RUN.
-The registry scopes its checker to planar 12-6 Lennard-Jones crystallization.
-This engineered three-dimensional family is outside that scoped target.
+OFFICIAL PHYSICS COMMONS CHECKER: VALID FALSE (ATTEMPT 1).
+Checked prior materials commit: 77a3bdb4ec440f7edf3625abc2d50d9c96ae0705.
+Message: missing submission/Solution.lean.
+Verdict: https://github.com/OpenRSI-Foundation/physics-commons/issues/510#issuecomment-7622453967
+The registry scopes this checker to planar 12-6 Lennard-Jones crystallization.
+The current three-dimensional FCC theorem is outside that scoped target.
+No mathematical verdict on the written open-class FCC proof has been received.
 
-CUSTOM VERIFICATION: SUCCESS
-Proof-source commit: a44c019a04e0baa3f2fc650af68061ec8a00770f
-Workflow run: https://github.com/WillyNilsson/open-math-agents/actions/runs/48787457952
-30 supporting Lean theorems compiled and axiom audited; no nonstandard axioms.
-The full analytic crystallization theorem is not formalized.
+CUSTOM SUPPORTING VERIFICATION: SUCCESS
+Proof-source commit: 46668d9ab8c91408a2edd15d613d5f2248b4f16b
+Workflow: https://github.com/WillyNilsson/open-math-agents/actions/runs/48796947615
+61 supporting Lean theorems compiled and axiom audited; no nonstandard axioms.
+All exact arithmetic verifiers passed. The full analytic theorem is not formalized.
+Artifact SHA-256: 54d9db6fd2c9a36eab734745ed4d19d9ba8291c6eba763c68348005c27e6167a
+All five formal source hashes match the generated receipt.
 
 ----- FULL GENERATED OUTPUT: evidence/toolchain.txt -----
 Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
 
+
 ----- FULL GENERATED OUTPUT: evidence/mathlib-revision.txt -----
 56a005855ea17e0b0958f73ec801ae140b0a1679
 
+
 ----- FULL GENERATED OUTPUT: evidence/build.log -----
-✔ [9047/9052] Built FCCFinite (4.4s)
-⚠ [9049/9052] Built FCCBounds (5.5s)
+✔ [9046/9056] Built FCCFinite (3.3s)
+⚠ [9049/9056] Built FCCBounds (4.3s)
 warning: FCCBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [9051/9052] Built FCCGramBridge (5.6s)
+⚠ [9051/9056] Built FCCGramBridge (4.6s)
 warning: FCCGramBridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: FCCGramBridge.lean:34:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
@@ -39,7 +47,19 @@ Hint: Omit it from the simp argument list.
   [apply] simp only [List.mem_cons]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-Build completed successfully (9052 jobs).
+⚠ [9053/9056] Built FCCCellWeights (5.2s)
+warning: FCCCellWeights.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9055/9056] Built FCCRealBridge (6.2s)
+warning: FCCRealBridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FCCRealBridge.lean:138:28: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (9056 jobs).
+
 
 ----- FULL GENERATED OUTPUT: evidence/axioms.log -----
 'PC6135.input_count' does not depend on any axioms
@@ -72,6 +92,38 @@ Build completed successfully (9052 jobs).
 'PC6135.deletion_energy_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PC6135.deletion_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PC6135.retained_defect_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_norm_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_norm_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_norm_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_gram_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_gram_adjugate_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_gramDet_eq_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_root_code_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_integer_inner_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.positive_inner_inputs_are_gram_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_independent_basis_mem_gramInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_root_mem_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_cramer_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_inner_coordinates_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.real_candidate_card_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.twelve_codes_force_det_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.twelve_real_roots_force_det_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_roots_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_rim_shell_pair_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_rim_vertex_shell_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_rim_difference_sum_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_weighted_force_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_each_weighted_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_root_vector_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_first_four_shell_cardinalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_common_neighbor_count_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_pair_coverage_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_pair_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_energy_equals_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_force_coefficient_is_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.cell_force_proxy_is_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC6135.zero_pressure_cell_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 
 ----- FULL GENERATED OUTPUT: evidence/geometry.log -----
 PASS: neighbor-direction squared chord lower bound 997/1001
@@ -82,6 +134,7 @@ PASS: exact cell-packing interaction bound K < 439913/1215 < 363
 PASS: covering and propagation radius constants
 All exact finite arithmetic checks passed.
 Not checked: external Tammes theorem, analytic proof, quantifier elimination for delta_j, or novelty.
+
 
 ----- FULL GENERATED OUTPUT: evidence/extensions.log -----
 {
@@ -127,6 +180,101 @@ Not checked: external Tammes theorem, analytic proof, quantifier elimination for
     "novelty and physical relevance"
   ]
 }
+
+
+----- FULL GENERATED OUTPUT: evidence/cell_weights.json -----
+{
+  "status": "all exact weighted-cell certificates passed",
+  "coordinate_normalization": "integer D3 roots divided by sqrt(2)",
+  "spoke_weight": "1/4",
+  "rim_weights": {
+    "1": "1/8",
+    "2": "1/4",
+    "3": "1/2",
+    "4": "1"
+  },
+  "unordered_rim_pair_counts": {
+    "1": 24,
+    "2": 12,
+    "3": 24,
+    "4": 6
+  },
+  "fcc_shell_counts": {
+    "1": 12,
+    "2": 6,
+    "3": 24,
+    "4": 12
+  },
+  "common_unit_neighbor_counts": {
+    "1": 4,
+    "2": 4,
+    "3": 2,
+    "4": 1
+  },
+  "weighted_force_coefficients": {
+    "1": "1/2",
+    "2": "1/2",
+    "3": "3",
+    "4": "2"
+  },
+  "bulk_energy_coefficients": [
+    6,
+    3,
+    12,
+    6
+  ],
+  "pressure_coefficients_in_h": [
+    6,
+    6,
+    36,
+    24
+  ],
+  "scope": "finite cell and incidence identities; no open-class crystallization theorem"
+}
+
+
+----- FULL GENERATED OUTPUT: evidence/coercivity.json -----
+{
+  "status": "all exact identities passed",
+  "points": 13,
+  "complete_graph_pairs": 78,
+  "rigidity_ranks": {
+    "(2,)": 32,
+    "(2, 4)": 33,
+    "(2, 4, 6, 8)": 33
+  },
+  "complete_graph_nonzero_spectral_gap_unscaled": 8,
+  "complete_graph_nonzero_spectral_gap_unit_neighbor": 4,
+  "proof_of_gap": "centered rigidity identity plus Procrustes symmetry; exact eigenvector verifies sharpness",
+  "nearest_neighbor_extra_mode": "one non-rigid infinitesimal mode; eliminated by sqrt(2)-shell bonds",
+  "barrier_squared_distance_coefficients": {
+    "2": "11286328652056106649/6553600000000000000",
+    "3": "1290184816105602729/6553600000000000000",
+    "4": "202279683257888769/6553600000000000000"
+  },
+  "uniform_barrier_lower_bound": "1/40",
+  "local_defect_coercivity": "D_cell >= (45/128) dist_Procrustes^2 >= dist_Procrustes^2/3 when dist <= w/4",
+  "weighted_cell_shell_energy_coefficients": {
+    "2": "6",
+    "4": "3",
+    "6": "12",
+    "8": "6"
+  },
+  "weighted_cell_radial_vector_coefficients_before_division_by_radius": {
+    "2": "1/2",
+    "4": "1/2",
+    "6": "3",
+    "8": "2"
+  },
+  "common_neighbor_counts": {
+    "2": 4,
+    "4": 4,
+    "6": 2,
+    "8": 1
+  },
+  "scope": "finite exact identities and rational constants; full written analytic steps and global topology gap are not formally verified"
+}
+
 
 ----- FULL GENERATED OUTPUT: evidence/eth_exact_checks.json -----
 {

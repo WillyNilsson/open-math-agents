@@ -1,0 +1,40 @@
+{
+  "status": "all exact identities passed",
+  "points": 13,
+  "complete_graph_pairs": 78,
+  "rigidity_ranks": {
+    "(2,)": 32,
+    "(2, 4)": 33,
+    "(2, 4, 6, 8)": 33
+  },
+  "complete_graph_nonzero_spectral_gap_unscaled": 8,
+  "complete_graph_nonzero_spectral_gap_unit_neighbor": 4,
+  "proof_of_gap": "centered rigidity identity plus Procrustes symmetry; exact eigenvector verifies sharpness",
+  "nearest_neighbor_extra_mode": "one non-rigid infinitesimal mode; eliminated by sqrt(2)-shell bonds",
+  "barrier_squared_distance_coefficients": {
+    "2": "11286328652056106649/6553600000000000000",
+    "3": "1290184816105602729/6553600000000000000",
+    "4": "202279683257888769/6553600000000000000"
+  },
+  "uniform_barrier_lower_bound": "1/40",
+  "local_defect_coercivity": "D_cell >= (45/128) dist_Procrustes^2 >= dist_Procrustes^2/3 when dist <= w/4",
+  "weighted_cell_shell_energy_coefficients": {
+    "2": "6",
+    "4": "3",
+    "6": "12",
+    "8": "6"
+  },
+  "weighted_cell_radial_vector_coefficients_before_division_by_radius": {
+    "2": "1/2",
+    "4": "1/2",
+    "6": "3",
+    "8": "2"
+  },
+  "common_neighbor_counts": {
+    "2": 4,
+    "4": 4,
+    "6": 2,
+    "8": 1
+  },
+  "scope": "finite exact identities and rational constants; full written analytic steps and global topology gap are not formally verified"
+}

@@ -1,61 +1,77 @@
-# PC-6135: smooth radial pair interactions selecting FCC
+# PC-6135: FCC crystallization for an open finite-range pair-potential class
 
 Research direction: **Willy Nilsson**. Mathematical construction, writing, code and audits: **ChatGPT (GPT-6 Astra Pro)** with parallel ChatGPT agents. These audits are not independent human peer review.
 
-This directory contains a complete written candidate proof for an engineered family of three-dimensional smooth radial pair potentials. It does not claim that Physics Commons has accepted a solution, that the full theorem has been formally verified, or that planar Lennard–Jones crystallization has been solved.
+## Current result
 
-## Main result
+[OPEN_CLASS_THEOREM.md](OPEN_CLASS_THEOREM.md) gives a complete written candidate proof of FCC crystallization for a **nonempty relative open class of smooth finite-range radial pair potentials in three-dimensional free space**, with the equilibrium lattice spacing allowed to adjust. The new argument removes the previous requirement that every interacting FCC shell be an individual stationary point of the potential. Both shell values and shell slopes may vary.
 
-[MANUSCRIPT.md](MANUSCRIPT.md) constructs a family with a repulsive core, attractive minimum and an eventually strictly negative smooth tail. For every rational well half-width `0 < w <= 1/100`, the written theorem establishes:
+For every potential in this sufficiently small neighborhood of the explicit baseline, the written theorem establishes finite-particle minimizer existence, a surface-order energy bound, and FCC local limits along a subsequence of every sequence of exact minimizers. No density, container or initial lattice is prescribed. For each fixed observation radius and tolerance, only `O(N^(2/3))` particle neighborhoods in an exact minimizer can fail the FCC test. For arbitrary configurations with `E(X_N)-e_N=o(N)`, without an input separation assumption, the exceptional fraction tends to zero and a particle-centered subsequence has the same unscaled FCC limit.
 
-- Attainment of the free-space minimum for every finite particle number, without a prescribed density or container.
-- Surface-order energy excess: `0 <= e_N - N e_* <= C N^(2/3)`.
-- A particle-centered subsequential FCC limit for every sequence of minimizers.
-- At each fixed observation radius and tolerance, at most `O(N^(2/3))` exceptional particle neighborhoods in an exact minimizer.
-- The same qualitative local crystallization for arbitrary configurations with `E(X_N)-e_N = o(N)`, without a minimum-separation assumption.
-- A bulk energy gap greater than `1/25` above FCC for ideal unit-spaced HCP. Relaxed or strained HCP is not covered by that numerical gap.
+The word **open** is relative to the specified weighted `C^2` norm on smooth potentials supported below `2.20`. A nearby dilation normalizes the equilibrium FCC spacing and keeps the interaction range below `2.21 < sqrt(5)`. The perturbation radius has a terminating mathematical prescription but has not been evaluated. The result remains a deliberately designed potential class; physical applicability and novelty need external assessment.
 
-The strengthened argument deletes crowded particles at a uniformly positive energy cost. Its exact budget bounds both the retained geometric defect and the number of removed particles. For every finite configuration, the number of bad local neighborhoods is bounded by a constant times `E(X)-|X|e_*`. See Sections 4 and 7 and [DELETION_EXTENSION.md](DELETION_EXTENSION.md).
+[MANUSCRIPT.md](MANUSCRIPT.md) contains the baseline defect/rigidity proof, the explicit smooth potential, and the original engineered attractive-tail construction. The new theorem also permits a suitably weakened version of that strictly attractive infinite tail. It does not claim openness under arbitrary changes to long-range interactions.
 
-The finite-range corollary has an explicit potential formula. The infinite attractive tail uses positive constants specified by terminating real quantifier elimination; those large computations have not been executed. The theorem preserves exact shell values and does not establish an unrestricted open perturbation class or experimental realizability. Different local crystal orientations remain possible.
+## How the extension works
+
+A weighted cell contains a center and its twelve FCC neighbors. The weights have two simultaneous properties: overlapping cells count each interacting FCC pair exactly once, and every cell force vanishes whenever the single FCC dilation derivative vanishes. Thus small perturbations need only be balanced at their equilibrium lattice scale.
+
+[COERCIVITY.md](COERCIVITY.md) proves the explicit local estimate `dist_rigid(cell,FCC)^2 <= 3 D_cell`. Together with the complete pair-counting identity, it yields
+
+```
+|E_W(X) - |X| e_W| <= C ||W||_(C^2) D(X).
+```
+
+The original nonnegative defect absorbs this perturbation error, giving
+
+```
+E_U(X) >= |X| e_U + D(X)/2
+```
+
+for every separated configuration. The previously proved deletion budget extends the conclusion to arbitrary configurations. The complete proof includes the global counting step; it does not assume a common orientation for all local crystal patches.
 
 ## Verification
 
-| Component | Status and scope |
+| Component | Current status |
 |---|---|
-| Written theorem | Complete candidate proof; separate ChatGPT audits found no fatal gap |
-| Original and independent exact geometry checks | Passed; rational arithmetic, Gram cases, packing constants, HCP enumeration and gap |
-| Supporting Lean theorems | All 30 compiled and axiom audited at `a44c019a04e0baa3f2fc650af68061ec8a00770f`, including the three deletion-budget lemmas |
+| Open-class written theorem | Complete candidate argument; two separate ChatGPT audits checked its main analytic and counting steps |
+| Local stiffness and weighted-cell arithmetic | Passed exact standard-library Python checks, including the complete-graph rigidity identity and all incidence coefficients |
+| Supporting Lean theorems | **61 compiled and axiom audited** at `46668d9ab8c91408a2edd15d613d5f2248b4f16b` |
+| Real geometry to finite enumeration | A new 16-theorem module proves that twelve independent-coded real roots force Gram determinant four |
+| Weighted-cell Lean certificates | A new 15-theorem module verifies shell counts, common-neighbor counts, pair coverage and the force/pressure identity |
 | Full analytic theorem in Lean | Not formalized |
-| Official PC-6135 checker | Not run; registry scopes it to planar 12–6 Lennard–Jones crystallization |
-| Physics Commons submission | [Issue #510](https://github.com/OpenRSI-Foundation/physics-commons/issues/510) is open as a partial-result preliminary review request; no acceptance or review verdict yet |
+| Physics Commons | [Issue #510](https://github.com/OpenRSI-Foundation/physics-commons/issues/510); initial automatic checker returned `valid:false` because `submission/Solution.lean` was missing; broader expert review and acceptance remain pending |
+| Official checker scope | Planar 12–6 Lennard–Jones crystallization; the present 3D potential class does not solve that scoped milestone |
 
-The [successful CI run](https://github.com/WillyNilsson/open-math-agents/actions/runs/48787457952) and [generated receipt](evidence/lean-verification.json) identify the exact proof sources and dependency versions. [LEAN_SCOPE.md](LEAN_SCOPE.md) explains what the supporting formalization proves. The audit rejects missing theorem names and nonstandard axioms; no crystallization theorem is inserted as an axiom.
+The [successful CI run](https://github.com/WillyNilsson/open-math-agents/actions/runs/48796947615) and [generated receipt](evidence/lean-verification.json) identify the exact proof sources and dependency versions. The downloaded artifact SHA-256 is `54d9db6fd2c9a36eab734745ed4d19d9ba8291c6eba763c68348005c27e6167a`; every formal-source hash in the receipt matches the files here. [LEAN_SCOPE.md](LEAN_SCOPE.md) separates the verified statements from the remaining written analytic steps. The audit rejects missing theorem names and nonstandard axioms. No crystallization conclusion is introduced as an axiom.
 
-## Reproduce the checks
+The local rigidity check also found a useful obstruction: the isolated nearest-neighbor FCC star has one extra infinitesimal deformation mode. The proof uses farther-shell penalties to remove it. A nearest-neighbor-only stiffness claim would have been insufficient.
+
+## Reproduction
 
 From this directory:
 
 ```sh
 python3 verify_geometry.py
 python3 verify_extensions.py
+python3 verify_cell_weights.py
+python3 verify_coercivity.py
 python3 other_challenges/verify_eth_obstructions.py
 lake exe cache get
 lake build
 python3 audit_lean.py
 ```
 
-Lean `v4.35.0`, Mathlib and GitHub Actions dependencies are pinned. CI reruns on changes to proof sources, executable verifiers or their configuration; documentation-only edits do not trigger a new proof build.
+Lean `v4.35.0`, Mathlib and GitHub Actions dependencies are pinned. CI reruns on changes to proof sources, executable verifiers or their configuration; documentation-only edits do not trigger another proof build. [check_output.txt](check_output.txt) preserves the complete current generated build, axiom and exact-arithmetic outputs.
 
-## Review materials and limits
+## Review materials and provenance
 
-[PRIOR_ART_AUDIT.md](PRIOR_ART_AUDIT.md) acknowledges prior pair-only FCC work, including Sütő 2006. The potential contribution is the full combination of unrestricted finite-cluster minimizers, endogenous density, local-limit quantifiers and attractive-tail conditions. Novelty requires further expert assessment.
+[PRIOR_ART_AUDIT.md](PRIOR_ART_AUDIT.md) and [PRIOR_ART_UPDATE.md](PRIOR_ART_UPDATE.md) compare primary sources. Prior pair-only FCC ground-state results, especially Sütő 2006, must be acknowledged. The claim submitted for assessment is the complete free finite-cluster theorem, its local-limit quantifiers, and the new relative open perturbation class. No first-ever or established-priority claim is made.
 
-[trace/README.md](trace/README.md) discloses an intake limitation: the complete raw AI conversation trajectory is unavailable. The preserved source package, activity log and reproducible code are not presented as a substitute for the full trajectory requested for grand challenges.
+The analysis and bookkeeping reviews are [AUDIT_OPEN_CLASS_ANALYSIS.md](AUDIT_OPEN_CLASS_ANALYSIS.md) and [AUDIT_OPEN_CLASS_BOOKKEEPING.md](AUDIT_OPEN_CLASS_BOOKKEEPING.md). Their identified corrections were incorporated before publication.
 
-[other_challenges](other_challenges) contains exploratory ETH obstruction and certificate results and status notes for other targets. No additional grand-challenge solution is claimed.
+Willy supplied a [shared discovery conversation](https://chatgpt.com/share/6b1c00eb-0eb8-83eb-8f16-e69a60cb5b65) for the Physics Commons trajectory requirement. Its contents and tool-output coverage could not be inspected with the available reader. [trace/README.md](trace/README.md) records that limitation; the link is not certified as a complete raw trajectory.
+
+The initial submission body is archived in [SUBMISSION.md](SUBMISSION.md), and the stronger update is in [SUBMISSION_UPDATE.md](SUBMISSION_UPDATE.md). Current machine-readable status is [STATUS.json](STATUS.json). [other_challenges](other_challenges) retains bounded ETH explorations; no additional grand-challenge solution was obtained in that work.
 
 Source package SHA-256: `9a780d8b598a87ff91199ec8d784992f5d280717f4f8b7bc3423090d2a512443`. See [PROVENANCE.json](PROVENANCE.json), [log.md](log.md) and [LICENSES.md](LICENSES.md).
-
-
-The posted issue body is archived in [SUBMISSION.md](SUBMISSION.md), and its publication receipt is in [evidence/submission-receipt.json](evidence/submission-receipt.json). The submission pins the review materials to commit `77a3bdb4ec440f7edf3625abc2d50d9c96ae0705`; this later status update does not alter the theorem or formal sources.

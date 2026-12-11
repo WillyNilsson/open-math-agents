@@ -1,7 +1,7 @@
-✔ [9047/9052] Built FCCFinite (4.4s)
-⚠ [9049/9052] Built FCCBounds (5.5s)
+✔ [9046/9056] Built FCCFinite (3.3s)
+⚠ [9049/9056] Built FCCBounds (4.3s)
 warning: FCCBounds.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [9051/9052] Built FCCGramBridge (5.6s)
+⚠ [9051/9056] Built FCCGramBridge (4.6s)
 warning: FCCGramBridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: FCCGramBridge.lean:34:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
@@ -22,4 +22,15 @@ Hint: Omit it from the simp argument list.
   [apply] simp only [List.mem_cons]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-Build completed successfully (9052 jobs).
+⚠ [9053/9056] Built FCCCellWeights (5.2s)
+warning: FCCCellWeights.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9055/9056] Built FCCRealBridge (6.2s)
+warning: FCCRealBridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FCCRealBridge.lean:138:28: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (9056 jobs).

@@ -1,37 +1,49 @@
 {
   "date": "2026-12-11",
   "problem": "PC-6135",
-  "claim": "engineered_3d_fcc_candidate_partial_result",
-  "written_proof": "complete_candidate_with_arbitrary_oN_excess_extension",
+  "claim": "relative_open_finite_range_3d_fcc_candidate",
+  "written_proof": "complete_candidate_for_relative_open_class_modulo_dilation_with_arbitrary_oN_excess_extension",
   "independent_human_review": false,
   "full_analytic_theorem_formalized": false,
   "official_checker": {
-    "status": "not_run",
+    "status": "rejected_at_required_file_check",
     "scope": "planar 12-6 Lennard-Jones crystallization",
-    "candidate_in_scope": false
+    "candidate_in_scope": false,
+    "valid": false,
+    "message": "missing submission/Solution.lean",
+    "checked_commit": "77a3bdb4ec440f7edf3625abc2d50d9c96ae0705",
+    "attempt": 1,
+    "verdict_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/510#issuecomment-7622453967",
+    "written_FCC_theorem_mathematically_assessed": false
   },
   "lean_support": {
     "status": "compiled_and_axiom_audited",
-    "theorems": 30,
-    "commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
-    "run_id": 48787457952,
-    "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48787457952",
+    "theorems": 61,
+    "commit": "46668d9ab8c91408a2edd15d613d5f2248b4f16b",
+    "run_id": 48796947615,
+    "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48796947615",
     "source_hashes_match_current_files": true
   },
   "submission": {
-    "status": "submitted_for_preliminary_review",
+    "status": "initial_automatic_checker_rejected_broader_expert_review_pending",
     "issue_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/510",
     "issue_number": 510,
     "issue_state": "open",
     "review_verdict": null,
     "accepted_as_full_solution": false,
-    "full_raw_trajectory_available": false
+    "full_raw_trajectory_available": false,
+    "automatic_verdict": false,
+    "shared_conversation_url": "https://chatgpt.com/share/6b1c00eb-0eb8-83eb-8f16-e69a60cb5b65",
+    "shared_conversation_provided_by": "Willy Nilsson",
+    "shared_conversation_contents_verified": false,
+    "full_raw_trajectory_coverage": "unknown_shared_link_not_inspectable"
   },
   "novelty": "bounded_prior_art_comparison_no_priority_claim",
-  "potential_robustness": "shell_preserving_nonnegative_additions_only_no_unrestricted_open_class",
+  "potential_robustness": "nonempty_relative_open_weighted_C2_ball_in_fixed_finite_range_space_after_FCC_dilation",
   "other_targets": {
     "PC-664": "exploratory_obstructions_and_finite_matrix_certificate_no_strong_ETH_model",
     "PC-625": "no_new_solution",
     "PC-3686": "no_new_solution"
-  }
+  },
+  "practical_perturbation_radius_evaluated": false
 }

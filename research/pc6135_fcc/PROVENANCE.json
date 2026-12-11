@@ -13,9 +13,34 @@
   "first_successful_ci_run": 48785941910,
   "first_successful_ci_commit": "ef6daed12ea0afdce3d80b94a8a71e171f16bd96",
   "first_successful_ci_theorems": 27,
-  "final_code_ci_run": 48787457952,
-  "final_code_ci_commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
-  "final_code_ci_theorems": 30,
+  "final_code_ci_run": 48796947615,
+  "final_code_ci_commit": "46668d9ab8c91408a2edd15d613d5f2248b4f16b",
+  "final_code_ci_theorems": 61,
   "final_code_ci_conclusion": "success",
-  "ci_artifact_sha256": "91f1e88be196a97ebd99602d23f5452f08da13a69121bf40d90e4984edfc7068"
+  "ci_artifact_sha256": "54d9db6fd2c9a36eab734745ed4d19d9ba8291c6eba763c68348005c27e6167a",
+  "previous_code_ci": {
+    "commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
+    "run_id": 48787457952,
+    "theorems": 30,
+    "artifact_sha256": "91f1e88be196a97ebd99602d23f5452f08da13a69121bf40d90e4984edfc7068"
+  },
+  "open_class_extension": {
+    "research_date": "2026-12-11",
+    "method": "weighted 13-particle FCC cell, complete-graph coercivity, defect-based global bookkeeping, equilibrium dilation",
+    "written_proof_sha256": "a349dd07773ca2f06088e66de5cf5c00c39c9dc85ff4d0085a7f63324b6fcd76",
+    "coercivity_note_sha256": "9151e0466586418d2fb335cb1d9a1ce4d9f340c2974d3d0c8a5cf563e3620b80",
+    "real_bridge_successful_commit": "8a14eaba32819517d8b3e3f0f242a95e2300fb17",
+    "real_bridge_run_id": 48794602441,
+    "cell_first_attempt_commit": "0a2ab82507504f634c055bf355cdebd52f04aa36",
+    "cell_first_attempt_run_id": 48795793286,
+    "cell_first_attempt_failure": "real-valued cellForceProxy definition required noncomputable; exact arithmetic checks passed",
+    "full_analytic_theorem_formalized": false
+  },
+  "shared_conversation": {
+    "url": "https://chatgpt.com/share/6b1c00eb-0eb8-83eb-8f16-e69a60cb5b65",
+    "provided_by": "Willy Nilsson",
+    "reader_result": "not accessible via available tool",
+    "contents_verified": false,
+    "tool_output_coverage": "unknown"
+  }
 }

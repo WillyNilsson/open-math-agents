@@ -1,5 +1,7 @@
 # Prior-art audit of the engineered FCC construction
 
+**Continuation update:** This note records the initial baseline comparison. [OPEN_CLASS_THEOREM.md](OPEN_CLASS_THEOREM.md) now establishes a relative open finite-range class modulo dilation, removing the shell-tuning restriction described below. [PRIOR_ART_UPDATE.md](PRIOR_ART_UPDATE.md) adds the 2009 Theil/Harris announcement and the later full-paper comparison. The priority and physical-relevance questions remain open to external review.
+
 Audit date: 2026-12-11. Scope: a bounded comparison of the supplied construction with primary full texts, not a priority search or an independent certification of its proof.
 
 Candidate inspected: the original `PC6135_FCC/README.md` and the current `research/pc6135_fcc/MANUSCRIPT.md`. The latter claims a smooth radial pair-potential class in three-dimensional free space, attained finite-particle minima, surface-order energy excess, and particle-centered FCC local limits along a subsequence of every sequence of exact minimizers. Its construction preserves exact lattice-shell values and uses a narrow attractive well, nonnegative barriers at selected distances, and a sufficiently small eventually strictly attractive tail.

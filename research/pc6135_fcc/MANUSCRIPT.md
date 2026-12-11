@@ -2,7 +2,7 @@
 
 Date: 2026-12-11. Research and mathematical writing: ChatGPT. Project direction: Willy Nilsson.
 
-This is a standalone written extension of the candidate PC-6135 construction. It is not a claim of independent expert certification, formal verification of the full theorem, or acceptance by Physics Commons. It proves a statement about an engineered class with exactly preserved lattice-shell values. It does not prove robustness under arbitrary small changes of a pair potential.
+This is the baseline written proof for the candidate PC-6135 construction. The new [OPEN_CLASS_THEOREM.md](OPEN_CLASS_THEOREM.md) builds on this defect and rigidity argument and removes the individual-shell tuning restriction for a nonempty relative open class of smooth finite-range potentials, after allowing lattice dilation. This baseline retains the engineered infinite-tail construction and its original assumptions. Neither document reports independent expert certification, full formal verification, or acceptance by Physics Commons.
 
 ## Theorem and external input
 
@@ -86,7 +86,7 @@ u\cdot v\le\frac{1+5w}{2(1+w)}
 
 The middle rational function is increasing because its derivative is \(2/(1+w)^2>0\); the endpoint margin is \(109/40400\). By (SC), there are at most twelve neighbors in \([a,b]\). Each contributes at least \(-1\), and all other contributions are nonnegative. This proves \(d_x\ge0\). Equality forces exactly twelve neighbors, each at distance one, and zero barrier contributions. In particular any other particle in \((b,R_1)\) must lie at a zero of \(P_w\). The FCC lattice has twelve neighbors at distance one and squared shell radii in the positive integers, so its defect vanishes identically.
 
-Suppose the defect vanishes at \(x\) and at all twelve unit neighbors of \(x\). For unit displacements \(v_i\) to these neighbors, their mutual distances are at most two and are constrained by their zero defects to be \(1,\sqrt2,\sqrt3,2\). The vectors \(r_i=\sqrt2v_i\) therefore have squared length two and integral mutual inner products. They span three dimensions, because their pairwise angles are at least sixty degrees and a circle supports at most six such distinct points.
+Suppose the defect vanishes at \(x\) and at all twelve unit neighbors of \(x\). At each zero-defect center the twelve unit neighbors exhaust every possible neighbor in \([a,b]\); an additional particle at the endpoint \(b\) is therefore excluded by the same twelve-neighbor bound. For unit displacements \(v_i\) to these neighbors, their mutual distances are at most two and are constrained by their zero defects to be \(1,\sqrt2,\sqrt3,2\). The vectors \(r_i=\sqrt2v_i\) therefore have squared length two and integral mutual inner products. They span three dimensions, because their pairwise angles are at least sixty degrees and a circle supports at most six such distinct points.
 
 Choose three independent roots. Their Gram matrix has diagonal two and off-diagonal entries \(p,q,r\in\{-1,0,1\}\). Its determinant is
 
@@ -416,9 +416,9 @@ Each defect and each deleted point is counted by at most \(B(R_N)\) retained cen
 
 Choose a retained center \(x_N\) with score no larger than this average. For all sufficiently large \(N\), the score is less than one. Its deleted-point term is a nonnegative integer and must vanish. Hence \(X_N-x_N\) and \(Y_N-x_N\) agree throughout the growing ball of radius \(R_N\), and the local defect sum there tends to zero. Compactness of the separated remainders gives a nonempty local limit; continuity of \(g_w\) makes every limiting defect zero. Rigidity forces that limit to be \(Q\Lambda\). Agreement on growing balls gives the same local limit for the original, potentially unseparated configurations.
 
-This is stability under subextensive energy errors of configurations. The interaction itself remains in the specified engineered family.
+This is stability under subextensive energy errors of configurations. The same deletion-and-remainder argument applies to the relative open finite-range family proved in [OPEN_CLASS_THEOREM.md](OPEN_CLASS_THEOREM.md).
 
-## 8. Robustness and its limits
+## 8. Baseline robustness and the fixed-spacing obstruction
 
 ### A rigorously allowed perturbation class
 
@@ -441,7 +441,7 @@ Choose a smooth bump W supported in a tiny interval about r=1, with W(1)=0 and W
 
 For every nonzero sufficiently small t, a nearby dilation has lower bulk energy than the unit-spaced FCC lattice. The perturbation can be made arbitrarily small in any prescribed finite collection of smooth seminorms, leaves the far tail and the core unchanged, and preserves a repulsive core and an attractive well. Thus the original exact bulk comparison with the *same unit-spaced lattice* cannot hold on an unrestricted open neighborhood.
 
-This observation does not rule out crystallization to a rescaled FCC lattice under generic small perturbations. Proving that would require additional elastic/coercive control beyond the zero-defect certificate here. The present argument does not establish it.
+This observation does not rule out crystallization to a rescaled FCC lattice under generic small perturbations. The required additional elastic/coercive control is now supplied by [COERCIVITY.md](COERCIVITY.md), and the weighted-cell cancellation argument in [OPEN_CLASS_THEOREM.md](OPEN_CLASS_THEOREM.md) proves the relative open finite-range result. The fixed-unit-spacing obstruction above remains valid.
 
 
 ## 9. Fully explicit finite-range corollary
@@ -450,7 +450,7 @@ The same conclusions on stability, finite attainment, surface-order excess, loca
 
 ## 10. Relation to the problem and prior work
 
-This is a candidate theorem for an engineered family. The construction preserves exact shell values and, in its infinite-tail version, flat neighborhoods of the FCC shell radii. It is not an open neighborhood under unrestricted smooth perturbations. The word physically relevant in the broader Physics Commons problem needs substantive external assessment; motivation from inverse-designed isotropic interactions does not establish an experimental implementation.
+This baseline is a candidate theorem for an engineered family with prescribed shell values and a flat-shell infinite tail. The companion open-class theorem removes the shell prescriptions for the short-range interaction and allows the lattice scale to adjust. Its openness is relative to a fixed finite-range smooth function space. The word physically relevant in the broader Physics Commons problem still needs substantive external assessment; motivation from inverse-designed isotropic interactions does not establish an experimental implementation.
 
 The PC-6135 registry identifies a narrower Lean checker for planar 12–6 Lennard–Jones crystallization. This construction does not solve that scoped milestone. The finite Lean modules accompany the written proof; their precise limits are in LEAN_SCOPE.md.
 

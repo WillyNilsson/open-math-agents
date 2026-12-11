@@ -1,0 +1,48 @@
+{
+  "status": "all exact weighted-cell certificates passed",
+  "coordinate_normalization": "integer D3 roots divided by sqrt(2)",
+  "spoke_weight": "1/4",
+  "rim_weights": {
+    "1": "1/8",
+    "2": "1/4",
+    "3": "1/2",
+    "4": "1"
+  },
+  "unordered_rim_pair_counts": {
+    "1": 24,
+    "2": 12,
+    "3": 24,
+    "4": 6
+  },
+  "fcc_shell_counts": {
+    "1": 12,
+    "2": 6,
+    "3": 24,
+    "4": 12
+  },
+  "common_unit_neighbor_counts": {
+    "1": 4,
+    "2": 4,
+    "3": 2,
+    "4": 1
+  },
+  "weighted_force_coefficients": {
+    "1": "1/2",
+    "2": "1/2",
+    "3": "3",
+    "4": "2"
+  },
+  "bulk_energy_coefficients": [
+    6,
+    3,
+    12,
+    6
+  ],
+  "pressure_coefficients_in_h": [
+    6,
+    6,
+    36,
+    24
+  ],
+  "scope": "finite cell and incidence identities; no open-class crystallization theorem"
+}

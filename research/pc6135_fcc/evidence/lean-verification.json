@@ -1,8 +1,8 @@
 {
-  "commit": "a44c019a04e0baa3f2fc650af68061ec8a00770f",
-  "run_id": "48787457952",
+  "commit": "46668d9ab8c91408a2edd15d613d5f2248b4f16b",
+  "run_id": "48796947615",
   "status": "compiled_and_axiom_audited",
-  "scope": "Finite arithmetic and conditional algebraic lemmas only; not full crystallization theorem.",
+  "scope": "Finite geometry, real-root Gram bridge, weighted-cell identities and conditional algebraic lemmas; not full crystallization theorem.",
   "audited_theorems": {
     "PC6135.adjQuadratic_eq_adjugate_form": [
       "Classical.choice",
@@ -19,7 +19,77 @@
       "Quot.sound",
       "propext"
     ],
+    "PC6135.cell_common_neighbor_count_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_each_weighted_force": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_energy_equals_bulk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_first_four_shell_cardinalities": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_force_coefficient_is_pressure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_force_proxy_is_pressure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "PC6135.cell_interaction_constants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_pair_coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_pair_coverage_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_rim_difference_sum_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_rim_shell_pair_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_rim_vertex_shell_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_root_vector_sum_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_roots_nodup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.cell_weighted_force_table": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -112,7 +182,77 @@
       "propext"
     ],
     "PC6135.positive_case_count": [],
+    "PC6135.positive_inner_inputs_are_gram_inputs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "PC6135.propagation_basis_det": [],
+    "PC6135.real_candidate_card_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_cramer_coordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_gramDet_eq_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_gram_adjugate_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_gram_determinant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_independent_basis_mem_gramInputs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_inner_coordinates_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_integer_inner_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_norm_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_norm_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_norm_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_root_code_equation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.real_root_mem_candidates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "PC6135.retained_defect_budget": [
       "Classical.choice",
       "Quot.sound",
@@ -128,8 +268,23 @@
       "Quot.sound",
       "propext"
     ],
+    "PC6135.twelve_codes_force_det_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.twelve_real_roots_force_det_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "PC6135.two_d3_basis_determinants": [],
     "PC6135.widened_spherical_code_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PC6135.zero_pressure_cell_force": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -138,6 +293,8 @@
   "sha256": {
     "FCCFinite.lean": "2076e77c6bc4b44c4cdd66ae5249202f39f01d9b94a510a1d2528db2f5368bb0",
     "FCCBounds.lean": "2fc84b62568bfe7870308c83c4a58395c9a98217b59ea5666232a56e33d45e76",
-    "FCCGramBridge.lean": "e538d5117eb8461435d53b74de3bb799fcf8ade13cbb7a403849ee19ebeb606b"
+    "FCCGramBridge.lean": "e538d5117eb8461435d53b74de3bb799fcf8ade13cbb7a403849ee19ebeb606b",
+    "FCCRealBridge.lean": "fa54e081b4b5bafaeefaa347a5e478d1c805dec4e74c076fdcd73e800acd62ad",
+    "FCCCellWeights.lean": "71e8b61e9587585cf3be2e1eb3465fe5dadb871a43c0380ff1bc142b08c37c30"
   }
 }
