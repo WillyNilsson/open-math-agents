@@ -1,0 +1,137 @@
+{
+  "exact_routing": [
+    {
+      "L": 2,
+      "configurations": 18,
+      "max_forward_moves": 3
+    },
+    {
+      "L": 3,
+      "configurations": 54,
+      "max_forward_moves": 4
+    },
+    {
+      "L": 4,
+      "configurations": 162,
+      "max_forward_moves": 5
+    },
+    {
+      "L": 5,
+      "configurations": 486,
+      "max_forward_moves": 6
+    },
+    {
+      "L": 6,
+      "configurations": 1458,
+      "max_forward_moves": 7
+    },
+    {
+      "L": 7,
+      "configurations": 4374,
+      "max_forward_moves": 8
+    },
+    {
+      "L": 8,
+      "configurations": 13122,
+      "max_forward_moves": 9
+    },
+    {
+      "L": 9,
+      "configurations": 39366,
+      "max_forward_moves": 10
+    }
+  ],
+  "exact_diagonal_tuple_certificates": [
+    {
+      "L": 2,
+      "basis_states": 18,
+      "target_tuple_length": 4,
+      "exact_shift_aliases": 1
+    },
+    {
+      "L": 3,
+      "basis_states": 54,
+      "target_tuple_length": 8,
+      "exact_shift_aliases": 1
+    },
+    {
+      "L": 4,
+      "basis_states": 162,
+      "target_tuple_length": 16,
+      "exact_shift_aliases": 1
+    },
+    {
+      "L": 5,
+      "basis_states": 486,
+      "target_tuple_length": 32,
+      "exact_shift_aliases": 1
+    },
+    {
+      "L": 6,
+      "basis_states": 1458,
+      "target_tuple_length": 64,
+      "exact_shift_aliases": 1
+    },
+    {
+      "L": 7,
+      "basis_states": 4374,
+      "target_tuple_length": 128,
+      "exact_shift_aliases": 1
+    }
+  ],
+  "physical_numerical_checks": [
+    {
+      "L": 2,
+      "dimension": 18,
+      "M": 4,
+      "positive_ground_overlaps": 4,
+      "min_ground_overlap": 0.31273309777433733,
+      "log_abs_target_path_product": -3.8965539714697357,
+      "minimum_nonzero_shift_mismatch": 0.15804123552024363,
+      "norm_H_difference": 1.790899507482495,
+      "low_word_checks": 24,
+      "max_low_word_difference": 0,
+      "largest_sampled_first_order_difference": 0.07075833870249783
+    },
+    {
+      "L": 3,
+      "dimension": 54,
+      "M": 8,
+      "positive_ground_overlaps": 8,
+      "min_ground_overlap": 0.051091501769742344,
+      "log_abs_target_path_product": -8.295384593154527,
+      "minimum_nonzero_shift_mismatch": 0.00834402334693074,
+      "norm_H_difference": 1.5850564876846938,
+      "low_word_checks": 24,
+      "max_low_word_difference": 1.6782945342419286e-16,
+      "largest_sampled_first_order_difference": 0.0038727386939322313
+    },
+    {
+      "L": 4,
+      "dimension": 162,
+      "M": 16,
+      "positive_ground_overlaps": 16,
+      "min_ground_overlap": 0.00595214684182899,
+      "log_abs_target_path_product": -19.33046186747465,
+      "minimum_nonzero_shift_mismatch": 0.009957640126345257,
+      "norm_H_difference": 1.3422621994631532,
+      "low_word_checks": 0,
+      "max_low_word_difference": 0,
+      "largest_sampled_first_order_difference": 0
+    },
+    {
+      "L": 5,
+      "dimension": 486,
+      "M": 32,
+      "positive_ground_overlaps": 32,
+      "min_ground_overlap": 0.018071954344264035,
+      "log_abs_target_path_product": -38.118243231036004,
+      "minimum_nonzero_shift_mismatch": 0.014792144806496044,
+      "norm_H_difference": 1.5373319269915307,
+      "low_word_checks": 0,
+      "max_low_word_difference": 0,
+      "largest_sampled_first_order_difference": 0
+    }
+  ],
+  "scope": "Exact integer routing and zero-coupling tuple certificates; finite matrix diagnostics are floating point. The all-size generic argument is analytic."
+}

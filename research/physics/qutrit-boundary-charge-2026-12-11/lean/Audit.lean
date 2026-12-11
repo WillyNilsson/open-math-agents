@@ -1,0 +1,13 @@
+import RotationModularSeparation
+import RotationMixingBounds
+import PairPowerRecurrence
+import BinaryCarryAlgebra
+import BinaryCarryBalance
+import BinaryCarryTrace
+#print axioms PhysicsResearch.FixedAlphabet.exact_modular_support_separation
+#print axioms PhysicsResearch.FixedAlphabet.fixed_rate_budget
+#print axioms PhysicsResearch.FixedAlphabet.involution_chebyshev_identity
+#print axioms PhysicsResearch.BinaryCarry.local_carry_square
+#print axioms PhysicsResearch.BinaryCarry.carry_poly_homogeneous
+#print axioms PhysicsResearch.BinaryCarry.minimum_insertion_forces_forward
+#print axioms PhysicsResearch.BinaryCarry.graded_forward_extraction
