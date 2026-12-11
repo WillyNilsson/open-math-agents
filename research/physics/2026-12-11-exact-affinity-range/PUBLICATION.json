@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "repository": "WillyNilsson/open-math-agents",
   "branch": "pc3084-lean-verification-20261210",
-  "publication_commit": null,
+  "publication_commit": "218e918a72199090028be41cbbe7aad8a7308823",
   "parent_commit": "f405efe84b5e2d7d19c2c24b8bb0fbbfd9351fe7",
   "proof_modules": 15,
   "audited_named_declarations": 180,
@@ -15,8 +15,8 @@
   ],
   "aggregate_stages": 20,
   "aggregate_frozen_files": 133,
-  "hosted_status": "pending_publication",
-  "supplement_status": "not_yet_posted",
+  "hosted_status": "passed",
+  "supplement_status": "verified_ready_to_submit",
   "expert_review": "not_reported",
   "novelty_review": "not_established",
   "credit": {
@@ -24,5 +24,16 @@
     "mathematics_code_formalization_internal_review": "ChatGPT"
   },
   "written_chernoff_status": "complete_written_proofs_using_cited_Lieb_Stahl_GoldenThompson",
-  "chernoff_scalar_status": "two_modules_20_declarations_fresh_audit_passed"
+  "chernoff_scalar_status": "two_modules_20_declarations_fresh_audit_passed",
+  "source_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+  "hosted_run_id": 48797896112,
+  "hosted_run_url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48797896112",
+  "hosted_artifact_id": 16529336364,
+  "hosted_artifact_sha256": "537d2356f6f43f85694ccd220c708a3dc47ee5353a119a732a03eab8c5d29361",
+  "hosted_validation": "evidence/hosted_validation.json",
+  "source_drift": [],
+  "compiler_warning_scope": "all new Lean modules and audits; excludes unrelated Actions platform notices",
+  "scalar_prior_art": "Furuta 2004, Theorem 1(ii)/Remark 1 and Theorem 3(ii)",
+  "quantum_priority": "unresolved; statements derived explicitly from established theorems",
+  "documentation_note": "Subsequent documentation records contain the exact Furuta attribution and hosted evidence; the compiled proof source is identified separately by source_commit."
 }

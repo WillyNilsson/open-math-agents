@@ -1,5 +1,7 @@
 # Independent review of the proposed Hilbert–Chernoff inequality
 
+**Later literature update (11 December 2026):** The final priority search identified an exact scalar predecessor in Furuta (2004), Theorem 1(ii)/Remark 1 and Theorem 3(ii). The earlier description of generalized Kantorovich work below as adjacent is superseded by [PRIOR_ART.md](PRIOR_ART.md) and [PRIORITY_SEARCH.md](PRIORITY_SEARCH.md). This historical mathematical review is otherwise retained.
+
 **Review date:** 11 December 2026. **Reviewer:** the independent formal-distance agent. **Status:** written mathematical review passes; no mathematical blocker identified. This is not a Lean certificate, a peer-review decision, or a priority determination.
 
 ## 1. Assessment

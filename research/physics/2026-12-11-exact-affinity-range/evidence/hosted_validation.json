@@ -1,0 +1,54 @@
+{
+  "source_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+  "run_id": 48797896112,
+  "artifact_id": 16529336364,
+  "artifact_sha256": "537d2356f6f43f85694ccd220c708a3dc47ee5353a119a732a03eab8c5d29361",
+  "all_stages_passed": 20,
+  "frozen_files_checked": 133,
+  "source_drift": [],
+  "new_packages": [
+    {
+      "stage": "scalar_affinity_range",
+      "proof_modules": 4,
+      "declarations": 57,
+      "warnings": 0,
+      "receipt_sha256": "02af8e0e8ff969ee94eb6b9674e163abdcc4ca43742649efd1b0e76e4355eccd",
+      "passed": true
+    },
+    {
+      "stage": "faithful_atomic_realization",
+      "proof_modules": 2,
+      "declarations": 39,
+      "warnings": 0,
+      "receipt_sha256": "b5c8e69b0511d1c13a2df94c3290157ce1d75a6350c65817dff0ddf270dadfef",
+      "passed": true
+    },
+    {
+      "stage": "faithful_exact_range",
+      "proof_modules": 3,
+      "declarations": 13,
+      "warnings": 0,
+      "receipt_sha256": "dfd2c3a7b60141246bfed1ea4db2f01fc51210cade4362b0817cbd752607eb9b",
+      "passed": true
+    },
+    {
+      "stage": "centered_spectral_affinity",
+      "proof_modules": 4,
+      "declarations": 51,
+      "warnings": 0,
+      "receipt_sha256": "f594f4afb68b8053518c2a444460f339c1e9b6415c06d685ff15b8add694ca82",
+      "passed": true
+    },
+    {
+      "stage": "scalar_chernoff_endpoint",
+      "proof_modules": 2,
+      "declarations": 20,
+      "warnings": 0,
+      "receipt_sha256": "f4c67c89263bdadd2d5bddfb4030911237e7183f3722d605df1d5ed4a40a5f65",
+      "passed": true
+    }
+  ],
+  "proof_modules": 15,
+  "audited_declarations": 180,
+  "passed": true
+}

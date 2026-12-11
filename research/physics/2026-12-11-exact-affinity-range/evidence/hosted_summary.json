@@ -1,0 +1,171 @@
+{
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source_manifest_sha256": "729217986f3897308dcbfb3433181ec65c3dbc55339514f6a9c64f889058c051",
+  "source_file_count": 133,
+  "repository_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+  "stages": [
+    {
+      "name": "prerequisites",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 77.09,
+      "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/reproduction/prerequisite_verification.json",
+      "receipt_sha256": "bdc3cc04f9e8775ca9b96b048dd006c1064fb7ca5a5db53b7f64a250ee110810"
+    },
+    {
+      "name": "response",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 12.312,
+      "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/stability_verification.json",
+      "receipt_sha256": "471438724d784b928f78cb4a0029ffe8bb148ece3bb5a479ae0c93d30c582dd2"
+    },
+    {
+      "name": "thermal",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 33.628,
+      "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/thermal_matrix_verification.json",
+      "receipt_sha256": "ebdc1b698bdc3c2d92d9872d4406a2f899dda9021041ed2c0480dd160c90e339"
+    },
+    {
+      "name": "finite_barrier",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 4.343,
+      "receipt": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/pc253_verification.json",
+      "receipt_sha256": "0dbc7aa2179469b4ad29a2b050f4945320764792ec776fa004ad9b9571f6748f"
+    },
+    {
+      "name": "arbitrary_rank",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 14.911,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/rank_verification.json",
+      "receipt_sha256": "3ef21a30beb44c6ead262a4f2f4b3c57f6fb36d04c01f2da9e4285228c3173df"
+    },
+    {
+      "name": "local_driven_witness",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 18.631,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/local_witness/local_verification.json",
+      "receipt_sha256": "5bf261fb4046fbcd72963f2e9d61bb89a3a7dac7a96639e54002b3c5ccbe1d06"
+    },
+    {
+      "name": "spectral_entropy",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 13.24,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/entropy_verification.json",
+      "receipt_sha256": "6e321fde9adbd02eb2c9326cd12699f33075731bc1641adf99e20fb1ea4deafe"
+    },
+    {
+      "name": "static_local_witness",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 80.521,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/static_formal/static_verification.json",
+      "receipt_sha256": "cb1cc4ac23aea481624e79035209d603613ba2a2a0ef5903183e72c6d8948f86"
+    },
+    {
+      "name": "thermal_bandwidth_envelope",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 16.161,
+      "receipt": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope/envelope_verification.json",
+      "receipt_sha256": "098d8b0660f11b3f46ab88da98a42d791c66d750f75e768aa5d5e89a43d72fd0"
+    },
+    {
+      "name": "perturbed_gibbs_dynamics",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 17.83,
+      "receipt": "research/physics/2026-12-11-thermal-distance-robustness/perturbation/perturbed_verification.json",
+      "receipt_sha256": "c35277c5da8289692af92375e68add3fdbaf3d302c7ffdb2fa8756885593f245"
+    },
+    {
+      "name": "exact_observable_distances",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 22.051,
+      "receipt": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/distance_verification.json",
+      "receipt_sha256": "8fd5dcea3f147ea265c24a3d933bf3d7c4b83da6b2b37ed2cf3c1583e27f946b"
+    },
+    {
+      "name": "fourth_moment_kernel",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 12.915,
+      "receipt": "research/physics/2026-12-11-moment-affinity-degree/fourth_kernel/kernel_verification.json",
+      "receipt_sha256": "322db0e089500f0546b1e9467aa58346f67a0af57d2ee7fccd1dbe4afea2209f"
+    },
+    {
+      "name": "fourth_moment_matrix",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 9.821,
+      "receipt": "research/physics/2026-12-11-moment-affinity-degree/fourth_moment/fourth_moment_verification.json",
+      "receipt_sha256": "e5edb79c34177e30c85991ad45a1001ec29764da5aec7f26f77b796d7eca00fa"
+    },
+    {
+      "name": "faithful_state_affinity",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 17.566,
+      "receipt": "research/physics/2026-12-11-moment-affinity-degree/faithful_states/faithful_verification.json",
+      "receipt_sha256": "ea8316568efb4527ec593c48cfb4bd362d607d8889637d647e6c38a3382aaf7d"
+    },
+    {
+      "name": "clifford_tail_distance",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 5.016,
+      "receipt": "research/physics/2026-12-11-moment-affinity-degree/clifford_tail/clifford_tail_verification.json",
+      "receipt_sha256": "cf3211745697246d9d5183cf13eafedd374cc20f68a729b292f403934279b8ff"
+    },
+    {
+      "name": "scalar_affinity_range",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 21.599,
+      "receipt": "research/physics/2026-12-11-exact-affinity-range/scalar_range/scalar_range_verification.json",
+      "receipt_sha256": "02af8e0e8ff969ee94eb6b9674e163abdcc4ca43742649efd1b0e76e4355eccd"
+    },
+    {
+      "name": "faithful_atomic_realization",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 13.281,
+      "receipt": "research/physics/2026-12-11-exact-affinity-range/faithful_realization/realization_verification.json",
+      "receipt_sha256": "b5c8e69b0511d1c13a2df94c3290157ce1d75a6350c65817dff0ddf270dadfef"
+    },
+    {
+      "name": "faithful_exact_range",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 17.328,
+      "receipt": "research/physics/2026-12-11-exact-affinity-range/faithful_range/range_verification.json",
+      "receipt_sha256": "dfd2c3a7b60141246bfed1ea4db2f01fc51210cade4362b0817cbd752607eb9b"
+    },
+    {
+      "name": "centered_spectral_affinity",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 22.984,
+      "receipt": "research/physics/2026-12-11-exact-affinity-range/centered_affinity/centered_verification.json",
+      "receipt_sha256": "f594f4afb68b8053518c2a444460f339c1e9b6415c06d685ff15b8add694ca82"
+    },
+    {
+      "name": "scalar_chernoff_endpoint",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 11.748,
+      "receipt": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar/chernoff_verification.json",
+      "receipt_sha256": "f4c67c89263bdadd2d5bddfb4030911237e7183f3722d605df1d5ed4a40a5f65"
+    }
+  ],
+  "passed": true,
+  "source_drift": []
+}

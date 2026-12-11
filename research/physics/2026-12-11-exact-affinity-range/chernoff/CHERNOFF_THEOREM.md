@@ -2,7 +2,7 @@
 
 **11 December 2026. Research direction: Willy Nilsson. Derivation, implementation and internal mathematical review: ChatGPT.**
 
-This note gives a complete written proof of the inequality stated as a conjecture in the remark after Proposition 20 of Reeb, Kastoryano and Wolf (2011). A second proof through Stahl's theorem gives the stronger bound in terms of the spectral width of the difference of matrix logarithms. Both bounds are sharp on commuting two-dimensional states. The proof uses established quantum trace inequalities, identified below. Priority has not been established, and the full quantum proof is not certified by the adjoining Lean affinity packages.
+This note gives a complete written proof of the inequality stated as a conjecture in the remark after Proposition 20 of Reeb, Kastoryano and Wolf (2011). A second proof through Stahl's theorem gives the stronger bound in terms of the spectral width of the difference of matrix logarithms. Both bounds are sharp on commuting two-dimensional states. The scalar estimate is already a consequence of Furuta's 2004 generalized Kantorovich results; the quantum steps use established trace inequalities. This note records their explicit quantum consequences, an alternative scalar derivation and its formalization. Priority for the quantum formulations has not been established, and the full quantum proof is not certified by the adjoining Lean affinity packages.
 
 ## 1. Statements and conventions
 
@@ -135,6 +135,36 @@ C_s(c,x)\ge\frac{2\sinh(x/2)}{\sinh x}
 
 Since x/2=(M−m)/4, this is (5). The midpoint Jensen weights in (9) are 1/2,1/2; s and 1−s are its arguments. This completes the proof.
 
+### Existing generalized Kantorovich formulation
+
+The scalar lemma is prior mathematics. Furuta [F04, Theorem 3(ii), p.327] proves, for a positive invertible operator V with spectrum in [a,b] and a unit vector v,
+
+\[
+\langle V^s v,v\rangle\ge K(b/a,s)\langle Vv,v\rangle^s,
+\qquad 0<s<1.
+\]
+
+His Theorem 1(ii) and Remark 1, p.322, give
+
+\[
+K(\kappa,s)\ge K(\kappa,1/2)
+=\frac{2\kappa^{1/4}}{1+\sqrt\kappa}
+=\operatorname{sech}(\log\kappa/4).
+\]
+
+Apply this to multiplication by e^u on L²(mu), with unit vector 1. Its expectation is one and its spectral bounds are e^m,e^M, proving Lemma 3 directly. Thus the general-measure version, including its constant, follows from the 2004 paper. Mićić–Pečarić–Perić [MPP13, Appendix 1, Lemma 14(iv)] later record the same minimum.
+
+For x>0 and kappa=e^(2x), substitution into Furuta's Definition 1 gives
+
+\[
+K(e^{2x},s)=
+\frac{[\sinh((1-s)x)/(1-s)]^{1-s}[\sinh(sx)/s]^s}{\sinh x}.
+\]
+
+This is exactly the intermediate lower bound (8) divided by sinh x. The exponential factors cancel after writing each difference of exponentials as a hyperbolic sine. Consequently the scalar proof above independently rederives a known inequality. The new Lean files certify this derivation; they do not establish mathematical priority for its statement.
+
+Combining this prior scalar theorem with the standard quantum comparison in Section 3 supplies a short proof of the Hilbert inequality. Combining it with Stahl and Golden–Thompson supplies the logarithmic-width consequence in Section 4. We have not established whether these exact quantum consequences were previously recorded elsewhere.
+
 ## 3. Direct quantum proof of the Hilbert-distance conjecture
 
 This proof does not use Stahl's theorem. Assume first that rho≠sigma are faithful, so 0<a<1<b. The spectral definitions give a sigma≤rho≤b sigma. Define the two density matrices
@@ -251,7 +281,7 @@ The root diagnostic script checks 420 faithful noncommuting pairs in dimensions 
 
 The adjoining Lean packages certify the exact moment range, actual four-dimensional realization, centered affinity and Gibbs spectral-width affinity. A separate [two-module scalar package](../chernoff_scalar/README.md) now certifies (7)≥sech(x/2) for every x>0, 0≤s≤1 and real c, including exact equality at s=1/2,c=0; all 20 named declarations pass a fresh exhaustive standard-axiom audit. Its scope is the hyperbolic endpoint expression, not the preceding likelihood-ratio substitution or the full measure reduction. These certificates do not certify Lieb's theorem, Stahl's theorem, Golden–Thompson, or this complete all-orders quantum argument.
 
-The exact conjecture was located in [RKW11]. Targeted searches did not locate a later proof of precisely that statement, but absence of a retrieved result does not establish that it remained open. Classical bounded-likelihood-ratio inequalities, generalized Kantorovich constants, quantum reverse tests and the recent [RB26] work are relevant adjacent literature. The claim here is a proof of the inequality stated as the 2011 conjecture and the displayed logarithmic-width strengthening; priority remains unestablished.
+The exact conjecture was located in [RKW11]. The subsequent adjacent-terminology search located an exact prior scalar result in [F04], with the explicit correspondence above. The full quantum inequalities follow by combining that prior result with established quantum theorems. Targeted searches did not locate a separately stated earlier proof of precisely the quantum formulations, but that does not establish continued openness or priority. The contribution recorded here is the explicit derivation, sharpened quantum formulation, supporting formalization and checkable proof record. No new scalar inequality or first resolution of an open conjecture is claimed.
 
 ## Primary references
 
@@ -265,3 +295,5 @@ The exact conjecture was located in [RKW11]. Targeted searches did not locate a 
 8. **[LBR25]** D. Lanier, J. Béguinot, O. Rioul, *From Classical to Quantum: Explicit Classical Distributions Achieving Maximal Quantum f-Divergence*, [arXiv:2501.14340](https://arxiv.org/abs/2501.14340), Theorem 1.
 9. **[RB26]** L. Rey-Bellet, *Quantum Robustness via Sandwiched Rényi Divergences*, author manuscript dated 9 November 2026, Lemma 4.7, equation (48), pp.25–26. [Author-hosted PDF](https://github.com/Luc-UMass/Luc-UMass.github.io/blob/main/pdf/RenyiDRO.pdf). Inspected blob `07d13804978b93b4879f28c2bdde86afa9db279f`; PDF SHA-256 `43c2393f7992a3b814c090db39d42355d16148b36c0bcdd16690c4a77c8a8012`. The downloaded primary text, not an aggregator summary, was used for the comparison.
 10. **[ACM+07]** K. M. R. Audenaert et al., *Discriminating States: The Quantum Chernoff Bound*, Phys. Rev. Lett. 98, 160501 (2007). [DOI](https://doi.org/10.1103/PhysRevLett.98.160501).
+11. **[F04]** T. Furuta, *Basic properties of the generalized Kantorovich constant K(h,p) and its applications*, Acta Sci. Math. (Szeged) 70 (2004), 319–337. [Primary journal PDF](https://acta.hu/download.phtml?id=2785). Definition 1, p.320; Theorem 1(ii) and Remark 1, p.322; Theorem 3(ii), p.327.
+12. **[MPP13]** J. Mićić, J. Pečarić, J. Perić, *Refined converses of Jensen's inequality for operators*, J. Inequal. Appl. 2013, 353. [Primary article](https://link.springer.com/article/10.1186/1029-242X-2013-353), Appendix 1, Lemma 14(iv).

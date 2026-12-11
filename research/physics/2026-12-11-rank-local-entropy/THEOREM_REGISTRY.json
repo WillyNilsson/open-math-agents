@@ -946,7 +946,7 @@
     {
       "id": "scalar_affinity_range",
       "repository_directory": "research/physics/2026-12-11-exact-affinity-range/scalar_range",
-      "publication_commit": null,
+      "publication_commit": "218e918a72199090028be41cbbe7aad8a7308823",
       "sources": [
         {
           "path": "AffinityStrict.lean",
@@ -987,14 +987,20 @@
           ]
         },
         "hosted": {
-          "status": "pending_publication"
+          "status": "passed",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48797896112",
+          "run_id": 48797896112,
+          "source_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+          "receipt_sha256": "02af8e0e8ff969ee94eb6b9674e163abdcc4ca43742649efd1b0e76e4355eccd",
+          "aggregate_evidence": "research/physics/2026-12-11-exact-affinity-range/evidence/hosted_validation.json",
+          "source_drift": []
         }
       }
     },
     {
       "id": "faithful_atomic_realization",
       "repository_directory": "research/physics/2026-12-11-exact-affinity-range/faithful_realization",
-      "publication_commit": null,
+      "publication_commit": "218e918a72199090028be41cbbe7aad8a7308823",
       "sources": [
         {
           "path": "AtomicRealization.lean",
@@ -1025,14 +1031,20 @@
           ]
         },
         "hosted": {
-          "status": "pending_publication"
+          "status": "passed",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48797896112",
+          "run_id": 48797896112,
+          "source_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+          "receipt_sha256": "b5c8e69b0511d1c13a2df94c3290157ce1d75a6350c65817dff0ddf270dadfef",
+          "aggregate_evidence": "research/physics/2026-12-11-exact-affinity-range/evidence/hosted_validation.json",
+          "source_drift": []
         }
       }
     },
     {
       "id": "faithful_exact_range",
       "repository_directory": "research/physics/2026-12-11-exact-affinity-range/faithful_range",
-      "publication_commit": null,
+      "publication_commit": "218e918a72199090028be41cbbe7aad8a7308823",
       "sources": [
         {
           "path": "FaithfulSpectralLaw.lean",
@@ -1068,14 +1080,20 @@
           ]
         },
         "hosted": {
-          "status": "pending_publication"
+          "status": "passed",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48797896112",
+          "run_id": 48797896112,
+          "source_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+          "receipt_sha256": "dfd2c3a7b60141246bfed1ea4db2f01fc51210cade4362b0817cbd752607eb9b",
+          "aggregate_evidence": "research/physics/2026-12-11-exact-affinity-range/evidence/hosted_validation.json",
+          "source_drift": []
         }
       }
     },
     {
       "id": "centered_spectral_affinity",
       "repository_directory": "research/physics/2026-12-11-exact-affinity-range/centered_affinity",
-      "publication_commit": null,
+      "publication_commit": "218e918a72199090028be41cbbe7aad8a7308823",
       "sources": [
         {
           "path": "CenteredAffinity.lean",
@@ -1116,14 +1134,20 @@
           ]
         },
         "hosted": {
-          "status": "pending_publication"
+          "status": "passed",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48797896112",
+          "run_id": 48797896112,
+          "source_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+          "receipt_sha256": "f594f4afb68b8053518c2a444460f339c1e9b6415c06d685ff15b8add694ca82",
+          "aggregate_evidence": "research/physics/2026-12-11-exact-affinity-range/evidence/hosted_validation.json",
+          "source_drift": []
         }
       }
     },
     {
       "id": "scalar_chernoff_endpoint",
       "repository_directory": "research/physics/2026-12-11-exact-affinity-range/chernoff_scalar",
-      "publication_commit": null,
+      "publication_commit": "218e918a72199090028be41cbbe7aad8a7308823",
       "sources": [
         {
           "path": "ChernoffEntropy.lean",
@@ -1154,7 +1178,13 @@
           ]
         },
         "hosted": {
-          "status": "pending_publication"
+          "status": "passed",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48797896112",
+          "run_id": 48797896112,
+          "source_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+          "receipt_sha256": "f4c67c89263bdadd2d5bddfb4030911237e7183f3722d605df1d5ed4a40a5f65",
+          "aggregate_evidence": "research/physics/2026-12-11-exact-affinity-range/evidence/hosted_validation.json",
+          "source_drift": []
         }
       }
     },
@@ -1165,12 +1195,12 @@
       "sources": [
         {
           "path": "CHERNOFF_THEOREM.md",
-          "sha256": "69a6547cde4fe841c07edecd223a6e5eb34d685a1335bffbc87662e963f4e8da",
+          "sha256": "c2235bc2a7bbeeb64965dc3a8811e86c3fcdf4cd64b99db2560328ee564519ae",
           "kind": "written_proof"
         },
         {
           "path": "HILBERT_INDEPENDENT_REVIEW.md",
-          "sha256": "2e925bfabddf8586464ff655b82310441a6725e1f45742d906c7d414af9dd950",
+          "sha256": "552fa10e5385ad1d70413517481cf635a5de6e4a1afb962865b9515a30e20751",
           "kind": "written_proof"
         },
         {
@@ -1210,7 +1240,9 @@
           "status": "not_applicable",
           "note": "The quantum arguments use established cited theorems; only the separate scalar endpoint step has a Lean certificate."
         }
-      }
+      },
+      "source_publication_commit": "218e918a72199090028be41cbbe7aad8a7308823",
+      "literature_comparison": "Exact scalar antecedent: Furuta 2004; quantum formulations are consequences of cited established theorems. Priority unresolved."
     }
   ],
   "results": [
@@ -1259,7 +1291,7 @@
       "title": "Nearest-neighbor driven response witness",
       "package": "local_protocol",
       "result_status": "proved_within_stated_scope",
-      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U\u2020 Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
+      "statement": "Five norm-one adjacent XX/ZZ pulses on six qubits, each of duration pi/4, give U† Z5 U = X0 Y1 Y2 Y3 Y4 Y5. Its collective regularized Z-response is24, versus bilinear upper bound40/3, and its operator-norm distance from every rotated normalized Majorana bilinear is at least1-sqrt(5)/3.",
       "assumptions": [
         "Six qubits; chronological pulses XX01,ZZ12,XX23,ZZ34,XX45",
         "Actual matrix-exponential propagator; all generators Hermitian and total-parity preserving",
@@ -1409,7 +1441,7 @@
       "title": "Sharp finite thermal overlap bound",
       "package": "previous_formal_extensions",
       "result_status": "proved_within_stated_scope",
-      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U\u2020 sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
+      "statement": "For the actual finite Gibbs density, sech(|beta| ||[H,U]||/2)<=ReTr(sqrt(rho) U† sqrt(rho) U)<=1; an explicit two-level model attains equality. A symmetrized commutator-moment version covers arbitrary complex D.",
       "assumptions": [
         "Finite nonzero complex Hilbert space",
         "Arbitrary Hermitian H, real beta, and unitary U",
@@ -2002,7 +2034,7 @@
       "title": "Sharp fourth-moment thermal envelope with Hermitian attainment",
       "package": "fourth_moment",
       "result_status": "proved_within_stated_scope",
-      "statement": "For actual Gibbs rho and any complex probe, Q lies between R sech((|beta|/2)sqrt(V/R)) and R-(V\u00b2/W)[1-sech((|beta|/2)sqrt(W/V))]. Here V and W are the symmetric responses of the first and second commutators. Every feasible R>0,V>0,V\u00b2<=RW attains the upper endpoint with a Hermitian two-level observable.",
+      "statement": "For actual Gibbs rho and any complex probe, Q lies between R sech((|beta|/2)sqrt(V/R)) and R-(V²/W)[1-sech((|beta|/2)sqrt(W/V))]. Here V and W are the symmetric responses of the first and second commutators. Every feasible R>0,V>0,V²<=RW attains the upper endpoint with a Hermitian two-level observable.",
       "assumptions": [
         "Finite nonempty complex Hilbert space, Hermitian H, any real beta and arbitrary complex D",
         "rho is the literal normalized matrix exponential; its square root is canonical CFC.sqrt",
@@ -2045,7 +2077,7 @@
       "title": "Arbitrary faithful-state affinity lower and norm bounds",
       "package": "faithful_states",
       "result_status": "proved_within_stated_scope",
-      "statement": "For faithful finite states rho,sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L\u00b2)/2 give 1>=Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Actual CFC logarithms, exponentials, square roots and all block trace identities are proved.",
+      "statement": "For faithful finite states rho,sigma, L=log(rho)-log(sigma) and M=Tr((rho+sigma)L²)/2 give 1>=Tr(sqrt(rho)sqrt(sigma))>=sech(sqrt(M)/2)>=sech(||L||/2). Actual CFC logarithms, exponentials, square roots and all block trace identities are proved.",
       "assumptions": [
         "Finite complex matrices with actual positive definiteness and complex trace one",
         "No common eigenbasis or commutativity assumption; Hilbert-space L2 operator norm",
@@ -2078,7 +2110,7 @@
       "title": "Noncommuting faithful-state fourth-moment interval",
       "package": "faithful_states",
       "result_status": "proved_within_stated_scope",
-      "statement": "With X=log(rho),Y=log(sigma),T=X\u00b2-2XY+Y\u00b2 and J4=ReTr(rho TT\u2020+sigma T\u2020T)/2, the actual affinity is at most 1-(M\u00b2/J4)[1-sech(0.5sqrt(J4/M))] and at least sech(sqrt(M)/2). J4>=M\u00b2 and trace reality are proved.",
+      "statement": "With X=log(rho),Y=log(sigma),T=X²-2XY+Y² and J4=ReTr(rho TT†+sigma T†T)/2, the actual affinity is at most 1-(M²/J4)[1-sech(0.5sqrt(J4/M))] and at least sech(sqrt(M)/2). J4>=M² and trace reality are proved.",
       "assumptions": [
         "Actual faithful finite trace-one states, with arbitrary noncommutativity",
         "The fourth moment uses ordered T; it is not replaced by Tr((rho+sigma)(X-Y)^4)/2",
@@ -2183,7 +2215,7 @@
       "title": "Exact attainable state-affinity range at fixed second/fourth moments",
       "package": "faithful_exact_range",
       "result_status": "proved_within_stated_scope",
-      "statement": "Complete exact feasible (M,J4,A) triples of actual finite faithful states, including all zero/variance endpoints; every feasible triple has a faithful commuting four-dimensional realization. Strict lower endpoint when J4>M\u00b2; upper endpoint attained.",
+      "statement": "Complete exact feasible (M,J4,A) triples of actual finite faithful states, including all zero/variance endpoints; every feasible triple has a faithful commuting four-dimensional realization. Strict lower endpoint when J4>M²; upper endpoint attained.",
       "assumptions": [
         "Actual finite positive-definite trace-one matrices; arbitrary noncommutation in necessity",
         "Ordered fourth modular moment from the literal block Gibbs construction",
@@ -2220,7 +2252,7 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "pending_publication"
+        "supplement_status": "verified_ready_to_submit"
       }
     },
     {
@@ -2260,7 +2292,7 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "pending_publication"
+        "supplement_status": "verified_ready_to_submit"
       }
     },
     {
@@ -2268,7 +2300,7 @@
       "title": "Sharp all-order scalar Chernoff endpoint bound",
       "package": "scalar_chernoff_endpoint",
       "result_status": "proved_within_stated_scope",
-      "statement": "For x>0,0\u2264s\u22641 and every real c, [exp(sc)sinh((1\u2212s)x)+exp(\u2212(1\u2212s)c)sinh(sx)]/sinh x \u2265 sech(x/2), with exact saturation at s=1/2,c=0.",
+      "statement": "For x>0,0≤s≤1 and every real c, [exp(sc)sinh((1−s)x)+exp(−(1−s)c)sinh(sx)]/sinh x ≥ sech(x/2), with exact saturation at s=1/2,c=0.",
       "assumptions": [
         "Real scalar variables; x strictly positive; full closed order interval",
         "The likelihood-ratio substitution and quantum reverse test are not certified by these two scalar modules"
@@ -2285,31 +2317,31 @@
           "name": "ChernoffScalar.endpointOverlap_half_zero"
         }
       ],
-      "parent_question": "All-orders Chernoff inequality stated after Proposition20 of Reeb\u2013Kastoryano\u2013Wolf2011",
+      "parent_question": "All-orders Chernoff inequality stated after Proposition20 of Reeb–Kastoryano–Wolf2011",
       "unproved_parent_questions": [
-        "Full quantum proof remains written using established Lieb and/or Stahl/Golden\u2013Thompson theorems",
-        "Literature priority is unestablished"
+        "Full quantum proof remains written using established Lieb and/or Stahl/Golden–Thompson theorems"
       ],
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "pending_publication"
-      }
+        "supplement_status": "verified_ready_to_submit"
+      },
+      "prior_art": "Furuta 2004, Theorem 1(ii)/Remark 1 and Theorem 3(ii), contains the exact scalar bound; this package gives an independent Lean-checked derivation."
     },
     {
       "id": "hilbert-chernoff-conjectured-inequality",
-      "title": "Proof of the Hilbert\u2013Chernoff inequality stated as a 2011 conjecture",
+      "title": "Proof of the Hilbert–Chernoff inequality stated as a 2011 conjecture",
       "package": "chernoff_written",
       "result_status": "written_proof_complete",
-      "statement": "For all finite states, min_0\u2264s\u22641 Tr\u03c1^s\u03c3^(1\u2212s) \u2265 sech(h(\u03c1,\u03c3)/4), with common-support compression and the trivial infinite-distance case. Exact sharpness on commuting qubits.",
+      "statement": "For all finite states, min_0≤s≤1 Trρ^sσ^(1−s) ≥ sech(h(ρ,σ)/4), with common-support compression and the trivial infinite-distance case. Exact sharpness on commuting qubits.",
       "assumptions": [
         "Uses established Lieb joint concavity plus explicit binary state preparation and the proved scalar inequality",
         "The full quantum argument is written, not Lean-certified",
         "This is a proof of the displayed 2011 inequality, without a claim of first proof or current-open status"
       ],
       "lean_declarations": [],
-      "parent_question": "Reeb\u2013Kastoryano\u2013Wolf2011 remark after Proposition20, printed page24",
+      "parent_question": "Reeb–Kastoryano–Wolf2011 remark after Proposition20, printed page24",
       "unproved_parent_questions": [
         "Independent external expert assessment",
         "Literature priority and equivalent prior formulations"
@@ -2318,19 +2350,20 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "pending_publication"
-      }
+        "supplement_status": "verified_ready_to_submit"
+      },
+      "prior_art": "Explicit quantum consequences of established Lieb or Stahl/Golden-Thompson results plus Furuta generalized Kantorovich bounds; priority for these quantum formulations unresolved."
     },
     {
       "id": "logwidth-chernoff-bound",
       "title": "Sharp logarithmic-width and Gibbs Chernoff bounds",
       "package": "chernoff_written",
       "result_status": "written_proof_complete",
-      "statement": "For faithful finite states, every Petz overlap Q_s\u2265sech(osc(log\u03c1\u2212log\u03c3)/4), hence Gibbs Chernoff exponent\u2264log cosh(|\u03b2|osc(H\u2212K)/4). Commuting qubits attain equality.",
+      "statement": "For faithful finite states, every Petz overlap Q_s≥sech(osc(logρ−logσ)/4), hence Gibbs Chernoff exponent≤log cosh(|β|osc(H−K)/4). Commuting qubits attain equality.",
       "assumptions": [
-        "Actual faithful finite states and arbitrary Hermitian Gibbs Hamiltonians; all real \u03b2",
-        "Uses Stahl positive-measure support, integrated classical chord, and Golden\u2013Thompson",
-        "The representing measure is for Tr exp((1\u2212s)log\u03c3+slog\u03c1), not Q_s directly",
+        "Actual faithful finite states and arbitrary Hermitian Gibbs Hamiltonians; all real β",
+        "Uses Stahl positive-measure support, integrated classical chord, and Golden–Thompson",
+        "The representing measure is for Tr exp((1−s)logσ+slogρ), not Q_s directly",
         "The stronger midpoint numerator valid for affinity does not survive the all-order minimum"
       ],
       "lean_declarations": [],
@@ -2343,8 +2376,9 @@
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
         "novelty_review": "not_established",
-        "supplement_status": "pending_publication"
-      }
+        "supplement_status": "verified_ready_to_submit"
+      },
+      "prior_art": "Explicit quantum consequences of established Lieb or Stahl/Golden-Thompson results plus Furuta generalized Kantorovich bounds; priority for these quantum formulations unresolved."
     }
   ],
   "credit": {

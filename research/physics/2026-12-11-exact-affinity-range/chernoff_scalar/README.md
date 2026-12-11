@@ -114,3 +114,7 @@ python verify_chernoff.py \
 The verifier enforces an exact two-source SHA-256 manifest, builds from scratch into `verified/lib/lean`, and audits every named declaration. Only `propext`, `Classical.choice`, and `Quot.sound` are accepted; no proof placeholders or added axioms are permitted. It rejects source-folder and previous local-output import fallbacks.
 
 The machine-readable result is `chernoff_verification.json`. Fresh compiler logs and object files are under `verified/`. The pre-existing exact-affinity-range package remains unchanged.
+
+## Prior mathematical statement
+
+A later literature check identified the same scalar bound in generalized Kantorovich form in Takayuki Furuta, *Basic properties of the generalized Kantorovich constant K(h,p) and its applications*, Acta Sci. Math. (Szeged) 70 (2004),319–337: Theorem1(ii)/Remark1 and Theorem3(ii). [Primary PDF](https://acta.hu/download.phtml?id=2785). The exact substitution and general-measure correspondence are documented in the [Chernoff manuscript](../chernoff/CHERNOFF_THEOREM.md). These Lean modules independently verify a derivation of the established scalar inequality; no newness of its mathematical statement is claimed.
