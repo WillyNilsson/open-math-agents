@@ -1,0 +1,56 @@
+name: PC6135 scoped proof audit
+on:
+  push:
+    branches:
+      - research/pc6135-fcc-audit-20261211
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pc6135-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: research/pc6135_fcc
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: research/pc6135_fcc
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-github-cache: false
+          use-mathlib-cache: true
+      - name: Pinned clean build
+        working-directory: research/pc6135_fcc
+        run: |
+          set -o pipefail
+          mkdir -p evidence
+          lean --version | tee evidence/toolchain.txt
+          git -C .lake/packages/mathlib rev-parse HEAD | tee evidence/mathlib-revision.txt
+          test "$(cat evidence/mathlib-revision.txt)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+          git diff --exit-code -- lake-manifest.json
+          lake build 2>&1 | tee evidence/build.log
+      - name: Audit every theorem
+        working-directory: research/pc6135_fcc
+        run: python3 audit_lean.py
+      - name: Independent exact arithmetic
+        if: always()
+        working-directory: research/pc6135_fcc
+        run: |
+          set -o pipefail
+          python3 verify_geometry.py 2>&1 | tee evidence/geometry.log
+          if test -f verify_extensions.py; then python3 verify_extensions.py 2>&1 | tee evidence/extensions.log; fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: pc6135-evidence
+          path: research/pc6135_fcc/evidence/
+          retention-days: 90
+
