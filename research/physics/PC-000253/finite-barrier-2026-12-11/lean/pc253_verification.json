@@ -1,0 +1,373 @@
+{
+  "scope": "Exact finite minimax height for the stated fifteen-bit model",
+  "state_count": 32768,
+  "face_terms": 18,
+  "cell_parity_constraints": 4,
+  "cut_masks": [
+    0,
+    1,
+    4,
+    16,
+    16384
+  ],
+  "local_cut_transitions": 75,
+  "upper_path_physical_flips": [
+    1,
+    2,
+    3
+  ],
+  "upper_path_masks": [
+    0,
+    1,
+    3,
+    7
+  ],
+  "upper_path_heights": [
+    0,
+    3,
+    4,
+    3
+  ],
+  "proved_minimax_height": 4,
+  "arbitrary_finite_paths_including_repetitions": true,
+  "kernel_decide_only": true,
+  "private_checker_included": false,
+  "thermal_lifetime_theorem": false,
+  "primary_incidence_source": "https://arxiv.org/html/2410.07327v3#S3.T4",
+  "primary_cell_source": "https://arxiv.org/html/2410.07327v3#S3.T5",
+  "threads": 1,
+  "runner_sha256": "4cf2286b959b948e099418e71de24c25145b8731931e52a7c3bb558ff9bdfe56",
+  "modules": [
+    {
+      "module": "CutBound",
+      "exit_code": 0,
+      "seconds": 0.976,
+      "source_sha256": "7d9448fca3ffae401b6a1a40f218e0a73e3b20ec4a82bf4a3353f29299078bd3",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "62e67b32a35c50d8008faeff24d241bac05761bf40a7b7115b2b9899e6835f80"
+    },
+    {
+      "module": "PC253Finite",
+      "exit_code": 0,
+      "seconds": 2.881,
+      "source_sha256": "265823fe92bf93aa0d6d2dabc751b4787c863bbd8c02f8710360d1ca224a4602",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "cdcedaf2f28b69c326c229e676603691eab2a7dfb7b9c87bda81c81c16ad0241"
+    },
+    {
+      "module": "PC253AxiomAudit",
+      "exit_code": 0,
+      "seconds": 1.168,
+      "source_sha256": "98cb542ed2da6a7e1a07d26d9869ff882391b33dcbfcd697bb8eaad130b13a5f",
+      "log_sha256": "821005b0db2c6d8deafcb9b8ae8f5ba5adbcad5f4e1aa3256ffc86ce76cf5527",
+      "olean_sha256": "cc50b550c1849d7dff70a3ec97e9ccb2c66696a81787baab3135783be6938255"
+    }
+  ],
+  "passed": true,
+  "declaration_inventory": {
+    "CutBound": [
+      {
+        "name": "PC253.finite_walk_first_exit",
+        "kind": "theorem",
+        "line": 8
+      },
+      {
+        "name": "PC253.finite_walk_cut_bound",
+        "kind": "theorem",
+        "line": 23
+      }
+    ],
+    "PC253Finite": [
+      {
+        "name": "PC253.State",
+        "kind": "abbrev",
+        "line": 24
+      },
+      {
+        "name": "PC253.faceSupports",
+        "kind": "def",
+        "line": 26
+      },
+      {
+        "name": "PC253.cellSupports",
+        "kind": "def",
+        "line": 34
+      },
+      {
+        "name": "PC253.supportParity",
+        "kind": "def",
+        "line": 40
+      },
+      {
+        "name": "PC253.syndromeHeight",
+        "kind": "def",
+        "line": 43
+      },
+      {
+        "name": "PC253.Endpoint",
+        "kind": "def",
+        "line": 46
+      },
+      {
+        "name": "PC253.instDecidableEndpoint",
+        "kind": "instance",
+        "line": 50
+      },
+      {
+        "name": "PC253.flip",
+        "kind": "def",
+        "line": 54
+      },
+      {
+        "name": "PC253.SingleBitStep",
+        "kind": "def",
+        "line": 58
+      },
+      {
+        "name": "PC253.cutState",
+        "kind": "def",
+        "line": 60
+      },
+      {
+        "name": "PC253.InCut",
+        "kind": "def",
+        "line": 62
+      },
+      {
+        "name": "PC253.instDecidableInCut",
+        "kind": "instance",
+        "line": 64
+      },
+      {
+        "name": "PC253.zero_in_cut",
+        "kind": "theorem",
+        "line": 67
+      },
+      {
+        "name": "PC253.cut_has_no_endpoint_certificate",
+        "kind": "theorem",
+        "line": 69
+      },
+      {
+        "name": "PC253.cut_boundary_certificate",
+        "kind": "theorem",
+        "line": 73
+      },
+      {
+        "name": "PC253.endpoint_outside_cut",
+        "kind": "theorem",
+        "line": 77
+      },
+      {
+        "name": "PC253.cut_boundary",
+        "kind": "theorem",
+        "line": 81
+      },
+      {
+        "name": "PC253.AdmissiblePath",
+        "kind": "def",
+        "line": 87
+      },
+      {
+        "name": "PC253.every_path_peak_at_least_four",
+        "kind": "theorem",
+        "line": 93
+      },
+      {
+        "name": "PC253.upperPath",
+        "kind": "def",
+        "line": 103
+      },
+      {
+        "name": "PC253.upper_path_step_certificate",
+        "kind": "theorem",
+        "line": 106
+      },
+      {
+        "name": "PC253.upper_path_heights_certificate",
+        "kind": "theorem",
+        "line": 109
+      },
+      {
+        "name": "PC253.upper_path_height_bound_certificate",
+        "kind": "theorem",
+        "line": 112
+      },
+      {
+        "name": "PC253.upper_path_endpoint",
+        "kind": "theorem",
+        "line": 115
+      },
+      {
+        "name": "PC253.upper_path_admissible",
+        "kind": "theorem",
+        "line": 117
+      },
+      {
+        "name": "PC253.ReachesWithin",
+        "kind": "def",
+        "line": 122
+      },
+      {
+        "name": "PC253.reaches_within_four",
+        "kind": "theorem",
+        "line": 126
+      },
+      {
+        "name": "PC253.any_reachable_bound_at_least_four",
+        "kind": "theorem",
+        "line": 131
+      },
+      {
+        "name": "PC253.minimaxBarrier",
+        "kind": "def",
+        "line": 137
+      },
+      {
+        "name": "PC253.minimaxBarrier_eq_four",
+        "kind": "theorem",
+        "line": 142
+      }
+    ]
+  },
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "axiom_audit": {
+    "requested": 32,
+    "audited": 32,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "PC253.finite_walk_first_exit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.finite_walk_cut_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.State": [
+        "propext"
+      ],
+      "PC253.supportParity": [
+        "propext"
+      ],
+      "PC253.syndromeHeight": [
+        "propext"
+      ],
+      "PC253.Endpoint": [
+        "propext"
+      ],
+      "PC253.instDecidableEndpoint": [
+        "propext"
+      ],
+      "PC253.flip": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.SingleBitStep": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.cutState": [
+        "propext"
+      ],
+      "PC253.InCut": [
+        "propext"
+      ],
+      "PC253.instDecidableInCut": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PC253.zero_in_cut": [
+        "propext"
+      ],
+      "PC253.cut_has_no_endpoint_certificate": [
+        "propext"
+      ],
+      "PC253.cut_boundary_certificate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.endpoint_outside_cut": [
+        "propext"
+      ],
+      "PC253.cut_boundary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.AdmissiblePath": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.every_path_peak_at_least_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.upperPath": [
+        "propext"
+      ],
+      "PC253.upper_path_step_certificate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.upper_path_heights_certificate": [
+        "propext"
+      ],
+      "PC253.upper_path_height_bound_certificate": [
+        "propext"
+      ],
+      "PC253.upper_path_endpoint": [
+        "propext"
+      ],
+      "PC253.upper_path_admissible": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.ReachesWithin": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.reaches_within_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.any_reachable_bound_at_least_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.minimaxBarrier": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.minimaxBarrier_eq_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC253.faceSupports": [],
+      "PC253.cellSupports": []
+    },
+    "forbidden_dependencies": {},
+    "missing": [],
+    "unexpected": [],
+    "source_drift": []
+  }
+}

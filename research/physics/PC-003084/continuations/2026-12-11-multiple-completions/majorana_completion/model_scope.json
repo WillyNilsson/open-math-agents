@@ -1,0 +1,71 @@
+{
+  "status": "Lean compiled and exhaustive named-declaration axiom audit passed",
+  "namespace": "PC3084.MajoranaCompletion",
+  "representation": "Concrete finite Jordan-Wigner matrices on n qubits, full Fock dimension 2^n",
+  "majorana_convention": {
+    "gamma_j0": "c_j + adjoint(c_j)",
+    "gamma_j1": "i * (adjoint(c_j) - c_j)",
+    "onsite_Z_j": "i * gamma_j0 * gamma_j1, proved exactly for the frozen implementation"
+  },
+  "physical_dynamics": {
+    "hamiltonian": "H(M)=(i/4) sum_ab M_ab gamma_a gamma_b",
+    "coefficient_hypothesis": "M is any real 2n-by-2n matrix with transpose(M)=-M",
+    "time": "Any real t; M is constant in time",
+    "evolution": "exp(i*t*H(M)) A exp(-i*t*H(M))",
+    "hermiticity_proved": true,
+    "majorana_commutator_derived": true,
+    "actual_majorana_exponential_evolution_proved": true,
+    "real_propagator": "R(t)=exp(t*M)",
+    "propagator_orthogonality_proved": true,
+    "pairing_allowed": true,
+    "separate_scalar_energy_offset_parameter": false,
+    "time_dependent_ODE_formalized": false
+  },
+  "response": {
+    "source": "Actual time-evolved on-site Pauli-Z at any source site",
+    "targets": "All on-site Pauli-Z operators",
+    "commutator": "D_ij=[exp(i*t*H) Z_i exp(-i*t*H), Z_j]",
+    "quantity": "Re Tr(CFC.sqrt(rho) * adjoint(D_ij) * CFC.sqrt(rho) * D_ij)",
+    "state_hypotheses": "rho is positive semidefinite and trace(rho)=1",
+    "singular_states_included": true,
+    "nonGaussian_states_included": true,
+    "stationarity_required": false,
+    "commutation_with_H_required": false,
+    "collective_bound": 16,
+    "average_bound": "16/n",
+    "spatial_locality_required": false,
+    "coefficient_size_restriction": false
+  },
+  "finite_degree_operator_theorem": {
+    "source": "eta * gamma(u_1) * ... * gamma(u_k)",
+    "coefficient_hypotheses": "abs(eta)=1 and sum_j abs(u_rj)^2=1 for every factor r",
+    "orthogonality_required_for_bound": false,
+    "arbitrary_source_is_necessarily_Hermitian": false,
+    "collective_squared_operator_norm_bound": "4*k^2",
+    "collective_all_state_regularized_bound": "4*k^2",
+    "bilinear_orthonormal_source_Hermitian_and_square_one_proved": true
+  },
+  "not_claimed_as_formalized": [
+    "Time-dependent quadratic Hamiltonian ODE propagator",
+    "Stronger rank-dependent bound 4*k*(2-k/n) and its sharpness",
+    "Interacting Hamiltonian evolution",
+    "Averages over arbitrary local spin observables",
+    "A general quantum-chaos theorem or a novelty claim"
+  ],
+  "verification": {
+    "lean_version": "4.35.0",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "new_source_modules": 4,
+    "named_theorems": 33,
+    "named_lemmas": 17,
+    "named_definitions": 13,
+    "named_abbreviations": 1,
+    "total_named_declarations_audited": 64,
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "source_placeholder_tokens_allowed": false,
+    "official_gated_task_imports": false,
+    "earlier_source_files_modified": false,
+    "receipt": "majorana_verification.json"
+  }
+}

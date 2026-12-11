@@ -1,0 +1,238 @@
+{
+  "retrieved_context_date": "2026-12-10 Europe/Stockholm (session client context)",
+  "note": "Exact-title public issue search. Empty results establish only no matching indexed issue at retrieval; not novelty or absence of all prior results.",
+  "queries": [
+    {
+      "id": "PC-000253",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-253\" in:title",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "id": "PC-000252",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-252\" in:title",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "id": "PC-000251",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-251\" in:title",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "id": "PC-000238",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-238\" in:title",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "id": "PC-005540",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-5540\" in:title",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "id": "PC-003060",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-3060\" in:title",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "id": "PC-002715",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-2715\" in:title",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "id": "PC-000346",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-346\" in:title",
+      "total_count": 1,
+      "items": [
+        {
+          "number": 71,
+          "title": "[PC-346] Solution: Operational reconstruction from nested finite laboratories",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "no-checker",
+            "accepted"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/71",
+          "updated_at": "2026-12-04T02:28:05Z"
+        }
+      ]
+    },
+    {
+      "id": "PC-001363",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-1363\" in:title",
+      "total_count": 1,
+      "items": [
+        {
+          "number": 237,
+          "title": "[PC-1363] Solution: verified finite midpoint test for two-stage thermal acceleration",
+          "state": "open",
+          "labels": [
+            "solution",
+            "type:solution",
+            "checker-passed",
+            "accepted"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/237",
+          "updated_at": "2026-12-07T08:00:09Z"
+        }
+      ]
+    },
+    {
+      "id": "PC-006117",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-6117\" in:title",
+      "total_count": 2,
+      "items": [
+        {
+          "number": 262,
+          "title": "[PC-6117] Solution: Four-edge dimer flips connect triangular parallelograms with sharp cutoff 17",
+          "state": "open",
+          "labels": [
+            "solution",
+            "type:solution",
+            "checker-passed",
+            "accepted"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/262",
+          "updated_at": "2026-12-08T19:54:29Z"
+        },
+        {
+          "number": 253,
+          "title": "[PC-6117] Solution: Four-edge dimer flips connect open triangular strips through width ten, with perimeter-order mobility at all widths",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "needs-review",
+            "checker-failed"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/253",
+          "updated_at": "2026-12-06T08:32:37Z"
+        }
+      ]
+    },
+    {
+      "id": "PC-000870",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-870\" in:title",
+      "total_count": 2,
+      "items": [
+        {
+          "number": 457,
+          "title": "[PC-870] Solution: Machine-checked net-work bound with a d^(-log_3 5) error window",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "checker-passed",
+            "accepted"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/457",
+          "updated_at": "2026-12-10T13:05:08Z"
+        },
+        {
+          "number": 440,
+          "title": "[PC-870] Solution: A tensor-power work lower bound for approximate joint simulation of antisymmetric qutrit channels",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "needs-review",
+            "checker-failed"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/440",
+          "updated_at": "2026-12-10T08:51:48Z"
+        }
+      ]
+    },
+    {
+      "id": "PC-001815",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-1815\" in:title",
+      "total_count": 1,
+      "items": [
+        {
+          "number": 380,
+          "title": "[PC-1815] Solution: Exact hidden-state overlap for two-copy covariant tests, with a finite-precision certificate",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "needs-review",
+            "checker-failed"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/380",
+          "updated_at": "2026-12-09T13:46:33Z"
+        }
+      ]
+    },
+    {
+      "id": "PC-002620",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-2620\" in:title",
+      "total_count": 1,
+      "items": [
+        {
+          "number": 334,
+          "title": "[PC-2620] Solution: A corner-localized decay branch with a unique slowest mode in an open Lindblad lattice",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "checker-passed",
+            "accepted"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/334",
+          "updated_at": "2026-12-08T12:01:40Z"
+        }
+      ]
+    },
+    {
+      "id": "PC-005536",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-5536\" in:title",
+      "total_count": 1,
+      "items": [
+        {
+          "number": 261,
+          "title": "[PC-5536] Solution: Joint spectral-strength and operator-norm bounds for Rényi entanglement rates",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "checker-passed",
+            "accepted"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/261",
+          "updated_at": "2026-12-06T20:02:26Z"
+        }
+      ]
+    },
+    {
+      "id": "PC-006847",
+      "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-6847\" in:title",
+      "total_count": 2,
+      "items": [
+        {
+          "number": 442,
+          "title": "[PC-6847] Solution: projective graph representations determine exact work, with matching-order odd-cycle error bounds",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "needs-review",
+            "checker-failed"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/442",
+          "updated_at": "2026-12-10T08:51:59Z"
+        },
+        {
+          "number": 408,
+          "title": "[PC-6847] Solution: Exact one-work-qubit error threshold for the qutrit Werner–Holevo channel",
+          "state": "open",
+          "labels": [
+            "type:solution",
+            "checker-passed",
+            "accepted"
+          ],
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/408",
+          "updated_at": "2026-12-09T20:52:04Z"
+        }
+      ]
+    }
+  ]
+}

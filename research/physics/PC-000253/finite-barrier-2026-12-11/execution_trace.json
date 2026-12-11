@@ -1,0 +1,61 @@
+{
+  "kind": "selected_execution_record",
+  "not_full_conversation_export": true,
+  "executions": [
+    {
+      "command": [
+        "python3",
+        "reproduce.py"
+      ],
+      "cwd": "<WORKSPACE>/next_research/PC253_completion",
+      "exit_code": 0,
+      "seconds": 0.11864565099676838,
+      "stdout": "{\n  \"valid\": true,\n  \"exact_barrier_syndrome_count\": 4,\n  \"path_masks\": [\n    0,\n    1,\n    3,\n    7\n  ],\n  \"path_syndrome_counts\": [\n    0,\n    3,\n    4,\n    3\n  ],\n  \"cut_directed_edges_checked\": 75,\n  \"distinct_boundary_vertices\": 61,\n  \"boundary_syndrome_histogram\": {\n    \"4\": 12,\n    \"5\": 6,\n    \"6\": 11,\n    \"7\": 12,\n    \"8\": 12,\n    \"9\": 8\n  },\n  \"dressed_endpoint_count\": 1024\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "<WORKSPACE>/private_pc253_checker/check.py",
+        "<WORKSPACE>/next_research/PC253_completion"
+      ],
+      "exit_code": 0,
+      "seconds": 0.039977182997972704,
+      "stdout": "{\"valid\": true, \"level\": \"A\", \"milestone\": \"L3\", \"score\": 4, \"objective\": 4, \"improves_record\": true, \"barrier_lower\": 4, \"barrier_upper\": 4, \"message\": \"Certified enclosure of the minimum Z-face syndrome path barrier\"}\n",
+      "stderr": "",
+      "checker_unchanged": true
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "<AUTHORIZED_CHECKER>/check.py",
+        "<PACKAGE>/submission"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"valid\": true, \"level\": \"A\", \"milestone\": \"L3\", \"score\": 4, \"objective\": 4, \"improves_record\": true, \"barrier_lower\": 4, \"barrier_upper\": 4, \"message\": \"Certified enclosure of the minimum Z-face syndrome path barrier\"}\n",
+      "stderr": "",
+      "checker_unchanged": true,
+      "scope": "Recheck of exact publication submission directory"
+    }
+  ],
+  "artifact_hashes": {
+    "PROOF.md": "9a8ced82339e812588bdd0df3f6037cb56e14807cd38429ae59e8c39a0e05b67",
+    "README.md": "64a6c8075a9694ff42f4283e641b692bf1289116fa9192da8a345271f765ad4e",
+    "SOURCES.md": "ec444002de96fed0ff1aad0f0a0b0f9e3165d21a82fbbb54dd059dfc50122432",
+    "certificate.json": "a1abb1c0057c942de513bc55c8067bde0883c3d96a26dded3a3d53a224158912",
+    "check_output.txt": "0d2d8d20085d1157c4c2cafbdfa3305aba71aa1ce414c7047500a9b2a865545d",
+    "checker_run_receipt.json": "6c8816b44890ef17541c51324c6f6e9b5939d2ccdbb6d27ed489a0cd0741c6f2",
+    "checker_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checker_stdout.txt": "0d2d8d20085d1157c4c2cafbdfa3305aba71aa1ce414c7047500a9b2a865545d",
+    "checker_verdict.json": "da3027d6518d228e95d5765281d6627d99a5213fbe1654ec696ea60f815c9a0b",
+    "finite_barrier.py": "de946b72faf36f623e09919d0bd9ecd96bacf03f4c55e7d9df600e9b496d36f2",
+    "independent_minimax_certificate.json": "077c309b159aed8446eb83f7aae6a83dcb16f786ac1705caca22391d67b7aa20",
+    "independent_stdout.txt": "9aa4f84d7b2ee9b1d971b0bd866f35a8a0e9e0e35834e721ba60cd7d7a8a3003",
+    "independent_verification.json": "35ce99258bd22f1965234acd2f4ab41e0bb36895dc84841fd4f4e74e57c77517",
+    "log.md": "70435a94bfaf86ffa0b4223f9dd9ffb3fa3181b81c1596b15cc0399ab3d5b5db",
+    "publication_checker_receipt.json": "674041b5e68e3408e57292a789126ced6de1a6ee47200276101b51dcf24e99b2",
+    "reproduce.py": "a33ce8f94ecdd945d1b2a98ce4111f7fd7bad3bb0d2b2963785be1998434e464"
+  },
+  "redaction_note": "Machine-specific workspace and executable prefixes were redacted; measured outputs and numerical values are unchanged. This is a selected execution record, not a full conversation export."
+}

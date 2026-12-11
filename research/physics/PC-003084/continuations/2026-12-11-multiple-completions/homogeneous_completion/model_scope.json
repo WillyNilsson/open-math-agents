@@ -1,0 +1,38 @@
+{
+  "status": "Complete written mathematical theorem with all analytic/model bridges discharged",
+  "date": "2026-12-11",
+  "assumptions": [
+    "Fixed g>0",
+    "Fixed T>0",
+    "Fixed desired lambda>0",
+    "Integer N>=2",
+    "Full spin/Fock Gibbs trace"
+  ],
+  "model": "Homogeneous open XX chain; every nearest-neighbor bond fixed nonzero; bulk Pauli-Z source and target",
+  "conclusions": [
+    "Extensive energy norm and uniform all-one-site local commutator bound",
+    "Explicit inverse-N prefactor and logarithmic probe separation",
+    "Uniform relative exponential fit over a divergent quarter-power-of-log window",
+    "Uniformly vanishing signal with exponent gamma=1-tanh(alpha)/alpha",
+    "Sharp narrow-window restriction within the proved fixed-ray profile",
+    "All-target density-probe response at most 16"
+  ],
+  "proof_sources": {
+    "paper_sha256": "344ce83d180598ecde464f1e1c3fa710279b7f0e4e3f9ada4e8ffaeac9127f63"
+  },
+  "internal_review": "Root model independently audited operator signs, thermal coefficients, images, strip, integration by parts, all three Debye constants, assembly, rounding and width necessity; no substantive gap reported",
+  "external_peer_review": false,
+  "new_lean_theorem": false,
+  "new_official_checker_result": false,
+  "novelty_claim": false,
+  "prior_same_project_homogeneous_note": "12bf658d843adbfbb728099a785c6bcf03f35841/physics/PC3084/extensions/2026-12-11/UNIFORM_CHAIN_THEOREM.md",
+  "numerical_recorded_assertions": 364,
+  "numerical_profile_points": 54,
+  "numerical_scope": "N=32d finite-profile convergence study; final inverse-N rounding checked separately and proved algebraically",
+  "not_claimed": [
+    "Interacting chaos",
+    "A broad logarithmic-width exponential window",
+    "An average over arbitrary transverse spin probes",
+    "Uniformity as fixed parameters approach zero or infinity"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "Compiled with an exhaustive named-declaration axiom audit",
+  "namespace": "PC253",
+  "main_theorem": "PC253.minimaxBarrier_eq_four",
+  "result": 4,
+  "state_space": "Fin(2^15), all fifteen-bit masks",
+  "moves": "Flip exactly one of fifteen bits using XOR with a power of two",
+  "path_quantification": "Every finite walk from zero satisfying the endpoint test, with no length limit or simplicity condition",
+  "incidence_provenance": {
+    "authors": ["Lucas Daguerre", "Isaac H. Kim"],
+    "title": "Code switching revisited: Low-overhead magic state preparation using color codes",
+    "arxiv_version": "2410.07327v3",
+    "url": "https://arxiv.org/html/2410.07327v3",
+    "faces": "Table IV, HTML Table 4",
+    "cells": "Table V, HTML Table 5",
+    "public_primary_paper_opened_directly": true
+  },
+  "height": "Number of odd-overlap supports among all eighteen listed geometric faces",
+  "dependent_face_terms_counted": true,
+  "endpoint": "Odd total Hamming parity and even overlap with all four cell supports",
+  "endpoint_required_to_have_zero_height": false,
+  "lower_cut_masks": [0, 1, 4, 16, 16384],
+  "lower_cut_local_transitions": 75,
+  "upper_physical_flips": [1, 2, 3],
+  "upper_path_masks": [0, 1, 3, 7],
+  "upper_path_heights": [0, 3, 4, 3],
+  "finite_checks": "Ordinary Lean decide, verified by the kernel",
+  "native_decide_used": false,
+  "new_axioms_or_placeholders": false,
+  "private_checker_imported_or_published": false,
+  "prior_project_sources_modified": false,
+  "not_proved": [
+    "A thermodynamic family or its asymptotic barrier",
+    "A finite-temperature thermal memory lifetime",
+    "A general self-correcting quantum memory theorem",
+    "A Hamiltonian interpretation beyond the explicitly stated height and endpoint predicates"
+  ],
+  "audit": {
+    "theorems": 16,
+    "definitions": 13,
+    "abbreviations": 1,
+    "instances": 2,
+    "total_named_declarations": 32,
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "compiler_warnings": 0,
+    "receipt": "pc253_verification.json"
+  }
+}

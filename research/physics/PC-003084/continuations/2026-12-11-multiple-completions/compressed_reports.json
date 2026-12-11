@@ -1,0 +1,23 @@
+[
+  {
+    "original": "homogeneous_completion/homogeneous_validation.json",
+    "compressed": "homogeneous_completion/homogeneous_validation.json.gz",
+    "bytes": 110389,
+    "sha256": "0ddf9c75c4f67be3b633c5084c72f42499c9b07bdff741efdf55069d24ffceb0",
+    "compressed_bytes": 11890
+  },
+  {
+    "original": "rank_budget/rank_budget_checks.json",
+    "compressed": "rank_budget/rank_budget_checks.json.gz",
+    "bytes": 470220,
+    "sha256": "fe4c2110c60063bae74094b18d752b444289c495b83d215cb3b85d462f536c7d",
+    "compressed_bytes": 39660
+  },
+  {
+    "original": "thermal_overlap/thermal_overlap_checks.json",
+    "compressed": "thermal_overlap/thermal_overlap_checks.json.gz",
+    "bytes": 1070249,
+    "sha256": "c11c7d0f2d1ea596d713fa4441076defdad6ce33373bacd1e5d734db20991c9e",
+    "compressed_bytes": 56281
+  }
+]

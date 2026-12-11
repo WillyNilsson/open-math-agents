@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 4, "objective": 4, "improves_record": true, "barrier_lower": 4, "barrier_upper": 4, "message": "Certified enclosure of the minimum Z-face syndrome path barrier"}

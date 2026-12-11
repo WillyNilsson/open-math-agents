@@ -1,0 +1,16 @@
+{
+  "scope": "Frozen public PC253 exact finite proof and verification evidence",
+  "receipt_sha256": "06bb59a3809d20dad4991822755beb1f62de265c5250b620141f9a06af0e2b22",
+  "files": {
+    "CutBound.lean": "7d9448fca3ffae401b6a1a40f218e0a73e3b20ec4a82bf4a3353f29299078bd3",
+    "PC253AxiomAudit.lean": "98cb542ed2da6a7e1a07d26d9869ff882391b33dcbfcd697bb8eaad130b13a5f",
+    "PC253AxiomAudit.log": "821005b0db2c6d8deafcb9b8ae8f5ba5adbcad5f4e1aa3256ffc86ce76cf5527",
+    "PC253Finite.lean": "265823fe92bf93aa0d6d2dabc751b4787c863bbd8c02f8710360d1ca224a4602",
+    "README.md": "d481e5d84467c2bac6ac35724b55ccf1313e7c5a08546ce8593b19b4fc54eeff",
+    "logs/CutBound.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/PC253Finite.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model_scope.json": "1f4d748c984093740c8d9a3ada67f8a53201637b72b8cef4b52f0a6e0c30626f",
+    "pc253_verification.json": "06bb59a3809d20dad4991822755beb1f62de265c5250b620141f9a06af0e2b22",
+    "verify_pc253.py": "4cf2286b959b948e099418e71de24c25145b8731931e52a7c3bb558ff9bdfe56"
+  }
+}

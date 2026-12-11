@@ -1,0 +1,28 @@
+{
+  "kind": "exact_published_submission_local_check",
+  "command": [
+    "python3",
+    "-I",
+    "<AUTHORIZED_CHECKER>/check.py",
+    "<PACKAGE>/submission"
+  ],
+  "redaction": "Only machine-specific executable and workspace prefixes were redacted; output is verbatim.",
+  "exit_code": 0,
+  "seconds": 0.04904,
+  "checker_modified": false,
+  "checker_sha256": "5282ab447205b67b32a23d490bc8530cb973621096dd503857c2358989e0fefb",
+  "record_sha256": "23be6d514b6ae908fb8ad4d4c4dbe062ea57c524f1d859591dcde18253bfc45a",
+  "certificate_sha256": "a1abb1c0057c942de513bc55c8067bde0883c3d96a26dded3a3d53a224158912",
+  "verdict": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L3",
+    "score": 4,
+    "objective": 4,
+    "improves_record": true,
+    "barrier_lower": 4,
+    "barrier_upper": 4,
+    "message": "Certified enclosure of the minimum Z-face syndrome path barrier"
+  },
+  "hosted_check": false
+}

@@ -1,0 +1,159 @@
+{
+  "valid": true,
+  "exact_barrier_syndrome_count": 4,
+  "path_masks": [
+    0,
+    1,
+    3,
+    7
+  ],
+  "path_syndrome_counts": [
+    0,
+    3,
+    4,
+    3
+  ],
+  "endpoint_weight": 3,
+  "endpoint_cell_parities": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "cut": [
+    0,
+    1,
+    4,
+    16,
+    16384
+  ],
+  "cut_directed_edges_checked": 75,
+  "distinct_boundary_vertices": 61,
+  "boundary_syndrome_histogram": {
+    "4": 12,
+    "5": 6,
+    "6": 11,
+    "7": 12,
+    "8": 12,
+    "9": 8
+  },
+  "boundary_table": [
+    {
+      "mask": 0,
+      "outside_cut_neighbor_syndromes": [
+        null,
+        5,
+        null,
+        5,
+        null,
+        5,
+        6,
+        5,
+        6,
+        5,
+        6,
+        5,
+        6,
+        6,
+        null
+      ]
+    },
+    {
+      "mask": 1,
+      "outside_cut_neighbor_syndromes": [
+        null,
+        4,
+        6,
+        8,
+        6,
+        4,
+        7,
+        4,
+        7,
+        8,
+        9,
+        8,
+        7,
+        9,
+        6
+      ]
+    },
+    {
+      "mask": 4,
+      "outside_cut_neighbor_syndromes": [
+        6,
+        4,
+        null,
+        4,
+        6,
+        8,
+        7,
+        8,
+        7,
+        4,
+        7,
+        8,
+        9,
+        9,
+        6
+      ]
+    },
+    {
+      "mask": 16,
+      "outside_cut_neighbor_syndromes": [
+        6,
+        8,
+        6,
+        4,
+        null,
+        4,
+        7,
+        8,
+        9,
+        8,
+        7,
+        4,
+        7,
+        9,
+        6
+      ]
+    },
+    {
+      "mask": 16384,
+      "outside_cut_neighbor_syndromes": [
+        6,
+        8,
+        6,
+        8,
+        6,
+        8,
+        9,
+        4,
+        7,
+        4,
+        7,
+        4,
+        7,
+        9,
+        null
+      ]
+    }
+  ],
+  "method": "independent exact path-and-cut certificate; integer division parity",
+  "dressed_endpoint_count": 1024,
+  "full_endpoint_coset_comparison": "all 32768 masks agree",
+  "independent_minimax_verifier": {
+    "valid": true,
+    "exact_barrier_syndrome_count": 4,
+    "lower_cut_vertices": 5,
+    "lower_cut_directed_edges_checked": 75,
+    "upper_path_moves": 3,
+    "arithmetic": "exact integers"
+  },
+  "source_sha256": {
+    "finite_barrier.py": "de946b72faf36f623e09919d0bd9ecd96bacf03f4c55e7d9df600e9b496d36f2",
+    "reproduce.py": "a33ce8f94ecdd945d1b2a98ce4111f7fd7bad3bb0d2b2963785be1998434e464",
+    "certificate.json": "a1abb1c0057c942de513bc55c8067bde0883c3d96a26dded3a3d53a224158912"
+  },
+  "model_sha256": "1d705e14b64340984f7b7a6ce29a54121e9b77b3be7c711f6042d99de3ad47f3"
+}

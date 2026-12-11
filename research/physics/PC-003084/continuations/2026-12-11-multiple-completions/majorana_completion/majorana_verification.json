@@ -1,0 +1,725 @@
+{
+  "scope": "Concrete Majorana/Fock static quadratic dynamics, finite products, and arbitrary-state responses",
+  "bilinear_bound": 16,
+  "finite_degree_bound": "4*k^2",
+  "hamiltonian_evolution_bridge": true,
+  "time_dependent_ODE_bridge": false,
+  "hamiltonian": "H=(i/4) sum_ab M_ab gamma_a gamma_b, real M with transpose(M)=-M",
+  "dynamics": "Actual finite-matrix exponentials exp(i*t*H) A exp(-i*t*H)",
+  "state": "Any positive semidefinite full-Fock density matrix with trace=1",
+  "regularization": "Canonical positive CFC.sqrt(rho)",
+  "audit_scope": "Every named source theorem, lemma, definition, and abbreviation in the four new modules",
+  "official_task_package_included": false,
+  "threads": 1,
+  "runner_sha256": "e1c934c024806050a1cacb05b61e78255a2307ffa0354b4d151f117671c2f012",
+  "passed": true,
+  "modules": [
+    {
+      "module": "MajoranaAlgebra",
+      "exit_code": 0,
+      "seconds": 3.676,
+      "source_sha256": "dccfef530fbdb0e4b8018da153d735d8df58c7cee131e26ccb0a3ceb997366dd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "9a7f64f800757e7426d935f6ddc3996fa955e2566dafaa9abb1e64686343d634"
+    },
+    {
+      "module": "FiniteDegreeBound",
+      "exit_code": 0,
+      "seconds": 3.425,
+      "source_sha256": "3cbc2560706d6dfd4116f625fa8685429b399e5d3b7c97bcfb9ef2b33675f932",
+      "log_sha256": "ce1d0e735ce8864fc75041f40cc91744418bfc644104bbdff75790a49548f9a8",
+      "olean_sha256": "6f7eb7e847cc8aff5a610236471140bb1fcb36c88cde598d36e3e0951b458ee7"
+    },
+    {
+      "module": "OrthogonalSource",
+      "exit_code": 0,
+      "seconds": 3.226,
+      "source_sha256": "b957aa6e73b8ebbbf26711e0aebffffc8dced50aabc239a35ecd8f0cc8db0fd1",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "2ddc10b98afb9433fbfc9fea3127d177b715920275db12a81603d4ab444e3158"
+    },
+    {
+      "module": "StaticQuadraticDynamics",
+      "exit_code": 0,
+      "seconds": 3.925,
+      "source_sha256": "79fc6e596a6d5c8fa23c2a470a6f9aef9024d64043652f448d2adac5049e068d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "693efa02b1cc94f9d3ecff26bfc5ddf6b489662d9760eb4c691107c24a7f3d55"
+    },
+    {
+      "module": "MajoranaAxiomAudit",
+      "exit_code": 0,
+      "seconds": 2.729,
+      "source_sha256": "10c54a766a96f152d30a6eea2df79187440d11bcce55f357ad03b577f47744b0",
+      "log_sha256": "58c1e962582348a868cbe8ad3014abb7b1b4c39106dd046307c1f8dc2f1e9156",
+      "olean_sha256": "6bb6e138e404dffad6a0232d70902a5a7e79354aef6e76f441392b3a3191b856"
+    }
+  ],
+  "prerequisite_receipt_sha256": {
+    "public": "3326e873c505cae9dce61be24684e99411622e0923cb5b3e7522acd19abd1808",
+    "collective_density": "b7bc1110a3b53a5340bd6f4b71b164ec723227ea53ecde0ab0686da01b405bf8"
+  },
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "declaration_inventory": {
+    "MajoranaAlgebra": [
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaField",
+        "kind": "def",
+        "line": 13
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.realPairing",
+        "kind": "def",
+        "line": 16
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaField_isHermitian",
+        "kind": "theorem",
+        "line": 19
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaField_norm",
+        "kind": "theorem",
+        "line": 24
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.linearAnnihilator_anti_pair",
+        "kind": "lemma",
+        "line": 32
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.linearAnnihilator_mixed_pair",
+        "kind": "lemma",
+        "line": 41
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.mixed_pair_real",
+        "kind": "lemma",
+        "line": 50
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaField_car",
+        "kind": "theorem",
+        "line": 64
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaField_sq",
+        "kind": "theorem",
+        "line": 89
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaBilinear",
+        "kind": "def",
+        "line": 100
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaBilinear_isHermitian",
+        "kind": "theorem",
+        "line": 103
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaBilinear_sq",
+        "kind": "theorem",
+        "line": 115
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaField_density_comm_norm",
+        "kind": "theorem",
+        "line": 136
+      }
+    ],
+    "FiniteDegreeBound": [
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaProduct",
+        "kind": "def",
+        "line": 14
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.phasedMajoranaProduct",
+        "kind": "def",
+        "line": 18
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaProduct_norm_le",
+        "kind": "theorem",
+        "line": 21
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.comm_product",
+        "kind": "lemma",
+        "line": 34
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaProduct_comm_norm_le",
+        "kind": "theorem",
+        "line": 39
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaProduct_collective_norm_bound",
+        "kind": "theorem",
+        "line": 67
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.phasedMajoranaProduct_collective_norm_bound",
+        "kind": "theorem",
+        "line": 86
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.sourceDensityResponse",
+        "kind": "def",
+        "line": 95
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.finite_degree_all_state_bound",
+        "kind": "theorem",
+        "line": 101
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.finite_degree_average_bound",
+        "kind": "theorem",
+        "line": 113
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.even_degree_all_state_bound",
+        "kind": "theorem",
+        "line": 121
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaProduct_two",
+        "kind": "lemma",
+        "line": 129
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majorana_bilinear_all_state_bound",
+        "kind": "theorem",
+        "line": 134
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.orthonormal_bilinear_observable_and_bound",
+        "kind": "theorem",
+        "line": 149
+      }
+    ],
+    "OrthogonalSource": [
+      {
+        "name": "PC3084.MajoranaCompletion.MajoranaCoordinates",
+        "kind": "abbrev",
+        "line": 14
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.encodeCoordinates",
+        "kind": "def",
+        "line": 17
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.encodeCoordinates_norm_sq",
+        "kind": "lemma",
+        "line": 20
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.encodeCoordinates_norm_sum",
+        "kind": "theorem",
+        "line": 25
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.encodeCoordinates_realPairing",
+        "kind": "theorem",
+        "line": 29
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.orthogonal_row_normalized",
+        "kind": "theorem",
+        "line": 37
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.orthogonal_rows_realPairing",
+        "kind": "theorem",
+        "line": 45
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.rotatedSource",
+        "kind": "def",
+        "line": 53
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.orthogonal_source_all_state_bound",
+        "kind": "theorem",
+        "line": 60
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.orthogonal_source_average_bound",
+        "kind": "theorem",
+        "line": 71
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.coordinateBasis",
+        "kind": "def",
+        "line": 80
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.encode_basis_zero",
+        "kind": "lemma",
+        "line": 83
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.encode_basis_one",
+        "kind": "lemma",
+        "line": 92
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.linearAnnihilator_basis",
+        "kind": "lemma",
+        "line": 101
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.coordinate_pair_is_onSite_Z",
+        "kind": "theorem",
+        "line": 107
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.identity_rotation_is_onSite_Z",
+        "kind": "theorem",
+        "line": 122
+      }
+    ],
+    "StaticQuadraticDynamics": [
+      {
+        "name": "PC3084.MajoranaCompletion.basisMajorana",
+        "kind": "def",
+        "line": 15
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.coordinateBasis_realPairing",
+        "kind": "lemma",
+        "line": 18
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.basisMajorana_isHermitian",
+        "kind": "lemma",
+        "line": 27
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.basisMajorana_car",
+        "kind": "lemma",
+        "line": 30
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.basisMajorana_quadratic_comm",
+        "kind": "lemma",
+        "line": 36
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaHamiltonian",
+        "kind": "def",
+        "line": 49
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.skew_entry",
+        "kind": "lemma",
+        "line": 53
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaHamiltonian_isHermitian",
+        "kind": "theorem",
+        "line": 58
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.majoranaHamiltonian_commutator",
+        "kind": "theorem",
+        "line": 75
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.complexifyMatrix",
+        "kind": "def",
+        "line": 110
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.complexifyMatrix_continuous",
+        "kind": "lemma",
+        "line": 126
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.exp_complexifyMatrix",
+        "kind": "theorem",
+        "line": 131
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.realMajoranaPropagator",
+        "kind": "def",
+        "line": 137
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.realMajoranaPropagator_orthogonal",
+        "kind": "theorem",
+        "line": 142
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.basisMajorana_zero",
+        "kind": "lemma",
+        "line": 151
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.basisMajorana_one",
+        "kind": "lemma",
+        "line": 155
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.field_coordinates_expansion",
+        "kind": "theorem",
+        "line": 159
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.basisMajorana_timeEvolution",
+        "kind": "theorem",
+        "line": 173
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.static_density_evolution",
+        "kind": "theorem",
+        "line": 197
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.static_quadratic_all_state_bound",
+        "kind": "theorem",
+        "line": 211
+      },
+      {
+        "name": "PC3084.MajoranaCompletion.static_quadratic_average_bound",
+        "kind": "theorem",
+        "line": 222
+      }
+    ]
+  },
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axiom_audit": {
+    "requested": 64,
+    "audited": 64,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declarations": {
+      "PC3084.MajoranaCompletion.majoranaField": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.linearAnnihilator_anti_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.linearAnnihilator_mixed_pair": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.mixed_pair_real": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaBilinear": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaBilinear_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaBilinear_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaField_density_comm_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.phasedMajoranaProduct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.comm_product": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_comm_norm_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_collective_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.phasedMajoranaProduct_collective_norm_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.sourceDensityResponse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.finite_degree_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.finite_degree_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.even_degree_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaProduct_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majorana_bilinear_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthonormal_bilinear_observable_and_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates_norm_sq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates_norm_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encodeCoordinates_realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_row_normalized": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_rows_realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.rotatedSource": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_source_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.orthogonal_source_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.coordinateBasis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encode_basis_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.encode_basis_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.linearAnnihilator_basis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.coordinate_pair_is_onSite_Z": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.identity_rotation_is_onSite_Z": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.coordinateBasis_realPairing": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_car": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_quadratic_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaHamiltonian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.skew_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaHamiltonian_isHermitian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.majoranaHamiltonian_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.complexifyMatrix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.complexifyMatrix_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.exp_complexifyMatrix": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.realMajoranaPropagator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.realMajoranaPropagator_orthogonal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.field_coordinates_expansion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.basisMajorana_timeEvolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.static_density_evolution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.static_quadratic_all_state_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.static_quadratic_average_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PC3084.MajoranaCompletion.MajoranaCoordinates": []
+    },
+    "forbidden_dependencies": {},
+    "missing": [],
+    "unexpected": [],
+    "source_drift": []
+  }
+}

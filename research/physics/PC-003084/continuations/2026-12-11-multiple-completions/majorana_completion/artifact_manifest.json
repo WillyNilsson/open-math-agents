@@ -1,0 +1,28 @@
+{
+  "scope": "Frozen Majorana completion sources, documentation, and verification evidence",
+  "receipt_sha256": "0d57c2cb611d57107a254ef0ab744f7d66c71b73a980a6f11156203702935e77",
+  "files": {
+    "FiniteDegreeBound.lean": "3cbc2560706d6dfd4116f625fa8685429b399e5d3b7c97bcfb9ef2b33675f932",
+    "MajoranaAlgebra.lean": "dccfef530fbdb0e4b8018da153d735d8df58c7cee131e26ccb0a3ceb997366dd",
+    "MajoranaAxiomAudit.lean": "10c54a766a96f152d30a6eea2df79187440d11bcce55f357ad03b577f47744b0",
+    "MajoranaAxiomAudit.log": "58c1e962582348a868cbe8ad3014abb7b1b4c39106dd046307c1f8dc2f1e9156",
+    "OrthogonalSource.lean": "b957aa6e73b8ebbbf26711e0aebffffc8dced50aabc239a35ecd8f0cc8db0fd1",
+    "README.md": "b8c689f6adc7ea73d7cf77d3b7e901db78e2724afc8a55aaf7c62ad2723decc9",
+    "StaticQuadraticDynamics.lean": "79fc6e596a6d5c8fa23c2a470a6f9aef9024d64043652f448d2adac5049e068d",
+    "logs/FiniteDegreeBound.log": "9c95e1dec721cf9f2d0bcfed025fa03c2fc34f54989d4fc9f1c6e8e7abc9cc7d",
+    "logs/MajoranaAlgebra.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/OrthogonalSource.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/StaticQuadraticDynamics.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "majorana_verification.json": "0d57c2cb611d57107a254ef0ab744f7d66c71b73a980a6f11156203702935e77",
+    "model_scope.json": "5d7f22ce6299c9968c8432348fa6a01e5b623c59e36b64a820f8bdea69d0c098",
+    "verify_majorana.py": "e1c934c024806050a1cacb05b61e78255a2307ffa0354b4d151f117671c2f012"
+  },
+  "publication_redactions": {
+    "logs/FiniteDegreeBound.log": {
+      "redaction": "Removed machine-specific directory prefixes; warnings and source locations are unchanged.",
+      "original_sha256": "ce1d0e735ce8864fc75041f40cc91744418bfc644104bbdff75790a49548f9a8",
+      "published_sha256": "9c95e1dec721cf9f2d0bcfed025fa03c2fc34f54989d4fc9f1c6e8e7abc9cc7d"
+    }
+  },
+  "original_verification_manifest_sha256": "e4db1458338d125a9ec1640aef519c830df9850d1f7891340d8729609b920545"
+}

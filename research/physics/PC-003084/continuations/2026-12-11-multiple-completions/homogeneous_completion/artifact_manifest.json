@@ -1,0 +1,34 @@
+{
+  "HOMOGENEOUS_CHAIN_THEOREM.md": {
+    "sha256": "344ce83d180598ecde464f1e1c3fa710279b7f0e4e3f9ada4e8ffaeac9127f63",
+    "bytes": 27241
+  },
+  "NUMERICAL_VALIDATION.md": {
+    "sha256": "7d3f292dbcdf548ae1bc373970c15c946f200f01960c0aeec7517277c423d420",
+    "bytes": 3818
+  },
+  "PRIMARY_SOURCES.md": {
+    "sha256": "be22dd9892d80eedf664d40fc5023914432a239749023e5e5843614a09298a1c",
+    "bytes": 3244
+  },
+  "README.md": {
+    "sha256": "42d1657bc94aba6e791f8c3b235a33f55777a3670f66136899bfe3692060d8b5",
+    "bytes": 3711
+  },
+  "homogeneous_validation.json": {
+    "sha256": "0ddf9c75c4f67be3b633c5084c72f42499c9b07bdff741efdf55069d24ffceb0",
+    "bytes": 110389
+  },
+  "model_scope.json": {
+    "sha256": "46abfd82f25aca353954f6901bebd140332d52d263fe99b2aeeabd8a6304ee5b",
+    "bytes": 1876
+  },
+  "numerical_verification_receipt.json": {
+    "sha256": "cafc255a624322f2e4c511b8f49c277dc5415ed75a8d9f4cfadb2af73c5e5564",
+    "bytes": 3016
+  },
+  "validate_homogeneous.py": {
+    "sha256": "aca2f2b0d90fa1568c5018f2a13a579f9484e53f2250a8065d0854a17cc7e750",
+    "bytes": 15052
+  }
+}

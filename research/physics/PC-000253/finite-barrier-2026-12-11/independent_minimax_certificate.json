@@ -1,0 +1,38 @@
+{
+  "format": "binary-minimax-cut-v1",
+  "model_sha256": "1d705e14b64340984f7b7a6ce29a54121e9b77b3be7c711f6042d99de3ad47f3",
+  "barrier_syndrome_count": 4,
+  "path": [
+    0,
+    1,
+    3,
+    7
+  ],
+  "path_qubits_zero_based": [
+    0,
+    1,
+    2
+  ],
+  "path_syndrome_counts": [
+    0,
+    3,
+    4,
+    3
+  ],
+  "endpoint_dressing_mask": 4421,
+  "strict_sublevel_cut": [
+    0,
+    1,
+    4,
+    16,
+    16384
+  ],
+  "statistics": {
+    "qubits": 15,
+    "face_terms": 18,
+    "gauge_rank": 10,
+    "dressed_endpoint_count": 1024,
+    "enumerated_states": 32768,
+    "solver_seconds": 0.04618249400664354
+  }
+}

@@ -1,0 +1,17 @@
+# Curated continuation work log
+
+Date: 11 December 2026. Project direction: Willy Nilsson. Execution: ChatGPT, GPT-6 Astra Pro, with separate agents for formalization, proof review, and target screening.
+
+This is a curated account of the research and verification. It is not a verbatim full conversation or tool transcript. The original conversation link is in README.md; its completeness was not inspected.
+
+1. Re-read the live PC3084 submission and the earlier public source packages. Observed the parallel arbitrary-rate and boundary-X homogeneous extension and credited it. Kept the original implementation snapshots separate.
+2. Completed a bulk-Z homogeneous open-chain proof with explicit finite Gibbs trace reduction, image error, cross-kernel control, uniform contour-shift Debye bound, calibrated prefactor, window, and small-signal asymptotics. Audited the final proof independently and retained its complete diagnostic receipt.
+3. Formalized concrete Majorana algebra, arbitrary finite-product response bounds, real orthogonal sources, and the exact physical on-site-Z identity. Extended this to a genuine constant quadratic Hamiltonian with pairing. Proved its commutator closure, exponential evolution, orthogonality, and all-state collective bound. Audited all 64 named declarations; compiled sources stayed frozen after verification.
+4. Derived a sharper rank-dependent response budget. Checked exact pair compression norms, sharp even-degree norm-sum constructions, a stability inequality, and a quartic actual-Gibbs interaction witness. Corrected the negative-time integral wording after internal review. The initial diagnostics reached the mathematical checks but encountered NumPy-boolean JSON serialization; explicit scalar conversions fixed the output issue. The final recorded run passed all 1,945 assertions.
+5. Derived the general thermal-overlap moment inequality and its sharp unitary corollary from the energy-gap sech representation. Independently checked convexity, arbitrary nonnormal operators, negative inverse temperatures, and equality cases. The final recorded diagnostics passed 3,600 assertions.
+6. Screened prospective Commons targets against live issue status. Several advertised open catalog entries already had accepted submissions; they were not treated as first-solution opportunities. A long-period Floquet spectral-engineering construction failed the exact period-one/uniform-local-bound requirements of PC4440, so that route was excluded.
+7. Promoted PC253's finite syndrome-barrier milestone to a separate workstream because a five-state cut and three-flip path could certify the exact optimum. Its certificate, written proof, independent integer computation, registered local checker result, and supplementary Lean proof are documented in its own package.
+8. Rechecked PC3084 intake before publication. Hosted automatic attempts 1 and 2 both stopped at HTTP 429 download errors before checking the proof. The public/private preparation question for the original combined Lean input still requires a maintainer decision. This continuation does not claim a new official comparator run or request a blind rerun of the same original payload.
+9. Staged original source files, exact-hash receipts, reproduction instructions, internal review records, and compressed raw diagnostics for immutable publication. No gated task source or generated file containing it is included.
+
+Mathematical completions, local verification, hosted checking, acceptance, and novelty assessment are reported as separate statuses throughout.

@@ -1,0 +1,103 @@
+{
+  "note": "Compact public metadata; catalog status distinguished from live issue search. No copied statements or restricted task contents. See issue_status_evidence.json for current indexed issue searches.",
+  "catalog_url": "https://github.com/OpenRSI-Foundation/openrsi-physics/blob/ad3b4bbf2bda0bf6ddfcd244c38c269f23b724f5/data/commons_founding.json",
+  "ranked_candidates": [
+    {
+      "id": "PC-000253",
+      "no": 253,
+      "title": "Thermal self-correction of the three-dimensional gauge color code Hamiltonian",
+      "tier": "research_frontier",
+      "status": "open",
+      "verification": "checker",
+      "checked": "2026-11-29",
+      "assessment": "Completed exact finite milestone; unchanged local checker A/L3, bounds [4,4]. Broader thermal self-correction not resolved.",
+      "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-253",
+      "source_urls": [
+        "https://doi.org/10.1103/revmodphys.88.045005",
+        "https://arxiv.org/pdf/1404.5504",
+        "https://arxiv.org/pdf/2305.06389"
+      ]
+    },
+    {
+      "id": "PC-000238",
+      "no": 238,
+      "title": "The Permanent-of-Gaussians hardness conjecture for boson sampling",
+      "tier": "research_frontier",
+      "status": "open",
+      "verification": "lean",
+      "checked": "2026-11-29",
+      "assessment": "Known theorem formalization candidate. Must credit Aaronson-Arkhipov; hardness conjecture not addressed.",
+      "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-238",
+      "source_urls": [
+        "https://www.scottaaronson.com/papers/optics-cr.pdf",
+        "https://arxiv.org:443/pdf/2607.20329",
+        "https://arxiv.org:443/pdf/2411.04566"
+      ]
+    },
+    {
+      "id": "PC-000252",
+      "no": 252,
+      "title": "Thermal self-correction in the three-dimensional Bacon–Shor Hamiltonian",
+      "tier": "open_problem",
+      "status": "open",
+      "verification": "checker",
+      "checked": "2026-11-29",
+      "assessment": "Finite spectral computation candidate; rigorous ground-energy enclosures required.",
+      "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-252",
+      "source_urls": [
+        "https://arxiv.org/pdf/quant-ph/0506023",
+        "https://errorcorrectionzoo.org/c/self_correct",
+        "https://arxiv.org/pdf/2305.06389",
+        "https://doi.org/10.1103/revmodphys.88.045005"
+      ]
+    },
+    {
+      "id": "PC-000251",
+      "no": 251,
+      "title": "Translation-invariant passive quantum memory in three dimensions",
+      "tier": "research_frontier",
+      "status": "open",
+      "verification": "checker",
+      "checked": "2026-11-29",
+      "assessment": "Finite stabilizer and barrier certificate candidate; scalable cut remains to construct.",
+      "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-251",
+      "source_urls": [
+        "https://doi.org/10.1103/revmodphys.88.045005",
+        "https://arxiv.org:443/pdf/2605.10943",
+        "https://arxiv.org:443/pdf/2605.10943"
+      ]
+    },
+    {
+      "id": "PC-003060",
+      "no": 3060,
+      "title": "Local Hamiltonians for exact spectrum-generating scar towers",
+      "tier": "research_frontier",
+      "status": "partially_resolved",
+      "verification": "lean",
+      "checked": "2026-11-30",
+      "assessment": "General algebraic continuation; no complete proof route yet.",
+      "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-3060",
+      "source_urls": [
+        "https://arxiv.org/abs/2109.00548",
+        "https://doi.org/10.1103/physrevx.14.041069"
+      ]
+    },
+    {
+      "id": "PC-005540",
+      "no": 5540,
+      "title": "Optimal joint time and Rényi-index scaling in finite-range quantum chains",
+      "tier": "research_frontier",
+      "status": "partially_resolved",
+      "verification": "lean",
+      "checked": "2026-12-01",
+      "assessment": "General dynamics continuation; new all-Hamiltonian bounds required.",
+      "problem_url": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-5540",
+      "source_urls": [
+        "https://arxiv.org/abs/2509.12014",
+        "https://harvest.aps.org/v2/journals/articles/10.1103/8fcr-5tf4/fulltext",
+        "https://arxiv.org/abs/2408.00743",
+        "https://arxiv.org/abs/2609.27497"
+      ]
+    }
+  ]
+}
