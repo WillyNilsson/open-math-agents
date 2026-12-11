@@ -35,7 +35,7 @@ python run_all.py
 
 The runner executes six independent scripts and writes a receipt and transcripts to `verification/`. Exact rational identities, interval calculations and ordinary floating diagnostics are labelled separately in the notes and JSON results. A successful check does not establish a proof's novelty or verify a full physical theory.
 
-The associated GitHub workflow runs the same command in a clean environment and retains its outputs as an artifact. Its action revisions and numerical dependency versions are pinned. The repository branch is `research/landmark-completion-audit-20261211`; this directory is `research/physics_landmarks_continuation` within it.
+The associated GitHub workflow runs the same command in a clean environment and retains its outputs as an artifact. Its action revisions and numerical dependency versions are pinned. **All six checks also passed in [GitHub Actions run 48806222472](https://github.com/WillyNilsson/open-math-agents/actions/runs/48806222472)**; see the [exact-commit receipt](verification/GITHUB_ACTIONS_RECEIPT.md). The repository branch is `research/landmark-completion-audit-20261211`; this directory is `research/physics_landmarks_continuation` within it.
 
 ## Provenance and submission status
 

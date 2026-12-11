@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "COMPLETION_REPORT.md": "f9e4fa2d858278fcb74ed8cf6eb60ffcbf60501987ae28bb4b6bf60a43c3791b",
-    "README.md": "c7eb28a1221c44206e8afd9294078ef076fa4fac0ba941acb89ca938bd057b18",
-    "REVIEW_AND_PROVENANCE.md": "b113274838d202ca60f3824ce68d523ae849bcb8080d604e4b572369408e2a22",
-    "glass/FAST_SWAP_EAST.md": "ea33c592a46ad63c2eeb25dce487eb0b02269c3800ef59c3cac7ac70b3e26a09",
+    "COMPLETION_REPORT.md": "e98295f57141d6d44083275f9deeaf88d8b3e31c10eb7d67b03f8da787144cbb",
+    "README.md": "0df512215be0570e2bdbf68b7ef1e47d26e0f5323cba8c1f67027ccd5a312601",
+    "REVIEW_AND_PROVENANCE.md": "b32872c164d0cfce494b94d258d1132196f86f439a410c35515afeee7fcccac7",
+    "glass/FAST_SWAP_EAST.md": "cf82b8ef77bb0e3cefe38dd88a36339fb5deb72ed5f3a2a65977d68e3313e4b6",
     "glass/fast_swap_results.json": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da",
     "glass/verify_fast_swap.py": "c3fd407d5960962d253371ef3e638e8bde1886cb3a2bca7ec52a3f88e66edc8c",
     "measurement/INDEPENDENT_DYNAMICS_AUDIT.md": "2bb015ef7f6014fef0ae62789d03406660ae2a922e0f1913af5c316ead73b9b8",
@@ -24,6 +24,8 @@
     "vacuum/RADION_COMPLETION_AUDIT.md": "014ccb38b83f29046caa840f6c9261a58ca46c919dae7cd059181de83bf78e77",
     "vacuum/radion_completion_results.json": "7490eb7fc75cfcd245acf99fe5ee1f51d870c25e1e97b80aa8ef58f09c41d55d",
     "vacuum/verify_radion_completion.py": "a3e2c50ec513d05878ac48cf6752d6fdfc1491b6198d78073a8f2540eab977c0",
+    "verification/GITHUB_ACTIONS_RECEIPT.json": "82d32312ca2d69ae04cf1fc64b7ccaa429aa70e566a91f5a4cfe6f4edc1846ac",
+    "verification/GITHUB_ACTIONS_RECEIPT.md": "4f77de3175169b2e4b8d8937a39ae6f17f1086bb08e78ccb9842c5892f25950d",
     "verification/glass_verify_fast_swap.txt": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409",
     "verification/measurement_verify_full_dynamics.txt": "ed570d4532d7ef232b2cc14adfb225caa23c724ad26d1227c6f3342958da6eaa",
     "verification/measurement_verify_local_sources.txt": "e5ce97f9b3db86d97867626c42d323af09ec1c2d3050c48d70629bf3557a0e68",

@@ -22,9 +22,9 @@ Separate agents developed the measurement, vacuum and Yang–Mills branches. The
 | Full measurement dynamics | Coordinating agent checked the source optimality, spectral inequality, fast-variable elimination and entropy factors. Vacuum agent independently repeated the estimates, including a one-qubit normalization check; see `measurement/INDEPENDENT_DYNAMICS_AUDIT.md`. |
 | Conventional radion | Coordinating agent checked the reduction, dimensional coefficients, stationary-point derivative and interval tails. Measurement agent independently checked the full calculation and reran the global certificate; see `vacuum/INDEPENDENT_RADION_AUDIT.md`. |
 | Finite matrix gap envelope | Coordinating agent checked the polynomial-space moment realization through degree 2n+1, the continuous-tail construction, cyclicity and the singular-boundary exception. The rational verifier was rerun independently. |
-| Fast-swap East model | Coordinating agent independently derived the weighted-gradient killing rate, checked the exact Poisson solution, fixed-size limit, inverse-operator bound and strict-acceleration argument. Symbolic and rational full-generator checks passed. |
+| Fast-swap East model | Coordinating agent independently derived the weighted-gradient killing rate, checked the exact Poisson solution, fixed-size limit, inverse-operator bound and strict-acceleration argument. The measurement agent independently checked both gradient boundary rows, the spectral bound, semigroup and inverse-generator limits, finite-rate estimate and strict acceleration; it found no substantive gap. Symbolic and rational full-generator checks passed. |
 
-These are internal AI audits. They are not human peer review, external acceptance or proof-assistant verification. Review corrections included explicit uniformity in the cutoff proof, the distinction between local bracket uniqueness and global uniqueness of the radion minimum, and an explicit real-field assumption in the measurement Hamiltonian.
+These are internal AI audits. They are not human peer review, external acceptance or proof-assistant verification. Review corrections included explicit uniformity in the cutoff proof, the distinction between local bracket uniqueness and global uniqueness of the radion minimum, an explicit real-field assumption in the measurement Hamiltonian, and an explicit N>=2 qualifier on the glass formulas using a nonempty fast-swap subspace.
 
 ## What the six scripts verify
 
@@ -47,7 +47,7 @@ The workflow `.github/workflows/landmark-model-checks.yml` runs the same runner 
 | actions/setup-python v5 | `a26af69be951a213d495a4c3e4e4022e16d87065` |
 | actions/upload-artifact v4 | `ea165f8d65b6e75b540449e92b4886f43607fa02` |
 
-The workflow requests read-only repository permissions, installs the four pinned numerical dependencies, and retains check transcripts and result JSON files. Its actual outcome and exact tested commit must be read from GitHub Actions; the presence of the workflow alone is not a successful run. A later receipt can record the observed run without altering the checked mathematical code.
+The workflow requests read-only repository permissions, installs the four pinned numerical dependencies, and retains check transcripts and result JSON files. [Run 48806222472](https://github.com/WillyNilsson/open-math-agents/actions/runs/48806222472) completed successfully for commit `21227c20c6bd4980d3a37aaf593e922f56bfd089`, and all six PASS lines were retrieved from its job log. The [receipt](verification/GITHUB_ACTIONS_RECEIPT.md) records the exact run, dependencies and artifact digest. The subsequent documentation-only commit leaves every checked mathematical script and the workflow unchanged.
 
 ## Literature and source boundaries
 

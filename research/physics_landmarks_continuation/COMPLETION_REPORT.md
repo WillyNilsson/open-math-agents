@@ -120,6 +120,6 @@ The separate projectable-lapse proposal imposes a constraint absent from ordinar
 
 ## Verification and publication standard
 
-The package provides complete written proofs for the stated model results and six self-contained verification scripts. Rational certificates, interval calculations and ordinary numerical diagnostics are identified separately. The scripts and exact dependency versions are runnable through one command and a pinned GitHub workflow. The accompanying review record describes the independent agent checks and their limits.
+The package provides complete written proofs for the stated model results and six self-contained verification scripts. Rational certificates, interval calculations and ordinary numerical diagnostics are identified separately. All six scripts passed both locally and in [clean GitHub Actions run 48806222472](https://github.com/WillyNilsson/open-math-agents/actions/runs/48806222472), using the pinned dependencies. The [verification receipt](verification/GITHUB_ACTIONS_RECEIPT.md) identifies the exact tested commit and retained artifact. The accompanying review record describes the independent agent checks and their limits.
 
 This publication preserves the work as reviewable research with precise claims. It supplies neither external scientific acceptance nor a new Lean formalization of these analytic theorems. Any later full-landmark submission must include the presently missing physical argument, together with a fresh check of the target problem's exact requirements.

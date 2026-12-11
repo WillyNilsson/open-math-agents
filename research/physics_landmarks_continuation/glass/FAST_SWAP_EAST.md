@@ -306,7 +306,9 @@ For every centered count observable \(g\),
 
 ## 5. Relation to finite swap rates
 
-Restrict throughout this section to the stationary mean-zero space.
+Restrict throughout this section to the stationary mean-zero space. Formulas
+involving \(\beta_N\) assume \(N\geq2\); for \(N=1\), \(Q=0\), there are
+no swaps, and the reduced result is already exact.
 The East generator is irreducible under the stated excited boundary, so
 \(A>0\). The count compression \(a\) is positive, with
 \(a\geq\ell_{N,c}I\).
