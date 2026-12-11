@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "m": 1,
+      "dimension": 4,
+      "first_order": 2,
+      "largest_lower_word_difference": 5.551115123125783e-17,
+      "witness_contrast": 2
+    },
+    {
+      "m": 2,
+      "dimension": 8,
+      "first_order": 4,
+      "largest_lower_word_difference": 3.554447978966673e-16,
+      "witness_contrast": 2
+    },
+    {
+      "m": 3,
+      "dimension": 12,
+      "first_order": 6,
+      "largest_lower_word_difference": 4.47545209131181e-16,
+      "witness_contrast": 2
+    },
+    {
+      "m": 4,
+      "dimension": 16,
+      "first_order": 8,
+      "largest_lower_word_difference": 2.3714374201337736e-16,
+      "witness_contrast": 2
+    },
+    {
+      "m": 5,
+      "dimension": 20,
+      "first_order": 10,
+      "largest_lower_word_difference": 5.23691153334427e-16,
+      "witness_contrast": 2
+    },
+    {
+      "m": 8,
+      "dimension": 32,
+      "first_order": 16,
+      "largest_lower_word_difference": 5.661048867003676e-16,
+      "witness_contrast": 2
+    },
+    {
+      "m": 11,
+      "dimension": 44,
+      "first_order": 22,
+      "largest_lower_word_difference": 8.895055758132639e-16,
+      "witness_contrast": 2
+    },
+    {
+      "m": 16,
+      "dimension": 64,
+      "first_order": 32,
+      "largest_lower_word_difference": 6.866350197783356e-16,
+      "witness_contrast": 2
+    }
+  ],
+  "thermal_word_comparisons": 3200,
+  "notice": "Numerical physical checks; the exact theorem is analytic."
+}

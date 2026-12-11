@@ -1,0 +1,59 @@
+{
+  "rings": [
+    {
+      "n": 4,
+      "minimum_order": 4,
+      "witness_contrast": 2
+    },
+    {
+      "n": 6,
+      "minimum_order": 6,
+      "witness_contrast": 1.9999999999999998
+    },
+    {
+      "n": 8,
+      "minimum_order": 8,
+      "witness_contrast": 2
+    },
+    {
+      "n": 10,
+      "minimum_order": 10,
+      "witness_contrast": 2
+    },
+    {
+      "n": 12,
+      "minimum_order": 12,
+      "witness_contrast": 2
+    }
+  ],
+  "exhaustive_short_words": 585,
+  "thermal_word_comparisons": 3000,
+  "full_matrix_checks": 73,
+  "graph_cases": [
+    {
+      "vertices": 3,
+      "frustration_girth": 3,
+      "first_order": 4,
+      "small_time_contrast": 0.00972159193477827
+    },
+    {
+      "vertices": 5,
+      "frustration_girth": 5,
+      "first_order": 6,
+      "small_time_contrast": 0.00018501497655206214
+    },
+    {
+      "vertices": 6,
+      "frustration_girth": 4,
+      "first_order": 4,
+      "small_time_contrast": 0.0003727317371448047
+    },
+    {
+      "vertices": 5,
+      "frustration_girth": 4,
+      "first_order": 4,
+      "small_time_contrast": 0.001149437726021274
+    }
+  ],
+  "notice": "Numerical diagnostics; proofs are analytic."
+}
