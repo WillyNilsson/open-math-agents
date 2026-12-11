@@ -48,9 +48,9 @@ theorem upper_mul (A B : Matrix ι ι R) (ha : upper A) (hb : upper B) :
   rw [Matrix.mul_apply]
   apply Finset.sum_eq_zero
   intro k _
-  by_cases hk : k<i
+  by_cases hk : k < i
   · rw [ha i k hk,zero_mul]
-  · have hjk : j<k := lt_of_lt_of_le h (le_of_not_gt hk)
+  · have hjk : j < k := lt_of_lt_of_le h (le_of_not_gt hk)
     rw [hb k j hjk,mul_zero]
 
 theorem upper_mul_diag (A B : Matrix ι ι R) (ha : upper A) (hb : upper B) (i : ι) :
@@ -79,7 +79,7 @@ end Upper
 
 theorem triangularCarry_upper (V W : R) : upper (triangularCarry V W) := by
   intro i j h
-  fin_cases i <;> fin_cases j <;> norm_num [triangularCarry] at h ⊢
+  fin_cases i <;> fin_cases j <;> (first | rfl | omega | simp_all [triangularCarry])
 
 /-- Block trace of an even positive power, with values in the prefix
 ring. Applying any additive scalar prefix trace preserves this equality. -/
