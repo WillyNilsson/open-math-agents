@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "issue_number": 510,
+  "comment_id": 7622916385,
+  "comment_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/510#issuecomment-7622916385",
+  "created_at": "2026-12-11T14:03:53Z",
+  "author": "WillyNilsson",
+  "review_materials_commit": "c87942c54f9b11d62e88c70fb612cec7d1c73847",
+  "proof_source_commit": "46668d9ab8c91408a2edd15d613d5f2248b4f16b",
+  "supporting_lean_theorems": 61,
+  "workflow_run": 48796947615,
+  "body_verified_equal": true,
+  "shared_conversation_url": "https://chatgpt.com/share/6b1c00eb-0eb8-83eb-8f16-e69a60cb5b65",
+  "shared_conversation_contents_verified": false,
+  "submission_route": "signed-in browser after external-repository integration returned 403",
+  "official_checker_attempt_1": {
+    "valid": false,
+    "message": "missing submission/Solution.lean",
+    "comment_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/510#issuecomment-7622453967"
+  },
+  "independent_review_verdict": null,
+  "accepted_as_full_solution": false
+}

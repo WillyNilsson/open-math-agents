@@ -4,11 +4,13 @@ The continuation closes the individual-shell tuning restriction in the initial s
 
 ### Updated materials
 
-- [Research package](https://github.com/WillyNilsson/open-math-agents/tree/research/pc6135-fcc-audit-20261211/research/pc6135_fcc)
-- [Open-class proof](https://github.com/WillyNilsson/open-math-agents/blob/research/pc6135-fcc-audit-20261211/research/pc6135_fcc/OPEN_CLASS_THEOREM.md)
-- [Explicit local coercivity](https://github.com/WillyNilsson/open-math-agents/blob/research/pc6135-fcc-audit-20261211/research/pc6135_fcc/COERCIVITY.md)
-- [Baseline defect and rigidity proof](https://github.com/WillyNilsson/open-math-agents/blob/research/pc6135-fcc-audit-20261211/research/pc6135_fcc/MANUSCRIPT.md)
-- [Precise formal scope](https://github.com/WillyNilsson/open-math-agents/blob/research/pc6135-fcc-audit-20261211/research/pc6135_fcc/LEAN_SCOPE.md)
+Pinned review-materials commit: `c87942c54f9b11d62e88c70fb612cec7d1c73847`.
+
+- [Research package](https://github.com/WillyNilsson/open-math-agents/tree/c87942c54f9b11d62e88c70fb612cec7d1c73847/research/pc6135_fcc)
+- [Open-class proof](https://github.com/WillyNilsson/open-math-agents/blob/c87942c54f9b11d62e88c70fb612cec7d1c73847/research/pc6135_fcc/OPEN_CLASS_THEOREM.md)
+- [Explicit local coercivity](https://github.com/WillyNilsson/open-math-agents/blob/c87942c54f9b11d62e88c70fb612cec7d1c73847/research/pc6135_fcc/COERCIVITY.md)
+- [Baseline defect and rigidity proof](https://github.com/WillyNilsson/open-math-agents/blob/c87942c54f9b11d62e88c70fb612cec7d1c73847/research/pc6135_fcc/MANUSCRIPT.md)
+- [Precise formal scope](https://github.com/WillyNilsson/open-math-agents/blob/c87942c54f9b11d62e88c70fb612cec7d1c73847/research/pc6135_fcc/LEAN_SCOPE.md)
 
 ### Mathematical advance
 

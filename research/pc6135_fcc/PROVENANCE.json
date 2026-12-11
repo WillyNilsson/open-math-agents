@@ -34,7 +34,9 @@
     "cell_first_attempt_commit": "0a2ab82507504f634c055bf355cdebd52f04aa36",
     "cell_first_attempt_run_id": 48795793286,
     "cell_first_attempt_failure": "real-valued cellForceProxy definition required noncomputable; exact arithmetic checks passed",
-    "full_analytic_theorem_formalized": false
+    "full_analytic_theorem_formalized": false,
+    "review_materials_commit": "c87942c54f9b11d62e88c70fb612cec7d1c73847",
+    "submission_update_comment_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/510#issuecomment-7622916385"
   },
   "shared_conversation": {
     "url": "https://chatgpt.com/share/6b1c00eb-0eb8-83eb-8f16-e69a60cb5b65",
