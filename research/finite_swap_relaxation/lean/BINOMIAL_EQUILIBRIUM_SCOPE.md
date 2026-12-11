@@ -3,6 +3,11 @@
 11 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
 formalization and writing: ChatGPT, GPT-6 Astra Pro.
 
+**Module-level scope note:** the later `CountHamiltonian` and `CountFlow`
+modules complete the actual time-integral bridge for this count chain. See
+[the combined count-flow scope](FINITE_COUNT_FLOW_SCOPE.md). The boundaries
+below describe `BinomialPoisson` in isolation.
+
 ## What this module adds
 
 `FiniteSwap/BinomialPoisson.lean` contains 25 theorem declarations. It closes

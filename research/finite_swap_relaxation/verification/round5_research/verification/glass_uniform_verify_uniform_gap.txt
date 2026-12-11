@@ -1,0 +1,6 @@
+{
+  "all_exact_assertions_passed": true,
+  "exact_graph_parameter_cases": 20,
+  "universal_bound": "gamma >= epsilon*c^2/[4*(1+2*epsilon)]",
+  "scope": "All N and finite epsilon>0; additive oriented facilitation with one reservoir."
+}

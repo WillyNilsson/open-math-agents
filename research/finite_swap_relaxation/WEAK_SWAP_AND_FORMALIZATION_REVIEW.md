@@ -199,9 +199,14 @@ all 183 public theorem/lemma declarations and found only `propext`,
 native decision shortcuts were introduced.
 
 The seven-program workflow retains exact algebra separately from floating
-diagnostics. The clean GitHub build, full axiom audit, source hashes and
-downloaded artifact digests are recorded in the current continuation
-receipt when that run completes. Older receipts remain historical records
+diagnostics. Both clean GitHub workflows passed at commit
+`6349163d5453a09a714df7876b2bf3222d2d56fd`: research run 48830125988 and
+Lean/axiom-audit run 48830125343. Both artifacts were downloaded and their
+archive digests checked. Every recorded checker/Lean source hash and
+numerical log/result hash matched; all 183 axiom lists contain only the
+three permitted standard axioms. The
+[current receipt](verification/WEAK_SWAP_ACTIONS_RECEIPT.md) retains the
+identifiers, hashes and evidence. Older receipts remain historical records
 of their explicitly named commits. Internal reviews are separate AI-assisted
 checks, not external peer review.
 

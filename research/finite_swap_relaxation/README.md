@@ -21,11 +21,17 @@ remain unestablished. These results concern the specified kinetic model;
 they do not complete the physical glass-transition landmark PC-911.
 
 The work is published in [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
-The current continuation contains 183 public theorem/lemma declarations in
-16 modules, all compiled locally. The current clean GitHub build and its
-exhaustive axiom audit are being prepared; the final publication receipt
-will identify the tested commit and downloaded artifacts. Earlier receipts
-under `verification/` retain the preceding 33-declaration/six-check stage.
+The current continuation contains **183 public theorem/lemma declarations
+in 16 modules**, all compiled and exhaustively axiom-audited in
+[Lean run 48830125343](https://github.com/WillyNilsson/open-math-agents/actions/runs/48830125343).
+All seven research checks passed in
+[run 48830125988](https://github.com/WillyNilsson/open-math-agents/actions/runs/48830125988)
+at the same tested commit, `6349163d5453a09a714df7876b2bf3222d2d56fd`.
+Both artifacts were downloaded; their archive digests, every recorded source
+hash, numerical output hash and full axiom lists were independently checked.
+The [current verification receipt](verification/WEAK_SWAP_ACTIONS_RECEIPT.md)
+and retained evidence specify that result. Earlier receipts retain the
+preceding 33-declaration/six-check stage.
 
 [Current exploration and review record](WEAK_SWAP_AND_FORMALIZATION_REVIEW.md),
 [precise formal coverage](lean/README.md), and

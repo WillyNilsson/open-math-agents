@@ -1,0 +1,92 @@
+{
+  "commit": "6349163d5453a09a714df7876b2bf3222d2d56fd",
+  "run_id": "48830125988",
+  "status": "passed",
+  "generated_at_utc": "2026-12-11T16:54:16.760759+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "checks": [
+    {
+      "script": "glass_fast_limit/verify_fast_swap.py",
+      "arguments": [],
+      "source_sha256": "c3fd407d5960962d253371ef3e638e8bde1886cb3a2bca7ec52a3f88e66edc8c",
+      "exit_code": 0,
+      "elapsed_seconds": 0.5159512299999989,
+      "log": "verification/glass_fast_limit_verify_fast_swap.txt",
+      "log_sha256": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409"
+    },
+    {
+      "script": "glass_uniform/verify_uniform_gap.py",
+      "arguments": [],
+      "source_sha256": "ba15e7fe0525213f66dbab2d67ff00d9e79cd1d99b23236e5e701e2b703294e2",
+      "exit_code": 0,
+      "elapsed_seconds": 1.5059627869999979,
+      "log": "verification/glass_uniform_verify_uniform_gap.txt",
+      "log_sha256": "3675baee8a1b8bec88e065a98fe4f407adf6e81c2663e1b9528b5e7a99b9aee8"
+    },
+    {
+      "script": "glass_numerics/verify_empty_interval_witness.py",
+      "arguments": [],
+      "source_sha256": "39bd9ef6dda8871726b2d0f80ef7520e369618cbdb62433f2e0bf73f163ac8a2",
+      "exit_code": 0,
+      "elapsed_seconds": 0.1497376260000003,
+      "log": "verification/glass_numerics_verify_empty_interval_witness.txt",
+      "log_sha256": "bd631dcade1d03e1efb2bd91f6f4abd7f8276f0b1d12bc644704ac955f249b97"
+    },
+    {
+      "script": "glass_corrector/verify_uniform_corrector.py",
+      "arguments": [],
+      "source_sha256": "819c44cd7234a27e6e0bf5b579c9a964abef2c049fa8845445cc761e622dbe02",
+      "exit_code": 0,
+      "elapsed_seconds": 1.6992921349999968,
+      "log": "verification/glass_corrector_verify_uniform_corrector.txt",
+      "log_sha256": "e57b48154e76421800a545baff7ca9fabc162d0a16b8227a15d71cfe581967da"
+    },
+    {
+      "script": "glass_numerics/explore_finite_swaps.py",
+      "arguments": [
+        "--large"
+      ],
+      "source_sha256": "0b24f2cbc67d4246cca2f67a02fee9f310f2171121d514de790e1b64e19f6e53",
+      "exit_code": 0,
+      "elapsed_seconds": 4.713624729999999,
+      "log": "verification/glass_numerics_explore_finite_swaps.txt",
+      "log_sha256": "66a27e895a30a250a2c163b7e224a46b1de287d7875b29b98217e19f9243cb27"
+    },
+    {
+      "script": "joint_limit/verify_joint_crossover.py",
+      "arguments": [],
+      "source_sha256": "de4cdf073e810dd72c1da973bf4846f29c563b21cfd0d7d14119df8a4ea36463",
+      "exit_code": 0,
+      "elapsed_seconds": 1.0907966410000043,
+      "log": "verification/joint_limit_verify_joint_crossover.txt",
+      "log_sha256": "4d778f50e8adeefed1692f43fd7d8ad9e0a8d0a538a4d097d0db5f52e826a720"
+    },
+    {
+      "script": "weak_swap/verify_cluster_start_witness.py",
+      "arguments": [],
+      "source_sha256": "46a41f57095c8ea88d10c6aa4f0f50c051450feef682235595022a16cb03c53f",
+      "exit_code": 0,
+      "elapsed_seconds": 0.6032638800000001,
+      "log": "verification/weak_swap_verify_cluster_start_witness.txt",
+      "log_sha256": "5ffe732e727294000ce892546223206c972127af4a9d399b61cd36e0ddcbe5d2"
+    }
+  ],
+  "result_sha256": {
+    "glass_fast_limit/fast_swap_results.json": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da",
+    "glass_uniform/uniform_gap_results.json": "90ac798b43f24fd1abc46e1c623fddda0688c2bbfac1a22e4e46802af4c88347",
+    "glass_numerics/finite_swap_numerics.json": "0451f356bac0a2e4ffed55b17f932f073ccb30b18128f637a498c0bea45a6ab9",
+    "glass_numerics/empty_interval_witness_results.json": "cca5ecc3e37afa7ea6d21e16a7cbb92fab295718bdb3eb0d9c2f96f8cbab3691",
+    "glass_corrector/uniform_corrector_results.json": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee",
+    "joint_limit/joint_crossover_results.json": "1b74697b9e3cfdc445ce70aab6f2ac82b9bdd0f3b5cbfabcff40cc43bdc36a6a",
+    "weak_swap/cluster_start_results.json": "775b5d40468f1f0df7ac0a4605c6c84b13050abda5202b8dfa6447225a692b04"
+  },
+  "scope": "Seven reproducibility checks for explicit stochastic-model theorems, including exact algebra and separate floating diagnostics. No physical glass landmark completion.",
+  "formal_proof_assistant": "Separate Lean build and exhaustive axiom audit verifies the finite averaged-count and reservoir generator-flow correlation formulas and their supporting bridges; see lean/README.md. The full East-plus-swap crossover and asymptotic theorems remain written proofs."
+}

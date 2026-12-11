@@ -1,0 +1,19 @@
+{
+  "status": "all exact checks passed",
+  "finite_expectation_covariance_energy_cases": 32,
+  "local_increment_comparisons": {
+    "birth": 4096,
+    "swap_10": 1024,
+    "swap_00": 768,
+    "swap_11": 768,
+    "swap_01": 516
+  },
+  "full_Poisson_cases": 24,
+  "symbolic_identities": {
+    "all_gap_increment_identities": true,
+    "geometric_East_coefficient": "-c*(c**2 - 3*c + 4)*(3*c**2 - 3*c + 2)/(c - 1)**3",
+    "geometric_swap_coefficient": "2*(2*c**2 - 2*c - 1)/(c*(c - 1))",
+    "bulk_mean_and_count_covariance": true,
+    "universal_constant_128": true
+  }
+}

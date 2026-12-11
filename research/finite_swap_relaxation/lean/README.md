@@ -11,12 +11,15 @@ constructed flows satisfying the original generator equations. The
 integrals are Lean Lebesgue integrals over `Set.Ioi 0`, with integrability
 proved separately.
 
-**Current verification:** all **16 modules and 183 theorem/lemma
-declarations** compiled locally with the pinned toolchain. The exhaustive
-local `#print axioms` audit passed, allowing only `propext`,
-`Classical.choice` and `Quot.sound`. The clean GitHub build and downloaded
-verification receipt for this expanded package are **pending**. Earlier
-receipts for the 33-declaration package do not certify these new sources.
+**Verified:** all **16 modules and 183 theorem/lemma declarations** compiled
+and passed the exhaustive axiom audit in
+[GitHub Actions run 48830125343](https://github.com/WillyNilsson/open-math-agents/actions/runs/48830125343)
+at commit `6349163d5453a09a714df7876b2bf3222d2d56fd`. Only `propext`,
+`Classical.choice` and `Quot.sound` appear. The artifact was downloaded, its
+archive digest checked, and all 22 recorded source/configuration hashes
+matched. See the [current receipt](../verification/WEAK_SWAP_ACTIONS_RECEIPT.md)
+and [complete audit](../verification/round5_lean/lean-verification.json).
+Earlier 33-declaration receipts remain historical evidence.
 
 ## 1. Exact averaged count-chain correlation
 
@@ -166,9 +169,9 @@ python3 audit_lean.py
 
 The audit enumerates declarations from every module, invokes Lean's axiom
 printer, checks the complete result against the three allowed standard
-axioms, and records the theorem list and source hashes. The local build
-and audit cover the current 183 declarations; the independent clean
-GitHub receipt remains pending as stated above.
+axioms, and records the theorem list and source hashes. Both the local and clean
+GitHub builds and exhaustive audits passed all 183 declarations. The
+receipt above records the independently downloaded evidence.
 
 The singular averaging limit, graph-wide transfer of the local comparison,
 full East gap/correlation crossover, size-uniform rapid-swap error,

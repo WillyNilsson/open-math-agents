@@ -17,12 +17,12 @@
       "sha256": "1ae71cc3ecf16c1a3610fa39681941ab81bb8418a0a9f129383d94909a598b6e"
     },
     "README.md": {
-      "bytes": 16493,
-      "sha256": "4a8ae6bebc19c1cf06dbee65bbd55f973733de6aa8567af6042fa89ddff13b3e"
+      "bytes": 16904,
+      "sha256": "af3184da4742fbcc1db81d06a696c7eefcf325a50aae545d3015d7d702ee54fc"
     },
     "WEAK_SWAP_AND_FORMALIZATION_REVIEW.md": {
-      "bytes": 10305,
-      "sha256": "966b16ac7b9cfc0d4a56e5710a9870b0eccd7d93c0be68a7af1b05c642a1b857"
+      "bytes": 10621,
+      "sha256": "a69edb3f63643b92f97d738051186fc5fa5b55870ff0fd3405e4378424a54910"
     },
     "glass_corrector/INDEPENDENT_CORRECTOR_AUDIT.md": {
       "bytes": 8887,
@@ -133,8 +133,8 @@
       "sha256": "de4cdf073e810dd72c1da973bf4846f29c563b21cfd0d7d14119df8a4ea36463"
     },
     "lean/BINOMIAL_EQUILIBRIUM_SCOPE.md": {
-      "bytes": 4694,
-      "sha256": "78ad79db9b5687a909e856fe58a3cc0a59a95566fd22afc26db1d27465c5f73c"
+      "bytes": 4967,
+      "sha256": "34f67cbdd00729942bfd9409f64c3defd36176d2eeb20dea92d602c1f2d20088"
     },
     "lean/CONFIGURATION_SEMIGROUP_SCOPE.md": {
       "bytes": 5782,
@@ -217,8 +217,8 @@
       "sha256": "17fc140d671d1eb68b389fbfcd38a5aee8143739495bebed7988eb4f88253196"
     },
     "lean/README.md": {
-      "bytes": 8510,
-      "sha256": "a3f75fcf347011bd4b96b002592953285ebd04035f479dc142eab5bbf35c4a0f"
+      "bytes": 8772,
+      "sha256": "cd5e79be4ebee0dc87ff11faad9c055ba3f8cf4f15b8162a4f80e743eabaa4b1"
     },
     "lean/WEIGHTED_ROW_SCOPE.md": {
       "bytes": 2131,
@@ -284,6 +284,14 @@
       "bytes": 2692,
       "sha256": "1b534f34878ab50124a82e5ba72eec00b7dacaad624ea717b5438d299933269a"
     },
+    "verification/WEAK_SWAP_ACTIONS_RECEIPT.json": {
+      "bytes": 4755,
+      "sha256": "fbf53cad05a1c79595d17460501c607fefdfb5b1ab15bd1908b5239aaa5305cc"
+    },
+    "verification/WEAK_SWAP_ACTIONS_RECEIPT.md": {
+      "bytes": 5554,
+      "sha256": "0a1ea33e6a7786b26cd730bc72164badeb2ff839109006b3a24993d6fcf67d84"
+    },
     "verification/github_actions_job.txt": {
       "bytes": 20486,
       "sha256": "968877ba797754efd3111d7c5e565181621712076acd34692bcde43bdfa7ccc5"
@@ -331,6 +339,90 @@
     "verification/lean/toolchain.txt": {
       "bytes": 106,
       "sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+    },
+    "verification/round5_lean/AxiomAudit.lean": {
+      "bytes": 9801,
+      "sha256": "72ce47981981536d56495de6198e2a464f7f854661f52c5cb1e0986c4e55c712"
+    },
+    "verification/round5_lean/axioms.log": {
+      "bytes": 18311,
+      "sha256": "dec25c89879623e79ec32bdd10c1119ec97a0cf96f8f3d5c80694f5525c98d0a"
+    },
+    "verification/round5_lean/build.log": {
+      "bytes": 16787,
+      "sha256": "0b1f996e97bb72da98422d87663192dabefb9907bfa4e32e65e104304c726df6"
+    },
+    "verification/round5_lean/lean-verification.json": {
+      "bytes": 24411,
+      "sha256": "416dba28139949fc470b149078bc9e815eb96f820904bf198609329fe7ea3e61"
+    },
+    "verification/round5_lean/mathlib-revision.txt": {
+      "bytes": 41,
+      "sha256": "b8229665c405f86369704b424ffcfc2e08db2b809280cab9e0aaaa806fddf2e7"
+    },
+    "verification/round5_lean/toolchain.txt": {
+      "bytes": 106,
+      "sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+    },
+    "verification/round5_research/glass_corrector/uniform_corrector_results.json": {
+      "bytes": 11095,
+      "sha256": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee"
+    },
+    "verification/round5_research/glass_fast_limit/fast_swap_results.json": {
+      "bytes": 5438,
+      "sha256": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da"
+    },
+    "verification/round5_research/glass_numerics/empty_interval_witness_results.json": {
+      "bytes": 14797,
+      "sha256": "cca5ecc3e37afa7ea6d21e16a7cbb92fab295718bdb3eb0d9c2f96f8cbab3691"
+    },
+    "verification/round5_research/glass_numerics/finite_swap_numerics.json": {
+      "bytes": 31412,
+      "sha256": "0451f356bac0a2e4ffed55b17f932f073ccb30b18128f637a498c0bea45a6ab9"
+    },
+    "verification/round5_research/glass_uniform/uniform_gap_results.json": {
+      "bytes": 11262,
+      "sha256": "90ac798b43f24fd1abc46e1c623fddda0688c2bbfac1a22e4e46802af4c88347"
+    },
+    "verification/round5_research/joint_limit/joint_crossover_results.json": {
+      "bytes": 11080,
+      "sha256": "1b74697b9e3cfdc445ce70aab6f2ac82b9bdd0f3b5cbfabcff40cc43bdc36a6a"
+    },
+    "verification/round5_research/verification/glass_corrector_verify_uniform_corrector.txt": {
+      "bytes": 987,
+      "sha256": "e57b48154e76421800a545baff7ca9fabc162d0a16b8227a15d71cfe581967da"
+    },
+    "verification/round5_research/verification/glass_fast_limit_verify_fast_swap.txt": {
+      "bytes": 456,
+      "sha256": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409"
+    },
+    "verification/round5_research/verification/glass_numerics_explore_finite_swaps.txt": {
+      "bytes": 7299,
+      "sha256": "66a27e895a30a250a2c163b7e224a46b1de287d7875b29b98217e19f9243cb27"
+    },
+    "verification/round5_research/verification/glass_numerics_verify_empty_interval_witness.txt": {
+      "bytes": 150,
+      "sha256": "bd631dcade1d03e1efb2bd91f6f4abd7f8276f0b1d12bc644704ac955f249b97"
+    },
+    "verification/round5_research/verification/glass_uniform_verify_uniform_gap.txt": {
+      "bytes": 235,
+      "sha256": "3675baee8a1b8bec88e065a98fe4f407adf6e81c2663e1b9528b5e7a99b9aee8"
+    },
+    "verification/round5_research/verification/joint_limit_verify_joint_crossover.txt": {
+      "bytes": 362,
+      "sha256": "4d778f50e8adeefed1692f43fd7d8ad9e0a8d0a538a4d097d0db5f52e826a720"
+    },
+    "verification/round5_research/verification/verification_summary.json": {
+      "bytes": 4650,
+      "sha256": "4028d93aea016ad7a402aa586549ea676905880b549ece427a92482c1cb506ab"
+    },
+    "verification/round5_research/verification/weak_swap_verify_cluster_start_witness.txt": {
+      "bytes": 571,
+      "sha256": "5ffe732e727294000ce892546223206c972127af4a9d399b61cd36e0ddcbe5d2"
+    },
+    "verification/round5_research/weak_swap/cluster_start_results.json": {
+      "bytes": 12108,
+      "sha256": "775b5d40468f1f0df7ac0a4605c6c84b13050abda5202b8dfa6447225a692b04"
     },
     "verification/verification_summary.json": {
       "bytes": 3955,

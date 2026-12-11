@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "research/finite-swap-glass-20261211",
+  "pull_request": "https://github.com/WillyNilsson/open-math-agents/pull/1",
+  "tested_commit": "6349163d5453a09a714df7876b2bf3222d2d56fd",
+  "status": "both_clean_workflows_passed_downloaded_artifacts_verified",
+  "research": {
+    "run_id": 48830125988,
+    "job_id": 150141946904,
+    "artifact_id": 16547137613,
+    "archive_bytes": 23980,
+    "archive_sha256": "49cc515847477aa30ccbffbc4bc9d834c4469a587736c54c16a6ecaf5ad0deec",
+    "checks": 7,
+    "summary": "round5_research/verification/verification_summary.json",
+    "checked": "all checker source hashes, output log hashes and result hashes"
+  },
+  "lean": {
+    "run_id": 48830125343,
+    "job_id": 150141944683,
+    "artifact_id": 16545674483,
+    "archive_bytes": 7180,
+    "archive_sha256": "3d77b4f5910384884cc5227cd33e9710412dcf87b1ec5bf4fa73cb64a62d1b53",
+    "modules": 16,
+    "audited_theorems": 183,
+    "source_and_configuration_hashes_checked": 22,
+    "toolchain": "Lean 4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "allowed_standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "summary": "round5_lean/lean-verification.json"
+  },
+  "scope": {
+    "lean_complete": "Actual finite averaged-count and full binary reservoir-plus-swap generator-semigroup correlation integrals with integrability and exact normalization; generic reversible and spectral bridges.",
+    "written_proofs": "Full East-plus-swap crossover, weak cluster-start bulk limit, singular averaging, corrector/error bounds and full-model density envelope.",
+    "not_claimed": "A molecular-glass landmark solution, mathematical priority, external peer review, or construction of an additional probability space of sample paths."
+  },
+  "credit": {
+    "research_proofs_formalization_code_and_writing": "ChatGPT, GPT-6 Astra Pro",
+    "project_direction": "Willy Nilsson"
+  },
+  "retained_evidence_sha256": {
+    "round5_lean/AxiomAudit.lean": "72ce47981981536d56495de6198e2a464f7f854661f52c5cb1e0986c4e55c712",
+    "round5_lean/axioms.log": "dec25c89879623e79ec32bdd10c1119ec97a0cf96f8f3d5c80694f5525c98d0a",
+    "round5_lean/build.log": "0b1f996e97bb72da98422d87663192dabefb9907bfa4e32e65e104304c726df6",
+    "round5_lean/lean-verification.json": "416dba28139949fc470b149078bc9e815eb96f820904bf198609329fe7ea3e61",
+    "round5_lean/mathlib-revision.txt": "b8229665c405f86369704b424ffcfc2e08db2b809280cab9e0aaaa806fddf2e7",
+    "round5_lean/toolchain.txt": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+    "round5_research/glass_corrector/uniform_corrector_results.json": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee",
+    "round5_research/glass_fast_limit/fast_swap_results.json": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da",
+    "round5_research/glass_numerics/empty_interval_witness_results.json": "cca5ecc3e37afa7ea6d21e16a7cbb92fab295718bdb3eb0d9c2f96f8cbab3691",
+    "round5_research/glass_numerics/finite_swap_numerics.json": "0451f356bac0a2e4ffed55b17f932f073ccb30b18128f637a498c0bea45a6ab9",
+    "round5_research/glass_uniform/uniform_gap_results.json": "90ac798b43f24fd1abc46e1c623fddda0688c2bbfac1a22e4e46802af4c88347",
+    "round5_research/joint_limit/joint_crossover_results.json": "1b74697b9e3cfdc445ce70aab6f2ac82b9bdd0f3b5cbfabcff40cc43bdc36a6a",
+    "round5_research/verification/glass_corrector_verify_uniform_corrector.txt": "e57b48154e76421800a545baff7ca9fabc162d0a16b8227a15d71cfe581967da",
+    "round5_research/verification/glass_fast_limit_verify_fast_swap.txt": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409",
+    "round5_research/verification/glass_numerics_explore_finite_swaps.txt": "66a27e895a30a250a2c163b7e224a46b1de287d7875b29b98217e19f9243cb27",
+    "round5_research/verification/glass_numerics_verify_empty_interval_witness.txt": "bd631dcade1d03e1efb2bd91f6f4abd7f8276f0b1d12bc644704ac955f249b97",
+    "round5_research/verification/glass_uniform_verify_uniform_gap.txt": "3675baee8a1b8bec88e065a98fe4f407adf6e81c2663e1b9528b5e7a99b9aee8",
+    "round5_research/verification/joint_limit_verify_joint_crossover.txt": "4d778f50e8adeefed1692f43fd7d8ad9e0a8d0a538a4d097d0db5f52e826a720",
+    "round5_research/verification/verification_summary.json": "4028d93aea016ad7a402aa586549ea676905880b549ece427a92482c1cb506ab",
+    "round5_research/verification/weak_swap_verify_cluster_start_witness.txt": "5ffe732e727294000ce892546223206c972127af4a9d399b61cd36e0ddcbe5d2",
+    "round5_research/weak_swap/cluster_start_results.json": "775b5d40468f1f0df7ac0a4605c6c84b13050abda5202b8dfa6447225a692b04"
+  }
+}

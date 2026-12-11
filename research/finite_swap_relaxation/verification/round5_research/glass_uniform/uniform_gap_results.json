@@ -1,0 +1,537 @@
+{
+  "scope": "Exact finite algebraic certificates accompanying an arbitrary-graph proof; not the glass landmark.",
+  "dependencies": {
+    "python": "3.10+",
+    "sympy": "1.14.0"
+  },
+  "local_symbolic_certificate": {
+    "characteristic_polynomial": "z**2*(epsilon*(2 - c) + z**2 - z*(2*epsilon + 1))",
+    "squared_overlap": "c/2",
+    "nonzero_local_eigenvalue_product": "epsilon*(2-c)",
+    "projector_and_comparator_identical": true,
+    "cut_row_sum": "-(s - 1)**2/(s**2 + 1)",
+    "boundary_row_sum": "(s - 1)/(s**2 + 1)",
+    "all_symbolic_assertions_passed": true
+  },
+  "exact_graph_checks": [
+    {
+      "graph": "path_1",
+      "vertices": 1,
+      "oriented_edges": [],
+      "reservoir_vertex": 0,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 2,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-100/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_1",
+      "vertices": 1,
+      "oriented_edges": [],
+      "reservoir_vertex": 0,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 2,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-4/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_2",
+      "vertices": 2,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 4,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-10/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_2",
+      "vertices": 2,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 4,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-2/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_3",
+      "vertices": 3,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 8,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-1/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_3",
+      "vertices": 3,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 8,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-1/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_4",
+      "vertices": 4,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 16,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-1/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_4",
+      "vertices": 4,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 16,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-1/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_5",
+      "vertices": 5,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 32,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-1/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "path_5",
+      "vertices": 5,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 32,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-1/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "reversed_path_4",
+      "vertices": 4,
+      "oriented_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "reservoir_vertex": 3,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 16,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-1/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "reversed_path_4",
+      "vertices": 4,
+      "oriented_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "reservoir_vertex": 3,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 16,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-1/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "cycle_4",
+      "vertices": 4,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "reservoir_vertex": 2,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 16,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-2/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "cycle_4",
+      "vertices": 4,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "reservoir_vertex": 2,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 16,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-2/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "inward_star_5",
+      "vertices": 5,
+      "oriented_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "reservoir_vertex": 1,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 32,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-1/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "inward_star_5",
+      "vertices": 5,
+      "oriented_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "reservoir_vertex": 1,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 32,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-1/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "mixed_triangle_3",
+      "vertices": 3,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 8,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-2/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "mixed_triangle_3",
+      "vertices": 3,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "reservoir_vertex": 0,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 8,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-2/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "bow_tie_5",
+      "vertices": 5,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "reservoir_vertex": 4,
+      "c": "19/100",
+      "epsilon": "1/3",
+      "states": 32,
+      "comparator_gap_lower": "1/181",
+      "largest_scaled_dual_row_sum": "-2/181",
+      "simple_original_gap_lower": "361/200000",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    },
+    {
+      "graph": "bow_tie_5",
+      "vertices": 5,
+      "oriented_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "reservoir_vertex": 4,
+      "c": "3/4",
+      "epsilon": "5/2",
+      "states": 32,
+      "comparator_gap_lower": "1/5",
+      "largest_scaled_dual_row_sum": "-2/5",
+      "simple_original_gap_lower": "15/256",
+      "all_stationarity_reversibility_duality_and_row_checks_exact": true
+    }
+  ],
+  "all_exact_assertions_passed": true
+}
