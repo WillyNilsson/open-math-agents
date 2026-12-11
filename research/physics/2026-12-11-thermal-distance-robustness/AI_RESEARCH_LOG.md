@@ -56,6 +56,26 @@ ChatGPT (GPT-6 Astra Pro with separate collaborating agents).
 12. Integrated the new packages into the existing clean-build GitHub workflow,
     updated source manifests and the theorem registry, and prepared the
     repository publication and concise supplementary Commons update.
+13. Reproduced 668 deterministic floating-point diagnostics for the two
+    written thermal extensions, including noncommuting states, complex
+    probes, zero-transfer controls, and prescribed equality parameters.
+    Recorded the conditioning limits and each case separately.
+14. During the hosted rebuild, completed a bounded analytic experiment on the
+    fourth-moment scalar kernel. Derived both a finite derivative proof and a
+    positive-series proof of its convexity. Independently checked the exact
+    fourth-derivative identity, positive factorization, and initial values.
+    Saved this as a written-only appendix without changing the frozen Lean
+    sources or claiming an additional formal completion.
+15. Published source commit `535777043559c9e93f3ce2130024245b2a3ff4c4`.
+    Hosted run 48775119386 succeeded on that exact commit: all 11 stages,
+    new audits 24/24, 43/43 and 48/48, 89 matching frozen files, and no
+    source drift. Retrieved and archived its full job log, aggregate summary,
+    run metadata, and artifact identity.
+16. The GitHub connector could not post to the Commons repository because
+    its integration lacked comment permission. Used the authorized signed-in
+    browser session to post the reviewed supplement as comment 7619448651.
+    Retrieved its server-side text and confirmed it exactly matched the
+    prepared 5,016-character comment. Archived the posting receipt.
 
 The final immutable publication, hosted execution, and posted submission
 update are recorded in `PUBLICATION.json` and the accompanying evidence.

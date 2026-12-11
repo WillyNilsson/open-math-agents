@@ -8,6 +8,11 @@ Research branch: `pc3084-lean-verification-20261210`.
 Latest continuation: [thermal envelopes, exact distances, and perturbed Gibbs dynamics](2026-12-11-thermal-distance-robustness/README.md).
 Its [publication record](2026-12-11-thermal-distance-robustness/PUBLICATION.json)
 identifies the immutable source commit and hosted build outcome.
+Source commit `535777043559c9e93f3ce2130024245b2a3ff4c4` passed
+[hosted run 48775119386](https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386)
+with all 11 stages successful, all 89 frozen files matching, and no source
+drift. The [supplementary update](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651)
+has been posted to the existing PC-3084 issue.
 
 ## Submitted results
 
@@ -45,9 +50,13 @@ Lean is 4.35.0; Mathlib is pinned at
 1. **Formalize the fourth-moment thermal bound.** The current research note
    gives a complete written sharp inequality using the squared double
    commutator. It removes the global bandwidth input. The outstanding
-   technical lemma is convexity of `(1-sech(sqrt y))/y`, including its
-   continuous value at zero. The written proof uses a classical Brownian
-   exit-time transform; an elementary derivative proof may suit Lean better.
+   technical lemma to formalize is convexity of `(1-sech(sqrt y))/y`, including
+   its continuous value at zero. A subsequent
+   [elementary appendix](2026-12-11-thermal-distance-robustness/ELEMENTARY_CONVEXITY.md)
+   now supplies a complete finite derivative proof and an independent
+   positive-series proof. The finite derivative route uses four derivatives,
+   standard hyperbolic inequalities, and a positive polynomial factorization;
+   it avoids formalizing the Brownian representation.
 2. **Formalize the arbitrary faithful-state affinity theorem.** A block
    Hamiltonian and block-swap unitary reduce it to the existing unitary Gibbs
    theorem. The needed bridge is the positive matrix logarithm/exponential

@@ -3,8 +3,8 @@
   "repository": "WillyNilsson/open-math-agents",
   "branch": "pc3084-lean-verification-20261210",
   "previous_source_commit": "1d8e71bf00ecafeca54b7cf68853c593a28329e6",
-  "source_commit": null,
-  "source_status": "local_verified_pending_publication_and_hosted_rebuild",
+  "source_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
+  "source_status": "published_and_hosted_verified",
   "new_proof_modules": 11,
   "new_distinct_named_declarations": 115,
   "note": "Counts include definitions and supporting lemmas and exclude audit modules. The two further thermal extensions have written proofs and numerical diagnostics, but no Lean formalization or established literature-priority claim.",
@@ -36,7 +36,28 @@
     }
   ],
   "hosted": {
-    "status": "not_run_for_this_snapshot"
+    "status": "passed",
+    "provider": "GitHub Actions",
+    "run_id": 48775119386,
+    "job_id": 149948914859,
+    "commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
+    "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386",
+    "source_file_count": 89,
+    "stage_count": 11,
+    "new_proof_modules": 11,
+    "new_distinct_named_declarations": 115,
+    "new_audit_counts": [
+      24,
+      43,
+      48
+    ],
+    "source_drift": [],
+    "evidence": "evidence/hosted_run.json",
+    "summary": "evidence/hosted_summary.json",
+    "log": "evidence/hosted_job.log",
+    "log_sha256": "468b081d4da38617cac867b73ea3530566b1780ab8ca80040467df75b04aa9d4",
+    "artifact_id": 16519720499,
+    "artifact_sha256": "804d6ba7d49deafdbb199a3941cc72d2c8f2f99852ee8b5a6be870bc2babcae6"
   },
   "internal_reviews": [
     "review_distance.md",
@@ -51,11 +72,24 @@
     "scope": "deterministic binary64 diagnostics, not formal proofs or interval certificates"
   },
   "supplement": {
-    "status": "not_posted_for_this_snapshot",
-    "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483"
+    "status": "posted",
+    "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483",
+    "comment_id": 7619448651,
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+    "created_at": "2026-12-11T11:50:12Z",
+    "method": "signed_in_browser_after_connector_permission_denial",
+    "receipt": "evidence/commons_supplement_receipt.json",
+    "text": "evidence/commons_supplement.md"
   },
   "credit": {
     "direction": "Willy Nilsson",
     "mathematics_code_formalization_internal_reviews": "ChatGPT (GPT-6 Astra Pro with collaborating agents)"
+  },
+  "source_url": "https://github.com/WillyNilsson/open-math-agents/tree/535777043559c9e93f3ce2130024245b2a3ff4c4/research/physics/2026-12-11-thermal-distance-robustness",
+  "post_source_written_appendix": {
+    "path": "ELEMENTARY_CONVEXITY.md",
+    "sha256": "db7489b4efc1e4b874a3c08c9d716eddcf59a226b6ea3f0ec18a695b90de2419",
+    "status": "complete_written_argument_not_lean_verified",
+    "note": "Added during the hosted build as a documentation-only extension. The finite derivative identity and polynomial factorization were independently rederived and checked symbolically; no frozen proof source or runner changed."
   }
 }

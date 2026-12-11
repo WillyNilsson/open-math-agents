@@ -3,7 +3,7 @@
   "schema_version": 1,
   "observed_on": "2026-12-11",
   "record_kind": "Verified theorem and submission registry",
-  "integration_note": "Public source paths are relative to the repository. Historical immutable publications remain recorded. The three formal packages and the written extensions under research/physics/2026-12-11-thermal-distance-robustness have local verification/status records; their publication commit and exact-source hosted verification remain pending until entered by the publication step.",
+  "integration_note": "Public source paths are relative to the repository. Historical immutable publications remain recorded. The three formal packages under research/physics/2026-12-11-thermal-distance-robustness were published at 535777043559c9e93f3ce2130024245b2a3ff4c4 and passed exact-source hosted run 48775119386. The faithful-state and fourth-moment extensions retain written-only status; the subsequent elementary convexity appendix is documented separately in the continuation publication record.",
   "status_definitions": {
     "local_verification": "A source/certificate check run by the project in its local environment.",
     "hosted_verification": "A public GitHub Actions rebuild of exact source snapshots. This is separate from Commons checking.",
@@ -488,7 +488,7 @@
     {
       "id": "thermal_envelope",
       "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope",
-      "publication_commit": null,
+      "publication_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
       "sources": [
         {
           "path": "ThermalEnvelope.lean",
@@ -524,16 +524,23 @@
           ]
         },
         "hosted": {
-          "status": "pending",
+          "status": "passed",
           "provider": "GitHub Actions",
-          "note": "Awaiting a hosted rebuild and immutable publication record for this exact continuation."
+          "run_id": 48775119386,
+          "job_id": 149948914859,
+          "commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386",
+          "stage": "thermal_bandwidth_envelope",
+          "receipt_sha256": "233cc8bca01a52e73ed5c7d43c03b9e4448a7258daf623ecb92f3467cc17049c",
+          "evidence": "../2026-12-11-thermal-distance-robustness/evidence/hosted_run.json",
+          "note": "Exact published sources freshly rebuilt in the combined dependency sequence; all named-declaration audits passed; 89 frozen proof/build files and no source drift."
         }
       }
     },
     {
       "id": "perturbation",
       "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness/perturbation",
-      "publication_commit": null,
+      "publication_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
       "sources": [
         {
           "path": "DuhamelStability.lean",
@@ -569,16 +576,23 @@
           ]
         },
         "hosted": {
-          "status": "pending",
+          "status": "passed",
           "provider": "GitHub Actions",
-          "note": "Awaiting a hosted rebuild and immutable publication record for this exact continuation."
+          "run_id": 48775119386,
+          "job_id": 149948914859,
+          "commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386",
+          "stage": "perturbed_gibbs_dynamics",
+          "receipt_sha256": "06bfbabff014efdbcbdfed8340aceb43f0d29cad4869373ee8ebf8c536e76b0c",
+          "evidence": "../2026-12-11-thermal-distance-robustness/evidence/hosted_run.json",
+          "note": "Exact published sources freshly rebuilt in the combined dependency sequence; all named-declaration audits passed; 89 frozen proof/build files and no source drift."
         }
       }
     },
     {
       "id": "exact_distance",
       "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance",
-      "publication_commit": null,
+      "publication_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
       "sources": [
         {
           "path": "TraceSeparation.lean",
@@ -624,16 +638,23 @@
           ]
         },
         "hosted": {
-          "status": "pending",
+          "status": "passed",
           "provider": "GitHub Actions",
-          "note": "Awaiting a hosted rebuild and immutable publication record for this exact continuation."
+          "run_id": 48775119386,
+          "job_id": 149948914859,
+          "commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
+          "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386",
+          "stage": "exact_observable_distances",
+          "receipt_sha256": "47eac9a0cc576d68b812079f17b6675bc78a920c5991eae7c06216b1d8f02e5b",
+          "evidence": "../2026-12-11-thermal-distance-robustness/evidence/hosted_run.json",
+          "note": "Exact published sources freshly rebuilt in the combined dependency sequence; all named-declaration audits passed; 89 frozen proof/build files and no source drift."
         }
       }
     },
     {
       "id": "thermal_written_extensions",
       "repository_directory": "research/physics/2026-12-11-thermal-distance-robustness",
-      "publication_commit": null,
+      "publication_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
       "sources": [
         {
           "path": "THERMAL_LITERATURE_AND_EXTENSIONS.md",
@@ -1177,7 +1198,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     },
     {
@@ -1221,7 +1244,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     },
     {
@@ -1274,7 +1299,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     },
     {
@@ -1325,7 +1352,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     },
     {
@@ -1371,7 +1400,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     },
     {
@@ -1422,7 +1453,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     },
     {
@@ -1447,7 +1480,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     },
     {
@@ -1473,7 +1508,9 @@
       "external_verification": {
         "status": "not_a_separate_challenge_submission",
         "expert_review": "not_reported",
-        "novelty_review": "not_established"
+        "novelty_review": "not_established",
+        "supplement_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651",
+        "supplement_status": "posted_for_review; no acceptance or priority determination for these new supplements"
       }
     }
   ],

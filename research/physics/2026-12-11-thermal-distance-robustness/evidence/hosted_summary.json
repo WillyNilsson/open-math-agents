@@ -1,0 +1,100 @@
+{
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source_manifest_sha256": "dabca73bdee6fca69505709e37d5e9a5677eea65c5a967b47b78162a8a942fdd",
+  "source_file_count": 89,
+  "repository_commit": "535777043559c9e93f3ce2130024245b2a3ff4c4",
+  "stages": [
+    {
+      "name": "prerequisites",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 77.987,
+      "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/reproduction/prerequisite_verification.json",
+      "receipt_sha256": "e1e327a976eee45f0e6d3e81a827e52c54f13e61f452ed9da430b893b3a9e68f"
+    },
+    {
+      "name": "response",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 12.562,
+      "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/rank_formal/stability_verification.json",
+      "receipt_sha256": "9b19059c6851b8b18306c80d42f26fdb5a2dea6eec4e443d3a221cf0c2f4289c"
+    },
+    {
+      "name": "thermal",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 31.734,
+      "receipt": "research/physics/PC-003084/continuations/2026-12-11-formal-completions/thermal_matrix/thermal_matrix_verification.json",
+      "receipt_sha256": "44ccc9338237139d2351af42008cdef789107825b02e2fe14137a5ca094e1b7a"
+    },
+    {
+      "name": "finite_barrier",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 4.006,
+      "receipt": "research/physics/PC-000253/finite-barrier-2026-12-11/lean/pc253_verification.json",
+      "receipt_sha256": "369c71d8a830de0a50ec56453a2725ef6767364000e6b95be2f5c3b1e1bbd37d"
+    },
+    {
+      "name": "arbitrary_rank",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 14.781,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/sharp_rank/rank_verification.json",
+      "receipt_sha256": "dcf170bb520515a17872c8098b35a41f2820be3f8408b5976f3a3b2ab8efd0ca"
+    },
+    {
+      "name": "local_driven_witness",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 18.051,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/local_witness/local_verification.json",
+      "receipt_sha256": "4fa5edbc5b89bd4833043bead293c32e6f90b87c5fe1e3105b619570d3d52ca1"
+    },
+    {
+      "name": "spectral_entropy",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 13.007,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/entropy_bridge/entropy_verification.json",
+      "receipt_sha256": "ae21e9263151ad59e01d1084d4e05a1aaed127b129f05b3ed23bb08cae2f52b6"
+    },
+    {
+      "name": "static_local_witness",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 90.536,
+      "receipt": "research/physics/2026-12-11-rank-local-entropy/static_formal/static_verification.json",
+      "receipt_sha256": "6f515ac79d0359a2dfd0bfe0f73ad52e146ef285d8248f0cca464bc8882ea7c0"
+    },
+    {
+      "name": "thermal_bandwidth_envelope",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 14.589,
+      "receipt": "research/physics/2026-12-11-thermal-distance-robustness/thermal_envelope/envelope_verification.json",
+      "receipt_sha256": "233cc8bca01a52e73ed5c7d43c03b9e4448a7258daf623ecb92f3467cc17049c"
+    },
+    {
+      "name": "perturbed_gibbs_dynamics",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 16.392,
+      "receipt": "research/physics/2026-12-11-thermal-distance-robustness/perturbation/perturbed_verification.json",
+      "receipt_sha256": "06bfbabff014efdbcbdfed8340aceb43f0d29cad4869373ee8ebf8c536e76b0c"
+    },
+    {
+      "name": "exact_observable_distances",
+      "exit_code": 0,
+      "passed": true,
+      "seconds": 19.515,
+      "receipt": "research/physics/2026-12-11-thermal-distance-robustness/exact_distance/distance_verification.json",
+      "receipt_sha256": "47eac9a0cc576d68b812079f17b6675bc78a920c5991eae7c06216b1d8f02e5b"
+    }
+  ],
+  "passed": true,
+  "source_drift": []
+}
+

@@ -3,8 +3,12 @@
 **11 December 2026.** This continuation completes three theorem families with
 **11 new Lean proof modules and 115 distinct named declarations**, including
 definitions and supporting lemmas. Every new source has passed a fresh local
-build and exhaustive axiom audit with zero compiler warnings. A publication
-record separately records the outcome of the exact-source hosted rebuild.
+build and exhaustive axiom audit with zero compiler warnings. The
+[clean hosted rebuild](https://github.com/WillyNilsson/open-math-agents/actions/runs/48775119386)
+of source commit `535777043559c9e93f3ce2130024245b2a3ff4c4` also passed:
+all 11 build stages, all 89 frozen proof/build files, the three new declaration
+audits (24/24, 43/43, and 48/48), and no source drift. The full hosted log
+and machine-readable outcome are archived under `evidence/`.
 
 The work resumes the source snapshot
 [`1d8e71bf00ec`](https://github.com/WillyNilsson/open-math-agents/tree/1d8e71bf00ecafeca54b7cf68853c593a28329e6/research/physics/2026-12-11-rank-local-entropy).
@@ -248,6 +252,16 @@ deterministic floating-point cases, including noncommuting faithful-state
 pairs, complex probes, and prescribed equality parameters. Their recorded
 scope and numerical tolerances are separate from mathematical proof.
 
+A subsequent [elementary convexity appendix](ELEMENTARY_CONVEXITY.md)
+gives two additional written proofs of the scalar lemma needed for the
+fourth-moment extension. The shorter proof uses four differentiations,
+elementary hyperbolic inequalities, and a polynomial factorization. It also
+proves the quantitative estimate
+\(h''(y)\ge(61/360)\operatorname{sech}^3\sqrt y\) for
+\(h(y)=(1-\operatorname{sech}\sqrt y)/y\), \(y>0\).
+This documentation-only addition provides a direct next Lean target; it is
+not included in the eleven formally verified proof modules.
+
 ## Reproduction, records, and attribution
 
 See [REPRODUCE.md](REPRODUCE.md) for the aggregate clean build. All packages
@@ -264,6 +278,11 @@ PC-253 **accepted with status Checker-accepted**, while PC-3084 has passed
 the registered checker and literature/reproduction stage and awaits the
 maintainer decision. These new supplements are distinct from those original
 registered-target checks.
+
+A [consolidated supplement](https://github.com/OpenRSI-Foundation/physics-commons/issues/483#issuecomment-7619448651)
+was posted to the existing PC-3084 issue after the hosted run passed. Its
+exact text and posting receipt are archived in `evidence/`. It identifies
+these results as supplements and preserves the primary registered submission.
 
 Willy Nilsson directed the research and authorized publication. ChatGPT
 (GPT-6 Astra Pro, with separate collaborating agents) performed the
