@@ -14,6 +14,8 @@ over a graph and the identification of the empty-set dual basis remain in
 the written proof. Research/formalization: ChatGPT. Direction: Willy Nilsson.
 -/
 
+noncomputable section
+
 namespace FiniteSwap
 
 def edgeEnergy (eps a b x y z : ℝ) : ℝ :=
@@ -110,7 +112,9 @@ theorem simple_density_gap_constant (eps c : ℝ)
   have he : 0 < 1 + 2 * eps := by linarith
   calc
     eps * c^2 / (4 * (1 + 2 * eps))
-        = (eps / (1 + 2 * eps)) * (c^2 / 4) := by ring
+        = (eps / (1 + 2 * eps)) * (c^2 / 4) := by
+          field_simp [ne_of_gt he]
+          <;> ring
     _ ≤ (eps / (1 + 2 * eps)) * (1 - Real.sqrt (1 - c))^2 :=
       mul_le_mul_of_nonneg_left (sqrt_density_square_lower c hc0 hc1)
         (div_nonneg heps he.le)

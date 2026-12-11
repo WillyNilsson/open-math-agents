@@ -16,6 +16,8 @@ Research and formalization: ChatGPT. Project direction: Willy Nilsson.
 
 open scoped BigOperators
 
+noncomputable section
+
 namespace FiniteSwap
 
 /-- At a positive weighted maximum of a real eigenvector, a nonnegative
@@ -53,7 +55,7 @@ theorem eigenvalue_le_of_positive_weighted_max
       _ = t * ∑ j, M i j * w j := hfactor
       _ ≤ t * (-delta * w i) := mul_le_mul_of_nonneg_left hrow ht.le
       _ = (-delta) * x i := by rw [← hti]; ring
-  exact (mul_le_mul_right hxi).mp hproduct
+  nlinarith
 
 /-- A weighted Gershgorin-type bound for every nonzero real eigenvector.
 Only off-diagonal entries are required to be nonnegative. -/

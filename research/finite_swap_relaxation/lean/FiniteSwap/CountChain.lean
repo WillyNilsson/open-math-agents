@@ -15,6 +15,8 @@ an eigenvalue estimate, or the desired Poisson equation as a hypothesis.
 Research and formalization: ChatGPT. Project direction: Willy Nilsson.
 -/
 
+noncomputable section
+
 namespace FiniteSwap
 
 open scoped BigOperators
@@ -89,8 +91,8 @@ theorem harmonicPotential_forward (N k : ℕ) :
 theorem harmonicPotential_backward (N k : ℕ) :
     harmonicPotential N k - harmonicPotential N (k + 1) =
       -(N : ℝ) / ((k : ℝ) + 1) := by
-  have h := harmonicPotential_forward N k
-  linarith
+  simpa only [neg_sub, neg_div] using
+    congrArg (fun x : ℝ => -x) (harmonicPotential_forward N k)
 
 theorem countGenerator_sub_const (N k : ℕ) (c a : ℝ) (u : ℕ → ℝ) :
     countGenerator N c (fun j => u j - a) k = countGenerator N c u k := by
@@ -189,7 +191,7 @@ theorem killedWalk_poisson (N j : ℕ) (epsilon : ℝ)
   cases j with
   | zero =>
       unfold killedWalkOperator
-      simp only [if_pos rfl, Nat.zero_add]
+      simp only [Nat.zero_add, ite_true]
       by_cases h : 1 < N
       · rw [if_pos h]
         have hf := killedLifetime_forward N 0 epsilon he
@@ -198,9 +200,10 @@ theorem killedWalk_poisson (N j : ℕ) (epsilon : ℝ)
         rw [hz] at hf ⊢
         have hd : (N : ℝ) - killedLifetime N epsilon 1 =
             -((N : ℝ) - 1) / epsilon := by
-          simp only [Nat.cast_zero, sub_zero] at hf
-          linarith
+          simpa only [Nat.zero_add, Nat.cast_zero, sub_zero, neg_sub, neg_div] using
+            congrArg (fun x : ℝ => -x) hf
         rw [hd]
+        simp only [ite_true]
         field_simp [he]
         <;> ring
       · have hn : N = 1 := by omega
@@ -217,7 +220,7 @@ theorem killedWalk_poisson (N j : ℕ) (epsilon : ℝ)
         have hd : killedLifetime N epsilon (j + 1) -
             killedLifetime N epsilon (j + 1 + 1) =
               -((N : ℝ) - ((j + 1 : ℕ) : ℝ) - 1) / epsilon := by
-          linarith
+          simpa only [neg_sub, neg_div] using congrArg (fun x : ℝ => -x) hf
         rw [hd]
         push_cast
         field_simp [he]
