@@ -126,7 +126,7 @@ theorem cell_energy_equals_bulk (V₁ V₂ V₃ V₄ : ℝ) :
 def cellPressure (h₁ h₂ h₃ h₄ : ℝ) : ℝ :=
   6*h₁ + 6*h₂ + 36*h₃ + 24*h₄
 
-def cellForceProxy (v : Triple) (h₁ h₂ h₃ h₄ : ℝ) : ℝ × ℝ × ℝ :=
+noncomputable def cellForceProxy (v : Triple) (h₁ h₂ h₃ h₄ : ℝ) : ℝ × ℝ × ℝ :=
   ((((cellForceShell8 v 1).1 : ℝ)*h₁ + ((cellForceShell8 v 2).1 : ℝ)*h₂ +
       ((cellForceShell8 v 3).1 : ℝ)*h₃ + ((cellForceShell8 v 4).1 : ℝ)*h₄)/8,
    (((cellForceShell8 v 1).2.1 : ℝ)*h₁ + ((cellForceShell8 v 2).2.1 : ℝ)*h₂ +
