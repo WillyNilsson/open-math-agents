@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "commit": "4ac6f65ff978285bd0e07ce8a8c55c36c558c0ed",
+  "run_id": 48817864925,
+  "job_id": 150098359197,
+  "conclusion": "success",
+  "artifact_id": 16539457064,
+  "artifact_bytes": 3493,
+  "artifact_sha256": "4a383154e3fd22d2c0b271252f7df950f1ad80fd6199d2701e7ffa05c478f27e",
+  "archive_downloaded_and_hash_checked": true,
+  "recorded_source_hashes_match": true,
+  "audited_theorems": 33,
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Compiled supporting Lean theorems; full stochastic-model conclusions remain written proofs."
+}

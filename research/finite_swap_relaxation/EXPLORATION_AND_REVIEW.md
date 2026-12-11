@@ -1,3 +1,7 @@
+> Historical record of the preceding finite-rate stage. The joint crossover
+> and density-uniform error questions listed here are resolved in the written
+> proofs of [the current continuation](JOINT_EXPLORATION_AND_REVIEW.md).
+
 # Exploration, review and provenance
 
 11 December 2026. Project direction: Willy Nilsson. Research, mathematical

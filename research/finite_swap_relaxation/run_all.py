@@ -22,6 +22,7 @@ CHECKS = [
     ('glass_numerics/verify_empty_interval_witness.py', []),
     ('glass_corrector/verify_uniform_corrector.py', []),
     ('glass_numerics/explore_finite_swaps.py', ['--large']),
+    ('joint_limit/verify_joint_crossover.py', []),
 ]
 
 
@@ -81,7 +82,7 @@ def main():
     result_files = {
         str(p.relative_to(ROOT)): sha(p)
         for folder in ('glass_fast_limit', 'glass_uniform',
-                       'glass_numerics', 'glass_corrector')
+                       'glass_numerics', 'glass_corrector', 'joint_limit')
         for p in (ROOT / folder).glob('*.json')
     }
     receipt = {
@@ -93,17 +94,20 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Five reproducibility checks for explicit stochastic-model '
+        'scope': ('Six reproducibility checks for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
-        'formal_proof_assistant': 'Not used for these written proofs.',
+        'formal_proof_assistant': ('Separate Lean build and axiom audit verifies '
+                                  '33 supporting theorems; see lean/README.md '
+                                  'and verification/LEAN_ACTIONS_RECEIPT.md. '
+                                  'The complete stochastic proofs remain written proofs.'),
     }
     (output / 'verification_summary.json').write_text(
         json.dumps(receipt, indent=2) + '\n'
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All five checks passed. See verification/verification_summary.json.')
+    print('All six checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

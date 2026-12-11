@@ -1,165 +1,221 @@
-# Finite-rate relaxation and a uniform rapid-swap limit
+# Density–swap crossover, sharp rapid-swap error, and Lean proof components
 
 **11 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
-literature review, code and writing: ChatGPT, GPT-6 Astra Pro.**
+literature review, formalization, code and writing: ChatGPT, GPT-6 Astra Pro.**
 
-This package continues the East-model calculation in
-`research/physics_landmarks_continuation`. It gives complete written proofs for
-a specified stochastic model: a binary East chain with an excited boundary,
-heat-bath flips, and adjacent exchanges of excitations. The new proofs remove
-the earlier assumption that swapping is infinitely fast before the system
-size grows.
+This package gives complete written proofs for an East chain with adjacent
+exchanges of excitations. The latest continuation closes the previously open
+joint density–swap question: the rate scale needed for relaxation of order
+`1/c` is now necessary and sufficient in order. It also determines exactly
+when the rapid-swap approximation becomes uniformly accurate over all system
+sizes as the density changes.
 
-These are model theorems. They do not solve the physical glass-transition
-landmark PC-911. Mathematical priority has not been established. The proofs
-have been checked through separate AI-assisted derivations and executable
-certificates; they have not been independently peer reviewed or formalized in
-Lean.
+There are two distinct verification levels. The arbitrary-size model theorems
+have written proofs, separate AI-assisted mathematical audits, and exact
+finite and symbolic computational checks. **Thirty-three supporting Lean
+statements have additionally compiled and passed an exhaustive axiom audit.**
+The full stochastic-model proofs are not yet formalized in Lean. Mathematical
+priority and independent external acceptance have not been established.
+These are results for the specified kinetic model; they do not complete the
+physical glass-transition landmark PC-911.
 
-**Publication and reproduction:** [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1)
-is open. [GitHub Actions run 48812701053](https://github.com/WillyNilsson/open-math-agents/actions/runs/48812701053)
-successfully reran all five checks at code commit
-`072ae4fa05ce05e60e675e68da16ec7ceb12a613`.
-[The verification receipt](verification/GITHUB_ACTIONS_RECEIPT.md) identifies
-the tested commit, retained artifact and source hashes.
+The work is published in [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
+The [Lean verification receipt](verification/LEAN_ACTIONS_RECEIPT.md) identifies
+the compiled commit, toolchain, audited declarations and downloaded artifact.
+The retained [earlier numerical receipt](verification/GITHUB_ACTIONS_RECEIPT.md)
+records the preceding five-check package. The new joint checker and the
+six-check integrated runner are described below; their current CI status
+must be read from the latest workflow receipt.
 
-## The model and the quantities being bounded
+## Model and observables
 
-There are N binary variables eta_i, a permanently excited left boundary
-eta_0=1, and a density 0<c<1. The baseline heat-bath clock is one: site i is
-created at rate c eta_(i-1) and removed at rate (1-c) eta_(i-1). Every adjacent
-unequal pair exchanges at rate epsilon>0. These exchange clocks are additional
-to the unchanged flip clocks. The boundary is not exchanged.
+There are `N` binary variables, a permanently excited left boundary
+`eta_0=1`, and equilibrium density `0<c<1`. With `q=1-c`, an unexcited site
+is created at rate `c eta_(i-1)` and an excited site is removed at rate
+`q eta_(i-1)`. Each adjacent unequal pair exchanges at rate `epsilon>0`.
+The additional exchanges leave the baseline flip clocks unchanged. The fixed
+boundary is not exchanged.
 
-The equilibrium distribution is product Bernoulli(c). Write K for the total
-excitation, gamma_N for the spectral gap of minus the generator, and tau_N for
-the equilibrium integrated autocorrelation of K, divided by Var(K)=Nc(1-c).
-The inverse gap is the longest exponential L2 relaxation time. The count
-correlation integral can be smaller; it is not assumed to be the inverse gap.
+The reversible equilibrium law is product Bernoulli(c). Write `K` for the
+total excitation count, `gamma_N` for the full spectral gap of minus the
+generator, and
 
-## 1. A gap at every finite positive exchange rate
+\[
+\tau_N=\frac1{Nc(1-c)}\int_0^\infty
+\operatorname{Cov}_{\pi}(K(t),K(0))\,dt
+\]
 
-For every N>=1, 0<c<1, and epsilon>0,
+for the normalized count correlation integral. The inverse gap is the longest
+exponential L2 relaxation time. The count integral can be smaller, and the
+proofs do not identify these two quantities.
+
+## 1. The crossover is determined at sharp order
+
+For every `N>=1`, `0<c<=1/2`,
+
+\[
+\boxed{\epsilon\ge32/c\quad\Longrightarrow\quad
+\gamma_N(c,\epsilon)\ge c/288.}
+\]
+
+Rescaling the positive generator also gives, for every positive swap rate,
 
 \[
 \boxed{\gamma_N(c,\epsilon)\ge
-\frac{\epsilon c^2}{4(1+2\epsilon)}.}
+\min\{c/288,\epsilon c^2/9216\}.}
 \]
 
-The full proof gives a sharper explicit constant. It bounds every centered
-observable, with no restriction to the total count and no size-dependent
-choice of epsilon. Consequently every normalized equilibrium correlation
-integral is at most 4(1+2 epsilon)/(epsilon c^2).
-
-The theorem extends to every finite connected simple graph, one reservoir,
-one chosen orientation per edge, and **additive** facilitating flip rates.
-It also gives the same product-equilibrium L2 gap on a bounded-degree
-connected infinite graph. On the infinite graph the empty configuration is
-still absorbing and has zero product-equilibrium measure. The result is not
-a convergence claim from every initial state.
-
-[Complete graph comparison and infinite-volume proof](glass_uniform/UNIFORM_GAP_COMPARISON.md).
-
-## 2. Matching low-density relaxation powers
-
-A nonlinear observable, the number of empty contiguous intervals, supplies
-an exact finite-size variational bound. Combining it with the gap theorem
-gives the particularly simple joint regime
+Combined with the earlier empty-interval witness and exact rapid-limit
+comparison, whenever `epsilon>=c` and `Nc>=4`,
 
 \[
-0<c<1,\qquad c\le\epsilon\le1,\qquad Nc\ge4:
+\boxed{\frac1{9216}\min(c,\epsilon c^2)
+\le\gamma_N(c,\epsilon)\le20\min(c,\epsilon c^2),}
 \]
 
 \[
-\boxed{\frac{\epsilon c^2}{12}\le\gamma_N(c,\epsilon)
-\le20\epsilon c^2,}
-\qquad
-\boxed{\frac1{20\epsilon c^2}\le\tau_N(c,\epsilon)
-\le\frac{12}{\epsilon c^2}.}
+\boxed{\frac1{20}\max\{c^{-1},(\epsilon c^2)^{-1}\}
+\le\tau_N(c,\epsilon)
+\le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
 \]
 
-Thus the powers of both density and exchange rate are determined in this
-regime. For any fixed positive finite epsilon, including epsilon>1, the
-large-system low-density power is gamma=Theta_epsilon(c^2) and
-tau=Theta_epsilon(c^-2), with explicit size conditions. No exact prefactor
-is claimed.
+All constants are universal and conservative. The result determines the
+powers and the transition between the two regimes, not exact prefactors.
 
-The witness also proves a different exact limit when N remains fixed:
+| Swap regime, with the size and density conditions above | Full gap order | Count correlation time order |
+|---|---|---|
+| `c <= epsilon <= 1/c` | `epsilon c^2` | `1/(epsilon c^2)` |
+| `epsilon` of order `1/c` | `c` | `1/c` |
+| `epsilon >= 1/c` | `c` | `1/c` |
 
-\[
-\boxed{\lim_{c\downarrow0}\tau_N(c,\epsilon)
-=N+\frac{(N-1)(2N-1)}{6\epsilon}.}
-\]
+For sequences with `c` tending to zero and `Nc>=4`, boundedness of `c tau_N`
+is equivalent to `c epsilon` staying bounded away from zero. This last
+criterion also follows from the original witness when `epsilon<c`; it does
+not require a thermodynamic limit to exist.
 
-That finite-size plateau explains why a small-chain computation alone cannot
-determine the bulk density exponent.
+**How the missing estimate was obtained.** Partition the chain into blocks
+of approximately `1/c` sites. On a closed block conditioned to be nonempty,
+a count-projection calculation controls the coupling to the fast exchange
+modes for every count function. It yields an active-block gap of at least
+`c/6`. Each block's empty probability is at most one half, so its two ground
+vectors define an effective two-state site. A heterogeneous empty-set
+comparison gives the coarse process a gap of at least `1/24`. Physical
+terms are counted at most twice, giving `c/(6*24*2)=c/288`.
 
-[Complete witness, finite-size bounds and dilute-limit proof](glass_numerics/FINITE_RATE_WITNESS_AND_NUMERICS.md).
+This argument uses local blocks and retains the slow exchange modes of a
+long chain. It does not impose global equilibration of exchanges before
+allowing the system size to grow.
 
-## 3. Uniform convergence to rapid swapping, with the optimal exponent
+[Complete block proof](joint_limit/JOINT_CROSSOVER_BLOCK_PROOF.md) and
+[independent mathematical audit](joint_limit/INDEPENDENT_BLOCK_AUDIT.md).
 
-The earlier result was the exact fixed-size infinite-swap expression
+## 2. Optimal rapid-swap error uniformly in both density and size
+
+The exact infinite-swap count expression is
 
 \[
 \tau_N(c,\infty)=\frac{1-(1-c)^N}{c}.
 \]
 
-The present result proves, at every fixed 0<c<1,
+Let `Delta_N=tau_N(c,epsilon)-tau_N(c,infinity)`, which is nonnegative.
+For `0<c<=1/2` and `epsilon>=64/c`,
 
 \[
-\boxed{\sup_{N\ge1}\left[
-\tau_N(c,\epsilon)-\frac{1-(1-c)^N}{c}\right]
-=\Theta_c(\epsilon^{-1/2})\quad(\epsilon\to\infty).}
+\boxed{\frac1{8c\sqrt{c\epsilon}}
+\le\sup_{N\ge1}\Delta_N(c,\epsilon)
+\le\frac{1024}{c\sqrt{c\epsilon}}.}
 \]
 
-Both sides are proved. The upper estimate is uniform over all chain lengths;
-a thermodynamic variational lower estimate proves that the exponent one half
-cannot be improved. Explicit constants and the finite-epsilon statements are
-given in the proof. They are not uniform as c tends to zero.
-
-It follows that, for arbitrary sequences N_j and epsilon_j both tending to
-infinity at fixed c, tau_(N_j)(c,epsilon_j) tends to 1/c. No condition such
-as epsilon_j growing faster than N_j^2 is needed for this correlation
-integral. This does not claim uniform convergence of the entire configuration
-process or of every observable.
-
-The usual fixed-N expansion has an explicit leading coefficient a_N(c):
+The error relative to the bulk time scale `1/c` therefore has order
+`1/sqrt(c epsilon)`, with constants uniform in density and system size.
+In particular, for arbitrary sequences `0<c_j<=1/2`, `epsilon_j>0`,
 
 \[
-\tau_N(c,\epsilon)-\tau_N(c,\infty)
-=a_N(c)/\epsilon+o_N(\epsilon^{-1}),
-\qquad
-\lim_{N\to\infty}\frac{a_N(c)}N=\frac{1-c}{6c}.
+\boxed{c_j\sup_N\Delta_N(c_j,\epsilon_j)\longrightarrow0
+\quad\Longleftrightarrow\quad c_j\epsilon_j\longrightarrow\infty.}
 \]
 
-The linearly growing coefficient explains why the fixed-size expansion
-cannot itself provide a uniform O(1/epsilon) error estimate.
+This separates two questions. Rates of order `1/c` already give the desired
+relaxation order. Uniformly vanishing error in the rapid-swap approximation
+requires a rate growing faster than `1/c`. If additionally `N_j c_j` tends
+to infinity, the normalized count time `c_j tau_(N_j)` tends to one.
 
-[Complete residual, corrector, uniform upper and matching lower proofs](glass_corrector/UNIFORM_FAST_SWAP_CORRECTOR.md).
+The upper proof combines the new block gap with the earlier harmonic
+corrector. The lower proof computes the exact East Dirichlet energy of
+harmonic quadratic trial functions, then solves a half-line variational
+problem. It proves the more explicit bound, for every `0<c<1`, `epsilon>0`,
 
-[Earlier fast-swap theorem, included for a self-contained dependency](glass_fast_limit/FAST_SWAP_EAST.md).
+\[
+\liminf_{N\to\infty}\Delta_N(c,\epsilon)
+\ge\frac{1-c}{c[1-c+\sqrt{c^2+4c\epsilon}]}.
+\]
 
-## How the proofs fit together
+The trial argument does not assume that the East generator preserves the
+harmonic quadratic subspace.
 
-The finite-rate gap comes from an exact two-site positive-operator comparison
-with the established coalescing-and-branching simple exclusion process.
-Centered indicators of empty vertex sets form a basis for every centered
-observable. Their generator becomes a matrix with nonnegative off-diagonal
-entries. A square-root weight gives a negative row bound on any connected
-graph, which proves the spectral estimate.
+[Complete joint-error proof](joint_limit/SHARP_JOINT_FAST_SWAP_ERROR.md) and
+[independent mathematical audit](joint_limit/INDEPENDENT_SHARP_ERROR_AUDIT.md).
 
-Long empty intervals supply the opposing low-density bound. Their variance,
-covariance with K and transition energy can all be evaluated exactly under
-the product equilibrium distribution.
+## 3. An exact envelope over all densities
 
-For rapid swapping, the earlier Poisson solution leaves an explicit residual.
-The error in the count correlation integral is exactly its inverse-generator
-energy. Decomposing that residual on each fixed-count sector reduces the
-estimate to one- and two-particle exclusion problems. A local spreading
-construction avoids a loss proportional to N^2. A separate half-line
-quadratic witness proves the matching square-root obstruction.
+For each fixed `N>=1` and `epsilon>0`,
 
-## Reproduce the checks
+\[
+\boxed{\sup_{0<c<1}\tau_N(c,\epsilon)
+=N+\frac{(N-1)(2N-1)}{6\epsilon}.}
+\]
+
+Deleting the interior East flips leaves adjacent swaps and a single
+heat-bath reservoir. Its linear Poisson solution has coefficients
+
+\[
+t_i=N+\frac{(i-1)(2N-i)}{2\epsilon}.
+\]
+
+Their mean is the displayed envelope, at every density. Dirichlet comparison
+bounds the full model by this reservoir process, and the earlier fixed-size
+limit as `c` tends to zero attains the envelope as a limit. No density
+monotonicity is required.
+
+The earlier explicit first-order corrector coefficient also becomes an
+all-rate estimate:
+
+\[
+0\le\Delta_N(c,\epsilon)\le a_N(c)/\epsilon.
+\]
+
+Its proof uses that the residual is orthogonal to the exchange kernel;
+it does not take an unrestricted inverse of a singular operator. Both
+results are proved in the [joint-error note](joint_limit/SHARP_JOINT_FAST_SWAP_ERROR.md).
+
+## 4. What Lean verifies
+
+The toolchain is Lean 4.35.0, with mathlib and its transitive revisions pinned.
+[Run 48817864925](https://github.com/WillyNilsson/open-math-agents/actions/runs/48817864925)
+compiled every module and audited all 33 public theorem and lemma
+declarations at commit `4ac6f65ff978285bd0e07ce8a8c55c36c558c0ed`.
+
+| Module | Declarations | Formal content |
+|---|---:|---|
+| `LocalComparison` | 8 | Actual two-site quadratic forms, exact sum-of-squares identity, local comparison, square-root density bound |
+| `WeightedRow` | 7 | Weighted maximum principle for finite real matrices and the local dual row identities |
+| `CountChain` | 18 | Actual finite count generator, harmonic Poisson equation including boundaries, geometric expression, killed-walk Poisson profile and exact mean |
+
+The audit rejects unfinished proofs and nonstandard axioms. The resulting
+axiom lists contain only `propext`, `Classical.choice`, and `Quot.sound`.
+The artifact was downloaded, its archive SHA-256 verified, and its source
+hashes matched against this package.
+
+The empty-set basis/generator identification, transfer to the full graph
+spectrum, stochastic interpretation of the Poisson formula, limiting
+arguments, and the new block and joint-error theorems remain written proofs.
+There is no claim of an end-to-end Lean formalization of this model.
+
+[Lean sources and reproduction instructions](lean/README.md),
+[verified declarations and hashes](verification/lean/lean-verification.json),
+and [receipt](verification/LEAN_ACTIONS_RECEIPT.md).
+
+## 5. Reproduce the computational checks
 
 Use Python 3.12.16 and the pinned dependency file:
 
@@ -168,44 +224,58 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-The runner executes the retained fast-limit verifier, the exact graph
-comparison verifier, the rational empty-interval verifier, the corrector
-verifier and the sparse full-generator diagnostics. It retains stdout,
-stderr, return codes, source and result hashes, elapsed times, and dependency
-versions under `verification/`.
+The runner executes six check programs and retains stdout, stderr, return
+codes, source and result hashes, elapsed times and dependency versions under
+`verification/`. The retained earlier programs cover the fast-limit Poisson
+formula, graph comparison, empty-interval witness, uniform corrector, and
+full-generator floating diagnostics. The new joint checker uses only SymPy
+and the standard library.
 
-The exact finite cases check algebra and implementation. The arbitrary-size
-conclusions rely on the written proofs. Floating eigenpairs and Poisson
-solutions have residual checks and are explicitly labeled diagnostics;
-residuals are not formal eigenvalue certificates.
+Its exact checks cover 10 closed-block cross-matrix comparisons, 12 harmonic
+quadratic-energy examples, 36 reservoir cases including 30 full-model inverse
+comparisons, three heterogeneous comparator systems, and symbolic count-row
+and half-line identities. The closed-block comparison certifies the entire
+count-function quadratic form in each tested case through positive leading
+minors after removing its constant mode. The energy examples are finite
+examples, not an exhaustive proof for arbitrary pair coefficients.
 
-The published research observations include 30 full-generator cases, reaching
-N=18, or 262144 states. See the JSON for parameters and residuals. The optional
-plotting script requires Matplotlib; the figure is included and is not needed
-to run the verification suite.
+[Joint verifier](joint_limit/verify_joint_crossover.py),
+[exact results](joint_limit/joint_crossover_results.json), and
+[separate checker review](joint_limit/EXACT_CHECKER_REVIEW.md).
 
-![Finite-rate diagnostics](glass_numerics/finite_swap_diagnostics.svg)
+Exact finite checks support the arbitrary-size written proofs. Floating
+spectrum and Poisson residual checks are separate diagnostics. Earlier
+full-generator diagnostics include 30 cases up to 18 sites, or 262144 states.
 
-The right panel's dotted line is a thermodynamic upper bound and is not a
-finite-N bound. The left panel's fixed-N dilute plateau is also distinct from
-the bulk c^-2 asymptotic.
+## Dependencies, prior work and remaining questions
 
-## Prior work and remaining questions
+The preceding [uniform gap note](glass_uniform/UNIFORM_GAP_COMPARISON.md)
+proves a weaker gap at every positive rate on more general connected graphs,
+including a product-equilibrium infinite-volume extension. The sharper
+crossover here is proved for the chain. The preceding
+[corrector note](glass_corrector/UNIFORM_FAST_SWAP_CORRECTOR.md),
+[witness note](glass_numerics/FINITE_RATE_WITNESS_AND_NUMERICS.md), and
+[fast-limit note](glass_fast_limit/FAST_SWAP_EAST.md) are retained as explicit
+dependencies.
 
-The comparator and empty-set duality have established antecedents. Relevant
-primary sources include [Hartarsky, Martinelli and Toninelli](https://arxiv.org/abs/2006.01426),
-[Garrod, Tribe and Zaboronski](https://doi.org/10.1007/s00023-019-00877-1),
+The comparator, empty-set duality, reservoir exchange paths, block
+comparison, and reversible Poisson methods have established antecedents.
+Relevant primary sources include
+[Cancrini, Martinelli, Roberto and Toninelli](https://doi.org/10.1007/s00220-010-1038-3),
+[Hartarsky, Martinelli and Toninelli](https://arxiv.org/abs/2006.01426),
 [Filmus and Mossel](https://arxiv.org/abs/1507.02713), and
 [Kipnis and Varadhan](https://www.numdam.org/article/AST_1985__132__65_0.pdf).
-[Gutiérrez, Garrahan and Jack's swap-East paper](https://arxiv.org/abs/1901.07797)
-uses swaps of softness variables, whereas the present generator exchanges
-excitations. A targeted literature comparison cannot establish priority.
+[Gutiérrez, Garrahan and Jack](https://arxiv.org/abs/1901.07797) study swaps
+of softness variables; this package exchanges excitations. A targeted
+comparison does not establish mathematical priority.
 
-The next mathematical questions are a sharp joint limit with c tending to
-zero and epsilon growing, and the very weak exchange regime epsilon much
-smaller than c. The necessary bulk rate scale epsilon=Omega(1/c) for a count
-IAT of order 1/c follows from our lower bound; a matching sufficient scale
-is not proved here. The physical molecular-glass problem remains outside
-the assumptions of this package.
+The next substantive questions are the regime `epsilon << c`, exact
+crossover prefactors or scaling functions, and formalizing the remaining
+probabilistic and spectral bridges. The previously missing joint crossover
+order and uniform relative-error criterion have written proofs in this
+version. Their relation to molecular liquids requires additional physical
+assumptions and evidence.
 
-[Exploration and review record](EXPLORATION_AND_REVIEW.md).
+[Current exploration and review record](JOINT_EXPLORATION_AND_REVIEW.md).
+The [earlier exploration record](EXPLORATION_AND_REVIEW.md) documents the
+previous stage and is retained as historical provenance.

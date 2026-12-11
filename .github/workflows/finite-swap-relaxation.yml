@@ -30,7 +30,7 @@ jobs:
           python-version: '3.12.16'
       - name: Install pinned mathematical dependencies
         run: python -m pip install -r research/finite_swap_relaxation/requirements.txt
-      - name: Reproduce five mathematical and numerical checks
+      - name: Reproduce six mathematical and numerical checks
         run: python research/finite_swap_relaxation/run_all.py
       - name: Retain verification evidence
         if: always()

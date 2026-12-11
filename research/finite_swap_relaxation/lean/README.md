@@ -21,9 +21,10 @@ eigenvalue conclusions. The weighted-row theorem states its genuine row
 and sign hypotheses explicitly.
 
 The separate empty-set basis/generator identification, graph-wide spectral
-comparison, stationary IAT interpretation, infinite-volume passage, and
-uniform-corrector theorem remain written proofs. This package does not claim
-that the complete stochastic-model theorem is formalized.
+comparison, stationary IAT interpretation, infinite-volume passage,
+uniform-corrector theorem, and new density-dependent block and sharp joint
+error theorems remain written proofs. This package does not claim that the
+complete stochastic-model theorem is formalized.
 
 The toolchain is Lean 4.35.0 with mathlib commit
 `56a005855ea17e0b0958f73ec801ae140b0a1679`; all transitive package revisions
@@ -37,6 +38,16 @@ python3 audit_lean.py
 
 The audit enumerates every public theorem and lemma in the modules, invokes
 Lean's axiom printer, and accepts only `propext`, `Classical.choice`, and
-`Quot.sound`. It records the theorem list and source hashes. A successful CI
-receipt will identify the exact compiled source commit; until that receipt
-exists, these sources are compilation candidates.
+`Quot.sound`. It records the theorem list and source hashes.
+
+**Verified:** all 33 declarations compiled and passed the exhaustive axiom
+audit in [GitHub Actions run 48817864925](https://github.com/WillyNilsson/open-math-agents/actions/runs/48817864925)
+at commit `4ac6f65ff978285bd0e07ce8a8c55c36c558c0ed`. The downloaded artifact's
+SHA-256 was checked and every recorded Lean source hash was compared with
+this package. The breakdown is 8 local-comparison declarations, 7 weighted-row
+declarations, and 18 count-chain declarations.
+
+[Verification receipt](../verification/LEAN_ACTIONS_RECEIPT.md),
+[machine-readable audit](../verification/lean/lean-verification.json),
+[count-chain scope](COUNT_CHAIN_SCOPE.md), and
+[weighted-row scope](WEIGHTED_ROW_SCOPE.md) specify exactly what is proved.
