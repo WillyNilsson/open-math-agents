@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "output": "/home/runner/work/open-math-agents/open-math-agents/physics-cross-verification-output/independent_review.json",
+  "billiard": [
+    {
+      "q": 3,
+      "forcing_max_absolute_error": 2.8112416838865784e-09,
+      "mesh_derivative_max_relative_error": 1.414083467605249e-09,
+      "predicted_max_mesh_derivative": 4.5
+    },
+    {
+      "q": 4,
+      "forcing_max_absolute_error": 1.712471275894245e-09,
+      "mesh_derivative_max_relative_error": 1.4500443901166449e-09,
+      "predicted_max_mesh_derivative": 6.4
+    },
+    {
+      "q": 7,
+      "forcing_max_absolute_error": 6.127136020772639e-10,
+      "mesh_derivative_max_relative_error": 1.3521863417324875e-09,
+      "predicted_max_mesh_derivative": 10.5
+    },
+    {
+      "q": 16,
+      "forcing_max_absolute_error": 1.1659931353769082e-10,
+      "mesh_derivative_max_relative_error": 1.1613419861195018e-09,
+      "predicted_max_mesh_derivative": 24.094117647058823
+    }
+  ]
+}

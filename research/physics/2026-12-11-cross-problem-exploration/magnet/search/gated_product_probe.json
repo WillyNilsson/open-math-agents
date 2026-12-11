@@ -1,0 +1,1221 @@
+{
+  "status": "floating_functional_diagnostic_with_exact_orbit_check",
+  "prior_commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+  "primitive_edges": [
+    [
+      2,
+      5,
+      2,
+      2
+    ],
+    [
+      2,
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      6,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      2,
+      2
+    ],
+    [
+      5,
+      7,
+      2,
+      2
+    ],
+    [
+      5,
+      4,
+      2,
+      2
+    ],
+    [
+      5,
+      8,
+      2,
+      2
+    ],
+    [
+      1,
+      0,
+      2,
+      2
+    ],
+    [
+      6,
+      8,
+      2,
+      2
+    ],
+    [
+      3,
+      4,
+      2,
+      2
+    ],
+    [
+      3,
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      5,
+      2,
+      0
+    ],
+    [
+      5,
+      8,
+      2,
+      0
+    ],
+    [
+      1,
+      2,
+      2,
+      0
+    ],
+    [
+      6,
+      2,
+      2,
+      1
+    ],
+    [
+      7,
+      5,
+      2,
+      1
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      4,
+      3,
+      2,
+      1
+    ],
+    [
+      8,
+      6,
+      2,
+      1
+    ]
+  ],
+  "candidate_operators": 202,
+  "candidate_differences": 98,
+  "physical_groups": [
+    [
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        -2,
+        0
+      ],
+      [
+        3,
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        -1,
+        0
+      ]
+    ]
+  ],
+  "directions": [
+    {
+      "slope": 0.07568288556406072,
+      "positive": {
+        "edges": [
+          [
+            3,
+            4,
+            2,
+            2
+          ],
+          [
+            6,
+            2,
+            2,
+            1
+          ]
+        ],
+        "spectator": 5
+      },
+      "negative": {
+        "edges": [
+          [
+            2,
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 0
+      },
+      "physical_pauli_words": 576,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          1,
+          1,
+          0,
+          "X"
+        ],
+        [
+          1,
+          2,
+          0,
+          "X"
+        ],
+        [
+          2,
+          -1,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 14,
+      "periodic_injectivity_cases": 32,
+      "necessary_coefficient_against_prior_functional": 0.18770844700385061
+    },
+    {
+      "slope": 0.051315972729413906,
+      "positive": {
+        "edges": [
+          [
+            1,
+            0,
+            2,
+            2
+          ],
+          [
+            2,
+            5,
+            2,
+            0
+          ]
+        ],
+        "spectator": 4
+      },
+      "negative": {
+        "edges": [
+          [
+            5,
+            4,
+            2,
+            2
+          ],
+          [
+            3,
+            0,
+            2,
+            1
+          ]
+        ],
+        "spectator": 1
+      },
+      "physical_pauli_words": 576,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          -1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          -1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          2,
+          0,
+          1,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "necessary_coefficient_against_prior_functional": 0.2768400589210119
+    },
+    {
+      "slope": 0.04841758726602584,
+      "positive": {
+        "edges": [
+          [
+            3,
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "spectator": 4
+      },
+      "negative": {
+        "edges": [
+          [
+            2,
+            5,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 1
+      },
+      "physical_pauli_words": 576,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          -1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          -1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          2,
+          0,
+          1,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "necessary_coefficient_against_prior_functional": 0.29341232630913067
+    },
+    {
+      "slope": 0.04617252337150403,
+      "positive": {
+        "edges": [
+          [
+            3,
+            4,
+            2,
+            2
+          ],
+          [
+            2,
+            5,
+            2,
+            0
+          ]
+        ],
+        "spectator": 8
+      },
+      "negative": {
+        "edges": [
+          [
+            2,
+            5,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 0
+      },
+      "physical_pauli_words": 504,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          2,
+          0,
+          0,
+          "X"
+        ],
+        [
+          3,
+          1,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 64,
+      "necessary_coefficient_against_prior_functional": 0.3076790237279428
+    },
+    {
+      "slope": 0.04329089734442268,
+      "positive": {
+        "edges": [
+          [
+            2,
+            5,
+            2,
+            0
+          ],
+          [
+            3,
+            0,
+            2,
+            1
+          ]
+        ],
+        "spectator": 8
+      },
+      "negative": {
+        "edges": [
+          [
+            5,
+            8,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 0
+      },
+      "physical_pauli_words": 288,
+      "novel_support_pattern_words": 216,
+      "sample_novel_word": [
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          0,
+          1,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          2,
+          0,
+          0,
+          "X"
+        ],
+        [
+          3,
+          1,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 64,
+      "necessary_coefficient_against_prior_functional": 0.3281594465685113
+    },
+    {
+      "slope": 0.042265516232027595,
+      "positive": {
+        "edges": [
+          [
+            3,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "spectator": 5
+      },
+      "negative": {
+        "edges": [
+          [
+            2,
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 0
+      },
+      "physical_pauli_words": 504,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          -1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          2,
+          -1,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "necessary_coefficient_against_prior_functional": 0.3361207476092495
+    },
+    {
+      "slope": 0.04196355225021138,
+      "positive": {
+        "edges": [
+          [
+            3,
+            0,
+            2,
+            2
+          ],
+          [
+            2,
+            5,
+            2,
+            0
+          ]
+        ],
+        "spectator": 4
+      },
+      "negative": {
+        "edges": [
+          [
+            5,
+            8,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 2
+      },
+      "physical_pauli_words": 576,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          -1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          2,
+          0,
+          1,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 64,
+      "necessary_coefficient_against_prior_functional": 0.33853942653123276
+    },
+    {
+      "slope": 0.04171215288687355,
+      "positive": {
+        "edges": [
+          [
+            2,
+            5,
+            2,
+            0
+          ],
+          [
+            3,
+            0,
+            2,
+            1
+          ]
+        ],
+        "spectator": 4
+      },
+      "negative": {
+        "edges": [
+          [
+            5,
+            8,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 2
+      },
+      "physical_pauli_words": 288,
+      "novel_support_pattern_words": 216,
+      "sample_novel_word": [
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          0,
+          1,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          2,
+          0,
+          1,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 10,
+      "periodic_injectivity_cases": 32,
+      "necessary_coefficient_against_prior_functional": 0.34057980542333954
+    },
+    {
+      "slope": 0.0408382303140368,
+      "positive": {
+        "edges": [
+          [
+            6,
+            2,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 5
+      },
+      "negative": {
+        "edges": [
+          [
+            1,
+            2,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 0
+      },
+      "physical_pauli_words": 288,
+      "novel_support_pattern_words": 216,
+      "sample_novel_word": [
+        [
+          1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          1,
+          0,
+          1,
+          "X"
+        ],
+        [
+          1,
+          1,
+          0,
+          "X"
+        ],
+        [
+          1,
+          2,
+          0,
+          "X"
+        ],
+        [
+          2,
+          -1,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 13,
+      "periodic_injectivity_cases": 32,
+      "necessary_coefficient_against_prior_functional": 0.347868083527533
+    },
+    {
+      "slope": 0.038660399533607115,
+      "positive": {
+        "edges": [
+          [
+            5,
+            7,
+            2,
+            2
+          ],
+          [
+            6,
+            2,
+            2,
+            1
+          ]
+        ],
+        "spectator": 3
+      },
+      "negative": {
+        "edges": [
+          [
+            5,
+            7,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "spectator": 3
+      },
+      "physical_pauli_words": 576,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          1,
+          0,
+          1,
+          "X"
+        ],
+        [
+          1,
+          1,
+          0,
+          "X"
+        ],
+        [
+          1,
+          2,
+          0,
+          "X"
+        ],
+        [
+          2,
+          -2,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 128,
+      "necessary_coefficient_against_prior_functional": 0.36746430676823627
+    },
+    {
+      "slope": 0.03786439160866946,
+      "positive": {
+        "edges": [
+          [
+            3,
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "spectator": 5
+      },
+      "negative": {
+        "edges": [
+          [
+            2,
+            5,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "spectator": 0
+      },
+      "physical_pauli_words": 576,
+      "novel_support_pattern_words": 432,
+      "sample_novel_word": [
+        [
+          -1,
+          -1,
+          1,
+          "X"
+        ],
+        [
+          -1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          0,
+          0,
+          "X"
+        ],
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          0,
+          "X"
+        ],
+        [
+          2,
+          -1,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "necessary_coefficient_against_prior_functional": 0.37518936157282123
+    },
+    {
+      "slope": 0.03601790774416114,
+      "positive": {
+        "edges": [
+          [
+            6,
+            2,
+            2,
+            1
+          ],
+          [
+            7,
+            5,
+            2,
+            1
+          ]
+        ],
+        "spectator": 3
+      },
+      "negative": {
+        "edges": [
+          [
+            1,
+            2,
+            2,
+            0
+          ],
+          [
+            7,
+            5,
+            2,
+            1
+          ]
+        ],
+        "spectator": 3
+      },
+      "physical_pauli_words": 288,
+      "novel_support_pattern_words": 216,
+      "sample_novel_word": [
+        [
+          0,
+          1,
+          1,
+          "X"
+        ],
+        [
+          1,
+          0,
+          1,
+          "X"
+        ],
+        [
+          1,
+          1,
+          0,
+          "X"
+        ],
+        [
+          1,
+          2,
+          0,
+          "X"
+        ],
+        [
+          2,
+          -2,
+          0,
+          "X"
+        ],
+        [
+          2,
+          -1,
+          0,
+          "X"
+        ]
+      ],
+      "exact_orbit_residual_words": 0,
+      "physical_support_size": 11,
+      "periodic_injectivity_cases": 128,
+      "necessary_coefficient_against_prior_functional": 0.39442371319591624
+    }
+  ],
+  "elapsed_seconds": 3.301715426001465
+}

@@ -1,0 +1,1311 @@
+[
+  {
+    "origin": "published",
+    "key": "seam0p_009",
+    "kind": "seam",
+    "mask": 0,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam1m_014",
+    "kind": "seam",
+    "mask": 1,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam2p_039",
+    "kind": "seam",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam2p_042",
+    "kind": "seam",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam2m_031",
+    "kind": "seam",
+    "mask": 2,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam3p_056",
+    "kind": "seam",
+    "mask": 3,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam3m_045",
+    "kind": "seam",
+    "mask": 3,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam3m_050",
+    "kind": "seam",
+    "mask": 3,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam6p_086",
+    "kind": "seam",
+    "mask": 6,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7p_098",
+    "kind": "seam",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7p_101",
+    "kind": "seam",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7p_106",
+    "kind": "seam",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7p_108",
+    "kind": "seam",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7p_110",
+    "kind": "seam",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7m_091",
+    "kind": "seam",
+    "mask": 7,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam7m_097",
+    "kind": "seam",
+    "mask": 7,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk1p_119",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk1p_126",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk2p_120",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk3m_121",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk4p_123",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk4m_115",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk7p_117",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam1p_f222",
+    "kind": "seam",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam1p_f231",
+    "kind": "seam",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam1p_f258",
+    "kind": "seam",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam1m_f265",
+    "kind": "seam",
+    "mask": 1,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam1m_f270",
+    "kind": "seam",
+    "mask": 1,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam2p_f339",
+    "kind": "seam",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam2p_f348",
+    "kind": "seam",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam2m_f357",
+    "kind": "seam",
+    "mask": 2,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam2m_f386",
+    "kind": "seam",
+    "mask": 2,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam3p_f409",
+    "kind": "seam",
+    "mask": 3,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam3m_f478",
+    "kind": "seam",
+    "mask": 3,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam3m_f487",
+    "kind": "seam",
+    "mask": 3,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam4m_f545",
+    "kind": "seam",
+    "mask": 4,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam4m_f566",
+    "kind": "seam",
+    "mask": 4,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam4m_f570",
+    "kind": "seam",
+    "mask": 4,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam4m_f575",
+    "kind": "seam",
+    "mask": 4,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam5p_f605",
+    "kind": "seam",
+    "mask": 5,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam5p_f622",
+    "kind": "seam",
+    "mask": 5,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam5m_f631",
+    "kind": "seam",
+    "mask": 5,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam5m_f634",
+    "kind": "seam",
+    "mask": 5,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam6p_f673",
+    "kind": "seam",
+    "mask": 6,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam6p_f687",
+    "kind": "seam",
+    "mask": 6,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam6p_f689",
+    "kind": "seam",
+    "mask": 6,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam6m_f743",
+    "kind": "seam",
+    "mask": 6,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam7p_f787",
+    "kind": "seam",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7p_f796",
+    "kind": "seam",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "seam7m_f835",
+    "kind": "seam",
+    "mask": 7,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam7m_f838",
+    "kind": "seam",
+    "mask": 7,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam7m_f839",
+    "kind": "seam",
+    "mask": 7,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "seam7m_f844",
+    "kind": "seam",
+    "mask": 7,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk0m_f1035",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk1p_f1186",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk1p_f1191",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk1p_f1206",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk2p_f1547",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk2p_f1549",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk2p_f1550",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk3m_f2107",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk3m_f2307",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk4p_f2461",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk4m_f2500",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk5m_f2847",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk6p_f3025",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk6p_f3218",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk6m_f3230",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk6m_f3401",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": -1
+  },
+  {
+    "origin": "published",
+    "key": "bulk7p_f3408",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": 1
+  },
+  {
+    "origin": "published",
+    "key": "bulk7m_f3589",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": -1
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0071",
+    "kind": "seam",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0072",
+    "kind": "seam",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0073",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0074",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0075",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0076",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0077",
+    "kind": "seam",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0078",
+    "kind": "seam",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0079",
+    "kind": "seam",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0080",
+    "kind": "seam",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0081",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0082",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0083",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0084",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0085",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0086",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0087",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0088",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0089",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0090",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0091",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0092",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0093",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0094",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0095",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0096",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0097",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0098",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0099",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0100",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0101",
+    "kind": "seam",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0102",
+    "kind": "seam",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0103",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0104",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0105",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0106",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0107",
+    "kind": "seam",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0108",
+    "kind": "seam",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0109",
+    "kind": "seam",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0110",
+    "kind": "seam",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0111",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0112",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0113",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0114",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0115",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0116",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0117",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0118",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0119",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0120",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0121",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0122",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0123",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0124",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0125",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0126",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0127",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0128",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0129",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0130",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0131",
+    "kind": "seam",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0132",
+    "kind": "seam",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0133",
+    "kind": "seam",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0134",
+    "kind": "seam",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0135",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0136",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0137",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0138",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0139",
+    "kind": "seam",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0140",
+    "kind": "seam",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0141",
+    "kind": "seam",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0142",
+    "kind": "seam",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0143",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0144",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0145",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0146",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0147",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0148",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0149",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0150",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0151",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0152",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0153",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0154",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0155",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0156",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0157",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0158",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0159",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0160",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0161",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0162",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0163",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0164",
+    "kind": "seam",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0165",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0166",
+    "kind": "seam",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0167",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0168",
+    "kind": "seam",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0169",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0170",
+    "kind": "seam",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0171",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0172",
+    "kind": "bulk",
+    "mask": 0,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0173",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0174",
+    "kind": "bulk",
+    "mask": 1,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0175",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0176",
+    "kind": "bulk",
+    "mask": 2,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0177",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0178",
+    "kind": "bulk",
+    "mask": 3,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0179",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0180",
+    "kind": "bulk",
+    "mask": 4,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0181",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0182",
+    "kind": "bulk",
+    "mask": 5,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0183",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0184",
+    "kind": "bulk",
+    "mask": 6,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0185",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  },
+  {
+    "origin": "new_float_ray",
+    "key": "cut_0186",
+    "kind": "bulk",
+    "mask": 7,
+    "parity": null
+  }
+]

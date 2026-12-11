@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-11T16:04:24.092082+00:00",
+  "scope": "Optional Problem98 exploration packet. No new PSD certificate or exact separator. Source manifest excludes itself; fetched external inputs have input_manifest.json.",
+  "files": [
+    {
+      "path": "CATALOGUE_AND_RESEARCH.md",
+      "bytes": 15620,
+      "sha256": "095f9ad1dffaf30997d59ae36be4f10717686aed37be20b60e3d9316bf863c7e",
+      "role": "documentation"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3934,
+      "sha256": "dd288038a4a88962e60a9c8f1d5023cf1760282d6f0e15c8a5177bd1f930ee7a",
+      "role": "documentation"
+    },
+    {
+      "path": "RESEARCH.md",
+      "bytes": 7001,
+      "sha256": "70e9a3ecfcc01fdae81c3438a0df1dd2a0fec7173d7e72805eded13c0e68ec1b",
+      "role": "documentation"
+    },
+    {
+      "path": "THIRD_PARTY_APACHE_LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "role": "documentation"
+    },
+    {
+      "path": "WORK_LOG.md",
+      "bytes": 7449,
+      "sha256": "53882a6f387161b524b72cbe0858ce6f875e80f4de07c524bd4639d886aefffd",
+      "role": "documentation"
+    },
+    {
+      "path": "adaptive_active_spectral_rays.npz",
+      "bytes": 5005211,
+      "sha256": "69ba39512864b7a58daa8bc52109ea091b287c1ba7526a4eba413f872d0c2294",
+      "role": "data"
+    },
+    {
+      "path": "adaptive_pricing_search.py",
+      "bytes": 12643,
+      "sha256": "d1fadc468ae27d903ac4ba988b7386944ef9b708f5850f2e8866f3dcea622271",
+      "role": "code"
+    },
+    {
+      "path": "adaptive_ray_constraints.npz",
+      "bytes": 124165,
+      "sha256": "1297a5458b05124c32c3d2f6d655b430bb814899013d0657d9e3c3cb8cb71eda",
+      "role": "data"
+    },
+    {
+      "path": "adaptive_ray_records.json",
+      "bytes": 43586,
+      "sha256": "471e04cc0d5bbb43658c5ba6d1d0c34bff8d25043edfa936097fc5d86dca22f0",
+      "role": "data"
+    },
+    {
+      "path": "adaptive_search.json",
+      "bytes": 55421,
+      "sha256": "4f08c294fdbbc98c9e360668ea286b1812cef18a028a7c3289cbd9adade3d484",
+      "role": "data"
+    },
+    {
+      "path": "adaptive_selected_directions.json",
+      "bytes": 6665,
+      "sha256": "4992c653d9294a6c6fedccf819747eae1bd63f7dfda99779de85e393aab4975d",
+      "role": "data"
+    },
+    {
+      "path": "all_ray_records.json",
+      "bytes": 21626,
+      "sha256": "6c5b40da6a78c82777ba35ee76cded264405bbf2b5f220262a8c2b62272d2460",
+      "role": "data"
+    },
+    {
+      "path": "check_normalization.py",
+      "bytes": 1724,
+      "sha256": "3df877cdd3917ad7ea673bce79f73615b76998d63d6e68a7c985b619b7e38d63",
+      "role": "code"
+    },
+    {
+      "path": "check_saved_relaxation.py",
+      "bytes": 2436,
+      "sha256": "ad8a7663c0e101cda3aead14c775fa3634fe9731022c437aa48eee340d4355a5",
+      "role": "code"
+    },
+    {
+      "path": "cube8_diagnostic.json",
+      "bytes": 8947,
+      "sha256": "14c113f375ebbed8ba4484325abdb745bb5586fb467664351be6aed2b1b95535",
+      "role": "data"
+    },
+    {
+      "path": "dual_feature_matrix.npz",
+      "bytes": 18948,
+      "sha256": "23e4168fcc9e4ccff1f1084dc0946a8bfd3d185f90c7a00129a872747e91e8d2",
+      "role": "data"
+    },
+    {
+      "path": "existing_ray_constraints.npz",
+      "bytes": 19426,
+      "sha256": "3c1d64adf8da9ee062ca6ad67260cd0c84ff338d391e8e403ff1e5e9e252359f",
+      "role": "data"
+    },
+    {
+      "path": "existing_ray_screen.json",
+      "bytes": 2515,
+      "sha256": "33e201acc3ebfa1bad07495aa15771ac7825303a90c09b28a9d6e543df08063c",
+      "role": "data"
+    },
+    {
+      "path": "fetch_inputs.py",
+      "bytes": 2600,
+      "sha256": "40dfb7b694574546bb07437049a6646d6e5f290b274061e7dc3f122cf92031e9",
+      "role": "code"
+    },
+    {
+      "path": "full_family_cuts.npz",
+      "bytes": 56923,
+      "sha256": "358b05daebf82902dbca8cc97e6653ed3a554c22a20c87f3a0efd94bd2993f55",
+      "role": "data"
+    },
+    {
+      "path": "full_family_search.json",
+      "bytes": 27981,
+      "sha256": "d64c316fb84e16c5e499954fbdc225e880aea10dc4dd36e70efb7d2e64bfb212",
+      "role": "data"
+    },
+    {
+      "path": "full_family_search.py",
+      "bytes": 9094,
+      "sha256": "c63ee3d5ac738447672adcfbfe6566ac574309de0ee22c27ab6e2be96c1e647c",
+      "role": "code"
+    },
+    {
+      "path": "gated_product_probe.json",
+      "bytes": 17909,
+      "sha256": "c39e0ace6d26af8d11fa9ab6cef06e5eb4d3092bf67b5a3abbaf794b94197502",
+      "role": "data"
+    },
+    {
+      "path": "hinge7_tips2_diagnostic.json",
+      "bytes": 8010,
+      "sha256": "de5736e3534c99e6c2153d12a2078a44f79b273088a4b5cf275ba274fa71f67e",
+      "role": "data"
+    },
+    {
+      "path": "input_manifest.json",
+      "bytes": 7333,
+      "sha256": "aee7b352693e5e9171454a93beadfadbf463fe8f7a7dce5d3c287370512be330",
+      "role": "data"
+    },
+    {
+      "path": "new_bulk_direction.json",
+      "bytes": 286342,
+      "sha256": "7172aa191b92b8d3ab1b9658ded1f34f234b937eca5cd12fb6fd5e2b900eae0b",
+      "role": "data"
+    },
+    {
+      "path": "normalization_crosscheck.json",
+      "bytes": 827,
+      "sha256": "523b7c0f6d9032ce8eaea2c4ea3b4ac4a1395ec1ead8a409d00e4c4f7d91fc7f",
+      "role": "data"
+    },
+    {
+      "path": "numerical_bulk_reoptimization.py",
+      "bytes": 9898,
+      "sha256": "4030fe9229bee20a6ec8fa4d87cc373d924cf5de3277d5b08f73c5485ee80791",
+      "role": "code"
+    },
+    {
+      "path": "offdiagonal_probe_q3.json",
+      "bytes": 10989,
+      "sha256": "4c10d9b69943865fd49d622dd399e674c921068b361ec5d6b5a08a508e2c3145",
+      "role": "data"
+    },
+    {
+      "path": "probe_gated_products.py",
+      "bytes": 5884,
+      "sha256": "90fd7550b9fa415d83148153871b9919179704be54f44097fc2b74c939ffc638",
+      "role": "code"
+    },
+    {
+      "path": "probe_new_offdiagonal.py",
+      "bytes": 13576,
+      "sha256": "93f94d1b2b69505992e6d44f797a9784c3171572b92c9c4faaed2528f5edc808",
+      "role": "code"
+    },
+    {
+      "path": "runtime_metadata.json",
+      "bytes": 262,
+      "sha256": "ce6c725b4a9445ff6f937f740505f80a732334ec5fb38b42b659c25b4f8fd58a",
+      "role": "data"
+    },
+    {
+      "path": "saved_relaxation_check.json",
+      "bytes": 476,
+      "sha256": "ba05767d9a0ab23bdf2198baeec57d80a55d5979edad8b17ef7cb8fe8d6db0f4",
+      "role": "data"
+    },
+    {
+      "path": "screen_existing_rays.py",
+      "bytes": 2857,
+      "sha256": "0eaf8480260af0ad0fd87d2883b8bceeb705dfe3bba18487175c97a18c1941d6",
+      "role": "code"
+    },
+    {
+      "path": "selected_direction_verification.json",
+      "bytes": 6466,
+      "sha256": "603a718db6387463382f17d084fde126bce18f10343711dd59283bfc91bb5032",
+      "role": "data"
+    },
+    {
+      "path": "test_new_cells.py",
+      "bytes": 3548,
+      "sha256": "ca7d3e379d59dd9da896677c01abfbe03654bd5175a66749d465a11804fb5c57",
+      "role": "code"
+    },
+    {
+      "path": "three_layer8_diagnostic.json",
+      "bytes": 9472,
+      "sha256": "dc3fa8bdc3db819d1704f033dfd68382ef2419b44087b2249adc693dd6f4d7c0",
+      "role": "data"
+    },
+    {
+      "path": "variable_layout.json",
+      "bytes": 33192,
+      "sha256": "91a85466c21966b05b5f2465aa0c674011e2135598d8b216e3741e77d3b83231",
+      "role": "data"
+    },
+    {
+      "path": "verify_selected_directions.py",
+      "bytes": 3590,
+      "sha256": "984049378f4eff1bfff0c98346f153e17b0c940fb744f608fa342e6bd1366cd1",
+      "role": "code"
+    },
+    {
+      "path": "verify_zero_orbit.py",
+      "bytes": 5552,
+      "sha256": "3c398e6081aabddfda53f0268196f4cf0741a7d11c2ae600de51ee2e610599ba",
+      "role": "code"
+    },
+    {
+      "path": "zero_orbit_verification.json",
+      "bytes": 437,
+      "sha256": "519ecef79818241008a8eb90db22e2cd6364536f749f842592b454a3c2e3e241",
+      "role": "data"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "exact_identity_pass",
+  "pauli_words": 576,
+  "orbit_residual_words": 0,
+  "physical_support_size": 14,
+  "periodic_injectivity_cases": 32,
+  "five_dimer_support_pattern_words": 432,
+  "noncommuting_triplet_projectors": [
+    2,
+    3
+  ],
+  "scope": "Zero translated orbit and finite support only; no positivity or ground-state conclusion."
+}

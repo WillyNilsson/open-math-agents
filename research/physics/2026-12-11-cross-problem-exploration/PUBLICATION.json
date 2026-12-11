@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "status": "Published exploratory research; no new full challenge solution claimed or submitted",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "pc3084-lean-verification-20261210",
+  "verified_source_commit": "c0a6e9fe7e24fc5859b845938b93bf34bf159597",
+  "verified_source_tree": "a2828ea4647807876ec3a6e121124946a77bec77",
+  "verified_package_path": "research/physics/2026-12-11-cross-problem-exploration",
+  "source_manifest_sha256": "373fd0792175edd5ad8491ab5a2e3acdc02d9fc79ffd4e100ab83feae6bb37dd",
+  "hosted_validation": "evidence/hosted_validation.json",
+  "scope_note": "Later explanatory, provenance, optional numerical-search and hosted-evidence files do not alter the 32 frozen inputs checked at the verified source commit.",
+  "full_landmark_or_grand_challenge_completions_in_this_pass": 0,
+  "commons_submission": null,
+  "attribution": {
+    "project_direction": "Willy Nilsson",
+    "research_code_formalization_internal_review": "ChatGPT"
+  },
+  "review_scope": "Independent internal AI-agent checks and exact-source CI; no new external expert acceptance.",
+  "optional_search": {
+    "path": "magnet/search",
+    "files": 42,
+    "bytes": 5899629,
+    "source_manifest_sha256": "3f703a59687c388b1fdc08f16b64916d783f706a9e09d40b4f408b0c8f0a6551",
+    "validation_scope": "Locally checked exact identities for 16 selected directions and floating archive consistency; separate from hosted core replay.",
+    "final_variables": 87,
+    "final_necessary_rays": 367,
+    "numerical_necessary_ceiling": 0.628501705626766,
+    "positive_target_certificate": false,
+    "exact_separating_certificate": false,
+    "independent_active_selection_audit": "independent_review/adaptive_audit/README.md"
+  }
+}

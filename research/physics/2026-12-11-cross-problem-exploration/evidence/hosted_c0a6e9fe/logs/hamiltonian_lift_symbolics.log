@@ -1,0 +1,1 @@
+{"status": "pass", "output": "lift_checks.json", "checks": "lift, energy, canonical product, Jacobi, Gaussian"}

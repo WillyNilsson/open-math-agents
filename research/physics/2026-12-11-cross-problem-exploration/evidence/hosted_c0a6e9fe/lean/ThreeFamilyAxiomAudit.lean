@@ -1,0 +1,21 @@
+import ThreeFamilyObstruction
+#print axioms CrossProblemExploration.ThreeFamily.Q
+#print axioms CrossProblemExploration.ThreeFamily.Pair
+#print axioms CrossProblemExploration.ThreeFamily.Quad
+#print axioms CrossProblemExploration.ThreeFamily.amplitude
+#print axioms CrossProblemExploration.ThreeFamily.normSq
+#print axioms CrossProblemExploration.ThreeFamily.gram01
+#print axioms CrossProblemExploration.ThreeFamily.gram02
+#print axioms CrossProblemExploration.ThreeFamily.gram03
+#print axioms CrossProblemExploration.ThreeFamily.gram12
+#print axioms CrossProblemExploration.ThreeFamily.gram13
+#print axioms CrossProblemExploration.ThreeFamily.gram23
+#print axioms CrossProblemExploration.ThreeFamily.normalization
+#print axioms CrossProblemExploration.ThreeFamily.marginal01
+#print axioms CrossProblemExploration.ThreeFamily.marginal02
+#print axioms CrossProblemExploration.ThreeFamily.marginal03
+#print axioms CrossProblemExploration.ThreeFamily.marginal12
+#print axioms CrossProblemExploration.ThreeFamily.marginal13
+#print axioms CrossProblemExploration.ThreeFamily.marginal23
+#print axioms CrossProblemExploration.ThreeFamily.three_family_identity
+#print axioms CrossProblemExploration.ThreeFamily.entropy_pattern_obstructs

@@ -1,0 +1,546 @@
+[
+  {
+    "type": "triangle",
+    "positive": {
+      "edge": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "spectators": [
+        0,
+        1,
+        2
+      ]
+    },
+    "negative": {
+      "edge": [
+        6,
+        2,
+        2,
+        1
+      ],
+      "spectators": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          3,
+          4,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          2,
+          1
+        ]
+      ],
+      "spectator": 5
+    },
+    "negative": {
+      "edges": [
+        [
+          2,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "spectator": 0
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          5,
+          2,
+          0
+        ]
+      ],
+      "spectator": 4
+    },
+    "negative": {
+      "edges": [
+        [
+          5,
+          4,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "spectator": 1
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          3,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "spectator": 4
+    },
+    "negative": {
+      "edges": [
+        [
+          2,
+          5,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "spectator": 1
+    }
+  },
+  {
+    "type": "triangle",
+    "positive": {
+      "edge": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "spectators": [
+        4,
+        5,
+        7
+      ]
+    },
+    "negative": {
+      "edge": [
+        8,
+        6,
+        2,
+        1
+      ],
+      "spectators": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          7,
+          5,
+          2,
+          1
+        ]
+      ],
+      "spectator": 4
+    },
+    "negative": {
+      "edges": [
+        [
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          8,
+          6,
+          2,
+          1
+        ]
+      ],
+      "spectator": 3
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          2,
+          1,
+          2,
+          2
+        ],
+        [
+          8,
+          6,
+          2,
+          1
+        ]
+      ],
+      "spectator": 3
+    },
+    "negative": {
+      "edges": [
+        [
+          5,
+          7,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "spectator": 4
+    }
+  },
+  {
+    "type": "triangle",
+    "positive": {
+      "edge": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "spectators": [
+        4,
+        5,
+        7
+      ]
+    },
+    "negative": {
+      "edge": [
+        6,
+        2,
+        2,
+        1
+      ],
+      "spectators": [
+        4,
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          2,
+          6,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "spectator": 5
+    },
+    "negative": {
+      "edges": [
+        [
+          3,
+          4,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "spectator": 0
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          5,
+          4,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "spectator": 3
+    },
+    "negative": {
+      "edges": [
+        [
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "spectator": 2
+    }
+  },
+  {
+    "type": "triangle",
+    "positive": {
+      "edge": [
+        2,
+        5,
+        2,
+        0
+      ],
+      "spectators": [
+        0,
+        3,
+        4
+      ]
+    },
+    "negative": {
+      "edge": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "spectators": [
+        2,
+        5,
+        8
+      ]
+    }
+  },
+  {
+    "type": "triangle",
+    "positive": {
+      "edge": [
+        2,
+        5,
+        2,
+        0
+      ],
+      "spectators": [
+        3,
+        4,
+        8
+      ]
+    },
+    "negative": {
+      "edge": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "spectators": [
+        0,
+        2,
+        5
+      ]
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          2,
+          5,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "spectator": 6
+    },
+    "negative": {
+      "edges": [
+        [
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "spectator": 4
+    }
+  },
+  {
+    "type": "triangle",
+    "positive": {
+      "edge": [
+        2,
+        5,
+        2,
+        0
+      ],
+      "spectators": [
+        0,
+        1,
+        4
+      ]
+    },
+    "negative": {
+      "edge": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "spectators": [
+        1,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          8,
+          2,
+          0
+        ]
+      ],
+      "spectator": 6
+    },
+    "negative": {
+      "edges": [
+        [
+          5,
+          4,
+          2,
+          2
+        ],
+        [
+          8,
+          6,
+          2,
+          1
+        ]
+      ],
+      "spectator": 2
+    }
+  },
+  {
+    "type": "product",
+    "positive": {
+      "edges": [
+        [
+          2,
+          5,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "spectator": 1
+    },
+    "negative": {
+      "edges": [
+        [
+          5,
+          8,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "spectator": 2
+    }
+  }
+]

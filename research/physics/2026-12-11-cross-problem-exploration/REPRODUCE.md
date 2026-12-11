@@ -44,12 +44,12 @@ The first four commands regenerate their adjacent diagnostic JSON files. Use the
 
 ## External numerical-search inputs
 
-The optional magnet search requires larger third-party public inputs. Their immutable repository paths, raw hashes, Git blob hashes and license are recorded in `magnet/input_manifest.json`. Use its companion fetch helper and read `magnet/RESEARCH.md` before attempting the optional search. Those inputs are not needed for either exact zero-orbit check and are not vendored into this package.
+The optional magnet search requires larger third-party public inputs. Their immutable repository paths, raw hashes, Git blob hashes and license are recorded in `magnet/search/input_manifest.json`. Use `magnet/search/fetch_inputs.py` and read [magnet/RESEARCH.md](magnet/RESEARCH.md) and [the optional reproduction guide](magnet/search/README.md) before attempting the search. Those inputs are not needed for either exact zero-orbit check and are not vendored into this package. The optional packet contains all selected directions, the final numerical constraint matrix and active spectral vectors, and has its own independent source manifest.
 
 Primary research manuscripts were read from their original repositories and journal/arXiv locations. Their full source files are not redistributed here. The notes state which parts were inspected and which claims remain conditional on those papers.
 
 ## Reading the evidence
 
-`evidence/local_lean/` records the observed initial fresh Lean build. Independent review notes distinguish mathematical review, exact arithmetic checks, and floating-point diagnostics. A hosted run, when recorded in `evidence/hosted_validation.json`, applies only to its specified source commit. The repository workflow is `physics-cross-problem-exploration.yml`.
+`evidence/local_lean/` records the observed initial fresh Lean build. Independent review notes distinguish mathematical review, exact arithmetic checks, and floating-point diagnostics. [Hosted run 48818521936](https://github.com/WillyNilsson/open-math-agents/actions/runs/48818521936), recorded in `evidence/hosted_validation.json`, passed all eight stages at source `c0a6e9fe7e24fc5859b845938b93bf34bf159597`. Its downloaded outputs are in `evidence/hosted_c0a6e9fe/`. The repository workflow is `physics-cross-problem-exploration.yml`. Later documentation and optional-search files are outside that fixed eight-stage validation scope.
 
 The full quantum-entropy interpretation and the billiard/heat/QCD arguments remain written mathematics. The Lean module covers the finite matrix identities and scalar bookkeeping stated in its header. A green replay is not a Physics Commons acceptance, a human expert review, or evidence that the magnet candidate is positive semidefinite.

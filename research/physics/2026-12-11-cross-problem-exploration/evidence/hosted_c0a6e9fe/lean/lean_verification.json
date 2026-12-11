@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source_sha256": {
+    "ThreeFamilyObstruction.lean": "3efe06d0cf0298f8c034f4073425c51951ca1bb9d54404eb4759594f82c72b9a"
+  },
+  "verifier_sha256": "61550c79aff0ac7492709ff91db7b24ab655f099cba00031d5485b05c444fa6a",
+  "fresh_build": true,
+  "source_folder_import_fallback": false,
+  "declaration_count": 20,
+  "axioms": {
+    "CrossProblemExploration.ThreeFamily.amplitude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.normSq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.gram01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.gram02": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.gram03": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.gram12": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.gram13": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.gram23": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.normalization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.marginal01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.marginal02": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.marginal03": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.marginal12": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.marginal13": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.marginal23": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.three_family_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.entropy_pattern_obstructs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CrossProblemExploration.ThreeFamily.Q": [],
+    "CrossProblemExploration.ThreeFamily.Pair": [],
+    "CrossProblemExploration.ThreeFamily.Quad": []
+  },
+  "missing_audits": [],
+  "unexpected_axioms": {},
+  "runs": [
+    {
+      "source": "ThreeFamilyObstruction.lean",
+      "exit_code": 0,
+      "seconds": 4.034,
+      "warnings": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "ThreeFamilyAxiomAudit.lean",
+      "exit_code": 0,
+      "seconds": 1.917,
+      "warnings": 0,
+      "log_sha256": "4cdb00e9045e3f0934faf0fed3f4bd4c0dcbc7bebd0b3b00b93714a2cb528176"
+    }
+  ],
+  "scope": "Normalization and six integer partial-trace matrices; scalar entropy bookkeeping. No formal entropy or local-Hamiltonian theorem."
+}

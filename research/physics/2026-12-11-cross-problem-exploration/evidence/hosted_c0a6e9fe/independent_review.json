@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "reviewed_source_sha256": {
+    "area_law/ThreeFamilyObstruction.lean": "3efe06d0cf0298f8c034f4073425c51951ca1bb9d54404eb4759594f82c72b9a",
+    "area_law/check_three_families.py": "ba2324bf8e542c3fdaa26e3259df86d6c660ca928a38d9494fd72ee90275c134",
+    "area_law/AREA_LAW_ROUTE_AUDIT.md": "8e8b8294e7d05c1d503cd5b820576aef4fb754b128aaa03cb3bafdeeac33f9f7",
+    "billiards/BIRKHOFF_REDUCTION.md": "09eec45b831e5ef28adb3fc2e9ea28c631f65808e843af259ee257c49c0e3fb4",
+    "billiards/check_billiard_linearization.py": "d6f8f0e35c17cd6743e9a3b580af4bd07b52f714efffc20cfa9ccf71ec4d0a6d"
+  },
+  "area": {
+    "passed": true,
+    "status": "exact finite arithmetic",
+    "pair_projection_determinants": [
+      {
+        "coordinates": [
+          0,
+          1
+        ],
+        "determinant_mod3": 1
+      },
+      {
+        "coordinates": [
+          0,
+          2
+        ],
+        "determinant_mod3": 1
+      },
+      {
+        "coordinates": [
+          0,
+          3
+        ],
+        "determinant_mod3": 2
+      },
+      {
+        "coordinates": [
+          1,
+          2
+        ],
+        "determinant_mod3": 2
+      },
+      {
+        "coordinates": [
+          1,
+          3
+        ],
+        "determinant_mod3": 2
+      },
+      {
+        "coordinates": [
+          2,
+          3
+        ],
+        "determinant_mod3": 1
+      }
+    ],
+    "marginals_checked": 16,
+    "I_B_Aj_in_units_log3": [
+      0,
+      0,
+      0
+    ],
+    "TC_in_units_log3": 2,
+    "DTC_in_units_log3": 4,
+    "cube_row_cases": 192,
+    "outer_row_exponents": {
+      "3": "99999/50000",
+      "4": "299997/100000",
+      "5": "99999/25000",
+      "6": "99999/20000",
+      "7": "299997/50000"
+    }
+  },
+  "billiard": {
+    "passed": true,
+    "status": "numerical diagnostic only",
+    "quadrature_nodes": 64,
+    "epsilon_difference_step": 3e-05,
+    "normalization": "u=epsilon*cos(q*x)-log(I0(epsilon))",
+    "rows": [
+      {
+        "q": 3,
+        "forcing_max_absolute_error": 2.8112416838865784e-09,
+        "mesh_derivative_max_relative_error": 1.414083467605249e-09,
+        "predicted_max_mesh_derivative": 4.5
+      },
+      {
+        "q": 4,
+        "forcing_max_absolute_error": 1.712471275894245e-09,
+        "mesh_derivative_max_relative_error": 1.4500443901166449e-09,
+        "predicted_max_mesh_derivative": 6.4
+      },
+      {
+        "q": 7,
+        "forcing_max_absolute_error": 6.127136020772639e-10,
+        "mesh_derivative_max_relative_error": 1.3521863417324875e-09,
+        "predicted_max_mesh_derivative": 10.5
+      },
+      {
+        "q": 16,
+        "forcing_max_absolute_error": 1.1659931353769082e-10,
+        "mesh_derivative_max_relative_error": 1.1613419861195018e-09,
+        "predicted_max_mesh_derivative": 24.094117647058823
+      }
+    ]
+  },
+  "lean_fresh_build_performed_in_this_review": false
+}

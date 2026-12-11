@@ -1,0 +1,12 @@
+{
+  "status": "numerical_archive_checks_pass",
+  "variables": 87,
+  "necessary_rays": 367,
+  "active_multipliers": 87,
+  "active_float_vectors": 38,
+  "active_published_integer_rays": 49,
+  "numerical_ray_ceiling": 0.628501705626766,
+  "maximum_cancellation_residual": 1.5215035828464174e-11,
+  "maximum_float_vector_norm_error": 5.551115123125783e-15,
+  "scope": "Floating archive consistency only; no physical-operator reconstruction, exact separation, or PSD assertion."
+}

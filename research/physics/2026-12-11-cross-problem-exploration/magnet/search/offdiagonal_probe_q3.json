@@ -1,0 +1,611 @@
+{
+  "status": "floating_functional_diagnostic_with_exact_orbit_check",
+  "prior_commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+  "ray_count": 71,
+  "spectator_count": 3,
+  "condition_number": 37683.57523199613,
+  "minimum_multiplier": 8.339688438693581e-05,
+  "maximum_cancellation_residual": 1.8735013540549517e-16,
+  "candidate_operators": 117,
+  "candidate_orbit_differences": 60,
+  "physical_groups": [
+    [
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        -2,
+        0
+      ],
+      [
+        3,
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        -1,
+        0
+      ]
+    ]
+  ],
+  "coordinate_to_matrix_mapping": [
+    2,
+    5,
+    1,
+    6,
+    7,
+    3,
+    4,
+    0,
+    8
+  ],
+  "top_directions": [
+    {
+      "slope": 0.06351922893201206,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          0,
+          1,
+          2
+        ]
+      },
+      "negative": {
+        "edge": [
+          6,
+          2,
+          2,
+          1
+        ],
+        "spectators": [
+          3,
+          4,
+          5
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 14,
+      "periodic_injectivity_cases": 32,
+      "noncommuting_triplet_projectors": [
+        2,
+        3
+      ],
+      "necessary_coefficient_against_prior_functional": 0.22365379984706277
+    },
+    {
+      "slope": 0.058072283669620195,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          0,
+          1,
+          5
+        ]
+      },
+      "negative": {
+        "edge": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "spectators": [
+          0,
+          4,
+          5
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 10,
+      "periodic_injectivity_cases": 32,
+      "noncommuting_triplet_projectors": [
+        2,
+        3
+      ],
+      "necessary_coefficient_against_prior_functional": 0.24463162142583078
+    },
+    {
+      "slope": 0.05794477946440907,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          0,
+          1,
+          2
+        ]
+      },
+      "negative": {
+        "edge": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "spectators": [
+          3,
+          4,
+          5
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "noncommuting_triplet_projectors": [
+        2,
+        3
+      ],
+      "necessary_coefficient_against_prior_functional": 0.24516991945280953
+    },
+    {
+      "slope": 0.056402735898062065,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          0,
+          2,
+          5
+        ]
+      },
+      "negative": {
+        "edge": [
+          2,
+          5,
+          2,
+          0
+        ],
+        "spectators": [
+          3,
+          4,
+          8
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 64,
+      "noncommuting_triplet_projectors": [
+        3,
+        5
+      ],
+      "necessary_coefficient_against_prior_functional": 0.2518728336099756
+    },
+    {
+      "slope": 0.055214720928865674,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          1,
+          2,
+          5
+        ]
+      },
+      "negative": {
+        "edge": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "spectators": [
+          0,
+          3,
+          4
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "noncommuting_triplet_projectors": [
+        2,
+        3
+      ],
+      "necessary_coefficient_against_prior_functional": 0.25729219807707243
+    },
+    {
+      "slope": 0.052378572421497085,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          0,
+          2,
+          5
+        ]
+      },
+      "negative": {
+        "edge": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "spectators": [
+          0,
+          3,
+          5
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "noncommuting_triplet_projectors": [
+        2,
+        3
+      ],
+      "necessary_coefficient_against_prior_functional": 0.271223827936354
+    },
+    {
+      "slope": 0.04048950311103405,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          2,
+          5,
+          8
+        ]
+      },
+      "negative": {
+        "edge": [
+          2,
+          5,
+          2,
+          0
+        ],
+        "spectators": [
+          0,
+          3,
+          4
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 64,
+      "noncommuting_triplet_projectors": [
+        3,
+        5
+      ],
+      "necessary_coefficient_against_prior_functional": 0.35086419497522875
+    },
+    {
+      "slope": 0.04024619212572933,
+      "positive": {
+        "edge": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "spectators": [
+          0,
+          5,
+          8
+        ]
+      },
+      "negative": {
+        "edge": [
+          2,
+          5,
+          2,
+          0
+        ],
+        "spectators": [
+          0,
+          3,
+          8
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 64,
+      "noncommuting_triplet_projectors": [
+        3,
+        5
+      ],
+      "necessary_coefficient_against_prior_functional": 0.35298536740120334
+    },
+    {
+      "slope": 0.03721612138033398,
+      "positive": {
+        "edge": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "spectators": [
+          1,
+          4,
+          5
+        ]
+      },
+      "negative": {
+        "edge": [
+          2,
+          5,
+          2,
+          0
+        ],
+        "spectators": [
+          0,
+          1,
+          4
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 32,
+      "noncommuting_triplet_projectors": [
+        0,
+        5
+      ],
+      "necessary_coefficient_against_prior_functional": 0.3817248113745403
+    },
+    {
+      "slope": 0.03629886386669619,
+      "positive": {
+        "edge": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "spectators": [
+          3,
+          5,
+          7
+        ]
+      },
+      "negative": {
+        "edge": [
+          6,
+          2,
+          2,
+          1
+        ],
+        "spectators": [
+          3,
+          5,
+          7
+        ]
+      },
+      "physical_pauli_words": 768,
+      "exact_averaged_pauli_words": 0,
+      "maximum_pauli_support": 8,
+      "physical_support_size": 12,
+      "periodic_injectivity_cases": 128,
+      "noncommuting_triplet_projectors": [
+        2
+      ],
+      "necessary_coefficient_against_prior_functional": 0.3913708419682558
+    }
+  ],
+  "elapsed_seconds": 7.930061619001208,
+  "multipliers": [
+    0.015190475693197538,
+    0.021701348132440457,
+    0.009677420620469836,
+    0.0011000601836358573,
+    0.008403218500658635,
+    0.000987521582846464,
+    0.055645296017382294,
+    0.009737848095648228,
+    0.028586442083763448,
+    0.021691238199438426,
+    0.021771476716370215,
+    0.018497121429027482,
+    0.03987051920988342,
+    0.058837599226335496,
+    0.025419039987678825,
+    0.010890869337477974,
+    0.02175400418934011,
+    0.033995067813335604,
+    0.012009680194841048,
+    0.012258112683544636,
+    0.024673095808794666,
+    0.020292918330482818,
+    0.13335080232629282,
+    0.018136047271900983,
+    0.003959510325973966,
+    0.04157758675112594,
+    0.017547248032155134,
+    0.0003131750823500251,
+    0.012503056368053376,
+    0.0006446965429370224,
+    0.01818232815002592,
+    0.0002630280473797236,
+    0.01147614386013062,
+    0.0031504486439609745,
+    0.006109194449568391,
+    8.339688438693581e-05,
+    0.006580195308849469,
+    0.01039139797298465,
+    0.00934542028951574,
+    0.015204060060976377,
+    0.001099180627675879,
+    0.003199035468211787,
+    0.022140660794617413,
+    0.00700710840358813,
+    0.03613056547021825,
+    0.003271363083753341,
+    0.007583375567386982,
+    0.053190622226003376,
+    0.0019809296569103167,
+    0.008198860142129482,
+    0.0009349136511628368,
+    8.540741460883158e-05,
+    0.0178915334483807,
+    0.007976635510223122,
+    0.005352838432063235,
+    0.017641252345872917,
+    0.0002979559381888853,
+    0.004481863731485207,
+    0.012479664387424661,
+    0.01852676026013627,
+    0.0689461238669349,
+    0.022180276812349214,
+    0.027042964234241487,
+    0.0014399586010541885,
+    0.05178881072267735,
+    0.0001941130379338454,
+    0.017975623778886535,
+    0.0751576768193433,
+    0.002100200986985728,
+    0.06874338986670778,
+    0.025528194334036726
+  ]
+}

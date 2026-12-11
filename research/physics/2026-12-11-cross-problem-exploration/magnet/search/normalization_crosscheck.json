@@ -1,0 +1,39 @@
+{
+  "status": "floating_normalization_crosscheck_pass",
+  "rows": [
+    {
+      "bond_index": 0,
+      "maximum_error": 0.0
+    },
+    {
+      "bond_index": 5,
+      "maximum_error": 2.220446049250313e-16
+    },
+    {
+      "bond_index": 20,
+      "maximum_error": 4.440892098500626e-16
+    },
+    {
+      "bond_index": 50,
+      "maximum_error": 0.0
+    },
+    {
+      "bond_index": 100,
+      "maximum_error": 0.0
+    },
+    {
+      "bond_index": 150,
+      "maximum_error": 1.1102230246251565e-16
+    },
+    {
+      "bond_index": 199,
+      "maximum_error": 2.220446049250313e-16
+    },
+    {
+      "bond_index": 227,
+      "maximum_error": 1.6653345369377348e-16
+    }
+  ],
+  "max_error": 4.440892098500626e-16,
+  "scope": "Independent exact-integer versus direct normalized two-spin matrices, mask zero, selected bonds"
+}

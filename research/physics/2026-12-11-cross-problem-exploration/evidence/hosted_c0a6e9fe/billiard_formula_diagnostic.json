@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "proof_certificate": false,
+  "purpose": "Explicit formula checks; neither a full billiard solution nor a counterexample to it",
+  "versions": {
+    "python": "3.14.4",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "conventions": {
+    "integer_q_minimum": 3,
+    "internal_j": "1,...,q-1",
+    "endpoints": "w_0=w_q=0",
+    "angular_period": "2*pi",
+    "support_C2_norm": "max of derivative suprema for orders 0,1,2"
+  },
+  "precision_decimal_digits": 80,
+  "symbolic_second_difference": "-2",
+  "symbolic_linearized_residual": "0",
+  "symbolic_kernel_integral_residual": "0",
+  "ellipse_heat_tangency_coefficients": {
+    "cos4": "b*d/2",
+    "sin4": "b*e/2",
+    "cos2_after_d_e_zero": "b*c"
+  },
+  "rows": [
+    {
+      "q": 3,
+      "kernel_integral": "-0.64951905283832898507279237806470213760355197",
+      "integral_formula_absolute_error": "0.0",
+      "selected_action_multiplier": "0.930367511024274083550363465903",
+      "max_unscaled_mesh_derivative": "4.5",
+      "q_squared_scaled_mesh_derivative": "40.5",
+      "max_derivative_divided_by_q": "1.5"
+    },
+    {
+      "q": 4,
+      "kernel_integral": "-0.282842712474619009760337744841939615713934375",
+      "integral_formula_absolute_error": "0.0",
+      "selected_action_multiplier": "0.960337403900913140858879137074",
+      "max_unscaled_mesh_derivative": "6.4",
+      "q_squared_scaled_mesh_derivative": "102.4",
+      "max_derivative_divided_by_q": "1.6"
+    },
+    {
+      "q": 8,
+      "kernel_integral": "-0.0364460411776275973074723794314665587391756726",
+      "integral_formula_absolute_error": "0.0",
+      "selected_action_multiplier": "0.989963538696566496625044801363",
+      "max_unscaled_mesh_derivative": "12.1904761904761904761904761905",
+      "q_squared_scaled_mesh_derivative": "780.19047619047619047619047619",
+      "max_derivative_divided_by_q": "1.52380952380952380952380952381"
+    },
+    {
+      "q": 16,
+      "kernel_integral": "-0.00459036051802654747878317337592993508065156748",
+      "integral_formula_absolute_error": "8.2360921e-84",
+      "selected_action_multiplier": "0.997483270168300690878199750381",
+      "max_unscaled_mesh_derivative": "24.0941176470588235294117647059",
+      "q_squared_scaled_mesh_derivative": "6168.09411764705882352941176471",
+      "max_derivative_divided_by_q": "1.50588235294117647058823529412"
+    },
+    {
+      "q": 32,
+      "kernel_integral": "-0.000574880588443170686182965184097606134082913039",
+      "integral_formula_absolute_error": "0.0",
+      "selected_action_multiplier": "0.999370340633893644978524001042",
+      "max_unscaled_mesh_derivative": "48.0469208211143695014662756598",
+      "q_squared_scaled_mesh_derivative": "49200.0469208211143695014662757",
+      "max_derivative_divided_by_q": "1.50146627565982404692082111437"
+    },
+    {
+      "q": 64,
+      "kernel_integral": "-0.0000718940283185611930475530797694984004611653671",
+      "integral_formula_absolute_error": "0.0",
+      "selected_action_multiplier": "0.999842555336040416857915419165",
+      "max_unscaled_mesh_derivative": "96.0234432234432234432234432234",
+      "q_squared_scaled_mesh_derivative": "393312.023443223443223443223443",
+      "max_derivative_divided_by_q": "1.50036630036630036630036630037"
+    }
+  ]
+}

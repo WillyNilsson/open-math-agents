@@ -1,0 +1,178 @@
+{
+  "passed": true,
+  "arithmetic": "exact Python integers",
+  "state": "(1/3) sum_(i,j in Z3) |i,j,i+j,i+2j>",
+  "normalization_denominator": 9,
+  "subsystems_checked": 16,
+  "marginals": [
+    {
+      "subsystem": [],
+      "matrix_dimension": 1,
+      "rank": 1,
+      "nonzero_eigenvalue": "1/1",
+      "entropy_in_units_log3": 0
+    },
+    {
+      "subsystem": [
+        0
+      ],
+      "matrix_dimension": 3,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        1
+      ],
+      "matrix_dimension": 3,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        2
+      ],
+      "matrix_dimension": 3,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        3
+      ],
+      "matrix_dimension": 3,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        0,
+        1
+      ],
+      "matrix_dimension": 9,
+      "rank": 9,
+      "nonzero_eigenvalue": "1/9",
+      "entropy_in_units_log3": 2
+    },
+    {
+      "subsystem": [
+        0,
+        2
+      ],
+      "matrix_dimension": 9,
+      "rank": 9,
+      "nonzero_eigenvalue": "1/9",
+      "entropy_in_units_log3": 2
+    },
+    {
+      "subsystem": [
+        0,
+        3
+      ],
+      "matrix_dimension": 9,
+      "rank": 9,
+      "nonzero_eigenvalue": "1/9",
+      "entropy_in_units_log3": 2
+    },
+    {
+      "subsystem": [
+        1,
+        2
+      ],
+      "matrix_dimension": 9,
+      "rank": 9,
+      "nonzero_eigenvalue": "1/9",
+      "entropy_in_units_log3": 2
+    },
+    {
+      "subsystem": [
+        1,
+        3
+      ],
+      "matrix_dimension": 9,
+      "rank": 9,
+      "nonzero_eigenvalue": "1/9",
+      "entropy_in_units_log3": 2
+    },
+    {
+      "subsystem": [
+        2,
+        3
+      ],
+      "matrix_dimension": 9,
+      "rank": 9,
+      "nonzero_eigenvalue": "1/9",
+      "entropy_in_units_log3": 2
+    },
+    {
+      "subsystem": [
+        0,
+        1,
+        2
+      ],
+      "matrix_dimension": 27,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        0,
+        1,
+        3
+      ],
+      "matrix_dimension": 27,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        0,
+        2,
+        3
+      ],
+      "matrix_dimension": 27,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        1,
+        2,
+        3
+      ],
+      "matrix_dimension": 27,
+      "rank": 3,
+      "nonzero_eigenvalue": "1/3",
+      "entropy_in_units_log3": 1
+    },
+    {
+      "subsystem": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "matrix_dimension": 81,
+      "rank": 1,
+      "nonzero_eigenvalue": "1/1",
+      "entropy_in_units_log3": 0
+    }
+  ],
+  "I_B_Aj_in_units_log3": [
+    0,
+    0,
+    0
+  ],
+  "S_A_in_units_log3": 1,
+  "total_correlation_in_units_log3": 2,
+  "dual_total_correlation_in_units_log3": 4,
+  "physical_counterexample": false,
+  "scope": "Failure of a proposed three-family entropy cancellation, not of PC-254"
+}

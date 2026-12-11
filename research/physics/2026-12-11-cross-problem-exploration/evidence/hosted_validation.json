@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-11",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "pc3084-lean-verification-20261210",
+  "source_commit": "c0a6e9fe7e24fc5859b845938b93bf34bf159597",
+  "workflow": "physics-cross-problem-exploration.yml",
+  "workflow_run_id": 48818521936,
+  "workflow_job_id": 150100693232,
+  "url": "https://github.com/WillyNilsson/open-math-agents/actions/runs/48818521936",
+  "conclusion": "success",
+  "artifact_id": 16540795296,
+  "artifact_sha256": "1bcbf578b5944cd78c1e52d671a40091feb25c7b86a09e01539445215ddd37c4",
+  "stages_passed": 8,
+  "frozen_files_checked": 32,
+  "sources_unchanged": true,
+  "lean_named_declarations_audited": 20,
+  "lean_compiler_warnings": 0,
+  "summary": "hosted_c0a6e9fe/summary.json",
+  "lean_receipt": "hosted_c0a6e9fe/lean/lean_verification.json",
+  "scope": "Exact algebra, written-proof diagnostics and finite-matrix Lean verification. No positive-semidefinite magnet certificate or full grand-challenge solution."
+}

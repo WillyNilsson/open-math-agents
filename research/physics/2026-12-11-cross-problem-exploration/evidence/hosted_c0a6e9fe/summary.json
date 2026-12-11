@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "scope": "Eight bounded identity/diagnostic/formal checks; no full grand-challenge or magnet-positivity certificate",
+  "frozen_file_count": 32,
+  "source_manifest_sha256": "373fd0792175edd5ad8491ab5a2e3acdc02d9fc79ffd4e100ab83feae6bb37dd",
+  "sources_unchanged": true,
+  "python": "3.14.4",
+  "packages": {
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "repository_commit": "c0a6e9fe7e24fc5859b845938b93bf34bf159597",
+  "stages": [
+    {
+      "stage": "exact_quantum_marginals",
+      "exit_code": 0,
+      "seconds": 0.055,
+      "log_sha256": "2ec12cdad1f0d4a7f58631c24d32e9e99c375b398b0ba303e9ef64f95c84139b"
+    },
+    {
+      "stage": "billiard_formula_diagnostic",
+      "exit_code": 0,
+      "seconds": 3.864,
+      "log_sha256": "a7636b6a1536a39da2ccfea585adc99d4cd18a8bc48519c4f41fda8edb25c705"
+    },
+    {
+      "stage": "phase_oracle_diagnostic",
+      "exit_code": 0,
+      "seconds": 0.029,
+      "log_sha256": "fbe623f1be85b9520f8ad04078eeb9be360a7c1a5cc4aa3fe96886fc6569d199"
+    },
+    {
+      "stage": "hamiltonian_lift_symbolics",
+      "exit_code": 0,
+      "seconds": 0.535,
+      "log_sha256": "5857dc59172bf8dc68b43a1da4d9323a8412aabb092524707e791ef167ea1819"
+    },
+    {
+      "stage": "independent_area_billiard_check",
+      "exit_code": 0,
+      "seconds": 0.469,
+      "log_sha256": "560916969bf3872b4e05b4c5dcce6dee6ac6c0852c45f4a35de617fb62d2ab9c"
+    },
+    {
+      "stage": "magnet_exact_zero_orbit",
+      "exit_code": 0,
+      "seconds": 0.192,
+      "log_sha256": "7eacc3d73f19e4c5370fa764c58be0b3b5e0dfb7e59c9a5140ac08a8b5d086a5"
+    },
+    {
+      "stage": "magnet_independent_algebra",
+      "exit_code": 0,
+      "seconds": 0.464,
+      "log_sha256": "ead6d78b745ca64ac060f22f10eb8018933dce9f59a87103c40fa7dc472390aa"
+    },
+    {
+      "stage": "lean_finite_matrix_certificate",
+      "exit_code": 0,
+      "seconds": 6.052,
+      "log_sha256": "942e1fd9f7ed33807d54ee45db09819384751a0ba02ebfc93e0ff0ded2ac0cf0"
+    }
+  ]
+}

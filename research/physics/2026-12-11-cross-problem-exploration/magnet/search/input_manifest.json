@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "inputs": [
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-mixed/mixed_cells.py",
+      "local_filename": "prior_mixed_cells.py",
+      "git_blob_sha": "2b539ed221a2b3e1fba34a121ead0974e0caa957",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "b55a7abc371e582f2886a74b7035eeca25023fc7ee97c397ff478dd2544009ff",
+      "local_sha256": "b55a7abc371e582f2886a74b7035eeca25023fc7ee97c397ff478dd2544009ff",
+      "bytes": 12759,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-mixed/mixed_cells.py"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-mixed/certificate.py",
+      "local_filename": "prior_certificate.py",
+      "git_blob_sha": "32cd7f95c21fb3baa36c95506617a4540717cee6",
+      "encoding": "utf-8",
+      "transforms": [
+        {
+          "from": "from mixed_cells import endpoints",
+          "to": "from prior_mixed_cells import endpoints"
+        }
+      ],
+      "upstream_sha256": "61f3510ce44cade895a0c1d74e94a40866e9fd35cc4cd9a6235539fdf3f558c7",
+      "local_sha256": "c52b493f7a2442c23cff02fa05a69fb8ce899284f88a5381d94a684409bd0169",
+      "bytes": 9875,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-mixed/certificate.py"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-continuation/fusion.py",
+      "local_filename": "prior_fusion.py",
+      "git_blob_sha": "824b62bdac03e1389d6fdcd8319f8aef8bdf9a70",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "fff6e636989566d846869474dfabd40d36739164fea4f26ae3c9291763435bff",
+      "local_sha256": "fff6e636989566d846869474dfabd40d36739164fea4f26ae3c9291763435bff",
+      "bytes": 12864,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-continuation/fusion.py"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-continuation/quadratic.py",
+      "local_filename": "prior_quadratic.py",
+      "git_blob_sha": "3f6d29bec24ceef7d28f9c967fbcd2519d97f1d7",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "1ca4a9cbc69b6acd88660bca5bb38c43df3bff418c22373dc7e6ac642cadc878",
+      "local_sha256": "1ca4a9cbc69b6acd88660bca5bb38c43df3bff418c22373dc7e6ac642cadc878",
+      "bytes": 7958,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-continuation/quadratic.py"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-refinement/bulk/bulk.json",
+      "local_filename": "prior_bulk.json",
+      "git_blob_sha": "0af04f1a093e229e0b67bcd3678c35579a4bafba",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "0ee23f7f96ebd30081a67b45abccbc433960aa9049877c679bcb8a5319973825",
+      "local_sha256": "0ee23f7f96ebd30081a67b45abccbc433960aa9049877c679bcb8a5319973825",
+      "bytes": 139476,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-refinement/bulk/bulk.json"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-refinement/bulk/bulk-parent.json",
+      "local_filename": "prior_bulk_parent.json",
+      "git_blob_sha": "15c31f4a0eb495bc5b2e7310bae171564fef4c51",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "d9c9c04666b166be2eb1e9a3c9982a57cfc25223735b50385c979d8f8a834149",
+      "local_sha256": "d9c9c04666b166be2eb1e9a3c9982a57cfc25223735b50385c979d8f8a834149",
+      "bytes": 51008,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-refinement/bulk/bulk-parent.json"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-four-dimer/weights.json",
+      "local_filename": "prior_weights.json",
+      "git_blob_sha": "720719abcc81970faade72dd91ca220491359fa3",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "331f834103c100f80fdda84700143f7443bdafff51a8e674be2cfa9b5fed7ed1",
+      "local_sha256": "331f834103c100f80fdda84700143f7443bdafff51a8e674be2cfa9b5fed7ed1",
+      "bytes": 2374,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-four-dimer/weights.json"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-four-dimer/limit-15.json",
+      "local_filename": "prior_limit15.json",
+      "git_blob_sha": "85e17c19bffd231036228ecd4ef631c8e78bc0c0",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "e6bba6f180a1ebd40bfdb265d64b7b8863ad5cb85663f7e3423628277407d41d",
+      "local_sha256": "e6bba6f180a1ebd40bfdb265d64b7b8863ad5cb85663f7e3423628277407d41d",
+      "bytes": 2235,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-four-dimer/limit-15.json"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "problem-98-four-dimer/limit-15-vectors.npz",
+      "local_filename": "prior_limit15_vectors.npz",
+      "git_blob_sha": "e233b8d9f44ac06d2571f4a9c7d4bcc4bc16cd44",
+      "encoding": "base64",
+      "transforms": [],
+      "upstream_sha256": "9a72e6538298605423052c95b60faaf5b32c01ac6b8ac9ecd9ebf9ac1c235399",
+      "local_sha256": "9a72e6538298605423052c95b60faaf5b32c01ac6b8ac9ecd9ebf9ac1c235399",
+      "bytes": 834137,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/problem-98-four-dimer/limit-15-vectors.npz"
+    },
+    {
+      "repository": "DTitovAI/physics-commons-research",
+      "commit": "aa5f23e340e59e99b2567847d2fab73d1ba887b1",
+      "path": "LICENSE-APACHE-2.0.txt",
+      "local_filename": "THIRD_PARTY_APACHE_LICENSE.txt",
+      "git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "encoding": "utf-8",
+      "transforms": [],
+      "upstream_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "local_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "raw_url": "https://raw.githubusercontent.com/DTitovAI/physics-commons-research/aa5f23e340e59e99b2567847d2fab73d1ba887b1/LICENSE-APACHE-2.0.txt"
+    }
+  ]
+}

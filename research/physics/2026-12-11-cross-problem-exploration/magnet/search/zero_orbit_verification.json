@@ -1,0 +1,14 @@
+{
+  "status": "exact_identity_pass",
+  "pauli_words": 576,
+  "orbit_residual_words": 0,
+  "explicit_symmetry_identity": "R = P - gamma(P), gamma(x,y,z)=(y,1-x,1-z)",
+  "physical_support_size": 14,
+  "periodic_injectivity_cases": 32,
+  "five_dimer_support_pattern_words": 432,
+  "noncommuting_triplet_projectors": [
+    2,
+    3
+  ],
+  "scope": "Zero translated orbit and finite support only; no positivity or ground-state conclusion."
+}
