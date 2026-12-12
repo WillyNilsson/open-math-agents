@@ -33,7 +33,7 @@ theorem operator_poisson_pairing_convex (A B C : E →ₗ[ℝ] E)
   have hsum := add_le_add (mul_le_mul_of_nonneg_left hleft ha)
     (mul_le_mul_of_nonneg_left hright (sub_nonneg.mpr ha1))
   have henergy := hform uC
-  rw [huC, real_inner_comm uC f] at henergy
+  rw [huC, real_inner_comm f uC] at henergy
   nlinarith
 
 theorem spectral_integral_convex_of_energy (A B C : E →ₗ[ℝ] E)

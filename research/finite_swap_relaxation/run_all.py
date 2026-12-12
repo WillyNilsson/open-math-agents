@@ -27,6 +27,7 @@ CHECKS = [
     ('weak_swap/verify_finite_cluster_start.py', []),
     ('weak_swap/verify_cutoff_two_bulk.py', []),
     ('weak_swap/explore_short_gap_pruning.py', []),
+    ('weak_swap/verify_finite_cutoff_two.py', []),
 ]
 
 
@@ -100,7 +101,7 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Ten reproducibility programs for explicit stochastic-model '
+        'scope': ('Eleven reproducibility programs for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
         'formal_proof_assistant': ('Separate Lean build and exhaustive axiom audit '
@@ -116,7 +117,7 @@ def main():
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All ten checks passed. See verification/verification_summary.json.')
+    print('All eleven checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

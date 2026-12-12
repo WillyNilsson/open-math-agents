@@ -30,7 +30,10 @@ theorem configuration_nat_count_cons (N : ℕ) (b : Bool)
     (eta : BinaryConfiguration N) :
     configurationNatCount (Fin.cons b eta) =
       configurationNatCount eta + (if b then 1 else 0) := by
-  simp [configurationNatCount, Fin.sum_univ_succ, Nat.add_comm]
+  unfold configurationNatCount
+  rw [Fin.sum_univ_succ]
+  simp only [Fin.cons_zero, Fin.cons_succ]
+  exact Nat.add_comm _ _
 
 def configurationCountLift {N : ℕ} (h : ℕ → ℝ)
     (eta : BinaryConfiguration N) : ℝ := h (configurationNatCount eta)
@@ -78,9 +81,8 @@ theorem configuration_count_lift_head_difference (N : ℕ) (h : ℕ → ℝ)
     configurationDifference (0 : Fin (N + 1)) (configurationCountLift h)
       (Fin.cons b eta) =
       h (configurationNatCount eta + 1) - h (configurationNatCount eta) := by
-  simp only [configurationDifference, configuration_update_head,
-    configuration_count_lift_cons_true, configuration_count_lift_cons_false,
-    configurationCountLift]
+  simp [configurationDifference, configuration_update_head,
+    configurationCountLift, configuration_nat_count_cons]
 
 theorem configuration_count_lift_head_square (N : ℕ) (c : ℝ) (h : ℕ → ℝ) :
     configurationExpectation (N + 1) c
@@ -138,11 +140,13 @@ theorem configuration_count_lift_adjacent_energy (N : ℕ) (c : ℝ) :
           configuration_count_lift_head_pair_energy (N+1) c h
       · intro h
         change (1-c) * configurationExpectation (N+1+1) c
-          (fun eta => binaryValue ((Fin.cons false eta) j.succ.castSucc) *
+          (fun eta => binaryValue ((Fin.cons false eta : BinaryConfiguration (N+1+1+1))
+              j.succ.castSucc) *
             (configurationDifference j.succ.succ (configurationCountLift h)
               (Fin.cons false eta))^2) +
           c * configurationExpectation (N+1+1) c
-          (fun eta => binaryValue ((Fin.cons true eta) j.succ.castSucc) *
+          (fun eta => binaryValue ((Fin.cons true eta : BinaryConfiguration (N+1+1+1))
+              j.succ.castSucc) *
             (configurationDifference j.succ.succ (configurationCountLift h)
               (Fin.cons true eta))^2) = _
         simp only [Fin.castSucc_succ, Fin.cons_succ,
@@ -185,7 +189,7 @@ theorem configuration_east_count_lift_energy (N : ℕ) (c epsilon : ℝ)
       have hs := binomial_first_moment_stein N c
         (fun k => (h (k+1)-h k)^2)
       have hf : (fun k : ℕ => ((k : ℝ)+1) * (h (k+1)-h k)^2) =
-          (fun k => (k : ℝ) * (h (k+1)-h k)^2 + (h (k+1)-h k)^2) := by
+          (fun k : ℕ => (k : ℝ) * (h (k+1)-h k)^2 + (h (k+1)-h k)^2) := by
         funext k
         ring
       rw [hf, binomialExpectation_add, hs]

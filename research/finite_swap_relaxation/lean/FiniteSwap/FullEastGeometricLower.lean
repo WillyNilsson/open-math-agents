@@ -44,7 +44,7 @@ theorem configuration_harmonic_count_energy (N : ℕ) (c epsilon : ℝ) :
   rw [configuration_east_count_lift_energy]
   have hf : (fun k : ℕ => ((k : ℝ)+1) *
       (harmonicPotential (N+1) (k+1)-harmonicPotential (N+1) k)^2) =
-      (fun k => (((N+1 : ℕ) : ℝ))^2 * (1 / ((k : ℝ)+1))) := by
+      (fun k : ℕ => (((N+1 : ℕ) : ℝ))^2 * (1 / ((k : ℝ)+1))) := by
     funext k
     rw [harmonicPotential_forward]
     have hk : (k : ℝ)+1 ≠ 0 := by positivity
