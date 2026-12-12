@@ -1,0 +1,15 @@
+Collision recursion and next-step cross term: all 64 splits passed
+All 1536 word/row flips and four off-diagonal expectations passed
+Exact sign enumeration, normalized differences at j=0..3: 0.0000000 0.0157069 0.0132278 0.0090015
+L=8  weighted current / diagonal prediction  0.9999980
+L= 8  maximum profile deviation 0.039853  full forward and reverse mass checks passed
+L= 8  2T/L  frozen 1.042061  fresh 1.039849  first pass 0.702510
+L=16  maximum profile deviation 0.032863  full forward and reverse mass checks passed
+L=16  2T/L  frozen 1.037325  fresh 1.052563  first pass 0.768913
+L=24  maximum profile deviation 0.011442  full forward and reverse mass checks passed
+L=24  2T/L  frozen 1.054720  fresh 1.044967  first pass 0.738970
+L=32  maximum profile deviation 0.026550  full forward and reverse mass checks passed
+L=32  2T/L  frozen 1.007465  fresh 1.008650  first pass 0.668916
+L=48  2T/L  frozen 1.013633  fresh 1.018311  first pass 0.693655
+L=64  2T/L  frozen 0.989893  fresh 0.992810  first pass 0.671607
+Finite checks passed. These tests do not establish convergence.
