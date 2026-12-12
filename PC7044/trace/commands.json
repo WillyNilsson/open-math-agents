@@ -1,0 +1,12 @@
+[
+  {
+    "command": "cd PC7044 && OPENBLAS_NUM_THREADS=1 python3 -I verify.py",
+    "exit": 0,
+    "output": "Coulomb ball integral, radial overlap and h powers: exact\nDirac prefactor: verified at 16 spin-density pairs\nRounding: all 3907 integral-mass occupation vectors on the 6-mode quarter grid passed\nFinite interacting model: ground energy 4.6302521833, direct-minus-exchange upper bound 4.6372845485\nExplicit determinant factorial moments: 560 tests, max error 1.15e-14\nChecks passed. Finite tests cannot establish the continuum limits.\n"
+  },
+  {
+    "command": "cd PC7044 && python3 -c 'import numpy,sys; print(sys.version.split()[0],numpy.__version__)' && OPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt && cat check_output.txt && sha256sum README.md verify.py check_output.txt",
+    "exit": 0,
+    "output": "3.12.16 2.3.5\nCoulomb ball integral, radial overlap and h powers: exact\nDirac prefactor: verified at 16 spin-density pairs\nRounding: all 3907 integral-mass occupation vectors on the 6-mode quarter grid passed\nFinite interacting model: ground energy 4.6302521833, direct-minus-exchange upper bound 4.6372845485\nExplicit determinant factorial moments: 560 tests, max error 1.15e-14\nChecks passed. Finite tests cannot establish the continuum limits.\n191e59a65cc5ad63fc66492fc930461da71de6e242926eb74d495954c8837bf7  README.md\n4beb0d18d7cdbe26012d3389a0d2575ce38b9701072eef284bbde5d076f8c79b  verify.py\nb7341d9e46eede0b5dca6b8daecf9a1dee628387200b9b58d3d39edede1530c2  check_output.txt\n"
+  }
+]
