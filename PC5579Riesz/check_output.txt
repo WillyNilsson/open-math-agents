@@ -1,0 +1,12 @@
+wall k=1 d=2 delta=2^-9 exact moments 0..0, height OK
+wall k=2 d=4 delta=2^-16 exact moments 0..1, height OK
+wall k=3 d=6 delta=2^-22 exact moments 0..2, height OK
+wall k=4 d=8 delta=2^-28 exact moments 0..3, height OK
+wall k=5 d=10 delta=2^-33 exact moments 0..4, height OK
+wall k=6 d=12 delta=2^-39 exact moments 0..5, height OK
+rational laws: 250 denominators, missing number = n times missing weight
+ordered type-pair probabilities: 16 exact comparisons
+kinetic minus amplitude-gradient identity: 21 exact comparisons
+2 changed labels: nonzero cross entries of orders 0,1,2 = [0, 0, 16]
+3 changed labels: nonzero cross entries of orders 0,1,2 = [0, 0, 0]
+Finite checks passed. These checks do not prove the continuum theorem.
