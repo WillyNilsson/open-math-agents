@@ -1,0 +1,5 @@
+'FiniteSwap.protectedMarker_isolation' depends on axioms: [propext, Quot.sound]
+'FiniteSwap.protectedMarker_discrepancy_buffer_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSwap.protectedMarker_seed_block_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSwap.protectedMarker_pivotal_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSwap.protectedMarker_pivotal_seed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

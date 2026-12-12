@@ -53,7 +53,7 @@ for path in sources:
     assert re.findall(r'^namespace\s+(\S+)', text, re.M) == ['FiniteSwap'], path
     assert not re.search(r'\b(sorry|admit|axiom|unsafe|native_decide)\b', text), path
     assert not re.search(r'^\s*(opaque|constant|private\s+(theorem|lemma))\b', text, re.M), path
-    names = re.findall(r'^(?:theorem|lemma)\s+(\w+)', text, re.M)
+    names = re.findall(r"^(?:theorem|lemma)\s+([\w.']+)", text, re.M)
     assert names, f'No audited declarations in {path}'
     for name in names:
         full = 'FiniteSwap.' + name
@@ -87,12 +87,17 @@ report = {
     'status': 'compiled_and_axiom_audited',
     'scope': ('Actual finite averaged-count and reservoir-plus-swap generator '
               'flows and normalized improper correlation integrals, plus actual '
-              'full-East geometric count IAT bounds, rate monotonicity and convexity, fixed-size fast-swap limit and C/epsilon error bound, derived '
+              'full-East geometric count IAT bounds, rate monotonicity and convexity, '
+              'fixed-size fast-swap limit and C/epsilon error, fixed-size dilute limit '
+              'and exact density supremum with explicit O(c) error envelope, derived '
               'through explicit equilibrium laws, Dirichlet forms, Poisson '
               'solutions and a finite-dimensional spectral integral theorem; '
               'also variational/comparison identities and the earlier local '
-              'and weighted-row results. Full process averaging, the full '
-              'East-plus-swap crossover, protected-marker witnesses, bulk passage and '
+              'and weighted-row results. Also the actual integer-lattice protected-marker '
+              'recursion, two-buffer isolation, causal truncation and arbitrary-cutoff '
+              'pivotal seed barrier. Full process averaging, the full '
+              'East-plus-swap crossover, stochastic marker probability, renewal, '
+              'covariance and energy estimates, bulk passage and '
               'uniform corrector estimates remain written proofs.'),
     'audited_theorems': {n: sorted(a) for n, a in sorted(found.items())},
     'allowed_standard_axioms': sorted(allowed),

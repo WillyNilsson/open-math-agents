@@ -28,3 +28,6 @@ import FiniteSwap.ConfigurationExchangeKernel
 import FiniteSwap.FullEastFastLimit
 import FiniteSwap.FastRateLimit
 import FiniteSwap.CountHarmonicOrthogonality
+import FiniteSwap.ProtectedMarker
+import FiniteSwap.ProtectedMarkerSeeds
+import FiniteSwap.FullEastDensityEnvelope

@@ -31,6 +31,8 @@ CHECKS = [
     ('weak_swap/verify_cutoff_four_bulk.py', []),
     ('weak_swap/verify_finite_cutoff_four.py', []),
     ('weak_swap/verify_all_algebraic_bulk.py', []),
+    ('weak_swap/verify_finite_all_algebraic.py', []),
+    ('weak_swap/verify_growing_cutoff.py', []),
 ]
 
 
@@ -104,15 +106,17 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Fourteen reproducibility programs for explicit stochastic-model '
+        'scope': ('Sixteen reproducibility programs for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
         'formal_proof_assistant': ('Separate Lean build and exhaustive axiom audit '
                                   'verifies the finite averaged-count and reservoir '
                                   'generator-flow correlation formulas, the actual '
-                                  'full-East geometric count IAT bounds, rate monotonicity and convexity, fixed-size fast-swap limit and C/epsilon error bound, and their supporting '
+                                  'full-East geometric count IAT bounds, rate monotonicity and convexity, '
+                                  'fixed-size fast-swap limit and C/epsilon error, dilute limit and '
+                                  'exact density supremum, deterministic protected-marker seed barrier, and their supporting '
                                   'bridges; see lean/README.md. The '
-                                  'full East-plus-swap crossover, protected-marker hierarchy and uniform asymptotic '
+                                  'full East-plus-swap crossover, stochastic marker estimates and uniform asymptotic '
                                   'theorems remain written proofs.'),
     }
     (output / 'verification_summary.json').write_text(
@@ -120,7 +124,7 @@ def main():
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All fourteen checks passed. See verification/verification_summary.json.')
+    print('All sixteen checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

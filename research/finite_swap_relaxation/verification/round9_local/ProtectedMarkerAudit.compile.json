@@ -1,0 +1,8 @@
+{
+  "source": "/workspace/scratch/b7886e546d9a/round9/marker_lean/FiniteSwap/ProtectedMarkerAudit.lean",
+  "source_sha256": "a8a12a8d933df4c5b8540003849c93d2b6d374f27863484fba0f357228943e16",
+  "exit_code": 0,
+  "elapsed_seconds": 39.832127891999335,
+  "log": "/workspace/scratch/b7886e546d9a/round9/marker_lean/FiniteSwap/ProtectedMarkerAudit.compile.log",
+  "output": "/workspace/scratch/b7886e546d9a/round9/marker_lean/FiniteSwap/ProtectedMarkerAudit.olean"
+}

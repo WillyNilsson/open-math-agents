@@ -1,4 +1,4 @@
-# Literature scope of the protected-marker calculation
+# Literature scope of the protected-marker hierarchy and all-rate profile
 
 12 December 2026. Targeted primary-source comparison by ChatGPT, directed
 by Willy Nilsson. This is a limited antecedent check, not an exhaustive
@@ -32,23 +32,71 @@ uses the resulting seed count for the excitation-exchange witness. The
 interval-growth principle and dyadic span bound are therefore credited
 as established methodology.
 
+## The intrinsic East gap is an established input
+
+Proposition 1.4(i) of the same
+[one-dimensional paper](https://arxiv.org/abs/1212.2399v2) recalls positivity
+of the infinite-volume gap, its low-density asymptotic, and a comparison
+valid for every finite interval. In the present excitation convention,
+with lambda_E(c) denoting that infinite-volume gap,
+
+\[
+\frac{\log\lambda_E(c)^{-1}}{\log^2(1/c)}
+\longrightarrow\frac1{2\log2},\qquad
+\gamma_N(c,0)\ge\lambda_E(c)>0.
+\]
+
+Their Section 1.1 uses unit heat-bath refresh clocks and a fixed facilitating
+vacancy. Complementing the spins identifies that vacancy density with our
+c and requires no time rescaling. The growing-cutoff result imports this
+theorem; it does not claim to derive the intrinsic East asymptotic anew.
+The every-interval comparison is needed for the finite all-rate bound and
+its uniform size statement. A result only at interval length approximately
+1/c would not supply that input.
+
 ## What this continuation establishes within the project
 
-The present calculation uses the first, second and fourth marker levels as
-interval observables for a generator with additional **unconstrained nearest-neighbor
-exchanges of excitation bits**. It derives the retained-gap renewal law,
-the count covariance density, and explicit bounds for both the facilitated
-flip energy and the exchange energy. The latter must account for long
-gaps when a swap moves an existing marker. Those calculations first produced the
-finite c-cubed threshold under Nc>=8 and fixed-density bulk c-fourth
-threshold. The current finite extension covers epsilon>=c^4 under Nc>=20;
-the arbitrary-cutoff argument covers every fixed epsilon>=c^alpha in
-bulk, with constants depending on alpha. The preceding first-level proof retains its finite
-c-squared threshold under Nc>=4 and smaller comparison constant. The
-fourth-level local rarity bound is certified by exhaustive enumeration;
-its long-gap energy estimates and boundary passage are written arguments.
-The general pivotal seed count is proved for every cutoff by the isolation
-and interval-growth argument, with finite computation used for cross-checks.
+The project uses the pruned markers as interval observables for a generator
+with additional **unconstrained nearest-neighbor exchanges of excitation
+bits**. It derives their renewal law, count covariance and bounds on both
+the facilitated flip energy and the actual exchange energy. The latter
+must account for long gaps when a swap moves a retained marker.
+
+The first, second and fourth levels supplied finite matching regimes
+epsilon>=c^2 under Nc>=4, epsilon>=c^3 under Nc>=8, and epsilon>=c^4 under
+Nc>=20, respectively, throughout 0<c<=1/4. The earlier bulk notes and
+their smaller constants are retained. The fourth-level rarity calculation
+uses a complete finite Boolean certificate. The arbitrary-cutoff lower
+seed bound is proved by isolation and interval growth, with a separate
+sharpness construction; finite screens are supporting checks.
+
+The [finite hierarchy](weak_swap/FINITE_ALL_ALGEBRAIC_CROSSOVER.md) now
+covers every fixed algebraic scale with explicit constants and threshold
+Nc>=27(s+1)^3+s(s+1)/2. A coordinate-influence argument bounds the signed
+finite covariance error without requiring individual no-marker
+derivatives to have one sign. It also retains every physical boundary
+transition and exchange crossing the counted interval's endpoint.
+
+The [growing-cutoff proof](weak_swap/GROWING_CUTOFF_CROSSOVER.md) counts
+ordered interval-growth certificates and preserves the actual zero-block
+probability as the cutoff grows like 1/c. It obtains, for every
+0<c<=1/4, Nc^4>=4 and epsilon>=0,
+
+\[
+\tau_N\ge\frac{c^8}{E(c)+\epsilon},\qquad
+\gamma_N\le c^{-8}[E(c)+\epsilon],\qquad
+E(c)=\exp\left[-\frac{\log^2(1/c)}{2\log2}\right].
+\]
+
+Combining this with the established intrinsic-gap theorem and the project's
+block comparison gives a logarithmic profile uniform over all exchange
+rates and all sizes satisfying the finite condition. Both log tau_N and
+log gamma_N^(-1), divided by log^2(1/c), track
+min{1/(2 log 2), log_+(1/epsilon)/log^2(1/c)} with error tending uniformly
+to zero. This includes zero exchange and rates below every fixed algebraic
+power. It establishes leading logarithmic order; multiplicative-sharp
+crossover bounds, subleading shifts and optimal size thresholds remain
+open.
 
 The general pruning algorithm, Poisson variational inequality, renewal
 reward calculation, and reversible form comparison are established tools.
@@ -57,6 +105,24 @@ excitation-exchange inequalities, constants, or their sharper variants
 already appear elsewhere. All uses of "new" in the continuation mean an
 advance over this project's preceding snapshot. A mathematical-priority
 claim requires a broader comparison.
+
+## Formal progress and its scope
+
+The [deterministic Lean development](lean/PROTECTED_MARKER_SCOPE.md)
+formalizes the actual integer-lattice recursion, causal radius, separation,
+global isolation, distinct-seed growth and localization to the occupied
+causal window. Its final seed theorem proves the logarithmic lower bound.
+The construction attaining that bound, probability estimates, renewal law,
+finite covariance and conditional-energy arguments remain written.
+
+The separate [density-endpoint development](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md)
+proves the actual finite-model dilute limit and exact supremum over physical
+densities at each fixed positive exchange rate. It uses the original
+normalized correlation integral and an explicit reservoir-trial error
+bound, without assuming density monotonicity. These formalizations extend
+the project's verified coverage; they do not establish mathematical
+priority for the underlying statements. The current integrated-CI status
+is tracked separately in the [verification receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md).
 
 ## Related swap terminology
 

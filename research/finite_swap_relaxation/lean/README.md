@@ -1,22 +1,30 @@
-# Lean proofs of actual finite-model correlation formulas and bounds
+# Lean proofs for finite-model correlations and protected markers
 
 Project direction: Willy Nilsson. Mathematical derivation, formalization,
 code and writing: ChatGPT, GPT-6 Astra Pro. 12 December 2026.
 
 This package proves two exact equilibrium time-integral formulas for
 explicit finite generators, two-sided bounds for the actual full
-East-plus-adjacent-exchanges model, and its fixed-size fast-swap IAT limit. The proofs connect actual transition
-rules, equilibrium laws, Poisson equations and variances to constructed
-flows satisfying the original generator equations. The integrals are
-Lean Lebesgue integrals over `Set.Ioi 0`, with integrability proved.
+East-plus-adjacent-exchanges model, its fixed-size fast-swap and dilute
+IAT limits, and its exact density supremum. The proofs connect actual
+transition rules, equilibrium laws, Poisson equations and variances to
+constructed flows satisfying the original generator equations. The
+integrals are Lean Lebesgue integrals over `Set.Ioi 0`, with integrability
+proved. Separate modules formalize the actual integer-lattice
+protected-marker recursion, global two-buffer isolation, and the
+arbitrary-cutoff logarithmic pivotal seed barrier.
 
-The current inventory contains **30 modules and 307 theorem/lemma
+The current inventory contains **33 modules and 341 theorem/lemma
 declarations**, including intermediate and generic results. The
-[current verification receipt](../verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md)
-records the final clean build, exhaustive axiom audit, tested source
-commit, downloaded artifact, and source hashes. The allowed axioms are
-`propext`, `Classical.choice` and `Quot.sound`. Earlier 273-, 244-, 183- and
-33-declaration receipts remain historical evidence for earlier snapshots.
+[current verification receipt](../verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
+tracks this candidate and its verification evidence. The three newly
+added modules have successful local compiler checks; the new integrated
+clean build and exhaustive project-wide axiom audit are pending. The
+allowed axioms are `propext`, `Classical.choice` and `Quot.sound`.
+The preceding 307-declaration
+[clean-build receipt](../verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md)
+and the earlier 273-, 244-, 183- and 33-declaration receipts remain
+historical evidence for their respective snapshots.
 
 ## 1. Exact averaged count-chain correlation
 
@@ -194,6 +202,59 @@ case has constant IAT equal to one. See
 [the residual bridge](FAST_RATE_BRIDGE.md), and
 [the independent semantic review](../reviews/INDEPENDENT_FAST_LIMIT_REVIEW.md).
 
+### Actual dilute limit and exact density supremum
+
+For fixed `n=N+1>=1` and `epsilon>0`, define
+
+\[
+U_n(\epsilon)=n+\frac{(n-1)(2n-1)}{6\epsilon},\qquad
+t_j=n+\frac{j(2n-j-1)}{2\epsilon},\qquad
+D_n(\epsilon)=\frac1n\sum_{j=1}^{n-1}t_j^2.
+\]
+
+[`FullEastDensityEnvelope.lean`](FiniteSwap/FullEastDensityEnvelope.lean)
+proves for every actual physical density `0<c<1` that
+
+\[
+\boxed{U_n(\epsilon)-cD_n(\epsilon)
+\le\tau_n(c,\epsilon)\le U_n(\epsilon).}
+\]
+
+Consequently,
+
+\[
+\boxed{\lim_{c\downarrow0}\tau_n(c,\epsilon)
+=\sup_{0<c<1}\tau_n(c,\epsilon)
+=n+\frac{(n-1)(2n-1)}{6\epsilon}.}
+\]
+
+The final declarations are `configuration_east_iat_dilute_bounds`,
+`configuration_east_iat_dilute_limit`, and
+`configuration_east_density_supremum`. The module also proves the
+corresponding `IsLUB` statement for the set of actual IAT values over
+physical densities.
+
+The reservoir Poisson potential is a linear observable with coordinate
+differences `t_j`. Its exact additional facilitated East energy is
+`c^2(1-c) sum_{j=1}^{n-1} t_j^2`; the reservoir site is already included
+in the reference operator. The full-model variational principle and
+actual Poisson-to-integral identity give the lower estimate. Dividing by
+the proved count variance `n c(1-c)` yields precisely the error `c D_n`.
+The upper estimate is the existing full-East/reservoir comparison.
+
+The one-sided limit holds at fixed size and fixed positive exchange rate.
+Its total-function density wrapper agrees with the actual IAT throughout
+`0<c<1`, which holds eventually as `c` approaches zero from above. The
+supremum itself ranges only over those physical densities. No value at
+the degenerate endpoint `c=0`, density-monotonicity assumption, or
+attainment at an interior density is used. `D_n` is the explicit error
+coefficient, not a proved derivative of the IAT. No uniform joint
+dilute/large-size/small-rate limit is asserted. For one site, `D_1=0`
+and the IAT is exactly one.
+
+See [the density-envelope scope](FULL_EAST_DENSITY_ENVELOPE_SCOPE.md) and
+[the independent density review](../reviews/INDEPENDENT_DENSITY_ENVELOPE_REVIEW.md).
+
 ## 4. Why these are actual generator integrals
 
 All three model constructions use the proved change of coordinates
@@ -234,7 +295,67 @@ operator evolution. A probability space of stochastic sample paths is
 not constructed; the completed theorems use the finite
 generator-semigroup formulation of equilibrium correlation.
 
-## 5. Formal module inventory
+## 5. Deterministic protected-marker barrier at every cutoff
+
+[`ProtectedMarker.lean`](FiniteSwap/ProtectedMarker.lean) defines the
+actual simultaneous-deletion recursion on Boolean configurations
+`eta : ℤ → Bool`:
+
+\[
+a_0(\eta,i)=\eta_i,\qquad
+a_{s+1}(\eta,i)=a_s(\eta,i)\land\neg a_s(\eta,i-(s+1)),
+\qquad R_s=\frac{s(s+1)}2.
+\]
+
+It proves irreversible deletion, distance greater than `s` between
+distinct level-`s` marks, and dependence of the output at `i` only on
+the initial interval `[i-R_s,i]`. It then proves the full two-buffer
+isolation lemma: configurations agreeing outside an interval `[a,b]`
+of span `ell=b-a`, with a common occupied left endpoint and empty
+adjacent buffers of length `ell`, agree everywhere at level `ell` and
+at every later level. The proof covers both complete exterior regions
+as well as the interval interior.
+
+[`ProtectedMarkerSeeds.lean`](FiniteSwap/ProtectedMarkerSeeds.lean)
+uses that isolation theorem to prove an actual pivotal-birth barrier.
+Let `eta(-1)=1`, `eta(0)=0`, and let `eta+` add the excitation at zero.
+For every cutoff `s>=1`,
+
+\[
+\boxed{a_s(\eta)\ne a_s(\eta^+)
+\quad\Longrightarrow\quad
+\#\{i\in[-R_s,R_s]:\eta_i=1\}
+\ge\lfloor\log_2s\rfloor+2.}
+\]
+
+The final declaration is `protectedMarker_pivotal_seed_bound`. It counts
+original occupied sites, including the facilitator and excluding the new
+birth. Its formal statement needs only the occupied facilitator and a
+surviving discrepancy; the discrepancy itself rules out an already
+occupied birth site. No finite-support assumption on the initial
+configuration is required.
+
+The argument starts with `[-1,0]`. If its current span is at most the
+target cutoff, a surviving discrepancy forces another original occupied
+site into an adjacent buffer. Adjoining this site increases the selected
+finite-set cardinality by exactly one and at most doubles the span.
+The proof iterates these actual interval extensions and uses causal
+truncation to place every selected seed in the displayed finite window.
+It assumes neither monotonicity of pivotality under adding occupied
+sites nor a cover by inclusion-minimal pivotal patterns.
+
+This completes the deterministic arbitrary-cutoff lower barrier in Lean.
+Sharpness examples, the probabilistic union bound, renewal identities,
+covariance estimates, conditional outside-anchor energy bounds, and the
+application to physical spectral-gap/IAT crossover remain written
+arguments. In this auxiliary lattice theorem, zero is the location of a
+possible facilitated birth; it is not the fixed boundary site of the
+finite physical chain.
+
+See [the protected-marker scope](PROTECTED_MARKER_SCOPE.md) and
+[the independent marker review](../reviews/INDEPENDENT_PROTECTED_MARKER_LEAN_REVIEW.md).
+
+## 6. Formal module inventory
 
 Counts refer to theorem and lemma declarations, including intermediate
 identities and generic infrastructure.
@@ -271,9 +392,12 @@ identities and generic infrastructure.
 | `CountHarmonicOrthogonality` | 5 | Actual count cross form and harmonic residual orthogonality |
 | `FastRateLimit` | 8 | Derived Poisson existence, integrability, residual bound and fast-rate convergence |
 | `FullEastFastLimit` | 7 | Actual exchange corrector, normalized IAT limit and fixed-size error |
-| **Total** | **307** | **30 modules** |
+| `FullEastDensityEnvelope` | 11 | Actual linear-density error, dilute IAT limit and exact physical-density supremum |
+| `ProtectedMarker` | 15 | Actual integer-lattice recursion, deletion, causality, separation and global two-buffer isolation |
+| `ProtectedMarkerSeeds` | 8 | Distinct-seed interval growth, causal truncation and arbitrary-cutoff pivotal seed barrier |
+| **Total** | **341** | **33 modules** |
 
-## 6. Reproduction and remaining scope
+## 7. Reproduction and remaining scope
 
 Use **Lean 4.35.0** and mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679`; `lake-manifest.json` pins the
@@ -287,26 +411,31 @@ python3 audit_lean.py
 
 The audit enumerates declarations from every module, invokes Lean's axiom
 printer, checks the complete result against the three allowed standard
-axioms, and records the theorem list and source hashes. The final clean GitHub build and exhaustive audit are recorded in the
-receipt above, together with independently downloaded evidence. Local
-compilation of individual modules was also used during repair; it does
-not replace the integrated clean-run record.
+axioms, and records the theorem list and source hashes. The current
+receipt tracks the new integrated clean build and exhaustive audit,
+which are pending at this candidate stage. Successful individual local
+checks cover the new density-envelope and marker modules, and a separate
+marker axiom audit found only the allowed standard axioms. Those checks
+do not replace the integrated clean-run record. The preceding
+307-declaration receipt remains evidence for its earlier source snapshot.
+
+Formal coverage now includes the actual scalar fixed-size fast-swap
+limit and existential `C/epsilon` error, the fixed-size dilute limit and
+exact density supremum, and the complete deterministic arbitrary-cutoff
+marker isolation and logarithmic seed barrier. The density supremum is
+an exact least-upper-bound statement; an interior maximizing density is
+not asserted.
 
 Full process averaging, graph-wide transfer of the local comparison,
-full East gap/correlation crossover, size-uniform rapid-swap error,
-attainment of the full-model density envelope, and infinite-volume or
-joint-parameter limits remain written arguments. The scalar fixed-size
-IAT fast-swap limit and an existential fixed-size C/epsilon error bound are
-now formalized. The explicit corrector coefficient and size-uniform sharp
-error theorem remain outside the current formal coverage.
-
-The protected-marker witnesses and matching crossover remain written
-proofs: the finite theorem covers Nc>=20 and epsilon>=c^4, while the
-general hierarchy covers every fixed algebraic lower exchange scale in
-bulk. Exact Python certificates support those derivations, with the
-arbitrary-cutoff result established by a written mathematical proof.
-Neither is a Lean theorem. The generic comparison lemmas provide
-infrastructure for those remaining model-specific formalization tasks.
+the full East gap/correlation crossover, an explicit size-uniform sharp
+rapid-swap error, and infinite-volume or joint-parameter scaling results
+remain separate written arguments. The protected-marker stochastic and
+analytic steps also remain written: these include the probability bound,
+renewal and covariance formulas, outside-anchor energy estimates, and
+their application to the actual finite or bulk physical witness. Exact
+Python certificates support those derivations. The newly formalized
+deterministic core and generic comparison lemmas supply infrastructure
+for those remaining model-specific formalization tasks.
 
 The [formal bridge review](../reviews/INDEPENDENT_FORMAL_BRIDGE_REVIEW.md),
 [concrete model review](../reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md)

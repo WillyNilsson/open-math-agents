@@ -1,59 +1,68 @@
-# Finite-swap East model: all algebraic bulk scales and a formal fast-swap limit
+# Finite-swap East model: a uniform all-rate profile and formal endpoints
 
 **12 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
 literature review, formalization, code and writing: ChatGPT, GPT-6 Astra Pro.**
 
-The completed continuation proves a bulk crossover at **every fixed algebraic
-exchange scale**. For each fixed exponent `alpha>0`, throughout `0<c<=1/4`
-and `epsilon>=c^alpha`, the spectral gap has order `min(c,epsilon*c^2)` and
-the count correlation integral has order `max(1/c,1/(epsilon*c^2))`, in the
-precise liminf/limsup sense below. The constants depend only on alpha. The
-proof uses an arbitrary-cutoff deterministic argument, followed by renewal,
-conditional-energy and boundary estimates; its scope is not extrapolated
-from a finite list of experiments.
-
-A separate computer-assisted written proof gives the finite-size extension
-through `epsilon>=c^4` with the explicit threshold **`Nc>=20`**. Both
-protected-marker proofs have independently reproduced exact checks and
-internal mathematical reviews.
-
-The Lean development now proves the actual finite-model fast-swap limit,
-including a fixed-size, fixed-density error bound. For every physical size
-`n>=1` and `0<c<1`,
+The continuation proves a finite bound at **every exchange rate, including
+zero**, under `0<c<=1/4` and **`Nc^4>=4`**. Put
+`ell=log(1/c)`, `a_E=1/(2 log 2)` and `E(c)=exp(-a_E ell^2)`. Then
 
 \[
-\boxed{\lim_{\epsilon\to\infty}\tau_n(c,\epsilon)
-=\frac{1-(1-c)^n}{c}.}
+\boxed{\tau_N(c,\epsilon)\ge\frac{c^8}{E(c)+\epsilon},\qquad
+\gamma_N(c,\epsilon)\le c^{-8}[E(c)+\epsilon],\quad\epsilon\ge0.}
 \]
 
-There is a finite `C=C(n,c)>=0` such that the excess over this limit lies
-between zero and `C/epsilon` at every positive rate. The actual exchange
-kernel, residual orthogonality and corrector existence are proved from the
-configuration model. Full process averaging and the written size-uniform
-rapid-swap error estimates are distinct from this formal scalar-IAT result.
+Combining this with the established intrinsic East gap and the block
+comparison determines a uniform logarithmic profile. Both `log tau_N` and
+`log gamma_N^(-1)` differ from
+`min(a_E ell^2,log_+(1/epsilon))` by `o(ell^2)`, uniformly over every rate
+and every finite size satisfying `Nc^4>=4`. Here `log_+` is the nonnegative
+part of the logarithm and is infinite at zero exchange. The explicit error
+bound appears below. This fixes the leading logarithmic crossover; finer
+multiplicative constants remain open.
+
+A separate finite hierarchy gives matching bounds of order
+`min(c,epsilon*c^2)` for the gap and `max(1/c,1/(epsilon*c^2))` for the
+count correlation integral at every fixed algebraic lower scale, with
+explicit cutoff-dependent constants and size thresholds. The earlier
+finite `epsilon>=c^4`, `Nc>=20` theorem retains its smaller threshold.
+These stochastic crossover results are written proofs with exact checks
+and independent internal reviews.
+
+The Lean development now also proves the actual protected-marker recursion,
+isolation lemma and logarithmic lower bound on pivotal excitation counts.
+For the actual finite stochastic model it proves the dilute-density limit
+and exact supremum over densities, in addition to the earlier fast-swap
+limit and its fixed-size `C/epsilon` error. The renewal, covariance and
+conditional-energy arguments for the stochastic crossover remain written.
 
 | Current result | Conditions | Verification scope |
 |---|---|---|
+| Uniform all-rate logarithmic profile | `0<c<=1/4`, `Nc^4>=4`, every `epsilon>=0` | Written finite proof, exact checks, established intrinsic East theorem |
+| Finite matching crossover at every fixed algebraic lower scale | Cutoff `s`, `Nc>=27(s+1)^3+s(s+1)/2`, `0<c<=1/4`, `epsilon>=c^(floor(log_2 s)+2)` | Written finite hierarchy, exact checks, independent internal review |
+| Finite matching crossover through `epsilon>=c^4` | `0<c<=1/4`, `Nc>=20` | Computer-assisted written proof, exact checks, independent internal review |
+| Actual marker recursion, isolation and pivotal seed lower bound | Every integer-lattice configuration and cutoff `s>=1` | Lean deterministic development |
+| Dilute-density limit and exact density supremum of the actual count IAT | Every fixed physical size and positive exchange rate | Lean, actual normalized improper integral |
 | Exact full-East fast-swap count-IAT limit and `C/epsilon` error | Every physical size, fixed `0<c<1` | Lean, actual generator to normalized improper integral |
 | Geometric lower and reservoir upper count-IAT bounds; rate monotonicity and convexity | Every physical size, `0<c<1`, positive rates | Lean, actual configuration model |
-| Finite matching crossover through `epsilon>=c^4` | `0<c<=1/4`, `Nc>=20` | Computer-assisted written proof, exact checks, independent internal review |
-| Bulk matching crossover at every fixed algebraic lower scale | Fixed `alpha>0`, `0<c<=1/4`, `epsilon>=c^alpha` | Written arbitrary-cutoff proof, exact cross-checks, independent internal review |
 
-The work is published in [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
-The formal inventory contains **307 public theorem/lemma declarations in
-30 modules**, including intermediate and generic results. The
-[current verification receipt](verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md)
-records the exact tested source and downloaded evidence; earlier receipts
-retain their historical snapshots. Fourteen reproducibility programs cover
-the accompanying exact calculations and separate numerical diagnostics.
+Research review continues in [PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
+The formal inventory contains **341 public theorem/lemma declarations in
+33 modules**, including intermediate and generic results. The new modules
+have compiled locally. Integrated CI for this snapshot is pending; the
+[current verification receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
+tracks its status and source evidence. Earlier receipts retain their
+historical snapshots. Sixteen reproducibility programs cover the exact
+calculations and separate numerical diagnostics.
 
-[Current results and review record](ALL_ALGEBRAIC_AND_FAST_LIMIT_REVIEW.md),
+[Current results and review record](ALL_RATE_AND_FORMAL_ENDPOINTS_REVIEW.md),
 [precise formal coverage](lean/README.md),
-[actual fast-swap scope](lean/FULL_EAST_FAST_LIMIT_SCOPE.md),
-[finite fourth-marker proof](weak_swap/FINITE_CUTOFF_FOUR_CROSSOVER.md), and
-[general bulk proof](weak_swap/ALL_ALGEBRAIC_BULK_CROSSOVER.md).
+[all-rate proof](weak_swap/GROWING_CUTOFF_CROSSOVER.md),
+[finite hierarchy](weak_swap/FINITE_ALL_ALGEBRAIC_CROSSOVER.md),
+[deterministic marker scope](lean/PROTECTED_MARKER_SCOPE.md), and
+[formal density endpoints](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md).
 The [literature comparison](LITERATURE_SCOPE_2026-12-12.md) credits the
-established East gap-elimination and interval-growth methodology.
+established East gap-elimination, interval-growth and intrinsic-gap results.
 Mathematical priority and external acceptance remain unestablished. These
 are results for the stipulated kinetic model; they do not complete the
 molecular glass-transition landmark PC-911.
@@ -62,12 +71,14 @@ molecular glass-transition landmark PC-911.
 
 There are `N` binary variables, a permanently excited left boundary
 `eta_0=1`, and equilibrium density `0<c<1`. With `q=1-c`, an excitation
-is created at an unexcited site at rate `c eta_(i-1)` and an excited site is removed at rate
-`q eta_(i-1)`. Each adjacent unequal pair exchanges at rate `epsilon>0`.
+is created at an unexcited site at rate `c eta_(i-1)` and an excited site
+is removed at rate `q eta_(i-1)`. Each adjacent unequal pair exchanges at
+rate `epsilon>=0`.
 The additional exchanges leave the baseline flip clocks unchanged. The fixed
 boundary is not exchanged.
 
-The zero-exchange case is also used in the written witness estimates.
+The positive-rate Lean IAT results and the all-rate written estimates state
+their rate ranges separately.
 The reversible equilibrium law is product Bernoulli(c). Write `K` for the
 total excitation count, `gamma_N` for the full spectral gap of minus the
 generator, and
@@ -81,7 +92,7 @@ for the normalized count correlation integral. The inverse gap is the longest
 exponential L2 relaxation time. The count integral can be smaller, and the
 proofs do not identify these two quantities.
 
-## 1. The crossover is determined at sharp order
+## 1. Finite and bulk crossover bounds
 
 For every `N>=1`, `0<c<=1/2`,
 
@@ -372,7 +383,7 @@ The sharper constants in the earlier finite regimes remain useful.
 [exact verifier](weak_swap/verify_finite_cutoff_four.py), and
 [independent review](reviews/INDEPENDENT_FINITE_CUTOFF_FOUR_REVIEW.md).
 
-### Bulk extension to every fixed algebraic exchange scale
+### Earlier bulk hierarchy for every fixed algebraic exchange scale
 
 For each fixed `alpha>0`, there is an explicit finite `C_alpha>=1` such that,
 for every fixed `0<c<=1/4` and `epsilon>=c^alpha`,
@@ -390,7 +401,8 @@ for every fixed `0<c<=1/4` and `epsilon>=c^alpha`,
 \]
 
 At cutoff `s`, a pivotal enabled birth requires at least
-`m_s=floor(log_2(s))+2` pre-existing excitations, and this minimum is attained. A zero-buffer isolation
+`m_s=floor(log_2(s))+2` pre-existing excitations, and this minimum is attained.
+A zero-buffer isolation
 lemma proves that a surviving discrepancy must recruit another excitation
 before its supporting interval can grow; each recruitment at most doubles
 the interval span. The renewal and conditional-energy estimates then give
@@ -399,15 +411,137 @@ density of order `1/c`. The covariance density has order `1/c`, producing
 an IAT lower denominator of order `c^(m_s+2)+epsilon*c^2`.
 
 For a fixed alpha choose `k=max(2,ceil(alpha))` and `s=2^(k-2)`.
-The constants and boundary estimates may depend on that cutoff. Volume
-is taken to infinity at each fixed density and rate. Neither existence of
-limits, an exponent-independent constant, nor a uniform finite-size
-threshold for all exponents is asserted. Rates below every fixed power of
-c remain outside this result.
+This earlier bulk theorem takes volume to infinity at each fixed density
+and rate, without assuming existence of either limit. The finite hierarchy
+below now supplies an explicit threshold at every cutoff. The subsequent
+growing-cutoff result also covers rates below every fixed algebraic power.
 
 [General proof and explicit constants](weak_swap/ALL_ALGEBRAIC_BULK_CROSSOVER.md),
 [exact cross-check](weak_swap/verify_all_algebraic_bulk.py), and
 [independent review](reviews/INDEPENDENT_ALL_ALGEBRAIC_REVIEW.md).
+
+### Finite hierarchy at every fixed algebraic scale
+
+For a positive integer cutoff `s`, put
+
+\[
+R_s=\frac{s(s+1)}2,\qquad m_s=\lfloor\log_2s\rfloor+2,
+\qquad M_s=27(s+1)^3+R_s.
+\]
+
+There is an explicit finite `C_s>=2` such that, for **`0<c<=1/4`,
+`Nc>=M_s`, and `epsilon>=c^(m_s)`**,
+
+\[
+\frac1{9216}\min(c,\epsilon c^2)\le\gamma_N
+\le C_s\min(c,\epsilon c^2),
+\]
+
+\[
+\frac1{C_s}\max\{c^{-1},(\epsilon c^2)^{-1}\}\le\tau_N
+\le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.
+\]
+
+For every fixed `alpha>0`, choosing `s=2^(max(2,ceil(alpha))-2)` covers
+`epsilon>=c^alpha`. Both constants and the finite threshold depend only
+on this cutoff. The inequalities hold along every joint sequence satisfying
+their finite conditions.
+
+The witness counts mark-free intervals inside `R_s+2,...,N`. Its actual
+reservoir increment is zero, and every physical exchange is retained.
+Differentiating a no-marker probability coordinate by coordinate allows
+at most one disjoint `0^s1` block to be discarded. This yields
+
+\[
+\sum_{r\ge1}r|v_r'(c)|\le\frac{536(s+1)^3}{81c^3},
+\qquad sc\le1/4.
+\]
+
+A signed finite-tail estimate then gives
+`-Cov(K,F_N)>=N/(4c)` under `Nc>=M_s`. It does not require the separate
+derivatives to have one sign. Conditional outside anchors bound the actual
+energies, including every exchange crossing the counting endpoint. The
+count trial extends the matching result from `c<=1/(4s)` to `c<=1/4`.
+The earlier finite cutoffs retain their smaller thresholds and constants.
+
+[Finite hierarchy proof and constants](weak_swap/FINITE_ALL_ALGEBRAIC_CROSSOVER.md),
+[exact checker](weak_swap/verify_finite_all_algebraic.py), and
+[independent review](reviews/INDEPENDENT_FINITE_HIERARCHY_REVIEW.md).
+
+### Uniform logarithmic profile at every exchange rate
+
+The cutoff can now grow with density while all losses remain controlled.
+Write `ell=log(1/c)`, `a_E=1/(2 log 2)` and `E(c)=exp(-a_E ell^2)`.
+For **`0<c<=1/4`, `Nc^4>=4`, and every `epsilon>=0`**,
+
+\[
+\tau_N\ge\frac{c^8}{E(c)+\epsilon},\qquad
+\gamma_N\le c^{-8}[E(c)+\epsilon].
+\]
+
+Let `lambda_E(c)` be the infinite-volume gap of the process without
+exchange. The established intrinsic East theorem gives
+`log(lambda_E(c)^(-1))/ell^2 -> a_E` and a lower bound `lambda_E(c)` for
+the gap on every finite interval. These statements are recalled in
+[CFM, Proposition 1.4(i)](https://arxiv.org/abs/1212.2399v2), with the
+facilitating state complemented and the same unit update clocks. Together
+with the block comparison, they give the actual finite sandwich
+
+\[
+\max\left\{\frac{N}{1+(N-1)c},\frac{c^8}{E(c)+\epsilon}\right\}
+\le\tau_N\le\gamma_N^{-1}\le
+\left[\max\left\{\lambda_E(c),
+\min\left(\frac c{288},\frac{\epsilon c^2}{9216}\right)\right\}\right]^{-1}.
+\]
+
+Define
+
+\[
+h_c(\epsilon)=\min\{a_E\ell^2,\log_+(1/\epsilon)\},\qquad
+r_E(c)=|\log\lambda_E(c)^{-1}-a_E\ell^2|=o(\ell^2),
+\]
+
+where `log_+(1/0)=+infinity`. Uniformly over all permitted finite sizes
+and all rates,
+
+\[
+\boxed{h_c(\epsilon)-8\ell-\log2\le\log\tau_N
+\le\log\gamma_N^{-1}
+\le h_c(\epsilon)+r_E(c)+2\ell+\log9216.}
+\]
+
+The normalized error therefore tends to zero uniformly, even when the
+normalized log-rate has no limit. If a family has
+`beta=lim log(1/epsilon(c))/ell^2` in the extended reals, and
+`N(c)c^4>=4` eventually, both normalized log-observables converge to
+
+\[
+\min\{(2\log2)^{-1},\max(\beta,0)\}.
+\]
+
+For `E(c)<=epsilon<=1`, the sharper direct bounds place both logarithms
+between `log(1/epsilon)-8ell-log2` and
+`log(1/epsilon)+2ell+log9216`. They give relative logarithmic error tending
+to zero whenever `log(1/epsilon)/ell -> infinity` in that range.
+
+The proof counts ordered interval-growth certificates, obtaining pivotal
+probability at most `2^(m(m-1)/2)c^m`. It retains `q^s>=1-sc>=3/4` when
+`sc<=1/4` and proves finite energy bounds
+`832s^8 W_m(c)/c` and `4000s^10/c`. Taking
+`m=floor(log_2(1/c))` and `s=2^(m-2)` gives
+`W_m(c)<=2 sqrt(c) E(c)`. The condition `Nc^4>=4` implies the finite
+covariance threshold, so this is a joint finite estimate. Bulk liminf and
+limsup statements follow at fixed density and rate without assuming the
+limits exist.
+
+The result determines the leading logarithmic crossover over all rates.
+Multiplicative-sharp bounds, subleading crossover shifts and optimal size
+thresholds remain open. The stochastic estimates and the intrinsic-gap
+input retain their written and literature-based scope.
+
+[Growing-cutoff proof](weak_swap/GROWING_CUTOFF_CROSSOVER.md),
+[exact checker](weak_swap/verify_growing_cutoff.py), and
+[independent review](reviews/INDEPENDENT_GROWING_CUTOFF_REVIEW.md).
 
 ## 2. Optimal rapid-swap error uniformly in both density and size
 
@@ -473,9 +607,29 @@ t_i=N+\frac{(i-1)(2N-i)}{2\epsilon}.
 \]
 
 Their mean is the displayed envelope, at every density. Dirichlet comparison
-bounds the full model by this reservoir process, and the earlier fixed-size
-limit as `c` tends to zero attains the envelope as a limit. No density
-monotonicity is required.
+bounds the full model by this reservoir process. The actual dilute limit
+and exact density supremum are now formalized in Lean. Writing
+
+\[
+R_N(\epsilon)=N+\frac{(N-1)(2N-1)}{6\epsilon},\qquad
+D_N(\epsilon)=\frac1N\sum_{i=2}^N t_i^2\ge0,
+\]
+
+the actual reservoir Poisson potential supplies the full-model trial bound
+
+\[
+\boxed{R_N(\epsilon)-cD_N(\epsilon)
+\le\tau_N(c,\epsilon)\le R_N(\epsilon),\quad0<c<1,\ \epsilon>0.}
+\]
+
+For each fixed size and positive rate, this proves
+`lim_(c->0+) tau_N(c,epsilon)=R_N(epsilon)` and proves that `R_N` is the
+least upper bound over all physical densities. No density monotonicity is
+assumed. The supremum is approached as density tends to zero; an interior
+maximizing density is not asserted.
+
+[Formal density-endpoint scope](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md) and
+[actual-model source](lean/FiniteSwap/FullEastDensityEnvelope.lean).
 
 The earlier explicit first-order corrector coefficient also becomes an
 all-rate estimate:
@@ -485,14 +639,17 @@ all-rate estimate:
 \]
 
 Its proof uses that the residual is orthogonal to the exchange kernel;
-it does not take an unrestricted inverse of a singular operator. Both
-results are proved in the [joint-error note](joint_limit/SHARP_JOINT_FAST_SWAP_ERROR.md).
+it does not take an unrestricted inverse of a singular operator. The
+[joint-error note](joint_limit/SHARP_JOINT_FAST_SWAP_ERROR.md) retains the
+written derivations of the density envelope and explicit corrector estimate.
 
 ## 4. What Lean now verifies
 
 The toolchain is Lean 4.35.0, with mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679` and all transitive revisions pinned.
-There are 307 public theorem/lemma declarations across 30 modules.
+There are 341 public theorem/lemma declarations across 33 modules. The
+three added modules have compiled locally; the integrated build and full
+axiom audit for this snapshot are pending in the current receipt.
 
 For the explicit count rates
 
@@ -553,7 +710,7 @@ The source derives the affine energy from actual exchange clocks and
 supplies the required Poisson solutions. No strictness is claimed: for
 one physical site the rate has no effect.
 
-The current final module also proves the full-model limit
+The fast-limit module also proves the full-model limit
 `lim_(epsilon->infinity) tau_n(c,epsilon)=[1-(1-c)^n]/c`, and, for each fixed
 size and density, existence of one finite nonnegative C bounding the excess
 by C/epsilon at every positive rate. The actual exchange kernel and residual
@@ -562,8 +719,25 @@ nonincreasing convergence from above. This scalar integral limit and
 fixed-parameter error estimate are distinct from full process averaging and
 uniform-in-size error estimates.
 
+`FullEastDensityEnvelope` adds eleven declarations proving the actual
+reservoir-trial energy, the explicit linear-density squeeze, the dilute
+limit and the exact density supremum. Its final statements refer to the
+original full-model IAT, with the size and positive exchange rate fixed.
+They supply the endpoint needed for the supremum argument within Lean.
+
+`ProtectedMarker` and `ProtectedMarkerSeeds` add fifteen and eight
+declarations respectively. They begin with the actual Boolean deletion
+recursion on the integer lattice and prove causal radius, separation,
+the zero-buffer isolation lemma, distinct-seed interval growth and
+truncation to the complete causal window. The final theorem gives
+`Nat.log2 s+2` as a lower bound for the number of actual original occupied
+sites in that window whenever an enabled birth is pivotal. It does not
+assume an abstract growth estimate in place of the marker dynamics. The
+sharpness examples, Bernoulli probability estimates, renewal law and
+stochastic crossover remain written parts of the argument.
+
 The formal configuration files use `N+1` for the physical number of sites.
-All three model results use equilibrium generator-semigroup correlations;
+All formal IAT results use equilibrium generator-semigroup correlations;
 a separate probability measure on sample paths is not constructed.
 
 The generic spectral bridge derives its flow from the actual operator's
@@ -588,12 +762,16 @@ weighted-row and killed-walk algebra are retained.
 | Actual count pushforward and harmonic trial | 20 | Geometric lower bound from actual full-model energy |
 | Operator convexity and actual rate comparison | 9 | Nonincreasing and convex count IAT at positive rates |
 | Actual exchange kernel, harmonic residual and fast-swap limit | 34 | Actual full-model IAT convergence and fixed-parameter C/epsilon bound |
+| Actual protected-marker recursion and isolation | 15 | Integer-lattice recursion, causal radius, separation and global isolation |
+| Actual pivotal seed lower bound | 8 | Distinct-seed growth, causal truncation and the logarithmic occupied-window bound |
+| Actual dilute limit and density supremum | 11 | Explicit linear-density error, endpoint limit and least-upper-bound theorem |
 
-The complete full-model crossover, empty-set basis identification, finite
-cluster witness, thermodynamic passages, uniform corrector estimates and
-density-supremum attainment remain written proofs. The exact reservoir
-formula and its upper comparison with the actual full model are formalized.
-Attainment of the density supremum still uses a separate written limit.
+The stochastic crossover, renewal and conditional-energy estimates,
+finite witness covariance, empty-set basis identification, thermodynamic
+passages and uniform corrector estimates remain written proofs. The
+deterministic marker barrier and the density-endpoint argument are now
+formalized, alongside the exact reservoir formula and its actual-model
+upper comparison.
 
 The audit enumerates all public theorem and lemma declarations and rejects
 unfinished proofs or nonstandard axioms. The permitted standard axioms are
@@ -602,7 +780,9 @@ unfinished proofs or nonstandard axioms. The permitted standard axioms are
 [Lean sources and reproduction instructions](lean/README.md),
 [count-flow scope](lean/FINITE_COUNT_FLOW_SCOPE.md), and
 [reservoir-flow scope](lean/CONFIGURATION_SEMIGROUP_SCOPE.md), and
-[full-East IAT scope](lean/FULL_EAST_IAT_SCOPE.md).
+[full-East IAT scope](lean/FULL_EAST_IAT_SCOPE.md),
+[marker scope](lean/PROTECTED_MARKER_SCOPE.md), and
+[density-endpoint scope](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md).
 
 ## 5. Reproduce the computational checks
 
@@ -613,7 +793,7 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-The runner executes fourteen check programs and retains stdout, stderr, return
+The runner executes sixteen check programs and retains stdout, stderr, return
 codes, source and result hashes, elapsed times and dependency versions under
 `verification/`. The retained earlier programs cover the fast-limit Poisson
 formula, graph comparison, empty-interval witness, uniform corrector, and
@@ -683,6 +863,21 @@ below-threshold seed windows, 21 sharpness cases through cutoff 2047,
 8190 renewal future words, and exact rational constants through cutoff 16.
 The arbitrary-cutoff result rests on the written universal argument.
 
+The finite hierarchy checker covers 742400 configurations, 3261696 enabled
+births and 2890496 oriented exchanges, including every crossing-buffer case
+in its enumerated systems. It verifies 138348 no-marker words and 1023408
+coordinate pairs, including the untouched-success-word exclusion used in
+the derivative proof. Its 44 finite rational cases, 48 influence cases,
+sixteen cutoff constant checks and three exact covariance cases at the
+actual theorem thresholds reach N=5856.
+
+The growing-cutoff checker covers all 2082 birth input windows at cutoffs
+one through three, counts every geometric certificate choice through
+sixteen selected seeds, and checks sixty rational moment cases and
+sixty-three dyadic density choices. The dyadic logarithmic identity,
+finite threshold conversion and universal rounding constants are checked
+exactly. No numerical fit is used to infer the asymptotic exponent.
+
 Exact finite checks support the arbitrary-size written proofs. Floating
 spectrum and Poisson residual checks are separate diagnostics. Earlier
 full-generator diagnostics include 30 cases up to 18 sites, or 262144 states.
@@ -711,21 +906,27 @@ comparison does not establish mathematical priority.
 
 The protected-marker rule has an established antecedent in Chleboun,
 Faggionato and Martinelli's [gap-elimination construction](https://arxiv.org/abs/1212.2399v2),
-Section 5.2.2, equations (5.12)-(5.13) and Remark 5.6. The
+Section 5.2.2, equations (5.12)-(5.13) and Remark 5.6. Their Lemma 5.11
+and equation (5.19) supply the interval-growth antecedent. The intrinsic
+East gap asymptotic and finite-interval comparison are established inputs
+recalled in their Proposition 1.4(i), rather than new results of this
+project. The
 [targeted literature note](LITERATURE_SCOPE_2026-12-12.md) distinguishes
 that known construction from the calculations documented in this project.
 
-The completed general hierarchy covers every fixed algebraic lower
-exchange scale in bulk, and the finite fourth-marker theorem supplies
-Nc>=20 throughout epsilon>=c^4. Remaining questions are a useful uniform
-finite-size threshold for arbitrary cutoff, constants controlled as the
-exponent grows, rates smaller than every fixed algebraic power, exact
-crossover prefactors, and formalization of the remaining block and marker
-proofs. Full process averaging and joint limits also retain their written
-scope. The relation to molecular liquids requires additional physical
-assumptions and evidence.
+The finite hierarchy now supplies an explicit threshold at every cutoff,
+and the controlled growing cutoff covers all rates at leading logarithmic
+order under Nc^4>=4. Remaining questions are multiplicative-sharp crossover
+bounds, subleading shifts, optimal finite thresholds and constants, and
+formalization of the stochastic block, renewal, covariance and energy
+arguments. The deterministic barrier and actual density supremum are no
+longer open formal obligations. Full process averaging and uniform joint
+error estimates retain their written scope. The relation to molecular
+liquids requires additional physical assumptions and evidence.
 
-[Current completion and review record](ALL_ALGEBRAIC_AND_FAST_LIMIT_REVIEW.md).
+[Current completion and review record](ALL_RATE_AND_FORMAL_ENDPOINTS_REVIEW.md).
+The [all-algebraic and fast-limit record](ALL_ALGEBRAIC_AND_FAST_LIMIT_REVIEW.md)
+documents the preceding stage.
 The [geometric and protected-hierarchy record](GEOMETRIC_AND_PROTECTED_HIERARCHY_REVIEW.md)
 documents the preceding stage.
 The [full-East and finite-size record](FULL_EAST_AND_FINITE_SIZE_REVIEW.md)
