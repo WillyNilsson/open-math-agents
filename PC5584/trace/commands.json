@@ -1,0 +1,17 @@
+[
+  {
+    "command": "mkdir -p PC5584/trace\npython - <<'PY'\nfrom scan import p\nprint(p[5584]['statement'])\nprint(p[5584]['checker_scope'])\nPY\nhead -c 170 task5584; echo\nsha256sum reuv.pdf 1912.10424.pdf 1903.04046.pdf; sed -n '846,850p' reuv.txt",
+    "exit_code": 0,
+    "output": "Fix integers $d\\ge2$ and $q\\ge1$. For a density $\\rho\\ge0$ on $\\mathbb R^d$ with $\\sqrt\\rho\\in H^1$ and integer mass $N=\\int\\rho\\ge1$, define $T[\\rho]$ as the infimum of $\\tfrac12\\sum_{j=1}^N\\int|\\nabla_j\\Psi|^2$ over normalized antisymmetric wavefunctions of $N$ fermions with $q$ spin states and spatial one-body density $\\rho$. Define $T_S[\\rho]$ by restricting to normalized Slater determinants. For $c_{\\rm TF}(d)=\\frac{2\\pi^2d}{d+2}(d/|\\mathbb S^{d-1}|)^{2/d}$, can one obtain, for every $\\varepsilon>0$, a constant $B_{d,q,\\varepsilon}$ independent of $N$ and $\\rho$ such that $T_S[\\rho]\\le(1+\\varepsilon)q^{-2/d}c_{\\rm TF}(d)\\int\\rho^{1+2/d}+B_{d,q,\\varepsilon}\\int|\\nabla\\sqrt{\\rho}|^2$ for all such densities? If this fails for determinants, does the inequality hold for $T[\\rho]$? The corresponding inequality for the relaxation over one-body density matrices $0\\le\\gamma\\le 1$ of spatial density $\\rho$ is known.\nBoth positive branches, for Slater determinants and for pure antisymmetric states, in all dimensions d >= 2 and all spin multiplicities q >= 1.\nAccess to dataset OpenPhysics-Bench/physics-commons-tasks is restricted. You must have access to it and be authenticated to access it. Please log in.\n9f7f6788a91b59b25943ed003087de7e70920eda0d2ab7f743e18084098b877a  reuv.pdf\na665b33095d13a30c6a6ac017f97c1061f41017790d497fe484b40ff2ec91aa7  1912.10424.pdf\naf1edcc5ed0bc2b7517073c78556d11744675254ce00f45688aaed8c55ad4bf7  1903.04046.pdf\n                                                                                                  i=1\n\n                                                     −m+1\nProposition 18. Let 8 ≤ N ≤ d/2, m ≤ N − 7 and t = N\n                                                   N −m+9\n"
+  },
+  {
+    "command": "cd PC5584\ncat > verify.py <<'PY'\n\"\"\"Finite exact diagnostics, not a pure representability or Lean checker.\"\"\"\nfrom fractions import Fraction as F\nfrom math import ceil\ncount=0\nfor N in (8,9,16,31,128,1000):\n    t=F(N,N+8)\n    # Geometric spectrum with sum N and first entry t.\n    for k in (1,8,17,100):\n        tail=N*(1-t/N)**k\n        r=max(2*N-k,ceil(tail/t),1)\n        assert k+r>=2*N and 0<tail/r<=t\n        assert t*sum((1-t/N)**i for i in range(k))+tail==N\n        count+=1\n    for d in (2,3,4,10,37):\n        assert (1/t)**2 <= (1+F(8,N))**d\n        assert N**2<=N**d\nfor n in range(1,8):\n    assert 3*sum(j*j for j in range(n)) <= n**3\nprint(count,'exact compressions preserve trace and cap')\nprint('Dimension inequalities and small-number sums passed')\nPY\npython3 -I verify.py > check_output.txt && cat check_output.txt",
+    "exit_code": 0,
+    "output": "24 exact compressions preserve trace and cap\nDimension inequalities and small-number sums passed\n"
+  },
+  {
+    "command": "cd PC5584; python3 -I verify.py | diff -u check_output.txt - && sha256sum README.md verify.py check_output.txt",
+    "exit_code": 0,
+    "output": "154c6565bbe80725747246e64eb85d680d991b9512451199d9b15edc808e6bd6  README.md\n7da4e6dd6c00388f913ab61a9ea1e90468da7a55fb2615105f550c6b9d2ca1fb  verify.py\ne0e151708247dc54f9f35c3f22248327ed325577b09c303ac85ac7fa0bf4b73e  check_output.txt\n"
+  }
+]
