@@ -53,7 +53,8 @@ theorem bernoulli_probability_count_tail_recursion (N k : ℕ) (c : ℝ) :
     configurationExpectation (N + 1) c (bernoulliCountTailIndicator (k + 1)) =
       (1 - c) * configurationExpectation N c (bernoulliCountTailIndicator (k + 1)) +
         c * configurationExpectation N c (bernoulliCountTailIndicator k) := by
-  simp only [configurationExpectation, bernoulliCountTailIndicator]
+  unfold bernoulliCountTailIndicator
+  simp only [configurationExpectation]
   simp_rw [bernoulli_probability_count_cons]
   simp
 
@@ -71,7 +72,8 @@ theorem bernoulli_probability_count_tail_le (N k : ℕ) (c : ℝ)
   | succ N ih =>
       cases k with
       | zero =>
-          simp [bernoulliCountTailIndicator, configuration_expectation_const]
+          unfold bernoulliCountTailIndicator
+          simp [configuration_expectation_const]
       | succ k =>
           rw [bernoulli_probability_count_tail_recursion]
           have hnon : 0 ≤ (N.choose (k + 1) : ℝ) * c ^ (k + 1) :=
@@ -86,7 +88,7 @@ theorem bernoulli_probability_count_tail_le (N k : ℕ) (c : ℝ)
               add_le_add (mul_le_mul_of_nonneg_left (ih (k + 1)) (sub_nonneg.mpr hc1))
                 (mul_le_mul_of_nonneg_left (ih k) hc)
             _ ≤ (N.choose (k + 1) : ℝ) * c ^ (k + 1) +
-                c * ((N.choose k : ℝ) * c ^ k) := add_le_add_right hdrop _
+                c * ((N.choose k : ℝ) * c ^ k) := add_le_add hdrop le_rfl
             _ = ((N + 1).choose (k + 1) : ℝ) * c ^ (k + 1) := by
               rw [Nat.choose_succ_succ']
               push_cast
