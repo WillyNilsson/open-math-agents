@@ -30,7 +30,7 @@ jobs:
           python-version: '3.12.16'
       - name: Install pinned mathematical dependencies
         run: python -m pip install -r research/finite_swap_relaxation/requirements.txt
-      - name: Reproduce seven mathematical and numerical checks
+      - name: Reproduce mathematical and numerical checks
         run: python research/finite_swap_relaxation/run_all.py
       - name: Retain verification evidence
         if: always()
@@ -43,4 +43,5 @@ jobs:
             research/finite_swap_relaxation/verification/verification_summary.json
             research/finite_swap_relaxation/*/*results.json
             research/finite_swap_relaxation/glass_numerics/finite_swap_numerics.json
+            research/finite_swap_relaxation/weak_swap/short_gap_pruning_exploration.json
           if-no-files-found: error

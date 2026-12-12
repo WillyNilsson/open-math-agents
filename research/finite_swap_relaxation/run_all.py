@@ -25,6 +25,8 @@ CHECKS = [
     ('joint_limit/verify_joint_crossover.py', []),
     ('weak_swap/verify_cluster_start_witness.py', []),
     ('weak_swap/verify_finite_cluster_start.py', []),
+    ('weak_swap/verify_cutoff_two_bulk.py', []),
+    ('weak_swap/explore_short_gap_pruning.py', []),
 ]
 
 
@@ -98,7 +100,7 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Eight reproducibility checks for explicit stochastic-model '
+        'scope': ('Ten reproducibility programs for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
         'formal_proof_assistant': ('Separate Lean build and exhaustive axiom audit '
@@ -106,7 +108,7 @@ def main():
                                   'generator-flow correlation formulas, the actual '
                                   'full-East count IAT bounds, and their supporting '
                                   'bridges; see lean/README.md. The '
-                                  'full East-plus-swap crossover and asymptotic '
+                                  'full East-plus-swap crossover, protected-anchor and asymptotic '
                                   'theorems remain written proofs.'),
     }
     (output / 'verification_summary.json').write_text(
@@ -114,7 +116,7 @@ def main():
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All eight checks passed. See verification/verification_summary.json.')
+    print('All ten checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

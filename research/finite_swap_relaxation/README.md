@@ -1,41 +1,43 @@
-# Weak-swap crossover and exact finite-model correlation integrals in Lean
+# Full-East correlation bounds in Lean and protected-marker crossover proofs
 
-**11 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
+**12 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
 literature review, formalization, code and writing: ChatGPT, GPT-6 Astra Pro.**
 
-This package studies an East chain with adjacent exchanges of excitations.
-The latest continuation extends the matching bulk relaxation orders from
-`epsilon>=c` down to **`epsilon>=c^2`**, using a new cluster-start witness.
-It also connects two exact finite-model calculations all the way from their
-actual generators and equilibrium laws to their improper correlation
-integrals in Lean: the averaged count chain and the reservoir-plus-swaps
-configuration process.
+This continuation closes three gaps in the finite-swap East-model project.
+The cluster-start theorem now gives matching spectral-gap and count-relaxation
+orders at every finite size satisfying `Nc>=4`, throughout `epsilon>=c^2`
+and `0<c<=1/4`. The new argument supplies explicit density-uniform boundary
+estimates, so the added weak-swap range no longer requires a volume limit.
+An additional protected-marker argument extends the matching bulk orders
+to `epsilon>=c^3`, taking volume to infinity at each fixed density and rate.
 
-The full East-plus-swap crossover, boundary limits and sharp rapid-swap
-error estimates have written proofs, independent AI-assisted mathematical
-audits, and exact finite and symbolic checks. The two auxiliary-model
-correlation formulas have complete generator-semigroup Lean proofs. The
-broader crossover theorems and convergence to the averaged count chain are
-not yet fully formalized. Mathematical priority and external acceptance
-remain unestablished. These results concern the specified kinetic model;
-they do not complete the physical glass-transition landmark PC-911.
+The Lean development now reaches the actual full East-plus-exchanges model.
+For every physical size `n>=1`, `0<c<1`, and `epsilon>0`, it proves
+`n/[1+(n-1)c] <= tau_n <= n+(n-1)(2n-1)/(6epsilon)` from the actual
+transition rules through the actual normalized improper correlation
+integral. It derives Poisson existence from proved energy domination.
+The two earlier exact count-chain and reservoir-model formulas remain
+included.
+
+The matching crossover and the cluster-start witness retain their written
+proof scope, with independent AI-assisted reviews and exact finite and
+symbolic checks. Mathematical priority and external acceptance remain
+unestablished. These are results for the stipulated kinetic model;
+they do not complete the molecular glass-transition landmark PC-911.
 
 The work is published in [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
-The current continuation contains **183 public theorem/lemma declarations
-in 16 modules**, all compiled and exhaustively axiom-audited in
-[Lean run 48830125343](https://github.com/WillyNilsson/open-math-agents/actions/runs/48830125343).
-All seven research checks passed in
-[run 48830125988](https://github.com/WillyNilsson/open-math-agents/actions/runs/48830125988)
-at the same tested commit, `6349163d5453a09a714df7876b2bf3222d2d56fd`.
-Both artifacts were downloaded; their archive digests, every recorded source
-hash, numerical output hash and full axiom lists were independently checked.
-The [current verification receipt](verification/WEAK_SWAP_ACTIONS_RECEIPT.md)
-and retained evidence specify that result. Earlier receipts retain the
-preceding 33-declaration/six-check stage.
+The continuation contains **244 public theorem/lemma declarations in 21
+modules**, including intermediate and generic results. The final clean
+verification details are in the [current receipt](verification/FULL_EAST_ACTIONS_RECEIPT.md).
+Historical round-five receipts retain the preceding 183-declaration and
+seven-check stage; they are not evidence for the new modules.
 
-[Current exploration and review record](WEAK_SWAP_AND_FORMALIZATION_REVIEW.md),
-[precise formal coverage](lean/README.md), and
-[independent model-definition review](reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md).
+[Current exploration and review record](FULL_EAST_AND_FINITE_SIZE_REVIEW.md),
+[precise formal coverage](lean/README.md),
+[full-model statement review](reviews/INDEPENDENT_FULL_EAST_REVIEW.md), and
+[finite-witness audit](reviews/ROOT_FINITE_SIZE_AUDIT.md). The
+[literature comparison](LITERATURE_SCOPE_2026-12-12.md) credits the established
+East gap-elimination algorithm used by the protected markers.
 
 ## Model and observables
 
@@ -46,6 +48,7 @@ is created at rate `c eta_(i-1)` and an excited site is removed at rate
 The additional exchanges leave the baseline flip clocks unchanged. The fixed
 boundary is not exchanged.
 
+The zero-exchange case is also used in the written witness estimates.
 The reversible equilibrium law is product Bernoulli(c). Write `K` for the
 total excitation count, `gamma_N` for the full spectral gap of minus the
 generator, and
@@ -75,28 +78,50 @@ Rescaling the positive generator also gives, for every positive swap rate,
 \min\{c/288,\epsilon c^2/9216\}.}
 \]
 
-Combined with the earlier empty-interval witness and exact rapid-limit
-comparison, whenever `epsilon>=c` and `Nc>=4`,
+The new finite cluster-start estimates give, for every `N>=1` under
+**`0<c<=1/4`, `Nc>=4`, and `epsilon>=c^2`**,
 
 \[
 \boxed{\frac1{9216}\min(c,\epsilon c^2)
-\le\gamma_N(c,\epsilon)\le20\min(c,\epsilon c^2),}
+\le\gamma_N(c,\epsilon)\le600\min(c,\epsilon c^2),}
 \]
 
 \[
-\boxed{\frac1{20}\max\{c^{-1},(\epsilon c^2)^{-1}\}
+\boxed{\frac1{600}\max\{c^{-1},(\epsilon c^2)^{-1}\}
 \le\tau_N(c,\epsilon)
 \le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
 \]
 
-All constants are universal and conservative. The result determines the
-powers and the transition between the two regimes, not exact prefactors.
+These inequalities hold directly at every permitted finite size and
+therefore along every joint sequence satisfying their conditions. All
+constants are universal and conservative; the theorem determines powers
+and the crossover, rather than exact prefactors. In the earlier region
+`epsilon>=c`, the preceding empty-interval proof improves the constant
+600 to 20 and allows `0<c<=1/2`.
 
-| Swap regime, with the size and density conditions above | Full gap order | Count correlation time order |
+| Swap regime, with the finite size and density conditions above | Full gap order | Count correlation time order |
 |---|---|---|
-| `c <= epsilon <= 1/c` | `epsilon c^2` | `1/(epsilon c^2)` |
+| `c^2 <= epsilon <= 1/c` | `epsilon c^2` | `1/(epsilon c^2)` |
 | `epsilon` of order `1/c` | `c` | `1/c` |
 | `epsilon >= 1/c` | `c` | `1/c` |
+
+For every `epsilon>=0`, the new witness also proves
+
+\[
+\tau_N\ge\frac1{312c^4+288\epsilon c^2},\qquad
+\gamma_N\le312c^4+288\epsilon c^2
+\]
+
+under `0<c<=1/4` and `Nc>=4`. Its explicit ingredients are
+`-Cov(K,F_N)>=N/(3c)`, East energy at most `32Nc+32/3`, and unit-exchange
+energy at most `32N/c`. The proof retains the suppressed left-boundary
+cluster start and treats both exchange endpoints directly. The large-rate
+`1/c` scale follows from the actual count-energy bound and no longer
+needs the averaging-limit comparison.
+
+[Complete finite proof](weak_swap/FINITE_CLUSTER_START_CROSSOVER.md),
+[exact finite verifier](weak_swap/verify_finite_cluster_start.py), and
+[independent audit](reviews/ROOT_FINITE_SIZE_AUDIT.md).
 
 For sequences with `c` tending to zero and `Nc>=4`, boundedness of `c tau_N`
 is equivalent to `c epsilon` staying bounded away from zero. This last
@@ -119,7 +144,7 @@ allowing the system size to grow.
 [Complete block proof](joint_limit/JOINT_CROSSOVER_BLOCK_PROOF.md) and
 [independent mathematical audit](joint_limit/INDEPENDENT_BLOCK_AUDIT.md).
 
-### New: matching bulk orders down to `epsilon=c^2`
+### Earlier bulk estimate with a smaller upper constant
 
 For every fixed `0<c<=1/4` and **every `epsilon>=c^2`**, the cluster-start
 witness extends the thermodynamic estimates to
@@ -139,9 +164,10 @@ witness extends the thermodynamic estimates to
 \]
 
 These inequalities do not require existence of a thermodynamic limit.
-The volume limit is taken at each fixed density and rate. The new proof does
-not supply the earlier finite-size condition `Nc>=4` in the additional
-range `c^2<=epsilon<c`. For `c^2<=epsilon<=1`, the lower gap and upper
+The volume limit in this earlier proof is taken at each fixed density
+and rate. The new finite result above now supplies `Nc>=4` throughout
+`c^2<=epsilon<c`; its universal constant is 600 instead of the bulk
+constant 128. For `c^2<=epsilon<=1`, the lower gap and upper
 correlation-time constants improve to `1/12` and `12`.
 
 The new witness marks starts of occupied clusters,
@@ -155,6 +181,56 @@ boundary argument using uniform eighth moments at fixed density.
 [Full cluster-start proof](weak_swap/CLUSTER_START_WEAK_SWAP.md),
 [exact verifier](weak_swap/verify_cluster_start_witness.py), and
 [independent audit](reviews/ROOT_WEAK_SWAP_AUDIT.md).
+
+### Additional bulk extension to `epsilon>=c^3`
+
+A second protected marker keeps an ordinary cluster start only when its
+preceding cluster start is more than two sites away:
+
+\[
+a_1(i)=\eta_i(1-\eta_{i-1}),\qquad
+a_2(i)=a_1(i)[1-a_1(i-2)].
+\]
+
+Its renewal calculation and conditional gap estimates give, for every
+fixed `0<c<=1/4` and `epsilon>=0`,
+
+\[
+\liminf_N\tau_N\ge\frac1{1640c^5+440000\epsilon c^2},\qquad
+\limsup_N\gamma_N\le1640c^5+440000\epsilon c^2.
+\]
+
+Combining this with the all-size block comparison and actual count trial
+gives, for every fixed `0<c<=1/4` and **`epsilon>=c^3`**,
+
+\[
+\boxed{\frac1{9216}\min(c,\epsilon c^2)
+\le\liminf_N\gamma_N\le\limsup_N\gamma_N
+\le500000\min(c,\epsilon c^2),}
+\]
+
+\[
+\boxed{\frac1{500000}\max\{c^{-1},(\epsilon c^2)^{-1}\}
+\le\liminf_N\tau_N\le\limsup_N\tau_N
+\le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
+\]
+
+No existence of a thermodynamic limit is assumed. The added interval
+`c^3<=epsilon<c^2` has a written bulk theorem, without a new uniform
+finite-size threshold. The preceding finite `Nc>=4` theorem and its
+smaller constant 600 continue to apply for `epsilon>=c^2`.
+
+The second witness has East energy density at most `410c^2`, unit-exchange
+energy density at most `110000/c`, and count covariance density with
+magnitude at least `1/(2c)`. The proof controls long gaps conditionally on
+the actual birth and exchange edits and justifies the fixed-density
+boundary passage. The exact local screen was a route to this proof;
+its rare-pattern counts alone do not prove the energy estimates.
+
+[Complete bulk proof](weak_swap/CUTOFF_TWO_BULK_CROSSOVER.md),
+[exact checker](weak_swap/verify_cutoff_two_bulk.py),
+[independent semantic review](reviews/INDEPENDENT_CUTOFF_TWO_REVIEW.md), and
+[exploratory record](weak_swap/SHORT_GAP_PRUNING_EXPLORATION.md).
 
 ## 2. Optimal rapid-swap error uniformly in both density and size
 
@@ -239,7 +315,7 @@ results are proved in the [joint-error note](joint_limit/SHARP_JOINT_FAST_SWAP_E
 
 The toolchain is Lean 4.35.0, with mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679` and all transitive revisions pinned.
-There are 183 public theorem/lemma declarations across 16 modules.
+There are 244 public theorem/lemma declarations across 21 modules.
 
 For the explicit count rates
 
@@ -269,8 +345,23 @@ Poisson formula. For every physical size `n>=1`, `0<c<1`, `epsilon>0`,
 \tau_n^{\mathrm{res}}=n+\frac{(n-1)(2n-1)}{6\epsilon}.
 \]
 
+For the actual full model, the five added modules prove the exact interior
+Dirichlet form, full-generator stationarity and symmetry, reservoir energy
+domination, count energy, actual Poisson existence, original-coordinate
+flow, and integrability. They establish
+
+\[
+\boxed{\frac{n}{1+(n-1)c}\le\tau_n(c,\epsilon)
+\le n+\frac{(n-1)(2n-1)}{6\epsilon}.}
+\]
+
+The final declarations are `configuration_east_iat_lower`,
+`configuration_east_iat_upper`, and `configuration_east_iat_bounds`.
+Their hypotheses contain only the physical size, density and positive
+exchange rate. No target integral or model Poisson identity is assumed.
+
 The formal configuration files use `N+1` for the physical number of sites.
-Both formulas are standard equilibrium generator-semigroup correlations;
+All three model results use equilibrium generator-semigroup correlations;
 a separate probability measure on sample paths is not constructed.
 
 The generic spectral bridge derives its flow from the actual operator's
@@ -289,12 +380,14 @@ weighted-row and killed-walk algebra are retained.
 | Weighted coordinate conjugations | 16 | Preservation of pairings, symmetry, positivity and Poisson equations |
 | Generic reversible operators | 15 | Dirichlet identity, variational formula, rate comparison, residual identity |
 | Spectral time-integral bridge and uniqueness | 15 | Constructed flow, integrability, actual integral and ODE uniqueness |
+| Full-East model, count energy and actual IAT bounds | 47 | Actual facilitated transitions to the two-sided normalized integral bound |
+| Nonnegative operator comparison | 14 | Derived range inclusion, Poisson existence and actual integral comparison |
 
-The complete full-model crossover, empty-set basis identification, weak-swap
-thermodynamic passage, uniform corrector estimates and density-supremum
-attainment remain written proofs. The exact reservoir formula is formalized;
-its role as the sharp envelope for the full East-plus-swap model is a
-separate comparison-and-limit argument.
+The complete full-model crossover, empty-set basis identification, finite
+cluster witness, thermodynamic passages, uniform corrector estimates and
+density-supremum attainment remain written proofs. The exact reservoir
+formula and its upper comparison with the actual full model are formalized.
+Attainment of the density supremum still uses a separate written limit.
 
 The audit enumerates all public theorem and lemma declarations and rejects
 unfinished proofs or nonstandard axioms. The permitted standard axioms are
@@ -302,7 +395,8 @@ unfinished proofs or nonstandard axioms. The permitted standard axioms are
 
 [Lean sources and reproduction instructions](lean/README.md),
 [count-flow scope](lean/FINITE_COUNT_FLOW_SCOPE.md), and
-[reservoir-flow scope](lean/CONFIGURATION_SEMIGROUP_SCOPE.md).
+[reservoir-flow scope](lean/CONFIGURATION_SEMIGROUP_SCOPE.md), and
+[full-East IAT scope](lean/FULL_EAST_IAT_SCOPE.md).
 
 ## 5. Reproduce the computational checks
 
@@ -313,7 +407,7 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-The runner executes seven check programs and retains stdout, stderr, return
+The runner executes ten check programs and retains stdout, stderr, return
 codes, source and result hashes, elapsed times and dependency versions under
 `verification/`. The retained earlier programs cover the fast-limit Poisson
 formula, graph comparison, empty-interval witness, uniform corrector, and
@@ -338,6 +432,23 @@ increment comparisons, 3,076 exchange increment comparisons, and 24 exact
 full-model Poisson comparisons. The transition-comparison totals include
 repetitions at four rational densities. It checks symbolic geometric moments
 and the universal constant independently of finite-size extrapolation.
+
+The added finite checker uses 48 exact cases at sizes 1 through 10, 12 and
+16, at four rational densities. It checks 296,960 enabled-birth and 261,121
+oriented-exchange increments before density evaluation, including 17,908
+all-one-prefix births. It also checks 20 finite-covariance cases through
+N=256, three direct witness quotients at N=16 and c=1/4, and symbolic
+nonnegative-coefficient certificates for the finite constants. The witness
+quotients are separate from the earlier full-generator Poisson solves.
+
+The second-marker checker verifies 8,704 enabled births, including 2,176
+removals, 1,088 insertions and 544 simultaneous double edits; these edit
+counts overlap. It checks 4,408 exchanges without an initial retained mark
+and 2,920 with one, the symbolic renewal moments and uniform inequalities,
+and an independent eight-state word automaton for the exact interval mean.
+The exploratory program checks 44,633 local configurations across cutoffs
+one through seven and records the first excitation counts that can change
+a marker. Only cutoff two is promoted here to an additional written theorem.
 
 Exact finite checks support the arbitrary-size written proofs. Floating
 spectrum and Poisson residual checks are separate diagnostics. Earlier
@@ -365,14 +476,23 @@ Relevant primary sources include
 of softness variables; this package exchanges excitations. A targeted
 comparison does not establish mathematical priority.
 
-The next substantive questions are the regime `epsilon << c^2`, exact
-crossover prefactors or scaling functions, and formalizing the remaining
-full-model comparison, averaging and limiting arguments. The previously missing joint crossover
-order and uniform relative-error criterion have written proofs in this
-version. Their relation to molecular liquids requires additional physical
-assumptions and evidence.
+The protected-marker rule has an established antecedent in Chleboun,
+Faggionato and Martinelli's [gap-elimination construction](https://arxiv.org/abs/1212.2399v2),
+Section 5.2.2, equations (5.12)-(5.13) and Remark 5.6. The
+[targeted literature note](LITERATURE_SCOPE_2026-12-12.md) distinguishes
+that known construction from the calculations documented in this project.
 
-[Current exploration and review record](WEAK_SWAP_AND_FORMALIZATION_REVIEW.md).
+The next substantive questions are matching orders for `epsilon<c^3`,
+a density-uniform finite-size threshold for the new c-cubed region, exact
+crossover prefactors, and formalizing the remaining block, witness,
+averaging and limiting arguments. The full-model IAT comparison is now
+formalized; the crossover and uniform relative-error theorems retain their
+written scope. Their relation to molecular liquids requires additional
+physical assumptions and evidence.
+
+[Current exploration and review record](FULL_EAST_AND_FINITE_SIZE_REVIEW.md).
+The [weak-swap and two-model formalization record](WEAK_SWAP_AND_FORMALIZATION_REVIEW.md)
+documents the preceding stage.
 The [joint-crossover record](JOINT_EXPLORATION_AND_REVIEW.md) documents the preceding stage.
 The [earlier exploration record](EXPLORATION_AND_REVIEW.md) documents the
 previous stage and is retained as historical provenance.

@@ -1,25 +1,22 @@
-# Lean proofs of finite count and reservoir correlation formulas
+# Lean proofs of actual finite-model correlation formulas and bounds
 
 Project direction: Willy Nilsson. Mathematical derivation, formalization,
-code and writing: ChatGPT, GPT-6 Astra Pro. 11 December 2026.
+code and writing: ChatGPT, GPT-6 Astra Pro. 12 December 2026.
 
 This package proves two exact equilibrium time-integral formulas for
-explicit finite generators: the averaged count chain and the binary
-reservoir-plus-adjacent-swaps model. The proofs connect their actual
-transition rules, equilibrium laws, Poisson solutions and variances to
-constructed flows satisfying the original generator equations. The
-integrals are Lean Lebesgue integrals over `Set.Ioi 0`, with integrability
-proved separately.
+explicit finite generators, and two-sided bounds for the actual full
+East-plus-adjacent-exchanges model. The proofs connect actual transition
+rules, equilibrium laws, Poisson equations and variances to constructed
+flows satisfying the original generator equations. The integrals are
+Lean Lebesgue integrals over `Set.Ioi 0`, with integrability proved.
 
-**Verified:** all **16 modules and 183 theorem/lemma declarations** compiled
-and passed the exhaustive axiom audit in
-[GitHub Actions run 48830125343](https://github.com/WillyNilsson/open-math-agents/actions/runs/48830125343)
-at commit `6349163d5453a09a714df7876b2bf3222d2d56fd`. Only `propext`,
-`Classical.choice` and `Quot.sound` appear. The artifact was downloaded, its
-archive digest checked, and all 22 recorded source/configuration hashes
-matched. See the [current receipt](../verification/WEAK_SWAP_ACTIONS_RECEIPT.md)
-and [complete audit](../verification/round5_lean/lean-verification.json).
-Earlier 33-declaration receipts remain historical evidence.
+The current inventory contains **21 modules and 244 theorem/lemma
+declarations**, including intermediate and generic results. The
+[current verification receipt](../verification/FULL_EAST_ACTIONS_RECEIPT.md)
+records the final clean build, exhaustive axiom audit, tested source
+commit, downloaded artifact, and source hashes. The allowed axioms are
+`propext`, `Classical.choice` and `Quot.sound`. Earlier 183- and
+33-declaration receipts remain historical evidence for earlier snapshots.
 
 ## 1. Exact averaged count-chain correlation
 
@@ -90,9 +87,40 @@ The [configuration semigroup scope](CONFIGURATION_SEMIGROUP_SCOPE.md)
 details this assembly. This model contains the reservoir and exchanges;
 the full East model also contains facilitated interior flips.
 
-## 3. Why these are actual generator integrals
+## 3. Actual full-East count correlation bounds
 
-Both constructions use the proved change of coordinates
+For the actual n-site East model, the reservoir and exchanges above are
+supplemented by the facilitated interior heat-bath clocks. Their exact
+added Dirichlet form is nonnegative, so the full operator dominates the
+reservoir operator. The newly proved generic range inclusion supplies an
+actual full-model Poisson solution from the existing reservoir solution.
+The original-coordinate full-East flow and its correlation integrability
+are then proved from the actual generator.
+
+For `n>=1`, `0<c<1`, and `epsilon>0`, the final statement is
+
+\[
+\boxed{\frac{n}{1+(n-1)c}\le\tau_n(c,\epsilon)
+\le n+\frac{(n-1)(2n-1)}{6\epsilon}.}
+\]
+
+The declaration `FiniteSwap.configuration_east_iat_bounds` in
+[`FullEastFlow.lean`](FiniteSwap/FullEastFlow.lean) combines separate lower
+and upper theorems. Its only hypotheses are the physical parameter
+conditions. The definition `configurationEastIAT` is the actual full-flow
+correlation integral divided by the actual count variance. The upper
+bound uses proved energy domination and actual integral monotonicity.
+The lower bound uses the proved exact count energy
+`c(1-c)[1+(n-1)c]` and the one-dimensional Poisson variational trial.
+
+Again the code uses `n=N+1`, including the one-site case N=0, where both
+bounds equal one. This completes the model-to-integral link for the
+stated full-East bounds. The matching finite crossover is a separate
+written theorem. See [the complete scope map](FULL_EAST_IAT_SCOPE.md).
+
+## 4. Why these are actual generator integrals
+
+All three model constructions use the proved change of coordinates
 
 \[
 (Wf)(x)=\sqrt{\pi(x)}f(x),\qquad H=W(-L)W^{-1}.
@@ -130,7 +158,7 @@ operator evolution. A probability space of stochastic sample paths is
 not constructed; the completed theorems use the finite
 generator-semigroup formulation of equilibrium correlation.
 
-## 4. Formal module inventory
+## 5. Formal module inventory
 
 Counts refer to theorem and lemma declarations, including intermediate
 identities and generic infrastructure.
@@ -153,9 +181,14 @@ identities and generic infrastructure.
 | `ConfigurationReversible` | 15 | Actual product-law stationarity and self-adjointness |
 | `ConfigurationEnergy` | 6 | Strict weighted positivity and exact transition energy |
 | `ConfigurationSemigroup` | 19 | Actual configuration flow and exact integral |
-| **Total** | **183** | **16 modules** |
+| `ConfigurationLocalEnergy` | 11 | Arbitrary-coordinate constrained product-law bilinear form |
+| `FullEast` | 15 | Actual facilitated generator, stationarity, symmetry, nonnegativity and reservoir domination |
+| `FullEastCountEnergy` | 9 | Count preservation, coordinate differences and exact full count energy |
+| `OperatorComparison` | 14 | Kernel/range order, derived Poisson existence, variational and integral comparisons |
+| `FullEastFlow` | 12 | Actual full flow, integrability and two-sided count-IAT bounds |
+| **Total** | **244** | **21 modules** |
 
-## 5. Reproduction and remaining scope
+## 6. Reproduction and remaining scope
 
 Use **Lean 4.35.0** and mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679`; `lake-manifest.json` pins the
@@ -169,21 +202,27 @@ python3 audit_lean.py
 
 The audit enumerates declarations from every module, invokes Lean's axiom
 printer, checks the complete result against the three allowed standard
-axioms, and records the theorem list and source hashes. Both the local and clean
-GitHub builds and exhaustive audits passed all 183 declarations. The
-receipt above records the independently downloaded evidence.
+axioms, and records the theorem list and source hashes. The final clean GitHub build and exhaustive audit are recorded in the
+receipt above, together with independently downloaded evidence. Local
+compilation of individual modules was also used during repair; it does
+not replace the integrated clean-run record.
 
 The singular averaging limit, graph-wide transfer of the local comparison,
 full East gap/correlation crossover, size-uniform rapid-swap error,
-full-model density envelope, and infinite-volume or joint-parameter
-limits remain written arguments. The cluster-start weak-swap witness
-also remains written: its fixed-density thermodynamic liminf/limsup
-estimates do not assert existence of a thermodynamic limit. The generic
-comparison lemmas provide infrastructure for these tasks, without
-discharging their model-specific obligations.
+attainment of the full-model density envelope, and infinite-volume or
+joint-parameter limits remain written arguments. The full-model upper
+comparison with the reservoir is now formalized; the sharp density limit
+is separate. The cluster-start witness and its new finite-size crossover
+also remain written, as does the second-marker bulk extension to
+`epsilon>=c^3`. The generic comparison lemmas provide infrastructure
+for the remaining tasks, without discharging their model-specific obligations.
 
 The [formal bridge review](../reviews/INDEPENDENT_FORMAL_BRIDGE_REVIEW.md),
 [concrete model review](../reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md)
 and [weak-swap audit](../reviews/ROOT_WEAK_SWAP_AUDIT.md) document independent
 passes by other AI agents within the project. They are internal reviews;
 mathematical priority and external peer review remain separate questions.
+
+The added [full-East semantic review](../reviews/INDEPENDENT_FULL_EAST_REVIEW.md)
+and [finite-cluster review](../reviews/INDEPENDENT_FINITE_CLUSTER_REVIEW.md)
+separately check model fidelity and the written finite-size extension.
