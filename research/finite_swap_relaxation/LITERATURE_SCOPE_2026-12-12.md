@@ -1,4 +1,4 @@
-# Literature scope of the protected-marker hierarchy and all-rate profile
+# Literature scope of the protected-marker hierarchy and factorial all-rate profile
 
 12 December 2026. Targeted primary-source comparison by ChatGPT, directed
 by Willy Nilsson. This is a limited antecedent check, not an exhaustive
@@ -54,7 +54,7 @@ The every-interval comparison is needed for the matching logarithmic
 profile uniformly over finite sizes. A result only at interval length
 approximately 1/c would not supply that input.
 
-## What this continuation establishes within the project
+## What the preceding continuation established within the project
 
 The project uses the pruned markers as interval observables for a generator
 with additional **unconstrained nearest-neighbor exchanges of excitation
@@ -96,9 +96,46 @@ rates and all sizes satisfying the finite condition. Both log tau_N and
 log gamma_N^(-1), divided by log^2(1/c), track
 min{1/(2 log 2), log_+(1/epsilon)/log^2(1/c)} with error tending uniformly
 to zero. This includes zero exchange and rates below every fixed algebraic
-power. It establishes leading logarithmic order; multiplicative-sharp
-crossover bounds, subleading shifts and optimal size thresholds remain
-open.
+power. That snapshot established leading logarithmic order. The next
+section records the sharper result obtained in the current continuation.
+
+## The factorial refinement and its established intrinsic input
+
+The current [factorial proof](weak_swap/FACTORIAL_CROSSOVER.md) retains the
+ordered span sequence of each recruitment certificate. A disjoint-box
+comparison with an ordered simplex supplies the factorial denominator.
+With `m=floor(log_2(1/c))` and
+`Q(c)=c^m 2^(m(m-1)/2)/(m-1)!`, the resulting finite count witness gives
+`tau_N >= c^8/(Q(c)+epsilon)` under the same `Nc^4>=4` condition.
+
+The matching intrinsic input is now **CFM Theorem 2, equation (2.8)**,
+at a fixed length constant `d=3`, rather than the leading-order asymptotic
+alone. Its factorial estimate at lengths `L<=d/c` is established
+mathematics. The companion
+[finite-volume comparison](weak_swap/INTRINSIC_FACTORIAL_COMPARISON.md)
+proves `gamma_N(c,0)>=gamma_(2 ceil(1/c))(c,0)/64` for every finite `N`.
+It uses an oriented product-block martingale inequality and a partition
+by the leftmost excitation in a good preceding block. This step makes
+the finite-length published theorem applicable uniformly over volume.
+
+For `ell=log(1/c)`, both logarithmic relaxation quantities consequently
+equal
+
+\[
+\min\!\left\{\frac{\ell^2}{2\log 2}
+ +\frac{\ell}{\log 2}\log\ell,\ \log_+(1/\epsilon)\right\}
++O(\ell),
+\]
+
+uniformly over every exchange rate and finite size satisfying `Nc^4>=4`,
+as `c` tends to zero. The `ell log ell` correction on the intrinsic East
+side is therefore explicitly credited to the published factorial
+estimate. The present contribution within the project is its matching
+extension through the excitation-exchange crossover, with the finite
+witness and volume comparison stated and checked. A numerical value
+for the external polynomial exponent, the coefficient of the remaining
+linear-log term, a multiplicatively sharp crossover, and optimal size
+thresholds have not been obtained.
 
 The general pruning algorithm, Poisson variational inequality, renewal
 reward calculation, and reversible form comparison are established tools.
@@ -114,8 +151,18 @@ The [deterministic Lean development](lean/PROTECTED_MARKER_SCOPE.md)
 formalizes the actual integer-lattice recursion, causal radius, separation,
 global isolation, distinct-seed growth and localization to the occupied
 causal window. Its final seed theorem proves the logarithmic lower bound.
-The construction attaining that bound, probability estimates, renewal law,
-finite covariance and conditional-energy arguments remain written.
+The current [probability development](lean/PROTECTED_MARKER_PROBABILITY_SCOPE.md)
+connects that barrier to an actual finite Bernoulli cylinder probability,
+including an explicit bijection with the complete causal input window.
+The [density-derivative development](lean/BERNOULLI_DENSITY_DERIVATIVE_SCOPE.md)
+proves differentiation, count-covariance, and signed/absolute influence
+identities for the actual product expectation of a fixed observable.
+These are classical product-measure identities formalized for the
+project's definitions. The construction attaining the seed bound,
+sharper factorial probability estimate, renewal law, finite witness
+covariance and conditional-energy arguments remain written. Exact
+compilation and axiom-audit status is recorded in the corresponding
+scope notes and verification receipt.
 
 The separate [density-endpoint development](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md)
 proves the actual finite-model dilute limit and exact supremum over physical
@@ -123,8 +170,9 @@ densities at each fixed positive exchange rate. It uses the original
 normalized correlation integral and an explicit reservoir-trial error
 bound, without assuming density monotonicity. These formalizations extend
 the project's verified coverage; they do not establish mathematical
-priority for the underlying statements. The current integrated-CI status
-is tracked separately in the [verification receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md).
+priority for the underlying statements. The preceding round-nine
+integrated-CI status is retained in its
+[historical receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md).
 
 ## Related swap terminology
 

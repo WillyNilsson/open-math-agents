@@ -1,4 +1,4 @@
-# Lean proofs for finite-model correlations and protected markers
+# Lean proofs and candidates for finite correlations and marker probability
 
 Project direction: Willy Nilsson. Mathematical derivation, formalization,
 code and writing: ChatGPT, GPT-6 Astra Pro. 12 December 2026.
@@ -12,19 +12,45 @@ constructed flows satisfying the original generator equations. The
 integrals are Lean Lebesgue integrals over `Set.Ioi 0`, with integrability
 proved. Separate modules formalize the actual integer-lattice
 protected-marker recursion, global two-buffer isolation, and the
-arbitrary-cutoff logarithmic pivotal seed barrier.
+arbitrary-cutoff logarithmic pivotal seed barrier. Four new candidate
+modules add the actual finite Bernoulli pivotal-event probability and
+fixed-observable density derivative, covariance and influence identities.
 
-The current inventory contains **33 modules and 341 theorem/lemma
-declarations**, including intermediate and generic results. The
-[current verification receipt](../verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
-records the successful clean build and exhaustive project-wide axiom audit
-at tested source `bad94ee1db64953f85466b5e2ed9db117d634781`, together with
-independently downloaded evidence and exact source hashes. The
-allowed axioms are `propext`, `Classical.choice` and `Quot.sound`.
+The candidate inventory contains **37 modules and 385 theorem/lemma
+declarations**, including intermediate and generic results. **The final
+integrated compilation and exhaustive axiom audit are pending.** CI at
+`51ebb18` compiled `BernoulliCountTail` and `BernoulliDensityDerivative`.
+The probability repair at `830b76b9589905f19270410b7823bd60dd3ea72e`
+still needs a final verification receipt. Source inventory, individual
+module compilation and the integrated axiom audit are distinct checks.
+
+The [round-9 verification receipt](../verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
+records the successful clean build and exhaustive audit of the earlier
+**33 modules and 341 declarations**, at tested source
+`bad94ee1db64953f85466b5e2ed9db117d634781`, together with independently
+downloaded evidence and exact source hashes. Its evidence is retained
+for that snapshot. The allowed axioms are `propext`, `Classical.choice`
+and `Quot.sound`.
 The preceding 307-declaration
 [clean-build receipt](../verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md)
 and the earlier 273-, 244-, 183- and 33-declaration receipts remain
 historical evidence for their respective snapshots.
+
+The accompanying written theorem now gives, uniformly over `epsilon>=0`
+and finite `Nc^4>=4`,
+
+\[
+\log\tau_N,\ \log\gamma_N^{-1}
+=\min\!\left\{\frac{\ell^2}{2\log2}
+ +\frac{\ell}{\log2}\log\ell,\ \log_+(1/\epsilon)\right\}+O(\ell)
+\]
+
+as `c` tends to zero, with `ell=log(1/c)` and `log_+(1/0)=+infinity`.
+This full crossover theorem is **not fully formalized in Lean**. The
+new probability estimate is the fixed-cutoff binomial bound; the sharper
+factorial certificate count, renewal analysis, finite witness covariance,
+conditional energies, block comparison and published CFM input retain
+written proof status. See the [current review](../FACTORIAL_AND_PROBABILITY_REVIEW.md).
 
 ## 1. Exact averaged count-chain correlation
 
@@ -344,21 +370,109 @@ truncation to place every selected seed in the displayed finite window.
 It assumes neither monotonicity of pivotality under adding occupied
 sites nor a cover by inclusion-minimal pivotal patterns.
 
-This completes the deterministic arbitrary-cutoff lower barrier in Lean.
-Sharpness examples, the probabilistic union bound, renewal identities,
-covariance estimates, conditional outside-anchor energy bounds, and the
-application to physical spectral-gap/IAT crossover remain written
-arguments. In this auxiliary lattice theorem, zero is the location of a
-possible facilitated birth; it is not the fixed boundary site of the
-finite physical chain.
+This completes the deterministic arbitrary-cutoff lower barrier in the
+verified baseline. The new candidate modules below connect that barrier
+to the actual finite-product probability. Sharpness examples, the sharper
+factorial certificate count, renewal identities, finite-witness covariance,
+conditional outside-anchor energies and application to the full physical
+crossover remain written arguments. In this auxiliary lattice theorem,
+zero is the location of a possible facilitated birth; it is not the fixed
+boundary site of the finite physical chain.
 
 See [the protected-marker scope](PROTECTED_MARKER_SCOPE.md) and
 [the independent marker review](../reviews/INDEPENDENT_PROTECTED_MARKER_LEAN_REVIEW.md).
 
-## 6. Formal module inventory
+## 6. Actual Bernoulli pivotal-event probability: candidate bridge
+
+Let `R_s=s(s+1)/2`, `m_s=floor(log_2 s)+2`, and `s>=1`. The candidate
+conclusion for the actual event under the independent Bernoulli(`c`) law
+on `[-R_s,R_s]`, with `0<=c<=1`, is
+
+\[
+\boxed{\mathbb P_c(\eta_{-1}=1,\eta_0=0,
+ a_s(\eta)\ne a_s(\eta^{0\to1}))
+\le (1-c)\binom{2R_s-1}{m_s-1}c^{m_s}.}
+\]
+
+The probability is defined as the existing recursive product expectation
+of the actual event indicator; no probability estimate is assumed in its
+definition. `BernoulliCountTail` derives
+`E_c[1_(K>=k)]<=choose(N,k)c^k` from the independent-bit recursion and
+Pascal's identity, including `k>N` and both endpoint densities.
+
+`ProtectedMarkerProbability` reserves independent bits for the occupied
+facilitator and empty birth source. The deterministic seed theorem forces
+at least `m_s-1` occupied remaining coordinates. The source derives the
+exact factor `c(1-c)` before applying the occupied-count tail.
+
+`ProtectedMarkerWindowProbability` proves that its canonical coordinate
+map lists each site of `[-R_s,R_s]` other than `-1` and `0` exactly once.
+It also proves that arbitrary modifications outside the window preserve
+the pivotal event. Thus the intended result concerns the actual finite
+cylinder; it does not construct an infinite product measure or assume
+that the exterior must be empty in the original configuration.
+
+The final candidate declarations are
+`protectedMarker_window_birth_probability_le` and
+`protectedMarker_window_birth_probability_le_without_vacancy`.
+The latter drops the factor `1-c`. The count-tail source compiled in CI;
+verification of the repaired probability modules and their integrated
+axiom audit remains pending.
+
+This binomial estimate addresses the fixed-cutoff rare-event bridge. It
+does not certify the factorial certificate count used by the new all-rate
+theorem. See [the probability scope](PROTECTED_MARKER_PROBABILITY_SCOPE.md).
+
+## 7. Actual density differentiation and absolute influences
+
+[`BernoulliDensityDerivative.lean`](FiniteSwap/BernoulliDensityDerivative.lean)
+differentiates the actual recursive independent-bit expectation of a fixed
+observable `f : BinaryConfiguration N -> Real`. It derives
+
+\[
+c(1-c)\,\frac{d}{dc}\mathbb E_c[f]
+=\mathbb E_c[(K-Nc)f],\qquad
+\frac{d}{dc}\mathbb E_c[f]
+=\sum_i\mathbb E_c[f(\eta^{i\to1})-f(\eta^{i\to0})].
+\]
+
+The `HasDerivAt` and differentiability statements are proved from the
+expectation recursion; the covariance identity is a conclusion. The
+existing count-mean theorem identifies its right-hand side with the actual
+count covariance. Each signed coordinate difference is independent of
+the replaced bit, so averaging over the complete state space gives the
+correct influence expectation.
+
+For `0<=c<=1`, the additional inequalities are
+
+\[
+\left|\frac{d}{dc}\mathbb E_c[f]\right|
+\le\sum_i\mathbb E_c|\Delta_i f|,\qquad
+|\operatorname{Cov}_c(K,f)|
+\le c(1-c)\sum_i\mathbb E_c|\Delta_i f|.
+\]
+
+No monotonicity of the observable or a pivotal event is required. The
+multiplied covariance identity is algebraic at every real density, while
+the divided version requires `0<c<1`; probability and absolute-influence
+bounds use `0<=c<=1`. The volume, observable and any cutoff are held fixed
+during differentiation. For a marker witness, differentiate at fixed
+cutoff and only then choose `s=s(c)` in the resulting pointwise identity.
+The module does not differentiate the staircase cutoff itself.
+
+This 14-declaration source compiled in CI at `51ebb18`. Its inclusion in
+the final exhaustive current-source audit remains pending. It supplies
+a finite-product derivative bridge, not the renewal calculation or the
+finite witness covariance estimate. See
+[the density-derivative scope](BERNOULLI_DENSITY_DERIVATIVE_SCOPE.md) and
+[independent semantic review](../reviews/DENSITY_DERIVATIVE_SEMANTIC_REVIEW.md).
+
+## 8. Formal module inventory
 
 Counts refer to theorem and lemma declarations, including intermediate
-identities and generic infrastructure.
+identities and generic infrastructure. The first 33 modules retain their
+round-9 verification; the candidate total awaits one final integrated
+compile and exhaustive axiom-audit receipt.
 
 | Module | Count | Main contribution |
 |---|---:|---|
@@ -395,9 +509,14 @@ identities and generic infrastructure.
 | `FullEastDensityEnvelope` | 11 | Actual linear-density error, dilute IAT limit and exact physical-density supremum |
 | `ProtectedMarker` | 15 | Actual integer-lattice recursion, deletion, causality, separation and global two-buffer isolation |
 | `ProtectedMarkerSeeds` | 8 | Distinct-seed interval growth, causal truncation and arbitrary-cutoff pivotal seed barrier |
-| **Total** | **341** | **33 modules** |
+| **Verified round-9 subtotal** | **341** | **33 modules at the historical checked source** |
+| `BernoulliCountTail` | 5 | Actual occupied-count tail from independent-bit recursion; compiled in CI |
+| `ProtectedMarkerProbability` | 10 | Actual pivotal indicator, facilitator/source factorization and count-tail bound; repaired candidate pending |
+| `ProtectedMarkerWindowProbability` | 15 | Canonical window coordinates, exterior invariance and actual cylinder probability; candidate pending |
+| `BernoulliDensityDerivative` | 14 | Actual derivative, count covariance and absolute-influence identities; compiled in CI |
+| **Candidate total** | **385** | **37 modules; integrated verification pending** |
 
-## 7. Reproduction and remaining scope
+## 9. Reproduction and remaining scope
 
 Use **Lean 4.35.0** and mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679`; `lake-manifest.json` pins the
@@ -411,13 +530,26 @@ python3 audit_lean.py
 
 The audit enumerates declarations from every module, invokes Lean's axiom
 printer, checks the complete result against the three allowed standard
-axioms, and records the theorem list and source hashes. The current
-receipt records the passed integrated clean build and exhaustive audit.
-All 341 declarations use only the permitted standard axioms. The downloaded
-axiom log and all 39 source/configuration/generated-audit hashes were
-verified against the tested source. Successful individual local checks
-and a separate marker audit are retained as supporting evidence. The preceding
-307-declaration receipt remains evidence for its earlier source snapshot.
+axioms, and records the theorem list and source hashes. For the current
+385-declaration candidate, the final integrated build and exhaustive audit
+remain pending. CI compilation of two new modules is supporting evidence,
+not a completed audit of all four new modules.
+
+The round-9 receipt records its passed clean build and exhaustive audit.
+All 341 declarations at that tested source use only the permitted standard
+axioms. Its downloaded axiom log and 39 source/configuration/generated-audit
+hashes were verified against that historical source. Successful individual
+local checks and a separate marker audit remain supporting evidence. The
+preceding 307-declaration receipt likewise retains its original scope.
+
+The project runner now lists 19 reproducibility programs. The first 18
+passed CI; the nineteenth, the actual small-cutoff marker-probability
+checker, was independently reproduced locally. That checker covers
+526,370 complete assignments at cutoffs one through four and five rational
+densities, including both endpoints. These exact finite checks support the
+event interpretation but do not replace the general Lean compilation or
+the universal written proofs. The final receipt must record all checks
+against the same source snapshot.
 
 Formal coverage now includes the actual scalar fixed-size fast-swap
 limit and existential `C/epsilon` error, the fixed-size dilute limit and
@@ -429,13 +561,13 @@ not asserted.
 Full process averaging, graph-wide transfer of the local comparison,
 the full East gap/correlation crossover, an explicit size-uniform sharp
 rapid-swap error, and infinite-volume or joint-parameter scaling results
-remain separate written arguments. The protected-marker stochastic and
-analytic steps also remain written: these include the probability bound,
-renewal and covariance formulas, outside-anchor energy estimates, and
-their application to the actual finite or bulk physical witness. Exact
-Python certificates support those derivations. The newly formalized
-deterministic core and generic comparison lemmas supply infrastructure
-for those remaining model-specific formalization tasks.
+remain separate written arguments. The new candidate probability and
+derivative modules address specific finite-product bridges. The factorial
+certificate count, renewal analysis, finite marker-witness covariance,
+outside-anchor energies, block comparisons and their final application to
+the physical crossover still need formalization. Exact Python certificates
+support those written derivations. The deterministic core and generic
+comparison lemmas provide checked infrastructure for the remaining work.
 
 The [formal bridge review](../reviews/INDEPENDENT_FORMAL_BRIDGE_REVIEW.md),
 [concrete model review](../reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md)

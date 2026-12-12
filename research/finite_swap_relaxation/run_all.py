@@ -35,6 +35,7 @@ CHECKS = [
     ('weak_swap/verify_growing_cutoff.py', []),
     ('weak_swap/verify_factorial_crossover.py', []),
     ('weak_swap/verify_intrinsic_comparison.py', []),
+    ('weak_swap/verify_marker_probability.py', []),
 ]
 
 
@@ -108,7 +109,7 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Eighteen reproducibility programs for explicit stochastic-model '
+        'scope': ('Nineteen reproducibility programs for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
         'formal_proof_assistant': ('Separate Lean build and exhaustive axiom audit '
@@ -116,9 +117,9 @@ def main():
                                   'generator-flow correlation formulas, the actual '
                                   'full-East geometric count IAT bounds, rate monotonicity and convexity, '
                                   'fixed-size fast-swap limit and C/epsilon error, dilute limit and '
-                                  'exact density supremum, deterministic protected-marker seed barrier, and their supporting '
+                                  'exact density supremum, deterministic protected-marker seed barrier, actual pivotal cylinder probability, density derivative and covariance/influence identities, and their supporting '
                                   'bridges; see lean/README.md. The '
-                                  'full East-plus-swap crossover, stochastic marker estimates and uniform asymptotic '
+                                  'full East-plus-swap crossover, factorial counting, renewal/witness-energy estimates and uniform asymptotic '
                                   'theorems remain written proofs.'),
     }
     (output / 'verification_summary.json').write_text(
@@ -126,7 +127,7 @@ def main():
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All eighteen checks passed. See verification/verification_summary.json.')
+    print('All nineteen checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

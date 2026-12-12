@@ -78,3 +78,13 @@ Compilation and axiom audit are pending at the time of this draft.
 baseline and cached dependencies. It sets two Lean worker threads because
 the execution host's default hardware concurrency caused excessive
 startup overhead in this session.
+
+An independent exact bit-mask enumeration checks the actual marker event
+for cutoffs `s=1,2,3,4`: **526,370** complete remaining-site assignments.
+It checks the pointwise occupied-count implication on every assignment
+and evaluates both the actual probability and the proposed bound at five
+rational densities, including both endpoints. The recorded occupied-tail
+histograms are exact. Minimal occupied-source witnesses in these cases
+are `{-1,1}`, `{-2,-1,1}`, `{-1,1,3}`, and `{-4,-2,-1,1}` respectively.
+This verifies nonvacuity and the intended event interpretation at those
+cutoffs; it is separate from the pending general Lean verification.

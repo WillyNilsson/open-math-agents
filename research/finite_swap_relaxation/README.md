@@ -1,25 +1,41 @@
-# Finite-swap East model: a uniform all-rate profile and formal endpoints
+# Finite-swap East model: factorial crossover and probability bridges
 
 **12 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
 literature review, formalization, code and writing: ChatGPT, GPT-6 Astra Pro.**
 
-The continuation proves a finite bound at **every exchange rate, including
-zero**, under `0<c<=1/4` and **`Nc^4>=4`**. Put
-`ell=log(1/c)`, `a_E=1/(2 log 2)` and `E(c)=exp(-a_E ell^2)`. Then
+The continuation determines the next logarithmic term of relaxation at
+**every exchange rate, including zero**, uniformly over finite sizes with
+**`Nc^4>=4`**. Put `ell=log(1/c)`, `m=floor(log_2(1/c))` and
 
 \[
-\boxed{\tau_N(c,\epsilon)\ge\frac{c^8}{E(c)+\epsilon},\qquad
-\gamma_N(c,\epsilon)\le c^{-8}[E(c)+\epsilon],\quad\epsilon\ge0.}
+Q(c)=\frac{c^m2^{m(m-1)/2}}{(m-1)!},\qquad
+F(\ell)=\frac{\ell^2}{2\log2}+\frac{\ell}{\log2}\log\ell.
 \]
 
-Combining this with the established intrinsic East gap and the block
-comparison determines a uniform logarithmic profile. Both `log tau_N` and
-`log gamma_N^(-1)` differ from
-`min(a_E ell^2,log_+(1/epsilon))` by `o(ell^2)`, uniformly over every rate
-and every finite size satisfying `Nc^4>=4`. Here `log_+` is the nonnegative
-part of the logarithm and is infinite at zero exchange. The explicit error
-bound appears below. This fixes the leading logarithmic crossover; a
-uniform multiplicative crossover formula remains open.
+For every `0<c<=1/4`, `Nc^4>=4` and `epsilon>=0`, the actual finite
+witness gives
+
+\[
+\boxed{\tau_N(c,\epsilon)\ge
+\frac{c^8}{(13/256)Q(c)+(125/2048)\epsilon}
+\ge\frac{c^8}{Q(c)+\epsilon},\qquad
+\gamma_N(c,\epsilon)\le c^{-8}[Q(c)+\epsilon].}
+\]
+
+An explicit comparison with finite East relaxation at length `2ceil(1/c)`
+and the published CFM factorial estimate provide the matching intrinsic
+bound. As `c` tends to zero, both `log tau_N` and `log gamma_N^(-1)` equal
+
+\[
+\boxed{H_F(c,\epsilon)+O(\ell),\qquad
+H_F(c,\epsilon)=\min\{F(\ell),\log_+(1/\epsilon)\}.}
+\]
+
+One error constant works for every `epsilon>=0` and every finite admissible
+`N`; `log_+(1/0)=+infinity`. The explicit inequality below preserves the
+published theorem's sufficiently-small-density quantifier. This resolves
+the `ell log ell` correction. A multiplicative asymptotic and the coefficient
+of the remaining `O(ell)` term remain open.
 
 A separate finite hierarchy gives matching bounds of order
 `min(c,epsilon*c^2)` for the gap and `max(1/c,1/(epsilon*c^2))` for the
@@ -29,38 +45,53 @@ finite `epsilon>=c^4`, `Nc>=20` theorem retains its smaller threshold.
 These stochastic crossover results are written proofs with exact checks
 and independent internal reviews.
 
-The Lean development now also proves the actual protected-marker recursion,
-isolation lemma and logarithmic lower bound on pivotal excitation counts.
-For the actual finite stochastic model it proves the dilute-density limit
-and exact supremum over densities, in addition to the earlier fast-swap
-limit and its fixed-size `C/epsilon` error. The renewal, covariance and
-conditional-energy arguments for the stochastic crossover remain written.
+The verified Lean baseline includes the actual marker recursion, isolation
+and pivotal seed barrier, together with the actual-model dilute and fast-swap
+limits and exact density supremum. Four new candidate modules connect the
+barrier to the actual Bernoulli event probability and derive density
+derivative, count covariance and absolute-influence identities. Their
+integrated compilation and axiom-audit status remains pending below. The
+full stochastic crossover is still only partly formalized: factorial
+counting, renewal, finite-witness covariance, conditional energies and the
+block comparisons retain written proof status.
 
 | Current result | Conditions | Verification scope |
 |---|---|---|
-| Uniform all-rate logarithmic profile | `0<c<=1/4`, `Nc^4>=4`, every `epsilon>=0` | Written finite proof, exact checks, established intrinsic East theorem |
+| Uniform all-rate profile through the `ell log ell` term | Sufficiently small `c>0`, `Nc^4>=4`, every `epsilon>=0` | Written proof with uniform `O(ell)` error, exact checks, CFM Theorem 2 |
+| Factorial finite-witness lower bound | `0<c<=1/4`, `Nc^4>=4`, every `epsilon>=0` | Written finite proof with the retained constants above |
 | Finite matching crossover at every fixed algebraic lower scale | Cutoff `s`, `Nc>=27(s+1)^3+s(s+1)/2`, `0<c<=1/4`, `epsilon>=c^(floor(log_2 s)+2)` | Written finite hierarchy, exact checks, independent internal review |
 | Finite matching crossover through `epsilon>=c^4` | `0<c<=1/4`, `Nc>=20` | Computer-assisted written proof, exact checks, independent internal review |
 | Actual marker recursion, isolation and pivotal seed lower bound | Every integer-lattice configuration and cutoff `s>=1` | Lean deterministic development |
+| Actual Bernoulli pivotal-event probability and density derivative bridges | Fixed cutoff and observable; probability bounds on `0<=c<=1` | New candidate Lean sources; integrated verification pending |
 | Dilute-density limit and exact density supremum of the actual count IAT | Every fixed physical size and positive exchange rate | Lean, actual normalized improper integral |
 | Exact full-East fast-swap count-IAT limit and `C/epsilon` error | Every physical size, fixed `0<c<1` | Lean, actual generator to normalized improper integral |
 | Geometric lower and reservoir upper count-IAT bounds; rate monotonicity and convexity | Every physical size, `0<c<1`, positive rates | Lean, actual configuration model |
 
 Research review continues in [PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
-The formal inventory contains **341 public theorem/lemma declarations in
-33 modules**, including intermediate and generic results. The clean build,
-exhaustive axiom audit and all sixteen reproducibility programs passed; the
-[current verification receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
-tracks its status and source evidence. Earlier receipts retain their
-historical snapshots. Sixteen reproducibility programs cover the exact
-calculations and separate numerical diagnostics.
+The candidate formal inventory contains **385 public theorem/lemma
+declarations in 37 modules**, including intermediate and generic results.
+**Integrated round-10 verification is pending.** `BernoulliCountTail` and
+`BernoulliDensityDerivative` compiled in CI at source `51ebb18`; the
+probability repair was published at
+`830b76b9589905f19270410b7823bd60dd3ea72e` and still needs its final receipt.
+The runner now lists **19 reproducibility programs**. Its first 18 passed
+CI, and the nineteenth, the exact small-cutoff probability checker, has
+been independently reproduced locally. A final receipt must bind the full
+run, exhaustive axiom audit and source identities to one checked snapshot.
 
-[Current results and review record](ALL_RATE_AND_FORMAL_ENDPOINTS_REVIEW.md),
+The [round-9 verification receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
+remains evidence for its successful 341-declaration, 33-module clean build,
+axiom audit and sixteen-program suite. Its historical evidence is retained
+without being relabelled as verification of the new source.
+
+[Current results and review record](FACTORIAL_AND_PROBABILITY_REVIEW.md),
 [precise formal coverage](lean/README.md),
-[all-rate proof](weak_swap/GROWING_CUTOFF_CROSSOVER.md),
+[factorial all-rate proof](weak_swap/FACTORIAL_CROSSOVER.md),
+[uniform intrinsic comparison](weak_swap/INTRINSIC_FACTORIAL_COMPARISON.md),
 [finite hierarchy](weak_swap/FINITE_ALL_ALGEBRAIC_CROSSOVER.md),
-[deterministic marker scope](lean/PROTECTED_MARKER_SCOPE.md), and
-[formal density endpoints](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md).
+[deterministic marker scope](lean/PROTECTED_MARKER_SCOPE.md),
+[probability scope](lean/PROTECTED_MARKER_PROBABILITY_SCOPE.md), and
+[density derivative scope](lean/BERNOULLI_DENSITY_DERIVATIVE_SCOPE.md).
 The [literature comparison](LITERATURE_SCOPE_2026-12-12.md) credits the
 established East gap-elimination, interval-growth and intrinsic-gap results.
 Mathematical priority and external acceptance remain unestablished. These
@@ -468,7 +499,71 @@ The earlier finite cutoffs retain their smaller thresholds and constants.
 [exact checker](weak_swap/verify_finite_all_algebraic.py), and
 [independent review](reviews/INDEPENDENT_FINITE_HIERARCHY_REVIEW.md).
 
-### Uniform logarithmic profile at every exchange rate
+### Factorial refinement and the next logarithmic term
+
+For `m=floor(log_2(1/c))` and `s=2^(m-2)`, the complete geometric
+certificate family satisfies
+
+\[
+\#\mathcal C_m\le
+\frac{4^{m-1}2^{m(m-1)/2}}{(m-1)!}.
+\]
+
+The proof counts entire span sequences. After dyadic normalization, their
+coordinates are ordered; disjoint translated lattice boxes fit inside an
+ordered simplex. The simplex volume supplies the factorial. The spans
+and left/right recruitment choices reconstruct each ordered certificate
+uniquely. The resulting union bound does not require the pivotal event
+to be monotone under adding excitations.
+
+With `Q(c)` and `F(ell)` defined above, the finite covariance and energy
+estimates give the retained-constant lower bound in the introduction.
+Elementary factorial estimates yield
+
+\[
+F(\ell)-6\ell\le\log Q(c)^{-1}\le F(\ell)+\frac32\ell.
+\]
+
+The matching intrinsic estimate is uniform over all volumes:
+
+\[
+\gamma_N(c,0)\ge\frac1{64}\gamma_{2\lceil1/c\rceil}(c,0)
+\ge\frac1{128}c^{a+3}Q(c)
+\]
+
+for sufficiently small `c`, where `a>=0` is a fixed exponent from
+[CFM Theorem 2, equation (2.8)](https://arxiv.org/html/1212.2399v2) at
+length constant `d=3`. The first inequality holds at every `0<c<1`
+and `N>=1`. Its reverse-martingale proof gives an oriented block East gap
+of at least `1/32`; conditioning on the leftmost excitation in the preceding
+block and counting each physical energy at most twice gives the factor 64.
+This uses an oriented one-block comparison, separate from the symmetric
+pair-resampling argument behind the earlier exchange bound.
+
+Set `K=max(a+3,2)`. For all sufficiently small `c>0`, every `Nc^4>=4`
+and every `epsilon>=0`, the common explicit envelope is
+
+\[
+\boxed{H_F-14\ell-\log2\le\log\tau_N
+\le\log\gamma_N^{-1}
+\le H_F+(K+3/2)\ell+\log9216.}
+\]
+
+The constant and density threshold are independent of rate and volume.
+For example, if
+`log(1/epsilon)=ell^2/(2log2)+b ell log ell+o(ell log ell)`, both
+logarithmic relaxation quantities have second coefficient
+`min(b,1/log2)`. The uniform envelope itself also covers zero exchange,
+arbitrarily large rates and rate families with no rescaled limit.
+It requires no thermodynamic-limit assumption.
+
+[Factorial proof](weak_swap/FACTORIAL_CROSSOVER.md),
+[intrinsic comparison](weak_swap/INTRINSIC_FACTORIAL_COMPARISON.md), and
+[current result and review record](FACTORIAL_AND_PROBABILITY_REVIEW.md).
+The sharper algebraic-regime bounds above remain useful because the
+`O(ell)` remainder can conceal a fixed power of density.
+
+### Earlier leading-logarithmic profile: retained round-9 result
 
 The cutoff can now grow with density while all losses remain controlled.
 Write `ell=log(1/c)`, `a_E=1/(2 log 2)` and `E(c)=exp(-a_E ell^2)`.
@@ -535,10 +630,11 @@ covariance threshold, so this is a joint finite estimate. Bulk liminf and
 limsup statements follow at fixed density and rate without assuming the
 limits exist.
 
-The result determines the leading logarithmic crossover over all rates.
-Multiplicative-sharp bounds, subleading crossover shifts and optimal size
-thresholds remain open. The stochastic estimates and the intrinsic-gap
-input retain their written and literature-based scope.
+This earlier result determines the leading logarithmic crossover over all
+rates. The factorial refinement above now resolves the `ell log ell`
+subleading shift with `O(ell)` error. Multiplicative-sharp bounds, the
+remaining linear-logarithmic coefficient and optimal size thresholds
+remain open. Both versions retain their written and literature-based scope.
 
 [Growing-cutoff proof](weak_swap/GROWING_CUTOFF_CROSSOVER.md),
 [exact checker](weak_swap/verify_growing_cutoff.py), and
@@ -648,10 +744,15 @@ written derivations of the density envelope and explicit corrector estimate.
 
 The toolchain is Lean 4.35.0, with mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679` and all transitive revisions pinned.
-There are 341 public theorem/lemma declarations across 33 modules. The
-integrated clean build and exhaustive axiom audit passed at tested source
-`bad94ee1db64953f85466b5e2ed9db117d634781`. The current receipt records the
-downloaded evidence and exact-source verification.
+The candidate inventory is 385 public theorem/lemma declarations across
+37 modules. Final integrated compilation, axiom auditing and exact-source
+verification of this round are pending. CI at `51ebb18` compiled the new
+count-tail and density-derivative modules; the probability repair at
+`830b76b9589905f19270410b7823bd60dd3ea72e` is awaiting its final receipt.
+The verified round-9 baseline has 341 declarations across 33 modules and
+passed its clean build and exhaustive audit at
+`bad94ee1db64953f85466b5e2ed9db117d634781`. That historical receipt and
+its downloaded evidence remain unchanged.
 
 For the explicit count rates
 
@@ -735,8 +836,45 @@ truncation to the complete causal window. The final theorem gives
 `Nat.log2 s+2` as a lower bound for the number of actual original occupied
 sites in that window whenever an enabled birth is pivotal. It does not
 assume an abstract growth estimate in place of the marker dynamics. The
-sharpness examples, Bernoulli probability estimates, renewal law and
-stochastic crossover remain written parts of the argument.
+sharpness examples, renewal law and stochastic crossover retain written
+proof status. The new Bernoulli probability bridge is described next;
+its general candidate sources still await integrated verification.
+
+`BernoulliCountTail`, `ProtectedMarkerProbability` and
+`ProtectedMarkerWindowProbability` add 30 candidate declarations. They
+derive a count-tail bound from the recursive product expectation, reserve
+independent coordinates for the facilitator and empty source, enumerate
+the remaining causal-window sites exactly once, and identify the actual
+pivotal event under arbitrary changes outside that window. Their target
+conclusion, for `R_s=s(s+1)/2`, `m_s=floor(log_2 s)+2`, `s>=1` and
+`0<=c<=1`, is
+
+\[
+\mathbb P_c(\eta_{-1}=1,\eta_0=0,
+ a_s(\eta)\ne a_s(\eta^{0\to1}))
+\le(1-c)\binom{2R_s-1}{m_s-1}c^{m_s}.
+\]
+
+This is the expectation of the actual event indicator under the finite
+Bernoulli cylinder law. It is the fixed-cutoff binomial bound; the sharper
+factorial certificate count used above remains a separate written argument.
+
+`BernoulliDensityDerivative` adds 14 declarations deriving, for every fixed
+finite observable `f`,
+
+\[
+c(1-c)\frac{d}{dc}\mathbb E_c[f]
+=\mathbb E_c[(K-Nc)f],\qquad
+\frac{d}{dc}\mathbb E_c[f]
+=\sum_i\mathbb E_c[f(\eta^{i\to1})-f(\eta^{i\to0})].
+\]
+
+Absolute derivative and covariance bounds use absolute influences and
+require no monotonicity. The multiplied identity is algebraic at every
+real density; probability bounds require `0<=c<=1`, and division requires
+`0<c<1`. The observable, volume and cutoff remain fixed during
+differentiation. These identities do not by themselves prove the finite
+marker-witness covariance estimate.
 
 The formal configuration files use `N+1` for the physical number of sites.
 All formal IAT results use equilibrium generator-semigroup correlations;
@@ -767,13 +905,16 @@ weighted-row and killed-walk algebra are retained.
 | Actual protected-marker recursion and isolation | 15 | Integer-lattice recursion, causal radius, separation and global isolation |
 | Actual pivotal seed lower bound | 8 | Distinct-seed growth, causal truncation and the logarithmic occupied-window bound |
 | Actual dilute limit and density supremum | 11 | Explicit linear-density error, endpoint limit and least-upper-bound theorem |
+| Actual Bernoulli count-tail and pivotal cylinder probability | 30 | Candidate probability bridge with canonical window geometry; integrated verification pending |
+| Actual product-law density derivative and absolute influences | 14 | Fixed-observable identities; compiled in CI, exhaustive current audit pending |
 
-The stochastic crossover, renewal and conditional-energy estimates,
-finite witness covariance, empty-set basis identification, thermodynamic
-passages and uniform corrector estimates remain written proofs. The
-deterministic marker barrier and the density-endpoint argument are now
-formalized, alongside the exact reservoir formula and its actual-model
-upper comparison.
+The stochastic crossover, factorial certificate count, renewal and
+conditional-energy estimates, finite witness covariance, block comparisons,
+thermodynamic passages and uniform corrector estimates remain written
+proofs. The deterministic marker barrier and density-endpoint argument
+already have checked formal proofs. The new actual-probability and
+density-derivative sources reduce specific remaining bridges; they do not
+complete a Lean proof of the full crossover theorem.
 
 The audit enumerates all public theorem and lemma declarations and rejects
 unfinished proofs or nonstandard axioms. The permitted standard axioms are
@@ -783,8 +924,10 @@ unfinished proofs or nonstandard axioms. The permitted standard axioms are
 [count-flow scope](lean/FINITE_COUNT_FLOW_SCOPE.md), and
 [reservoir-flow scope](lean/CONFIGURATION_SEMIGROUP_SCOPE.md), and
 [full-East IAT scope](lean/FULL_EAST_IAT_SCOPE.md),
-[marker scope](lean/PROTECTED_MARKER_SCOPE.md), and
-[density-endpoint scope](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md).
+[marker scope](lean/PROTECTED_MARKER_SCOPE.md),
+[density-endpoint scope](lean/FULL_EAST_DENSITY_ENVELOPE_SCOPE.md),
+[probability scope](lean/PROTECTED_MARKER_PROBABILITY_SCOPE.md), and
+[density-derivative scope](lean/BERNOULLI_DENSITY_DERIVATIVE_SCOPE.md).
 
 ## 5. Reproduce the computational checks
 
@@ -795,9 +938,13 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-The runner executes sixteen check programs and retains stdout, stderr, return
+The runner lists nineteen check programs and retains stdout, stderr, return
 codes, source and result hashes, elapsed times and dependency versions under
-`verification/`. The retained earlier programs cover the fast-limit Poisson
+`verification/`. The first eighteen passed CI; the nineteenth, the
+small-cutoff pivotal-probability checker, has been independently reproduced
+locally. Verification of one final source snapshot is pending. The
+round-9 sixteen-program run remains separately recorded. The retained
+earlier programs cover the fast-limit Poisson
 formula, graph comparison, empty-interval witness, uniform corrector, and
 full-generator floating diagnostics. The joint and cluster-start checkers use only SymPy
 and the standard library.
@@ -880,6 +1027,25 @@ sixty-three dyadic density choices. The dyadic logarithmic identity,
 finite threshold conversion and universal rounding constants are checked
 exactly. No numerical fit is used to infer the asymptotic exponent.
 
+The factorial checker adds 178,711 complete span boxes, 13,427 oriented
+certificate reconstructions, exact complete-tree counts through 21 selected
+seeds, 2,082 local pivotal windows and 315 rational dyadic parameter cases.
+The intrinsic checker adds 24 exact rational Poincare matrix checks,
+including three-state block coordinates, 156 factorial-index/ratio checks
+and 784 prefix/overlap configurations. Separate work streams reviewed both
+written arguments and reproduced each other's result files byte for byte.
+
+The marker probability checker enumerates all 526,370 remaining-coordinate
+assignments for cutoffs one through four, verifies the deterministic seed
+implication and evaluates the actual probability at five rational densities,
+including zero and one. Its output has been independently reproduced byte
+for byte. This finite enumeration supports the intended event interpretation;
+the arbitrary-cutoff Lean statement has its own pending compilation gate.
+
+[Factorial checker](weak_swap/verify_factorial_crossover.py),
+[intrinsic checker](weak_swap/verify_intrinsic_comparison.py), and
+[actual marker-probability checker](weak_swap/verify_marker_probability.py).
+
 Exact finite checks support the arbitrary-size written proofs. Floating
 spectrum and Poisson residual checks are separate diagnostics. Earlier
 full-generator diagnostics include 30 cases up to 18 sites, or 262144 states.
@@ -910,23 +1076,28 @@ The protected-marker rule has an established antecedent in Chleboun,
 Faggionato and Martinelli's [gap-elimination construction](https://arxiv.org/abs/1212.2399v2),
 Section 5.2.2, equations (5.12)-(5.13) and Remark 5.6. Their Lemma 5.11
 and equation (5.19) supply the interval-growth antecedent. The intrinsic
-East gap asymptotic and finite-interval comparison are established inputs
-recalled in their Proposition 1.4(i), rather than new results of this
-project. The
+East gap asymptotic is recalled in their Proposition 1.4(i). The sharper
+finite-size factorial estimate is their Theorem 2, equation (2.8), and is
+the published input to the new uniform-volume intrinsic comparison.
+Factorial entropy is established East-model mathematics. The
 [targeted literature note](LITERATURE_SCOPE_2026-12-12.md) distinguishes
 that known construction from the calculations documented in this project.
 
-The finite hierarchy now supplies an explicit threshold at every cutoff,
-and the controlled growing cutoff covers all rates at leading logarithmic
-order under Nc^4>=4. Remaining questions are multiplicative-sharp crossover
-bounds, subleading shifts, optimal finite thresholds and constants, and
-formalization of the stochastic block, renewal, covariance and energy
-arguments. The deterministic barrier and actual density supremum are no
-longer open formal obligations. Full process averaging and uniform joint
-error estimates retain their written scope. The relation to molecular
+The finite hierarchy supplies an explicit threshold at every cutoff. The
+factorial refinement covers all rates through the `ell log ell` correction
+with uniform `O(ell)` error under `Nc^4>=4`. Remaining questions include
+multiplicative-sharp crossover bounds, the linear-logarithmic coefficient,
+optimal finite thresholds and constants, and formalization of the
+factorial count, stochastic block, renewal, finite covariance and energy
+arguments. The deterministic barrier and actual density supremum already
+have checked formal proofs. The new probability and derivative bridges
+await their final integrated receipt. Full process averaging and uniform
+joint-error estimates retain written scope. The relation to molecular
 liquids requires additional physical assumptions and evidence.
 
-[Current completion and review record](ALL_RATE_AND_FORMAL_ENDPOINTS_REVIEW.md).
+[Current completion and review record](FACTORIAL_AND_PROBABILITY_REVIEW.md).
+The [round-9 all-rate and endpoint record](ALL_RATE_AND_FORMAL_ENDPOINTS_REVIEW.md)
+retains the preceding result and its verified source evidence.
 The [all-algebraic and fast-limit record](ALL_ALGEBRAIC_AND_FAST_LIMIT_REVIEW.md)
 documents the preceding stage.
 The [geometric and protected-hierarchy record](GEOMETRIC_AND_PROTECTED_HIERARCHY_REVIEW.md)

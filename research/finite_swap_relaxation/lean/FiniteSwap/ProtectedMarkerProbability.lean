@@ -123,7 +123,7 @@ theorem protectedMarker_birth_indicator_actual_event {N : ℕ}
               (Function.update (protectedMarkerProductConfiguration sites eta) 0 true)
         then 1 else 0 := by
   classical
-  cases hfac : eta 0 <;> cases hsource : eta (Fin.succ 0) <;>
+  cases hfac : eta 0 <;> cases hsource : eta 1 <;>
     simp [protectedMarkerBirthIndicator, protectedMarkerPivotalIndicator,
       protectedMarkerProductConfiguration, hfac, hsource]
 
