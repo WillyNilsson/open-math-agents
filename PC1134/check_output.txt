@@ -1,0 +1,14 @@
+L=3 W=8   spectral radius 0.707107  scattering tests passed
+L=4 W=6   spectral radius 0.840896  scattering tests passed
+L=5 W=8   spectral radius 0.910651  scattering tests passed
+L=6 W=10   spectral radius 0.948458  scattering tests passed
+L=4  empirical L * transmission 1.00846   mean surviving fraction 2.33e-10
+L=8  empirical L * transmission 0.98812   mean surviving fraction 7.48e-10
+L=12  empirical L * transmission 1.00469   mean surviving fraction 6.64e-10
+band formula 0.19672633   velocity quadrature 0.19672635
+Abel eta=0.10000   equilibrium quadrature 0.18413882
+Abel eta=0.02500   equilibrium quadrature 0.19338086
+Abel eta=0.00625   equilibrium quadrature 0.19587156
+Abel eta=0.00200   equilibrium quadrature 0.19645125
+L=4 W=4   direct finite-ray hot flux 0.0352969   infinite-ray scattering 0.0352966
+Local diagnostics only. No official verdict.
