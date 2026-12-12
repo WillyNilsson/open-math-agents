@@ -28,6 +28,7 @@ CHECKS = [
     ('weak_swap/verify_cutoff_two_bulk.py', []),
     ('weak_swap/explore_short_gap_pruning.py', []),
     ('weak_swap/verify_finite_cutoff_two.py', []),
+    ('weak_swap/verify_cutoff_four_bulk.py', []),
 ]
 
 
@@ -101,13 +102,13 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Eleven reproducibility programs for explicit stochastic-model '
+        'scope': ('Twelve reproducibility programs for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
         'formal_proof_assistant': ('Separate Lean build and exhaustive axiom audit '
                                   'verifies the finite averaged-count and reservoir '
                                   'generator-flow correlation formulas, the actual '
-                                  'full-East count IAT bounds, and their supporting '
+                                  'full-East geometric count IAT bounds, rate monotonicity and convexity, and their supporting '
                                   'bridges; see lean/README.md. The '
                                   'full East-plus-swap crossover, protected-anchor and asymptotic '
                                   'theorems remain written proofs.'),
@@ -117,7 +118,7 @@ def main():
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All eleven checks passed. See verification/verification_summary.json.')
+    print('All twelve checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

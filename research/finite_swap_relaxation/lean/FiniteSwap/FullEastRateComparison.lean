@@ -38,8 +38,8 @@ theorem configuration_east_energy_mono_rate (N : ℕ) (c e₁ e₂ : ℝ)
       (fun eta => f eta * -configurationEastGenerator N c e₂ f eta) := by
   rw [configuration_east_dirichlet, configuration_east_dirichlet,
     configuration_reservoir_dirichlet, configuration_reservoir_dirichlet]
-  apply add_le_add_right
   apply add_le_add_left
+  apply add_le_add_right
   apply mul_le_mul_of_nonneg_right (div_le_div_of_nonneg_right he (by norm_num))
   apply Finset.sum_nonneg
   intro i _
@@ -107,7 +107,10 @@ theorem configuration_east_iat_convex_rate (N : ℕ) (c e₁ e₂ a : ℝ)
   have hem : 0 < a * e₁ + (1 - a) * e₂ := by
     by_cases h : a = 1
     · simpa [h] using he₁
-    · have hp : 0 < 1 - a := by linarith
+    · have hp : 0 < 1 - a := by
+        by_contra hn
+        apply h
+        linarith
       exact add_pos_of_nonneg_of_pos (mul_nonneg ha he₁.le) (mul_pos hp he₂)
   obtain ⟨u₁, hu₁⟩ := configuration_east_weighted_poisson_exists N c e₁ hc hc1 he₁
   obtain ⟨u₂, hu₂⟩ := configuration_east_weighted_poisson_exists N c e₂ hc hc1 he₂

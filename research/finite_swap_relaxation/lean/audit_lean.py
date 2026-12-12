@@ -87,12 +87,12 @@ report = {
     'status': 'compiled_and_axiom_audited',
     'scope': ('Actual finite averaged-count and reservoir-plus-swap generator '
               'flows and normalized improper correlation integrals, plus actual '
-              'full-East count IAT bounds from proved energy domination, derived '
+              'full-East geometric count IAT bounds, rate monotonicity and convexity, derived '
               'through explicit equilibrium laws, Dirichlet forms, Poisson '
               'solutions and a finite-dimensional spectral integral theorem; '
               'also variational/comparison identities and the earlier local '
               'and weighted-row results. The singular averaging limit, full '
-              'East-plus-swap crossover, finite cluster witness, bulk passage and '
+              'East-plus-swap crossover, protected-marker witnesses, bulk passage and '
               'uniform corrector estimates remain written proofs.'),
     'audited_theorems': {n: sorted(a) for n, a in sorted(found.items())},
     'allowed_standard_axioms': sorted(allowed),
