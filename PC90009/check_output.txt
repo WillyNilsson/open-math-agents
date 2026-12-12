@@ -1,0 +1,7 @@
+q=0.2 s=0.25 t=0.01 exponent=0.206050308 radial_bound=0.188226406 max_relative_error=6.7e-16
+q=0.4 s=0.25 t=0.01 exponent=0.396440919 radial_bound=0.376672626 max_relative_error=5.6e-16
+q=0.5 s=0.25 t=0.01 exponent=0.517870158 radial_bound=0.481211825 max_relative_error=7.8e-16
+q=0.55 s=0.25 t=0.01 exponent=0.621600605 radial_bound=0.538451480 max_relative_error=6.7e-16
+q=0.6 s=0.25 t=0.01 exponent=0.744604042 radial_bound=0.600415285 max_relative_error=4.4e-16
+All five exact parameter checks and 55 finite core checks passed.
+Numerics are diagnostics. The proof uses the all-length triangular identity.
