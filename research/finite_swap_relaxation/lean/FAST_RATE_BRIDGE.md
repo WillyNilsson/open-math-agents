@@ -78,4 +78,4 @@ Both modules compiled with exit code 0 and no warnings using Lean 4.35.0 and the
 | `FiniteSwap/FastRateLimit.lean` | `e8fafb53f3dffdbf6ceab97b76a6d18121d3b47aa7cacd3f14f1564b964b7065` | 85.45 |
 | `FiniteSwap/CountHarmonicOrthogonality.lean` | `6f21c8ce9a9bee133163a823bbd21edca8279766a26016c9f465f9c01b895fc5` | 101.57 |
 
-The corresponding `.compile.json`, `.compile.log`, and `.olean` files are beside the source files. The two modules add thirteen proved theorem declarations. Their source contains no `sorry`, `admit`, or new axioms.
+The local compiler records and objects were retained in the scratch working directories used during development. The packaged integrated build and exhaustive axiom evidence are linked in the [current verification receipt](../verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md). The two modules add thirteen proved theorem declarations. Their source contains no `sorry`, `admit`, or new axioms.

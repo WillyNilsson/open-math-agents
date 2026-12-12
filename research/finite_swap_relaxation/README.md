@@ -61,8 +61,8 @@ molecular glass-transition landmark PC-911.
 ## Model and observables
 
 There are `N` binary variables, a permanently excited left boundary
-`eta_0=1`, and equilibrium density `0<c<1`. With `q=1-c`, an unexcited site
-is created at rate `c eta_(i-1)` and an excited site is removed at rate
+`eta_0=1`, and equilibrium density `0<c<1`. With `q=1-c`, an excitation
+is created at an unexcited site at rate `c eta_(i-1)` and an excited site is removed at rate
 `q eta_(i-1)`. Each adjacent unequal pair exchanges at rate `epsilon>0`.
 The additional exchanges leave the baseline flip clocks unchanged. The fixed
 boundary is not exchanged.
@@ -389,8 +389,8 @@ for every fixed `0<c<=1/4` and `epsilon>=c^alpha`,
 \le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
 \]
 
-At cutoff `s`, a pivotal enabled birth requires exactly
-`m_s=floor(log_2(s))+2` pre-existing excitations. A zero-buffer isolation
+At cutoff `s`, a pivotal enabled birth requires at least
+`m_s=floor(log_2(s))+2` pre-existing excitations, and this minimum is attained. A zero-buffer isolation
 lemma proves that a surviving discrepancy must recruit another excitation
 before its supporting interval can grow; each recruitment at most doubles
 the interval span. The renewal and conditional-energy estimates then give

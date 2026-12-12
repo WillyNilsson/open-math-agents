@@ -1,0 +1,42 @@
+{
+  "status": "all exact checks and separate floating diagnostics passed",
+  "exact_pair_graph_sizes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "exact_slice_models": 12,
+  "local_flow_models": 254,
+  "full_generator_comparisons": 10,
+  "expansion_coefficients": [
+    {
+      "N": 16,
+      "c": 0.3,
+      "coefficient_per_site": 0.41294935926132476,
+      "predicted_limit": 0.3888888888888889
+    },
+    {
+      "N": 64,
+      "c": 0.3,
+      "coefficient_per_site": 0.3917287443093074,
+      "predicted_limit": 0.3888888888888889
+    },
+    {
+      "N": 256,
+      "c": 0.3,
+      "coefficient_per_site": 0.3894424645013525,
+      "predicted_limit": 0.3888888888888889
+    },
+    {
+      "N": 1024,
+      "c": 0.3,
+      "coefficient_per_site": 0.389018380989914,
+      "predicted_limit": 0.3888888888888889
+    }
+  ],
+  "output": "/home/runner/work/open-math-agents/open-math-agents/research/finite_swap_relaxation/glass_corrector/uniform_corrector_results.json"
+}

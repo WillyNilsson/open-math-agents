@@ -32,7 +32,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0057476240000013945
+      "elapsed_seconds": 0.014338573999999937
     },
     {
       "N": 8,
@@ -59,7 +59,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0038882390000054556
+      "elapsed_seconds": 0.003498921000002042
     },
     {
       "N": 8,
@@ -86,7 +86,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.00278991199999723
+      "elapsed_seconds": 0.003038013000001172
     },
     {
       "N": 8,
@@ -113,7 +113,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0025348739999984105
+      "elapsed_seconds": 0.0030241020000048024
     },
     {
       "N": 8,
@@ -140,7 +140,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.00251817600000237
+      "elapsed_seconds": 0.003063570999998433
     },
     {
       "N": 8,
@@ -167,7 +167,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0025457529999997064
+      "elapsed_seconds": 0.003071673999997415
     },
     {
       "N": 8,
@@ -194,7 +194,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0024867979999996237
+      "elapsed_seconds": 0.003076931000002503
     },
     {
       "N": 8,
@@ -221,7 +221,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.002575866000000815
+      "elapsed_seconds": 0.0031034009999970635
     },
     {
       "N": 8,
@@ -248,7 +248,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.002642532999999503
+      "elapsed_seconds": 0.003132743999998411
     },
     {
       "N": 8,
@@ -275,7 +275,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.002539350999995804
+      "elapsed_seconds": 0.003063780999994492
     },
     {
       "N": 8,
@@ -302,7 +302,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.002534769000000381
+      "elapsed_seconds": 0.003068418000005124
     },
     {
       "N": 8,
@@ -329,7 +329,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0025779879999987543
+      "elapsed_seconds": 0.0031027799999989725
     },
     {
       "N": 8,
@@ -356,7 +356,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0026064579999953708
+      "elapsed_seconds": 0.0031135360000007495
     },
     {
       "N": 8,
@@ -383,7 +383,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.002577633999997886
+      "elapsed_seconds": 0.003054667999997207
     },
     {
       "N": 8,
@@ -410,7 +410,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0025375290000013706
+      "elapsed_seconds": 0.003033285999997304
     },
     {
       "N": 8,
@@ -437,7 +437,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.002573458000000528
+      "elapsed_seconds": 0.0030496299999995813
     },
     {
       "N": 8,
@@ -464,7 +464,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.002616908000000251
+      "elapsed_seconds": 0.0030573219999965318
     },
     {
       "N": 8,
@@ -491,7 +491,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0025235519999995404
+      "elapsed_seconds": 0.0030725750000044627
     },
     {
       "N": 8,
@@ -518,7 +518,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0025397799999993254
+      "elapsed_seconds": 0.0030524639999995884
     },
     {
       "N": 8,
@@ -545,7 +545,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0025311360000017658
+      "elapsed_seconds": 0.0030544170000013082
     },
     {
       "N": 4,
@@ -572,7 +572,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0005285800000009999
+      "elapsed_seconds": 0.000635146999997005
     },
     {
       "N": 4,
@@ -599,7 +599,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.00051143900000028
+      "elapsed_seconds": 0.0005880179999948609
     },
     {
       "N": 4,
@@ -626,7 +626,7 @@
       "CG_iterations": 0,
       "matvec_calls": 1,
       "method": "dense symmetric LAPACK",
-      "elapsed_seconds": 0.0004762180000028593
+      "elapsed_seconds": 0.0005717930000059823
     },
     {
       "N": 12,
@@ -653,7 +653,7 @@
       "CG_iterations": 70,
       "matvec_calls": 200,
       "method": "sparse eigsh and diagonally preconditioned CG",
-      "elapsed_seconds": 0.02170256999999509
+      "elapsed_seconds": 0.023999849999995604
     },
     {
       "N": 12,
@@ -680,7 +680,7 @@
       "CG_iterations": 69,
       "matvec_calls": 199,
       "method": "sparse eigsh and diagonally preconditioned CG",
-      "elapsed_seconds": 0.022075011999994842
+      "elapsed_seconds": 0.024389091000003305
     },
     {
       "N": 12,
@@ -707,7 +707,7 @@
       "CG_iterations": 66,
       "matvec_calls": 196,
       "method": "sparse eigsh and diagonally preconditioned CG",
-      "elapsed_seconds": 0.021544574000003536
+      "elapsed_seconds": 0.023640272999998047
     },
     {
       "N": 14,
@@ -734,7 +734,7 @@
       "CG_iterations": 81,
       "matvec_calls": 259,
       "method": "sparse eigsh and diagonally preconditioned CG",
-      "elapsed_seconds": 0.1700762030000007
+      "elapsed_seconds": 0.11818075699999753
     },
     {
       "N": 16,
@@ -761,7 +761,7 @@
       "CG_iterations": 93,
       "matvec_calls": 303,
       "method": "sparse eigsh and diagonally preconditioned CG",
-      "elapsed_seconds": 0.8828292419999997
+      "elapsed_seconds": 0.677545606999999
     },
     {
       "N": 18,
@@ -788,7 +788,7 @@
       "CG_iterations": 105,
       "matvec_calls": 347,
       "method": "sparse eigsh and diagonally preconditioned CG",
-      "elapsed_seconds": 5.570975878999995
+      "elapsed_seconds": 4.861425796999995
     },
     {
       "N": 16,
@@ -815,7 +815,7 @@
       "CG_iterations": 94,
       "matvec_calls": 288,
       "method": "sparse eigsh and diagonally preconditioned CG",
-      "elapsed_seconds": 0.8156196989999955
+      "elapsed_seconds": 0.5968576759999991
     }
   ]
 }

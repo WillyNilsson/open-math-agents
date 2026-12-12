@@ -22,7 +22,7 @@ and
 
 The quantifier order matters: size and density are fixed before the constant is obtained. The same constant then works for every positive exchange rate. A separate, previously proved comparison theorem establishes that the actual IAT is nonincreasing in this rate. Together, the results give nonincreasing convergence from above to the displayed limit.
 
-The exact theorem statements and proof chain are described below. The verification section distinguishes completed local checks from final integrated CI evidence, which is supplied separately by the project root agent.
+The exact theorem statements and proof chain are described below. The verification section records the completed local checks and the independently downloaded final integrated CI evidence.
 
 ## Actual model and observable
 
@@ -218,6 +218,6 @@ All five new modules have compiled locally with exit code 0 under Lean 4.35.0 an
 
 The independent review records all proof-only compiler repairs and confirms that no theorem statement, assumption, definition, or conclusion changed. The two bridge modules compiled without warnings. `FullEastFastLimit.lean` has two nonfatal lint warnings concerning an unnecessary `<;>` tactic combinator; its compiler exit code is zero. No warning-free integrated-project claim is made.
 
-At finalization of this scope note, individual local compilation is complete and the integrated project CI is pending. Commit identifiers and final integrated build/CI evidence are supplied by the root agent in the verification record. **This note does not claim that a clean integrated build has already completed.**
+The clean integrated build and exhaustive axiom audit subsequently passed at source commit `1eff63954362d7b782f5e4f25bc6ebe3024fd2c2`, in [GitHub Actions run 48987509572](https://github.com/WillyNilsson/open-math-agents/actions/runs/48987509572). The complete inventory is thirty modules and 307 theorem/lemma declarations. The root independently downloaded and checked the evidence against the exact tested Git sources, including all 36 recorded source/configuration/generated-audit hashes. Only the standard axioms `propext`, `Classical.choice` and `Quot.sound` appear. The [current verification receipt](../verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md) records the source identity, artifact metadata and complete scope. The clean build retains nonfatal style/deprecation warnings; compilation and the audit pass.
 
 The source contains no new assumed convergence principle or corrector-existence axiom. Semantic review and individual local compiler results are documented separately from final integrated verification.

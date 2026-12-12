@@ -82,15 +82,16 @@ support the arbitrary-size written energy and covariance argument.
 
 ## 2. Arbitrary-cutoff result
 
-At cutoff s, an enabled pivotal birth requires exactly
+At cutoff s, an enabled pivotal birth requires at least
 
 \[
 m_s=\lfloor\log_2s\rfloor+2
 \]
 
-pre-existing excitations. A symmetric zero-buffer lemma proves that an
-interval of span ell loses its interior discrepancy by pruning stage ell
-when both outside buffers are empty. If a discrepancy survives, the
+pre-existing excitations, and this minimum is attained. A symmetric
+zero-buffer lemma proves that an interval of span ell, with a common
+occupied left endpoint, loses its interior discrepancy by pruning stage
+ell when both outside buffers are empty. If a discrepancy survives, the
 supporting interval must recruit a further excitation within its current
 span. Each recruitment can at most double the span. Zero-extending the
 complete causal window first keeps every recruited seed inside the window
@@ -222,3 +223,9 @@ Git objects before packaging.
 The completed statements are contributions about this specified kinetic
 model. The molecular glass-transition landmark PC-911, external acceptance,
 and mathematical priority are not established by this package.
+
+The final summary consistency review also checked the published scope and
+constants against the frozen proofs. It clarified that m_s is the attained
+minimum seed count (larger pivotal patterns also exist), retained the
+isolation lemma's common occupied left endpoint, and corrected the birth
+rate wording. These are exposition repairs only.
