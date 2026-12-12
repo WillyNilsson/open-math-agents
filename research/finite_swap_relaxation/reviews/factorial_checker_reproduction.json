@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "reviewer": "ChatGPT intrinsic-comparison work stream",
+  "static_script_review": "Local deterministic computation; only output is the sibling JSON result. No network, subprocess, system-command, or external-service calls in the checked script.",
+  "script_sha256": "29da47ad62f0863f1b44bc87e6bde0163edea87d761dfd9755555bde162c1668",
+  "original_result_sha256": "50ec0c741e663e20741038bf377d415f3e1d094a11cac702545158328796d5e1",
+  "reproduced_result_sha256": "50ec0c741e663e20741038bf377d415f3e1d094a11cac702545158328796d5e1",
+  "byte_identical": true,
+  "exit_code": 0,
+  "stdout": {
+    "status": "PASS",
+    "complete_span_boxes": 178711,
+    "oriented_certificates_reconstructed": 13427,
+    "exact_geometric_tree_depths": 21,
+    "complete_local_windows": 2082,
+    "rational_dyadic_parameter_cases": 315,
+    "output": "/workspace/scratch/b7886e546d9a/round10/factorial_crossover/factorial_crossover_results.json"
+  },
+  "stderr": ""
+}

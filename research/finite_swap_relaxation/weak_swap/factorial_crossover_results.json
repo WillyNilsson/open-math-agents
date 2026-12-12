@@ -1,0 +1,2547 @@
+{
+  "status": "PASS",
+  "scope": "Exact supporting checks for a written universal theorem. The universal simplex-volume, probabilistic, variational, and logarithmic proofs are in the accompanying notes; no full Lean certification or numerical fit is claimed.",
+  "complete_short_span_box_checks": [
+    {
+      "recruitments": 1,
+      "span_sequences": 1,
+      "distinct_translated_boxes": 1,
+      "simplex_span_cap": "4",
+      "tighter_simplex_span_cap": "3"
+    },
+    {
+      "recruitments": 2,
+      "span_sequences": 2,
+      "distinct_translated_boxes": 2,
+      "simplex_span_cap": "16",
+      "tighter_simplex_span_cap": "49/4"
+    },
+    {
+      "recruitments": 3,
+      "span_sequences": 7,
+      "distinct_translated_boxes": 7,
+      "simplex_span_cap": "256/3",
+      "tighter_simplex_span_cap": "1125/16"
+    },
+    {
+      "recruitments": 4,
+      "span_sequences": 41,
+      "distinct_translated_boxes": 41,
+      "simplex_span_cap": "2048/3",
+      "tighter_simplex_span_cap": "923521/1536"
+    },
+    {
+      "recruitments": 5,
+      "span_sequences": 397,
+      "distinct_translated_boxes": 397,
+      "simplex_span_cap": "131072/15",
+      "tighter_simplex_span_cap": "330812181/40960"
+    },
+    {
+      "recruitments": 6,
+      "span_sequences": 6377,
+      "distinct_translated_boxes": 6377,
+      "simplex_span_cap": "8388608/45",
+      "tighter_simplex_span_cap": "4195872914689/23592960"
+    },
+    {
+      "recruitments": 7,
+      "span_sequences": 171886,
+      "distinct_translated_boxes": 171886,
+      "simplex_span_cap": "2147483648/315",
+      "tighter_simplex_span_cap": "1558004649046875/234881024"
+    }
+  ],
+  "complete_short_orientation_injections": [
+    {
+      "recruitments": 0,
+      "span_sequences": 1,
+      "distinct_oriented_certificates": 1
+    },
+    {
+      "recruitments": 1,
+      "span_sequences": 1,
+      "distinct_oriented_certificates": 2
+    },
+    {
+      "recruitments": 2,
+      "span_sequences": 2,
+      "distinct_oriented_certificates": 8
+    },
+    {
+      "recruitments": 3,
+      "span_sequences": 7,
+      "distinct_oriented_certificates": 56
+    },
+    {
+      "recruitments": 4,
+      "span_sequences": 41,
+      "distinct_oriented_certificates": 656
+    },
+    {
+      "recruitments": 5,
+      "span_sequences": 397,
+      "distinct_oriented_certificates": 12704
+    }
+  ],
+  "independent_exact_geometric_tree_counts": [
+    {
+      "selected_seeds": 1,
+      "recruitments": 0,
+      "geometric_paths": 1,
+      "maximum_span": 1,
+      "old_certificate_cap": 1,
+      "factorial_certificate_cap": "1",
+      "tighter_factorial_cap": "1",
+      "old_cap_divided_by_factorial_cap": "1"
+    },
+    {
+      "selected_seeds": 2,
+      "recruitments": 1,
+      "geometric_paths": 2,
+      "maximum_span": 2,
+      "old_certificate_cap": 2,
+      "factorial_certificate_cap": "8",
+      "tighter_factorial_cap": "6",
+      "old_cap_divided_by_factorial_cap": "1/4"
+    },
+    {
+      "selected_seeds": 3,
+      "recruitments": 2,
+      "geometric_paths": 8,
+      "maximum_span": 4,
+      "old_certificate_cap": 8,
+      "factorial_certificate_cap": "64",
+      "tighter_factorial_cap": "49",
+      "old_cap_divided_by_factorial_cap": "1/8"
+    },
+    {
+      "selected_seeds": 4,
+      "recruitments": 3,
+      "geometric_paths": 56,
+      "maximum_span": 8,
+      "old_certificate_cap": 64,
+      "factorial_certificate_cap": "2048/3",
+      "tighter_factorial_cap": "1125/2",
+      "old_cap_divided_by_factorial_cap": "3/32"
+    },
+    {
+      "selected_seeds": 5,
+      "recruitments": 4,
+      "geometric_paths": 656,
+      "maximum_span": 16,
+      "old_certificate_cap": 1024,
+      "factorial_certificate_cap": "32768/3",
+      "tighter_factorial_cap": "923521/96",
+      "old_cap_divided_by_factorial_cap": "3/32"
+    },
+    {
+      "selected_seeds": 6,
+      "recruitments": 5,
+      "geometric_paths": 12704,
+      "maximum_span": 32,
+      "old_certificate_cap": 32768,
+      "factorial_certificate_cap": "4194304/15",
+      "tighter_factorial_cap": "330812181/1280",
+      "old_cap_divided_by_factorial_cap": "15/128"
+    },
+    {
+      "selected_seeds": 7,
+      "recruitments": 6,
+      "geometric_paths": 408128,
+      "maximum_span": 64,
+      "old_certificate_cap": 2097152,
+      "factorial_certificate_cap": "536870912/45",
+      "tighter_factorial_cap": "4195872914689/368640",
+      "old_cap_divided_by_factorial_cap": "45/256"
+    },
+    {
+      "selected_seeds": 8,
+      "recruitments": 7,
+      "geometric_paths": 22001408,
+      "maximum_span": 128,
+      "old_certificate_cap": 268435456,
+      "factorial_certificate_cap": "274877906944/315",
+      "tighter_factorial_cap": "1558004649046875/1835008",
+      "old_cap_divided_by_factorial_cap": "315/1024"
+    },
+    {
+      "selected_seeds": 9,
+      "recruitments": 8,
+      "geometric_paths": 2020516352,
+      "maximum_span": 256,
+      "old_certificate_cap": 68719476736,
+      "factorial_certificate_cap": "35184372088832/315",
+      "tighter_factorial_cap": "664154563458727148983/6039797760",
+      "old_cap_divided_by_factorial_cap": "315/512"
+    },
+    {
+      "selected_seeds": 10,
+      "recruitments": 9,
+      "geometric_paths": 321198585344,
+      "maximum_span": 512,
+      "old_certificate_cap": 35184372088832,
+      "factorial_certificate_cap": "72057594037927936/2835",
+      "tighter_factorial_cap": "15149408783993987556940623/601295421440",
+      "old_cap_divided_by_factorial_cap": "2835/2048"
+    },
+    {
+      "selected_seeds": 11,
+      "recruitments": 10,
+      "geometric_paths": 89738381686784,
+      "maximum_span": 1024,
+      "old_certificate_cap": 36028797018963968,
+      "factorial_certificate_cap": "147573952589676412928/14175",
+      "tighter_factorial_cap": "1291749870339606615892191271170049/124684618589798400",
+      "old_cap_divided_by_factorial_cap": "14175/4096"
+    },
+    {
+      "selected_seeds": 12,
+      "recruitments": 11,
+      "geometric_paths": 44663011278903296,
+      "maximum_span": 2048,
+      "old_certificate_cap": 73786976294838206464,
+      "factorial_certificate_cap": "1208925819614629174706176/155925",
+      "tighter_factorial_cap": "383062730034255145435994090150390625/49539595901075456",
+      "old_cap_divided_by_factorial_cap": "155925/16384"
+    },
+    {
+      "selected_seeds": 13,
+      "recruitments": 12,
+      "geometric_paths": 40060053605411151872,
+      "maximum_span": 4096,
+      "old_certificate_cap": 302231454903657293676544,
+      "factorial_certificate_cap": "4951760157141521099596496896/467775",
+      "tighter_factorial_cap": "91210137659991383724686273556908492294857850881/8628925709079485507174400",
+      "old_cap_divided_by_factorial_cap": "467775/16384"
+    },
+    {
+      "selected_seeds": 14,
+      "recruitments": 13,
+      "geometric_paths": 65386497296778105700352,
+      "maximum_span": 8192,
+      "old_certificate_cap": 2475880078570760549798248448,
+      "factorial_certificate_cap": "162259276829213363391578010288128/6081075",
+      "tighter_factorial_cap": "25206255419016764131386616326323731484338011515955141/945417769870502971781939200",
+      "old_cap_divided_by_factorial_cap": "6081075/65536"
+    },
+    {
+      "selected_seeds": 15,
+      "recruitments": 14,
+      "geometric_paths": 195792027863732775921041408,
+      "maximum_span": 16384,
+      "old_certificate_cap": 40564819207303340847894502572032,
+      "factorial_certificate_cap": "5316911983139663491615228241121378304/42567525",
+      "tighter_factorial_cap": "33567380844222751229008577949814280175162871691230132721703121/268857365157047994827935422873600",
+      "old_cap_divided_by_factorial_cap": "42567525/131072"
+    },
+    {
+      "selected_seeds": 16,
+      "recruitments": 15,
+      "geometric_paths": 1082865864406294089296771219456,
+      "maximum_span": 32768,
+      "old_certificate_cap": 1329227995784915872903807060280344576,
+      "factorial_certificate_cap": "696898287454081973172991196020261297061888/638512875",
+      "tighter_factorial_cap": "19384830823264919057504221834340604022716620370012291604606201171875/17764855511598406832574798720139264",
+      "old_cap_divided_by_factorial_cap": "638512875/524288"
+    },
+    {
+      "selected_seeds": 17,
+      "recruitments": 16,
+      "geometric_paths": 11125308379981884587093915026128896,
+      "maximum_span": 65536,
+      "old_certificate_cap": 87112285931760246646623899502532662132736,
+      "factorial_certificate_cap": "11417981541647679048466287755595961091061972992/638512875",
+      "tighter_factorial_cap": "7587624076546380447593767884781979512738274729546264306618287972087303430335365121/424364594559557257820472222252450560606208000",
+      "old_cap_divided_by_factorial_cap": "638512875/131072"
+    },
+    {
+      "selected_seeds": 18,
+      "recruitments": 17,
+      "geometric_paths": 213369522646160899379178227572957773824,
+      "maximum_span": 131072,
+      "old_certificate_cap": 11417981541647679048466287755595961091061972992,
+      "factorial_certificate_cap": "5986310706507378352962293074805895248510699696029696/10854718875",
+      "tighter_factorial_cap": "3649445655171857851093332000983298278764921114032197985901538195012869920625987204064583/6617811471878411237435709365333028176396288000",
+      "old_cap_divided_by_factorial_cap": "10854718875/524288"
+    },
+    {
+      "selected_seeds": 19,
+      "recruitments": 18,
+      "geometric_paths": 7671444874853334610955698706712138099458048,
+      "maximum_span": 262144,
+      "old_certificate_cap": 2993155353253689176481146537402947624255349848014848,
+      "factorial_certificate_cap": "3138550867693340381917894711603833208051177722232017256448/97692469875",
+      "tighter_factorial_cap": "8958671391564657574637438006495284346909416341708851877841987477847758322443787739370154984730214268929/278862704447680485826490370379159947890060982069755904000",
+      "old_cap_divided_by_factorial_cap": "97692469875/1048576"
+    },
+    {
+      "selected_seeds": 20,
+      "recruitments": 19,
+      "geometric_paths": 518993499320122325111118525240664463989368946688,
+      "maximum_span": 524288,
+      "old_certificate_cap": 1569275433846670190958947355801916604025588861116008628224,
+      "factorial_certificate_cap": "6582018229284824168619876730229402019930943462534319453394436096/1856156927625",
+      "tighter_factorial_cap": "272971777068193765261390015116992532793631607797999671916705725442270081769288007976138032972812652587890625/76980588385912475218771547652149234579770310822362873856",
+      "old_cap_divided_by_factorial_cap": "1856156927625/4194304"
+    },
+    {
+      "selected_seeds": 21,
+      "recruitments": 20,
+      "geometric_paths": 66285620518973850054209075602980636633112300850511872,
+      "maximum_span": 1048576,
+      "old_certificate_cap": 1645504557321206042154969182557350504982735865633579863348609024,
+      "factorial_certificate_cap": "6901746346790563787434755862277025452451108972170386555162524223799296/9280784638125",
+      "tighter_factorial_cap": "55258355628225546192858261817767036860760892358657042334695515787869400603807545549891977172190785071003321152223158623754449/74306670099138374412934484093097021474862518554349831736409456640000",
+      "old_cap_divided_by_factorial_cap": "9280784638125/4194304"
+    }
+  ],
+  "complete_local_pivotal_window_checks": [
+    {
+      "cutoff": 1,
+      "complete_windows": 2,
+      "pivotal_windows": 1,
+      "selected_certificate_count": 1,
+      "minimum_seeds": 2,
+      "factorial_certificate_cap": "8",
+      "combined_old_and_factorial_cap": "2",
+      "exact_pivotal_probability": "-c**2*(c - 1)",
+      "excess_bernstein_min_on_c_0_to_1_over_4": "1"
+    },
+    {
+      "cutoff": 2,
+      "complete_windows": 32,
+      "pivotal_windows": 10,
+      "selected_certificate_count": 4,
+      "minimum_seeds": 3,
+      "factorial_certificate_cap": "64",
+      "combined_old_and_factorial_cap": "8",
+      "exact_pivotal_probability": "-c**3*(c - 1)*(c**2 - 2*c + 2)",
+      "excess_bernstein_min_on_c_0_to_1_over_4": "6"
+    },
+    {
+      "cutoff": 3,
+      "complete_windows": 2048,
+      "pivotal_windows": 544,
+      "selected_certificate_count": 5,
+      "minimum_seeds": 3,
+      "factorial_certificate_cap": "64",
+      "combined_old_and_factorial_cap": "8",
+      "exact_pivotal_probability": "-c**3*(c - 1)*(2*c**5 - 6*c**4 + 9*c**3 - 7*c**2 + 2*c + 1)",
+      "excess_bernstein_min_on_c_0_to_1_over_4": "1669/240"
+    }
+  ],
+  "exact_parameter_and_constant_checks": {
+    "birth_coefficient": "13/256",
+    "exchange_coefficient": "125/2048",
+    "finite_threshold_polynomial_at_s_1_plus_x": "190*x**3 + 977*x**2/2 + 651*x/2",
+    "universal_dyadic_logarithmic_identity": "PASS",
+    "rational_dyadic_parameter_cases": [
+      {
+        "m": 2,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/4",
+        "cutoff": 1,
+        "minimum_admissible_size": 1024
+      },
+      {
+        "m": 2,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/16",
+        "cutoff": 1,
+        "minimum_admissible_size": 3237
+      },
+      {
+        "m": 2,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/32",
+        "cutoff": 1,
+        "minimum_admissible_size": 6711
+      },
+      {
+        "m": 2,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/64",
+        "cutoff": 1,
+        "minimum_admissible_size": 10229
+      },
+      {
+        "m": 2,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/128",
+        "cutoff": 1,
+        "minimum_admissible_size": 12856
+      },
+      {
+        "m": 3,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/8",
+        "cutoff": 2,
+        "minimum_admissible_size": 16384
+      },
+      {
+        "m": 3,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/32",
+        "cutoff": 2,
+        "minimum_admissible_size": 51782
+      },
+      {
+        "m": 3,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/64",
+        "cutoff": 2,
+        "minimum_admissible_size": 107375
+      },
+      {
+        "m": 3,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/128",
+        "cutoff": 2,
+        "minimum_admissible_size": 163656
+      },
+      {
+        "m": 3,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/256",
+        "cutoff": 2,
+        "minimum_admissible_size": 205696
+      },
+      {
+        "m": 4,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/16",
+        "cutoff": 4,
+        "minimum_admissible_size": 262144
+      },
+      {
+        "m": 4,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/64",
+        "cutoff": 4,
+        "minimum_admissible_size": 828505
+      },
+      {
+        "m": 4,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/128",
+        "cutoff": 4,
+        "minimum_admissible_size": 1717987
+      },
+      {
+        "m": 4,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/256",
+        "cutoff": 4,
+        "minimum_admissible_size": 2618484
+      },
+      {
+        "m": 4,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/512",
+        "cutoff": 4,
+        "minimum_admissible_size": 3291124
+      },
+      {
+        "m": 5,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/32",
+        "cutoff": 8,
+        "minimum_admissible_size": 4194304
+      },
+      {
+        "m": 5,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/128",
+        "cutoff": 8,
+        "minimum_admissible_size": 13256072
+      },
+      {
+        "m": 5,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/256",
+        "cutoff": 8,
+        "minimum_admissible_size": 27487791
+      },
+      {
+        "m": 5,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/512",
+        "cutoff": 8,
+        "minimum_admissible_size": 41895734
+      },
+      {
+        "m": 5,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/1024",
+        "cutoff": 8,
+        "minimum_admissible_size": 52657973
+      },
+      {
+        "m": 6,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/64",
+        "cutoff": 16,
+        "minimum_admissible_size": 67108864
+      },
+      {
+        "m": 6,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/256",
+        "cutoff": 16,
+        "minimum_admissible_size": 212097151
+      },
+      {
+        "m": 6,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/512",
+        "cutoff": 16,
+        "minimum_admissible_size": 439804652
+      },
+      {
+        "m": 6,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/1024",
+        "cutoff": 16,
+        "minimum_admissible_size": 670331735
+      },
+      {
+        "m": 6,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/2048",
+        "cutoff": 16,
+        "minimum_admissible_size": 842527559
+      },
+      {
+        "m": 7,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/128",
+        "cutoff": 32,
+        "minimum_admissible_size": 1073741824
+      },
+      {
+        "m": 7,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/512",
+        "cutoff": 32,
+        "minimum_admissible_size": 3393554407
+      },
+      {
+        "m": 7,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/1024",
+        "cutoff": 32,
+        "minimum_admissible_size": 7036874418
+      },
+      {
+        "m": 7,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/2048",
+        "cutoff": 32,
+        "minimum_admissible_size": 10725307755
+      },
+      {
+        "m": 7,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/4096",
+        "cutoff": 32,
+        "minimum_admissible_size": 13480440930
+      },
+      {
+        "m": 8,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/256",
+        "cutoff": 64,
+        "minimum_admissible_size": 17179869184
+      },
+      {
+        "m": 8,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/1024",
+        "cutoff": 64,
+        "minimum_admissible_size": 54296870508
+      },
+      {
+        "m": 8,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/2048",
+        "cutoff": 64,
+        "minimum_admissible_size": 112589990685
+      },
+      {
+        "m": 8,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/4096",
+        "cutoff": 64,
+        "minimum_admissible_size": 171604924073
+      },
+      {
+        "m": 8,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/8192",
+        "cutoff": 64,
+        "minimum_admissible_size": 215687054867
+      },
+      {
+        "m": 9,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/512",
+        "cutoff": 128,
+        "minimum_admissible_size": 274877906944
+      },
+      {
+        "m": 9,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/2048",
+        "cutoff": 128,
+        "minimum_admissible_size": 868749928120
+      },
+      {
+        "m": 9,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/4096",
+        "cutoff": 128,
+        "minimum_admissible_size": 1801439850949
+      },
+      {
+        "m": 9,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/8192",
+        "cutoff": 128,
+        "minimum_admissible_size": 2745678785168
+      },
+      {
+        "m": 9,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/16384",
+        "cutoff": 128,
+        "minimum_admissible_size": 3450992877860
+      },
+      {
+        "m": 10,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/1024",
+        "cutoff": 256,
+        "minimum_admissible_size": 4398046511104
+      },
+      {
+        "m": 10,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/4096",
+        "cutoff": 256,
+        "minimum_admissible_size": 13899998849909
+      },
+      {
+        "m": 10,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/8192",
+        "cutoff": 256,
+        "minimum_admissible_size": 28823037615172
+      },
+      {
+        "m": 10,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/16384",
+        "cutoff": 256,
+        "minimum_admissible_size": 43930860562676
+      },
+      {
+        "m": 10,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/32768",
+        "cutoff": 256,
+        "minimum_admissible_size": 55215886045754
+      },
+      {
+        "m": 11,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/2048",
+        "cutoff": 512,
+        "minimum_admissible_size": 70368744177664
+      },
+      {
+        "m": 11,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/8192",
+        "cutoff": 512,
+        "minimum_admissible_size": 222399981598544
+      },
+      {
+        "m": 11,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/16384",
+        "cutoff": 512,
+        "minimum_admissible_size": 461168601842739
+      },
+      {
+        "m": 11,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/32768",
+        "cutoff": 512,
+        "minimum_admissible_size": 702893769002803
+      },
+      {
+        "m": 11,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/65536",
+        "cutoff": 512,
+        "minimum_admissible_size": 883454176732058
+      },
+      {
+        "m": 12,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/4096",
+        "cutoff": 1024,
+        "minimum_admissible_size": 1125899906842624
+      },
+      {
+        "m": 12,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/16384",
+        "cutoff": 1024,
+        "minimum_admissible_size": 3558399705576689
+      },
+      {
+        "m": 12,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/32768",
+        "cutoff": 1024,
+        "minimum_admissible_size": 7378697629483821
+      },
+      {
+        "m": 12,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/65536",
+        "cutoff": 1024,
+        "minimum_admissible_size": 11246300304044842
+      },
+      {
+        "m": 12,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/131072",
+        "cutoff": 1024,
+        "minimum_admissible_size": 14135266827712927
+      },
+      {
+        "m": 13,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/8192",
+        "cutoff": 2048,
+        "minimum_admissible_size": 18014398509481984
+      },
+      {
+        "m": 13,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/32768",
+        "cutoff": 2048,
+        "minimum_admissible_size": 56934395289227012
+      },
+      {
+        "m": 13,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/65536",
+        "cutoff": 2048,
+        "minimum_admissible_size": 118059162071741131
+      },
+      {
+        "m": 13,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/131072",
+        "cutoff": 2048,
+        "minimum_admissible_size": 179940804864717468
+      },
+      {
+        "m": 13,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/262144",
+        "cutoff": 2048,
+        "minimum_admissible_size": 226164269243406819
+      },
+      {
+        "m": 14,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/16384",
+        "cutoff": 4096,
+        "minimum_admissible_size": 288230376151711744
+      },
+      {
+        "m": 14,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/65536",
+        "cutoff": 4096,
+        "minimum_admissible_size": 910950324627632179
+      },
+      {
+        "m": 14,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/131072",
+        "cutoff": 4096,
+        "minimum_admissible_size": 1888946593147858086
+      },
+      {
+        "m": 14,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/262144",
+        "cutoff": 4096,
+        "minimum_admissible_size": 2879052877835479478
+      },
+      {
+        "m": 14,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/524288",
+        "cutoff": 4096,
+        "minimum_admissible_size": 3618628307894509090
+      },
+      {
+        "m": 15,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/32768",
+        "cutoff": 8192,
+        "minimum_admissible_size": 4611686018427387904
+      },
+      {
+        "m": 15,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/131072",
+        "cutoff": 8192,
+        "minimum_admissible_size": 14575205194042114858
+      },
+      {
+        "m": 15,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/262144",
+        "cutoff": 8192,
+        "minimum_admissible_size": 30223145490365729368
+      },
+      {
+        "m": 15,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/524288",
+        "cutoff": 8192,
+        "minimum_admissible_size": 46064846045367671648
+      },
+      {
+        "m": 15,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/1048576",
+        "cutoff": 8192,
+        "minimum_admissible_size": 57898052926312145435
+      },
+      {
+        "m": 16,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/65536",
+        "cutoff": 16384,
+        "minimum_admissible_size": 73786976294838206464
+      },
+      {
+        "m": 16,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/262144",
+        "cutoff": 16384,
+        "minimum_admissible_size": 233203283104673837714
+      },
+      {
+        "m": 16,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/524288",
+        "cutoff": 16384,
+        "minimum_admissible_size": 483570327845851669883
+      },
+      {
+        "m": 16,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/1048576",
+        "cutoff": 16384,
+        "minimum_admissible_size": 737037536725882746354
+      },
+      {
+        "m": 16,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/2097152",
+        "cutoff": 16384,
+        "minimum_admissible_size": 926368846820994326951
+      },
+      {
+        "m": 17,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/131072",
+        "cutoff": 32768,
+        "minimum_admissible_size": 1180591620717411303424
+      },
+      {
+        "m": 17,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/524288",
+        "cutoff": 32768,
+        "minimum_admissible_size": 3731252529674781403415
+      },
+      {
+        "m": 17,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/1048576",
+        "cutoff": 32768,
+        "minimum_admissible_size": 7737125245533626718120
+      },
+      {
+        "m": 17,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/2097152",
+        "cutoff": 32768,
+        "minimum_admissible_size": 11792600587614123941655
+      },
+      {
+        "m": 17,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/4194304",
+        "cutoff": 32768,
+        "minimum_admissible_size": 14821901549135909231201
+      },
+      {
+        "m": 18,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/262144",
+        "cutoff": 65536,
+        "minimum_admissible_size": 18889465931478580854784
+      },
+      {
+        "m": 18,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/1048576",
+        "cutoff": 65536,
+        "minimum_admissible_size": 59700040474796502454626
+      },
+      {
+        "m": 18,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/2097152",
+        "cutoff": 65536,
+        "minimum_admissible_size": 123794003928538027489913
+      },
+      {
+        "m": 18,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/4194304",
+        "cutoff": 65536,
+        "minimum_admissible_size": 188681609401825983066473
+      },
+      {
+        "m": 18,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/8388608",
+        "cutoff": 65536,
+        "minimum_admissible_size": 237150424786174547699214
+      },
+      {
+        "m": 19,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/524288",
+        "cutoff": 131072,
+        "minimum_admissible_size": 302231454903657293676544
+      },
+      {
+        "m": 19,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/2097152",
+        "cutoff": 131072,
+        "minimum_admissible_size": 955200647596744039274016
+      },
+      {
+        "m": 19,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/4194304",
+        "cutoff": 131072,
+        "minimum_admissible_size": 1980704062856608439838599
+      },
+      {
+        "m": 19,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/8388608",
+        "cutoff": 131072,
+        "minimum_admissible_size": 3018905750429215729063556
+      },
+      {
+        "m": 19,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/16777216",
+        "cutoff": 131072,
+        "minimum_admissible_size": 3794406796578792763187412
+      },
+      {
+        "m": 20,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/1048576",
+        "cutoff": 262144,
+        "minimum_admissible_size": 4835703278458516698824704
+      },
+      {
+        "m": 20,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/4194304",
+        "cutoff": 262144,
+        "minimum_admissible_size": 15283210361547904628384250
+      },
+      {
+        "m": 20,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/8388608",
+        "cutoff": 262144,
+        "minimum_admissible_size": 31691265005705735037417581
+      },
+      {
+        "m": 20,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/16777216",
+        "cutoff": 262144,
+        "minimum_admissible_size": 48302492006867451665016888
+      },
+      {
+        "m": 20,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/33554432",
+        "cutoff": 262144,
+        "minimum_admissible_size": 60710508745260684210998586
+      },
+      {
+        "m": 21,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/2097152",
+        "cutoff": 524288,
+        "minimum_admissible_size": 77371252455336267181195264
+      },
+      {
+        "m": 21,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/8388608",
+        "cutoff": 524288,
+        "minimum_admissible_size": 244531365784766474054147995
+      },
+      {
+        "m": 21,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/16777216",
+        "cutoff": 524288,
+        "minimum_admissible_size": 507060240091291760598681283
+      },
+      {
+        "m": 21,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/33554432",
+        "cutoff": 524288,
+        "minimum_admissible_size": 772839872109879226640270206
+      },
+      {
+        "m": 21,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/67108864",
+        "cutoff": 524288,
+        "minimum_admissible_size": 971368139924170947375977361
+      },
+      {
+        "m": 22,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/4194304",
+        "cutoff": 1048576,
+        "minimum_admissible_size": 1237940039285380274899124224
+      },
+      {
+        "m": 22,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/16777216",
+        "cutoff": 1048576,
+        "minimum_admissible_size": 3912501852556263584866367918
+      },
+      {
+        "m": 22,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/33554432",
+        "cutoff": 1048576,
+        "minimum_admissible_size": 8112963841460668169578900515
+      },
+      {
+        "m": 22,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/67108864",
+        "cutoff": 1048576,
+        "minimum_admissible_size": 12365437953758067626244323296
+      },
+      {
+        "m": 22,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/134217728",
+        "cutoff": 1048576,
+        "minimum_admissible_size": 15541890238786735158015637772
+      },
+      {
+        "m": 23,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/8388608",
+        "cutoff": 2097152,
+        "minimum_admissible_size": 19807040628566084398385987584
+      },
+      {
+        "m": 23,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/33554432",
+        "cutoff": 2097152,
+        "minimum_admissible_size": 62600029640900217357861886686
+      },
+      {
+        "m": 23,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/67108864",
+        "cutoff": 2097152,
+        "minimum_admissible_size": 129807421463370690713262408231
+      },
+      {
+        "m": 23,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/134217728",
+        "cutoff": 2097152,
+        "minimum_admissible_size": 197847007260129082019909172734
+      },
+      {
+        "m": 23,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/268435456",
+        "cutoff": 2097152,
+        "minimum_admissible_size": 248670243820587762528250204343
+      },
+      {
+        "m": 24,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/16777216",
+        "cutoff": 4194304,
+        "minimum_admissible_size": 316912650057057350374175801344
+      },
+      {
+        "m": 24,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/67108864",
+        "cutoff": 4194304,
+        "minimum_admissible_size": 1001600474254403477725790186964
+      },
+      {
+        "m": 24,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/134217728",
+        "cutoff": 4194304,
+        "minimum_admissible_size": 2076918743413931051412198531689
+      },
+      {
+        "m": 24,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/268435456",
+        "cutoff": 4194304,
+        "minimum_admissible_size": 3165552116162065312318546763738
+      },
+      {
+        "m": 24,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/536870912",
+        "cutoff": 4194304,
+        "minimum_admissible_size": 3978723901129404200452003269479
+      },
+      {
+        "m": 25,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/33554432",
+        "cutoff": 8388608,
+        "minimum_admissible_size": 5070602400912917605986812821504
+      },
+      {
+        "m": 25,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/134217728",
+        "cutoff": 8388608,
+        "minimum_admissible_size": 16025607588070455643612642991421
+      },
+      {
+        "m": 25,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/268435456",
+        "cutoff": 8388608,
+        "minimum_admissible_size": 33230699894622896822595176507009
+      },
+      {
+        "m": 25,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/536870912",
+        "cutoff": 8388608,
+        "minimum_admissible_size": 50648833858593044997096748219797
+      },
+      {
+        "m": 25,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/1073741824",
+        "cutoff": 8388608,
+        "minimum_admissible_size": 63659582418070467207232052311651
+      },
+      {
+        "m": 26,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/67108864",
+        "cutoff": 16777216,
+        "minimum_admissible_size": 81129638414606681695789005144064
+      },
+      {
+        "m": 26,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/268435456",
+        "cutoff": 16777216,
+        "minimum_admissible_size": 256409721409127290297802287862721
+      },
+      {
+        "m": 26,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/536870912",
+        "cutoff": 16777216,
+        "minimum_admissible_size": 531691198313966349161522824112138
+      },
+      {
+        "m": 26,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/1073741824",
+        "cutoff": 16777216,
+        "minimum_admissible_size": 810381341737488719953547971516748
+      },
+      {
+        "m": 26,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/2147483648",
+        "cutoff": 16777216,
+        "minimum_admissible_size": 1018553318689127475315712836986412
+      },
+      {
+        "m": 27,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/134217728",
+        "cutoff": 33554432,
+        "minimum_admissible_size": 1298074214633706907132624082305024
+      },
+      {
+        "m": 27,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/536870912",
+        "cutoff": 33554432,
+        "minimum_admissible_size": 4102555542546036644764836605803533
+      },
+      {
+        "m": 27,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/1073741824",
+        "cutoff": 33554432,
+        "minimum_admissible_size": 8507059173023461586584365185794206
+      },
+      {
+        "m": 27,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/2147483648",
+        "cutoff": 33554432,
+        "minimum_admissible_size": 12966101467799819519256767544267956
+      },
+      {
+        "m": 27,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/4294967296",
+        "cutoff": 33554432,
+        "minimum_admissible_size": 16296853099026039605051405391782580
+      },
+      {
+        "m": 28,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/268435456",
+        "cutoff": 67108864,
+        "minimum_admissible_size": 20769187434139310514121985316880384
+      },
+      {
+        "m": 28,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/1073741824",
+        "cutoff": 67108864,
+        "minimum_admissible_size": 65640888680736586316237385692856523
+      },
+      {
+        "m": 28,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/2147483648",
+        "cutoff": 67108864,
+        "minimum_admissible_size": 136112946768375385385349842972707285
+      },
+      {
+        "m": 28,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/4294967296",
+        "cutoff": 67108864,
+        "minimum_admissible_size": 207457623484797112308108280708287281
+      },
+      {
+        "m": 28,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/8589934592",
+        "cutoff": 67108864,
+        "minimum_admissible_size": 260749649584416633680822486268521277
+      },
+      {
+        "m": 29,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/536870912",
+        "cutoff": 134217728,
+        "minimum_admissible_size": 332306998946228968225951765070086144
+      },
+      {
+        "m": 29,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/2147483648",
+        "cutoff": 134217728,
+        "minimum_admissible_size": 1050254218891785381059798171085704357
+      },
+      {
+        "m": 29,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/4294967296",
+        "cutoff": 134217728,
+        "minimum_admissible_size": 2177807148294006166165597487563316554
+      },
+      {
+        "m": 29,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/8589934592",
+        "cutoff": 134217728,
+        "minimum_admissible_size": 3319321975756753796929732491332596485
+      },
+      {
+        "m": 29,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/17179869184",
+        "cutoff": 134217728,
+        "minimum_admissible_size": 4171994393350666138893159780296340424
+      },
+      {
+        "m": 30,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/1073741824",
+        "cutoff": 268435456,
+        "minimum_admissible_size": 5316911983139663491615228241121378304
+      },
+      {
+        "m": 30,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/4294967296",
+        "cutoff": 268435456,
+        "minimum_admissible_size": 16804067502268566096956770737371269702
+      },
+      {
+        "m": 30,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/8589934592",
+        "cutoff": 268435456,
+        "minimum_admissible_size": 34844914372704098658649559801013064854
+      },
+      {
+        "m": 30,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/17179869184",
+        "cutoff": 268435456,
+        "minimum_admissible_size": 53109151612108060750875719861321543749
+      },
+      {
+        "m": 30,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/34359738368",
+        "cutoff": 268435456,
+        "minimum_admissible_size": 66751910293610658222290556484741446780
+      },
+      {
+        "m": 31,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/2147483648",
+        "cutoff": 536870912,
+        "minimum_admissible_size": 85070591730234615865843651857942052864
+      },
+      {
+        "m": 31,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/8589934592",
+        "cutoff": 536870912,
+        "minimum_admissible_size": 268865080036297057551308331797940315225
+      },
+      {
+        "m": 31,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/17179869184",
+        "cutoff": 536870912,
+        "minimum_admissible_size": 557518629963265578538392956816209037650
+      },
+      {
+        "m": 31,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/34359738368",
+        "cutoff": 536870912,
+        "minimum_admissible_size": 849746425793728972014011517781144699969
+      },
+      {
+        "m": 31,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/68719476736",
+        "cutoff": 536870912,
+        "minimum_admissible_size": 1068030564697770531556648903755863148477
+      },
+      {
+        "m": 32,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/4294967296",
+        "cutoff": 1073741824,
+        "minimum_admissible_size": 1361129467683753853853498429727072845824
+      },
+      {
+        "m": 32,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/17179869184",
+        "cutoff": 1073741824,
+        "minimum_admissible_size": 4301841280580752920820933308767045043592
+      },
+      {
+        "m": 32,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/34359738368",
+        "cutoff": 1073741824,
+        "minimum_admissible_size": 8920298079412249256614287309059344602393
+      },
+      {
+        "m": 32,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/68719476736",
+        "cutoff": 1073741824,
+        "minimum_admissible_size": 13595942812699663552224184284498315199501
+      },
+      {
+        "m": 32,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/137438953472",
+        "cutoff": 1073741824,
+        "minimum_admissible_size": 17088489035164328504906382460093810375628
+      },
+      {
+        "m": 33,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/8589934592",
+        "cutoff": 2147483648,
+        "minimum_admissible_size": 21778071482940061661655974875633165533184
+      },
+      {
+        "m": 33,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/34359738368",
+        "cutoff": 2147483648,
+        "minimum_admissible_size": 68829460489292046733134932940272720697471
+      },
+      {
+        "m": 33,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/68719476736",
+        "cutoff": 2147483648,
+        "minimum_admissible_size": 142724769270595988105828596944949513638275
+      },
+      {
+        "m": 33,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/137438953472",
+        "cutoff": 2147483648,
+        "minimum_admissible_size": 217535085003194616835586948551973043192006
+      },
+      {
+        "m": 33,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/274877906944",
+        "cutoff": 2147483648,
+        "minimum_admissible_size": 273415824562629256078502119361500966010033
+      },
+      {
+        "m": 34,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/17179869184",
+        "cutoff": 4294967296,
+        "minimum_admissible_size": 348449143727040986586495598010130648530944
+      },
+      {
+        "m": 34,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/68719476736",
+        "cutoff": 4294967296,
+        "minimum_admissible_size": 1101271367828672747730158927044363531159527
+      },
+      {
+        "m": 34,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/137438953472",
+        "cutoff": 4294967296,
+        "minimum_admissible_size": 2283596308329535809693257551119192218212395
+      },
+      {
+        "m": 34,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/274877906944",
+        "cutoff": 4294967296,
+        "minimum_admissible_size": 3480561360051113869369391176831568691072085
+      },
+      {
+        "m": 34,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/549755813888",
+        "cutoff": 4294967296,
+        "minimum_admissible_size": 4374653193002068097256033909784015456160525
+      },
+      {
+        "m": 35,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/34359738368",
+        "cutoff": 8589934592,
+        "minimum_admissible_size": 5575186299632655785383929568162090376495104
+      },
+      {
+        "m": 35,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/137438953472",
+        "cutoff": 8589934592,
+        "minimum_admissible_size": 17620341885258763963682542832709816498552428
+      },
+      {
+        "m": 35,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/274877906944",
+        "cutoff": 8589934592,
+        "minimum_admissible_size": 36537540933272572955092120817907075491398314
+      },
+      {
+        "m": 35,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/549755813888",
+        "cutoff": 8589934592,
+        "minimum_admissible_size": 55688981760817821909910258829305099057153351
+      },
+      {
+        "m": 35,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/1099511627776",
+        "cutoff": 8589934592,
+        "minimum_admissible_size": 69994451088033089556096542556544247298568387
+      },
+      {
+        "m": 36,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/68719476736",
+        "cutoff": 17179869184,
+        "minimum_admissible_size": 89202980794122492566142873090593446023921664
+      },
+      {
+        "m": 36,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/274877906944",
+        "cutoff": 17179869184,
+        "minimum_admissible_size": 281925470164140223418920685323357063976838840
+      },
+      {
+        "m": 36,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/549755813888",
+        "cutoff": 17179869184,
+        "minimum_admissible_size": 584600654932361167281473933086513207862373018
+      },
+      {
+        "m": 36,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/1099511627776",
+        "cutoff": 17179869184,
+        "minimum_admissible_size": 891023708173085150558564141268881584914453616
+      },
+      {
+        "m": 36,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/2199023255552",
+        "cutoff": 17179869184,
+        "minimum_admissible_size": 1119911217408529432897544680904707956777094177
+      },
+      {
+        "m": 37,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/137438953472",
+        "cutoff": 34359738368,
+        "minimum_admissible_size": 1427247692705959881058285969449495136382746624
+      },
+      {
+        "m": 37,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/549755813888",
+        "cutoff": 34359738368,
+        "minimum_admissible_size": 4510807522626243574702730965173713023629421429
+      },
+      {
+        "m": 37,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/1099511627776",
+        "cutoff": 34359738368,
+        "minimum_admissible_size": 9353610478917778676503582929384211325797968276
+      },
+      {
+        "m": 37,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/2199023255552",
+        "cutoff": 34359738368,
+        "minimum_admissible_size": 14256379330769362408937026260302105358631257850
+      },
+      {
+        "m": 37,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/4398046511104",
+        "cutoff": 34359738368,
+        "minimum_admissible_size": 17918579478536470926360714894475327308433506831
+      },
+      {
+        "m": 38,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/274877906944",
+        "cutoff": 68719476736,
+        "minimum_admissible_size": 22835963083295358096932575511191922182123945984
+      },
+      {
+        "m": 38,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/1099511627776",
+        "cutoff": 68719476736,
+        "minimum_admissible_size": 72172920362019897195243695442779408378070742864
+      },
+      {
+        "m": 38,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/2199023255552",
+        "cutoff": 68719476736,
+        "minimum_admissible_size": 149657767662684458824057326870147381212767492401
+      },
+      {
+        "m": 38,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/4398046511104",
+        "cutoff": 68719476736,
+        "minimum_admissible_size": 228102069292309798542992420164833685738100125592
+      },
+      {
+        "m": 38,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/8796093022208",
+        "cutoff": 68719476736,
+        "minimum_admissible_size": 286697271656583534821771438311605236934936109292
+      },
+      {
+        "m": 39,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/549755813888",
+        "cutoff": 137438953472,
+        "minimum_admissible_size": 365375409332725729550921208179070754913983135744
+      },
+      {
+        "m": 39,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/2199023255552",
+        "cutoff": 137438953472,
+        "minimum_admissible_size": 1154766725792318355123899127084470534049131885809
+      },
+      {
+        "m": 39,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/4398046511104",
+        "cutoff": 137438953472,
+        "minimum_admissible_size": 2394524282602951341184917229922358099404279878412
+      },
+      {
+        "m": 39,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/8796093022208",
+        "cutoff": 137438953472,
+        "minimum_admissible_size": 3649633108676956776687878722637338971809602009468
+      },
+      {
+        "m": 39,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/17592186044416",
+        "cutoff": 137438953472,
+        "minimum_admissible_size": 4587156346505336557148343012985683790958977748661
+      },
+      {
+        "m": 40,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/1099511627776",
+        "cutoff": 274877906944,
+        "minimum_admissible_size": 5846006549323611672814739330865132078623730171904
+      },
+      {
+        "m": 40,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/4398046511104",
+        "cutoff": 274877906944,
+        "minimum_admissible_size": 18476267612677093681982386033351528544786110172932
+      },
+      {
+        "m": 40,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/8796093022208",
+        "cutoff": 274877906944,
+        "minimum_admissible_size": 38312388521647221458958675678757729590468478054591
+      },
+      {
+        "m": 40,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/17592186044416",
+        "cutoff": 274877906944,
+        "minimum_admissible_size": 58394129738831308427006059562197423548953632151487
+      },
+      {
+        "m": 40,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/35184372088832",
+        "cutoff": 274877906944,
+        "minimum_admissible_size": 73394501544085384914373488207770940655343643978574
+      },
+      {
+        "m": 41,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/2199023255552",
+        "cutoff": 549755813888,
+        "minimum_admissible_size": 93536104789177786765035829293842113257979682750464
+      },
+      {
+        "m": 41,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/8796093022208",
+        "cutoff": 549755813888,
+        "minimum_admissible_size": 295620281802833498911718176533624456716577762766899
+      },
+      {
+        "m": 41,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/17592186044416",
+        "cutoff": 549755813888,
+        "minimum_admissible_size": 612998216346355543343338810860123673447495648873441
+      },
+      {
+        "m": 41,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/35184372088832",
+        "cutoff": 549755813888,
+        "minimum_admissible_size": 934306075821300934832096952995158776783258114423779
+      },
+      {
+        "m": 41,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/70368744177664",
+        "cutoff": 549755813888,
+        "minimum_admissible_size": 1174312024705366158629975811324335050485498303657171
+      },
+      {
+        "m": 42,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/4398046511104",
+        "cutoff": 1099511627776,
+        "minimum_admissible_size": 1496577676626844588240573268701473812127674924007424
+      },
+      {
+        "m": 42,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/17592186044416",
+        "cutoff": 1099511627776,
+        "minimum_admissible_size": 4729924508845335982587490824537991307465244204270378
+      },
+      {
+        "m": 42,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/35184372088832",
+        "cutoff": 1099511627776,
+        "minimum_admissible_size": 9807971461541688693493420973761978775159930381975054
+      },
+      {
+        "m": 42,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/70368744177664",
+        "cutoff": 1099511627776,
+        "minimum_admissible_size": 14948897213140814957313551247922540428532129830780452
+      },
+      {
+        "m": 42,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/140737488355328",
+        "cutoff": 1099511627776,
+        "minimum_admissible_size": 18788992395285858538079612981189360807767972858514729
+      },
+      {
+        "m": 43,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/8796093022208",
+        "cutoff": 2199023255552,
+        "minimum_admissible_size": 23945242826029513411849172299223580994042798784118784
+      },
+      {
+        "m": 43,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/35184372088832",
+        "cutoff": 2199023255552,
+        "minimum_admissible_size": 75678792141525375721399853192607860919443907268326034
+      },
+      {
+        "m": 43,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/70368744177664",
+        "cutoff": 2199023255552,
+        "minimum_admissible_size": 156927543384667019095894735580191660402558886111600863
+      },
+      {
+        "m": 43,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/140737488355328",
+        "cutoff": 2199023255552,
+        "minimum_admissible_size": 239182355410253039317016819966760646856514077292487217
+      },
+      {
+        "m": 43,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/281474976710656",
+        "cutoff": 2199023255552,
+        "minimum_admissible_size": 300623878324573736609273807699029772924287565736235654
+      },
+      {
+        "m": 44,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/17592186044416",
+        "cutoff": 4398046511104,
+        "minimum_admissible_size": 383123885216472214589586756787577295904684780545900544
+      },
+      {
+        "m": 44,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/70368744177664",
+        "cutoff": 4398046511104,
+        "minimum_admissible_size": 1210860674264406011542397651081725774711102516293216535
+      },
+      {
+        "m": 44,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/140737488355328",
+        "cutoff": 4398046511104,
+        "minimum_admissible_size": 2510840694154672305534315769283066566440942177785613806
+      },
+      {
+        "m": 44,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/281474976710656",
+        "cutoff": 4398046511104,
+        "minimum_admissible_size": 3826917686564048629072269119468170349704225236679795466
+      },
+      {
+        "m": 44,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/562949953421312",
+        "cutoff": 4398046511104,
+        "minimum_admissible_size": 4809982053193179785748380923184476366788601051779770463
+      },
+      {
+        "m": 45,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/35184372088832",
+        "cutoff": 8796093022208,
+        "minimum_admissible_size": 6129982163463555433433388108601236734474956488734408704
+      },
+      {
+        "m": 45,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/140737488355328",
+        "cutoff": 8796093022208,
+        "minimum_admissible_size": 19373770788230496184678362417307612395377640260691464546
+      },
+      {
+        "m": 45,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/281474976710656",
+        "cutoff": 8796093022208,
+        "minimum_admissible_size": 40173451106474756888549052308529065063055074844569820883
+      },
+      {
+        "m": 45,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/562949953421312",
+        "cutoff": 8796093022208,
+        "minimum_admissible_size": 61230682985024778065156305911490725595267603786876727454
+      },
+      {
+        "m": 45,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/1125899906842624",
+        "cutoff": 8796093022208,
+        "minimum_admissible_size": 76959712851090876571974094770951621868617616828476327406
+      },
+      {
+        "m": 46,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/70368744177664",
+        "cutoff": 17592186044416,
+        "minimum_admissible_size": 98079714615416886934934209737619787751599303819750539264
+      },
+      {
+        "m": 46,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/281474976710656",
+        "cutoff": 17592186044416,
+        "minimum_admissible_size": 309980332611687938954853798676921798326042244171063432736
+      },
+      {
+        "m": 46,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/562949953421312",
+        "cutoff": 17592186044416,
+        "minimum_admissible_size": 642775217703596110216784836936465041008881197513117134121
+      },
+      {
+        "m": 46,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/1125899906842624",
+        "cutoff": 17592186044416,
+        "minimum_admissible_size": 979690927760396449042500894583851609524281660590027639264
+      },
+      {
+        "m": 46,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/2251799813685248",
+        "cutoff": 17592186044416,
+        "minimum_admissible_size": 1231355405617454025151585516335225949897881869255621238483
+      },
+      {
+        "m": 47,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/140737488355328",
+        "cutoff": 35184372088832,
+        "minimum_admissible_size": 1569275433846670190958947355801916604025588861116008628224
+      },
+      {
+        "m": 47,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/562949953421312",
+        "cutoff": 35184372088832,
+        "minimum_admissible_size": 4959685321787007023277660778830748773216675906737014923770
+      },
+      {
+        "m": 47,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/1125899906842624",
+        "cutoff": 35184372088832,
+        "minimum_admissible_size": 10284403483257537763468557390983440656142099160209874145929
+      },
+      {
+        "m": 47,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/2251799813685248",
+        "cutoff": 35184372088832,
+        "minimum_admissible_size": 15675054844166343184680014313341625752388506569440442228211
+      },
+      {
+        "m": 47,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/4503599627370496",
+        "cutoff": 35184372088832,
+        "minimum_admissible_size": 19701686489879264402425368261363615198366109908089939815719
+      },
+      {
+        "m": 48,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/281474976710656",
+        "cutoff": 70368744177664,
+        "minimum_admissible_size": 25108406941546723055343157692830665664409421777856138051584
+      },
+      {
+        "m": 48,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/1125899906842624",
+        "cutoff": 70368744177664,
+        "minimum_admissible_size": 79354965148592112372442572461291980371466814507792238780315
+      },
+      {
+        "m": 48,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/2251799813685248",
+        "cutoff": 70368744177664,
+        "minimum_admissible_size": 164550455732120604215496918255735050498273586563357986334861
+      },
+      {
+        "m": 48,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/4503599627370496",
+        "cutoff": 70368744177664,
+        "minimum_admissible_size": 250800877506661490954880229013466012038216105111047075651366
+      },
+      {
+        "m": 48,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/9007199254740992",
+        "cutoff": 70368744177664,
+        "minimum_admissible_size": 315226983838068230438805892181817843173857758529439037051493
+      },
+      {
+        "m": 49,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/562949953421312",
+        "cutoff": 140737488355328,
+        "minimum_admissible_size": 401734511064747568885490523085290650630550748445698208825344
+      },
+      {
+        "m": 49,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/2251799813685248",
+        "cutoff": 140737488355328,
+        "minimum_admissible_size": 1269679442377473797959081159380671685943469032124675820485038
+      },
+      {
+        "m": 49,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/4503599627370496",
+        "cutoff": 140737488355328,
+        "minimum_admissible_size": 2632807291713929667447950692091760807972377385013727781357775
+      },
+      {
+        "m": 49,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/9007199254740992",
+        "cutoff": 140737488355328,
+        "minimum_admissible_size": 4012814040106583855278083664215456192611457681776753210421848
+      },
+      {
+        "m": 49,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/18014398509481984",
+        "cutoff": 140737488355328,
+        "minimum_admissible_size": 5043631741409091687020894274909085490781724136471024592823888
+      },
+      {
+        "m": 50,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/1125899906842624",
+        "cutoff": 281474976710656,
+        "minimum_admissible_size": 6427752177035961102167848369364650410088811975131171341205504
+      },
+      {
+        "m": 50,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/4503599627370496",
+        "cutoff": 281474976710656,
+        "minimum_admissible_size": 20314871078039580767345298550090746975095504513994813127760606
+      },
+      {
+        "m": 50,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/9007199254740992",
+        "cutoff": 281474976710656,
+        "minimum_admissible_size": 42124916667422874679167211073468172927558038160219644501724392
+      },
+      {
+        "m": 50,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/18014398509481984",
+        "cutoff": 281474976710656,
+        "minimum_admissible_size": 64205024641705341684449338627447299081783322908428051366749568
+      },
+      {
+        "m": 50,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/36028797018963968",
+        "cutoff": 281474976710656,
+        "minimum_admissible_size": 80698107862545466992334308398545367852507586183536393485182201
+      },
+      {
+        "m": 51,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/2251799813685248",
+        "cutoff": 562949953421312,
+        "minimum_admissible_size": 102844034832575377634685573909834406561420991602098741459288064
+      },
+      {
+        "m": 51,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/9007199254740992",
+        "cutoff": 562949953421312,
+        "minimum_admissible_size": 325037937248633292277524776801451951601528072223917010044169684
+      },
+      {
+        "m": 51,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/18014398509481984",
+        "cutoff": 562949953421312,
+        "minimum_admissible_size": 673998666678765994866675377175490766840928610563514312027590257
+      },
+      {
+        "m": 51,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/36028797018963968",
+        "cutoff": 562949953421312,
+        "minimum_admissible_size": 1027280394267285466951189418039156785308533166534848821867993075
+      },
+      {
+        "m": 51,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/72057594037927936",
+        "cutoff": 562949953421312,
+        "minimum_admissible_size": 1291169725800727471877348934376725885640121378936582295762915207
+      },
+      {
+        "m": 52,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/4503599627370496",
+        "cutoff": 1125899906842624,
+        "minimum_admissible_size": 1645504557321206042154969182557350504982735865633579863348609024
+      },
+      {
+        "m": 52,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/18014398509481984",
+        "cutoff": 1125899906842624,
+        "minimum_admissible_size": 5200606995978132676440396428823231225624449155582672160706714941
+      },
+      {
+        "m": 52,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/36028797018963968",
+        "cutoff": 1125899906842624,
+        "minimum_admissible_size": 10783978666860255917866806034807852269454857769016228992441444100
+      },
+      {
+        "m": 52,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/72057594037927936",
+        "cutoff": 1125899906842624,
+        "minimum_admissible_size": 16436486308276567471219030688626508564936530664557581149887889194
+      },
+      {
+        "m": 52,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/144115188075855872",
+        "cutoff": 1125899906842624,
+        "minimum_admissible_size": 20658715612811639550037582950027614170241942062985316732206643311
+      },
+      {
+        "m": 53,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/9007199254740992",
+        "cutoff": 2251799813685248,
+        "minimum_admissible_size": 26328072917139296674479506920917608079723773850137277813577744384
+      },
+      {
+        "m": 53,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/36028797018963968",
+        "cutoff": 2251799813685248,
+        "minimum_admissible_size": 83209711935650122823046342861171699609991186489322754571307439041
+      },
+      {
+        "m": 53,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/72057594037927936",
+        "cutoff": 2251799813685248,
+        "minimum_admissible_size": 172543658669764094685868896556925636311277724304259663879063105595
+      },
+      {
+        "m": 53,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/144115188075855872",
+        "cutoff": 2251799813685248,
+        "minimum_admissible_size": 262983780932425079539504491018024137038984490632921298398206227092
+      },
+      {
+        "m": 53,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/288230376151711744",
+        "cutoff": 2251799813685248,
+        "minimum_admissible_size": 330539449804986232800601327200441826723871073007765067715306292971
+      },
+      {
+        "m": 54,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/18014398509481984",
+        "cutoff": 4503599627370496,
+        "minimum_admissible_size": 421249166674228746791672110734681729275580381602196445017243910144
+      },
+      {
+        "m": 54,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/72057594037927936",
+        "cutoff": 4503599627370496,
+        "minimum_admissible_size": 1331355390970401965168741485778747193759858983829164073140919024653
+      },
+      {
+        "m": 54,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/144115188075855872",
+        "cutoff": 4503599627370496,
+        "minimum_admissible_size": 2760698538716225514973902344910810180980443588868154622065009689520
+      },
+      {
+        "m": 54,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/288230376151711744",
+        "cutoff": 4503599627370496,
+        "minimum_admissible_size": 4207740494918801272632071856288386192623751850126740774371299633471
+      },
+      {
+        "m": 54,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/576460752303423488",
+        "cutoff": 4503599627370496,
+        "minimum_admissible_size": 5288631196879779724809621235207069227581937168124241083444900687530
+      },
+      {
+        "m": 55,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/36028797018963968",
+        "cutoff": 9007199254740992,
+        "minimum_admissible_size": 6739986666787659948666753771754907668409286105635143120275902562304
+      },
+      {
+        "m": 55,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/144115188075855872",
+        "cutoff": 9007199254740992,
+        "minimum_admissible_size": 21301686255526431442699863772459955100157743741266625170254704394443
+      },
+      {
+        "m": 55,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/288230376151711744",
+        "cutoff": 9007199254740992,
+        "minimum_admissible_size": 44171176619459608239582437518572962895687097421890473953040155032316
+      },
+      {
+        "m": 55,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/576460752303423488",
+        "cutoff": 9007199254740992,
+        "minimum_admissible_size": 67323847918700820362113149700614179081980029602027852389940794135522
+      },
+      {
+        "m": 55,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/1152921504606846976",
+        "cutoff": 9007199254740992,
+        "minimum_admissible_size": 84618099150076475596953939763313107641310994689987857335118411000473
+      },
+      {
+        "m": 56,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/72057594037927936",
+        "cutoff": 18014398509481984,
+        "minimum_admissible_size": 107839786668602559178668060348078522694548577690162289924414440996864
+      },
+      {
+        "m": 56,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/288230376151711744",
+        "cutoff": 18014398509481984,
+        "minimum_admissible_size": 340826980088422903083197820359359281602523899860266002724075270311077
+      },
+      {
+        "m": 56,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/576460752303423488",
+        "cutoff": 18014398509481984,
+        "minimum_admissible_size": 706738825911353731833319000297167406330993558750247583248642480517048
+      },
+      {
+        "m": 56,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/1152921504606846976",
+        "cutoff": 18014398509481984,
+        "minimum_admissible_size": 1077181566699213125793810395209826865311680473632445638239052706168341
+      },
+      {
+        "m": 56,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/2305843009213693952",
+        "cutoff": 18014398509481984,
+        "minimum_admissible_size": 1353889586401223609551263036213009722260975915039805717361894576007563
+      },
+      {
+        "m": 57,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/144115188075855872",
+        "cutoff": 36028797018963968,
+        "minimum_admissible_size": 1725436586697640946858688965569256363112777243042596638790631055949824
+      },
+      {
+        "m": 57,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/576460752303423488",
+        "cutoff": 36028797018963968,
+        "minimum_admissible_size": 5453231681414766449331165125749748505640382397764256043585204324977222
+      },
+      {
+        "m": 57,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/1152921504606846976",
+        "cutoff": 36028797018963968,
+        "minimum_admissible_size": 11307821214581659709333104004754678501295896940003961331978279688272767
+      },
+      {
+        "m": 57,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/2305843009213693952",
+        "cutoff": 36028797018963968,
+        "minimum_admissible_size": 17234905067187410012700966323357229844986887578119130211824843298693441
+      },
+      {
+        "m": 57,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/4611686018427387904",
+        "cutoff": 36028797018963968,
+        "minimum_admissible_size": 21662233382419577752820208579408155556175614640636891477790313216121008
+      },
+      {
+        "m": 58,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/288230376151711744",
+        "cutoff": 72057594037927936,
+        "minimum_admissible_size": 27606985387162255149739023449108101809804435888681546220650096895197184
+      },
+      {
+        "m": 58,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/1152921504606846976",
+        "cutoff": 72057594037927936,
+        "minimum_admissible_size": 87251706902636263189298642011995976090246118364228096697363269199635545
+      },
+      {
+        "m": 58,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/2305843009213693952",
+        "cutoff": 72057594037927936,
+        "minimum_admissible_size": 180925139433306555349329664076074856020734351040063381311652475012364266
+      },
+      {
+        "m": 58,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/4611686018427387904",
+        "cutoff": 72057594037927936,
+        "minimum_admissible_size": 275758481074998560203215461173715677519790201249906083389197492779095055
+      },
+      {
+        "m": 58,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/9223372036854775808",
+        "cutoff": 72057594037927936,
+        "minimum_admissible_size": 346595734118713244045123337270530488898809834250190263644645011457936117
+      },
+      {
+        "m": 59,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/576460752303423488",
+        "cutoff": 144115188075855872,
+        "minimum_admissible_size": 441711766194596082395824375185729628956870974218904739530401550323154944
+      },
+      {
+        "m": 59,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/2305843009213693952",
+        "cutoff": 144115188075855872,
+        "minimum_admissible_size": 1396027310442180211028778272191935617443937893827649547157812307194168712
+      },
+      {
+        "m": 59,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/4611686018427387904",
+        "cutoff": 144115188075855872,
+        "minimum_admissible_size": 2894802230932904885589274625217197696331749616641014100986439600197828241
+      },
+      {
+        "m": 59,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/9223372036854775808",
+        "cutoff": 144115188075855872,
+        "minimum_admissible_size": 4412135697199976963251447378779450840316643219998497334227159884465520868
+      },
+      {
+        "m": 59,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/18446744073709551616",
+        "cutoff": 144115188075855872,
+        "minimum_admissible_size": 5545531745899411904721973396328487822380957348003044218314320183326977869
+      },
+      {
+        "m": 60,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/1152921504606846976",
+        "cutoff": 288230376151711744,
+        "minimum_admissible_size": 7067388259113537318333190002971674063309935587502475832486424805170479104
+      },
+      {
+        "m": 60,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/4611686018427387904",
+        "cutoff": 288230376151711744,
+        "minimum_admissible_size": 22336436967074883376460452355070969879103006301242392754524996915106699391
+      },
+      {
+        "m": 60,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/9223372036854775808",
+        "cutoff": 288230376151711744,
+        "minimum_admissible_size": 46316835694926478169428394003475163141307993866256225615783033603165251856
+      },
+      {
+        "m": 60,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/18446744073709551616",
+        "cutoff": 288230376151711744,
+        "minimum_admissible_size": 70594171155199631412023158060471213445066291519975957347634558151448333876
+      },
+      {
+        "m": 60,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/36893488147419103232",
+        "cutoff": 288230376151711744,
+        "minimum_admissible_size": 88728507934390590475551574341255805158095317568048707493029122933231645897
+      },
+      {
+        "m": 61,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/2305843009213693952",
+        "cutoff": 576460752303423488,
+        "minimum_admissible_size": 113078212145816597093331040047546785012958969400039613319782796882727665664
+      },
+      {
+        "m": 61,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/9223372036854775808",
+        "cutoff": 576460752303423488,
+        "minimum_admissible_size": 357382991473198134023367237681135518065648100819878284072399950641707190247
+      },
+      {
+        "m": 61,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/18446744073709551616",
+        "cutoff": 576460752303423488,
+        "minimum_admissible_size": 741069371118823650710854304055602610260927901860099609852528537650644029696
+      },
+      {
+        "m": 61,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/36893488147419103232",
+        "cutoff": 576460752303423488,
+        "minimum_admissible_size": 1129506738483194102592370528967539415121060664319615317562152930423173342015
+      },
+      {
+        "m": 61,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/73786976294838206464",
+        "cutoff": 576460752303423488,
+        "minimum_admissible_size": 1419656126950249447608825189460092882529525081088779319888465966931706334351
+      },
+      {
+        "m": 62,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/4611686018427387904",
+        "cutoff": 1152921504606846976,
+        "minimum_admissible_size": 1809251394333065553493296640760748560207343510400633813116524750123642650624
+      },
+      {
+        "m": 62,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/18446744073709551616",
+        "cutoff": 1152921504606846976,
+        "minimum_admissible_size": 5718127863571170144373875802898168289050369613118052545158399210267315043948
+      },
+      {
+        "m": 62,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/36893488147419103232",
+        "cutoff": 1152921504606846976,
+        "minimum_admissible_size": 11857109937901178411373668864889641764174846429761593757640456602410304475130
+      },
+      {
+        "m": 62,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/73786976294838206464",
+        "cutoff": 1152921504606846976,
+        "minimum_admissible_size": 18072107815731105641477928463480630641936970629113845080994446886770773472229
+      },
+      {
+        "m": 62,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/147573952589676412928",
+        "cutoff": 1152921504606846976,
+        "minimum_admissible_size": 22714498031203991161741203031361486120472401297420469118215455470907301349610
+      },
+      {
+        "m": 63,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/9223372036854775808",
+        "cutoff": 2305843009213693952,
+        "minimum_admissible_size": 28948022309329048855892746252171976963317496166410141009864396001978282409984
+      },
+      {
+        "m": 63,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/36893488147419103232",
+        "cutoff": 2305843009213693952,
+        "minimum_admissible_size": 91490045817138722309982012846370692624805913809888840722534387364277040703160
+      },
+      {
+        "m": 63,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/73786976294838206464",
+        "cutoff": 2305843009213693952,
+        "minimum_admissible_size": 189713759006418854581978701838234268226797542876185500122247305638564871602072
+      },
+      {
+        "m": 63,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/147573952589676412928",
+        "cutoff": 2305843009213693952,
+        "minimum_admissible_size": 289153725051697690263646855415690090270991530065821521295911150188332375555664
+      },
+      {
+        "m": 63,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/295147905179352825856",
+        "cutoff": 2305843009213693952,
+        "minimum_admissible_size": 363431968499263858587859248501783777927558420758727505891447287534516821593748
+      },
+      {
+        "m": 64,
+        "normalized_dyadic_fraction": "1",
+        "c": "1/18446744073709551616",
+        "cutoff": 4611686018427387904,
+        "minimum_admissible_size": 463168356949264781694283940034751631413079938662562256157830336031652518559744
+      },
+      {
+        "m": 64,
+        "normalized_dyadic_fraction": "3/4",
+        "c": "3/73786976294838206464",
+        "cutoff": 4611686018427387904,
+        "minimum_admissible_size": 1463840733074219556959712205541931081996894620958221451560550197828432651250549
+      },
+      {
+        "m": 64,
+        "normalized_dyadic_fraction": "5/8",
+        "c": "5/147573952589676412928",
+        "cutoff": 4611686018427387904,
+        "minimum_admissible_size": 3035420144102701673311659229411748291628760686018968001955956890217037945633139
+      },
+      {
+        "m": 64,
+        "normalized_dyadic_fraction": "9/16",
+        "c": "9/295147905179352825856",
+        "cutoff": 4611686018427387904,
+        "minimum_admissible_size": 4626459600827163044218349686651041444335864481053144340734578403013318008890624
+      },
+      {
+        "m": 64,
+        "normalized_dyadic_fraction": "17/32",
+        "c": "17/590295810358705651712",
+        "cutoff": 4611686018427387904,
+        "minimum_admissible_size": 5814911495988221737405747976028540446840934732139640094263156600552269145499960
+      }
+    ]
+  }
+}

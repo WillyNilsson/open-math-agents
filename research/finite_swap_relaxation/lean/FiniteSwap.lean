@@ -31,3 +31,7 @@ import FiniteSwap.CountHarmonicOrthogonality
 import FiniteSwap.ProtectedMarker
 import FiniteSwap.ProtectedMarkerSeeds
 import FiniteSwap.FullEastDensityEnvelope
+import FiniteSwap.BernoulliDensityDerivative
+import FiniteSwap.BernoulliCountTail
+import FiniteSwap.ProtectedMarkerProbability
+import FiniteSwap.ProtectedMarkerWindowProbability
