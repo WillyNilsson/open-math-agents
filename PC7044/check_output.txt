@@ -1,0 +1,6 @@
+Coulomb ball integral, radial overlap and h powers: exact
+Dirac prefactor: verified at 16 spin-density pairs
+Rounding: all 3907 integral-mass occupation vectors on the 6-mode quarter grid passed
+Finite interacting model: ground energy 4.6302521833, direct-minus-exchange upper bound 4.6372845485
+Explicit determinant factorial moments: 560 tests, max error 1.15e-14
+Checks passed. Finite tests cannot establish the continuum limits.
