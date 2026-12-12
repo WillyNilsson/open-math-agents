@@ -43,8 +43,9 @@ theorem configuration_exchange_energy (N : ℕ) (c : ℝ)
   unfold configurationEastSymmetricOperator
   rw [conjugatedWeightedOperator_pairing _ _ (configuration_weight_pos _ c hc hc1),
     conjugatedWeightedOperator_pairing _ _ (configuration_weight_pos _ c hc hc1),
-    configuration_weighted_pairing, configuration_weighted_pairing,
-    configuration_east_dirichlet, configuration_east_dirichlet,
+    configuration_weighted_pairing, configuration_weighted_pairing]
+  simp only [configurationEastOperator, LinearMap.coe_mk, AddHom.coe_mk]
+  rw [configuration_east_dirichlet, configuration_east_dirichlet,
     configuration_reservoir_dirichlet, configuration_reservoir_dirichlet]
   ring
 

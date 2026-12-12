@@ -87,11 +87,11 @@ report = {
     'status': 'compiled_and_axiom_audited',
     'scope': ('Actual finite averaged-count and reservoir-plus-swap generator '
               'flows and normalized improper correlation integrals, plus actual '
-              'full-East geometric count IAT bounds, rate monotonicity and convexity, derived '
+              'full-East geometric count IAT bounds, rate monotonicity and convexity, fixed-size fast-swap limit and C/epsilon error bound, derived '
               'through explicit equilibrium laws, Dirichlet forms, Poisson '
               'solutions and a finite-dimensional spectral integral theorem; '
               'also variational/comparison identities and the earlier local '
-              'and weighted-row results. The singular averaging limit, full '
+              'and weighted-row results. Full process averaging, the full '
               'East-plus-swap crossover, protected-marker witnesses, bulk passage and '
               'uniform corrector estimates remain written proofs.'),
     'audited_theorems': {n: sorted(a) for n, a in sorted(found.items())},

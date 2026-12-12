@@ -22,6 +22,16 @@ defines simultaneous gap elimination and cites the one-dimensional work.
 This confirms that gap-based elimination is an established bottleneck
 method in the East-model literature.
 
+Lemma 5.11 of the same one-dimensional paper and the interval-growth
+construction that follows it are also direct antecedents of the new
+arbitrary-cutoff isolation argument. Their equation (5.19) bounds the
+interval span after successive recruited vacancies by a power of two.
+The current proof provides a self-contained fixed-cutoff version with
+symmetric zero buffers, localizes the complete causal input window, and
+uses the resulting seed count for the excitation-exchange witness. The
+interval-growth principle and dyadic span bound are therefore credited
+as established methodology.
+
 ## What this continuation establishes within the project
 
 The present calculation uses the first, second and fourth marker levels as
@@ -29,12 +39,16 @@ interval observables for a generator with additional **unconstrained nearest-nei
 exchanges of excitation bits**. It derives the retained-gap renewal law,
 the count covariance density, and explicit bounds for both the facilitated
 flip energy and the exchange energy. The latter must account for long
-gaps when a swap moves an existing marker. Those calculations produce the
-documented finite c-cubed threshold under Nc>=8 and fixed-density bulk
-c-fourth threshold. The preceding first-level proof retains its finite
+gaps when a swap moves an existing marker. Those calculations first produced the
+finite c-cubed threshold under Nc>=8 and fixed-density bulk c-fourth
+threshold. The current finite extension covers epsilon>=c^4 under Nc>=20;
+the arbitrary-cutoff argument covers every fixed epsilon>=c^alpha in
+bulk, with constants depending on alpha. The preceding first-level proof retains its finite
 c-squared threshold under Nc>=4 and smaller comparison constant. The
 fourth-level local rarity bound is certified by exhaustive enumeration;
 its long-gap energy estimates and boundary passage are written arguments.
+The general pivotal seed count is proved for every cutoff by the isolation
+and interval-growth argument, with finite computation used for cross-checks.
 
 The general pruning algorithm, Poisson variational inequality, renewal
 reward calculation, and reversible form comparison are established tools.

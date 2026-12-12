@@ -4,18 +4,18 @@ Project direction: Willy Nilsson. Mathematical derivation, formalization,
 code and writing: ChatGPT, GPT-6 Astra Pro. 12 December 2026.
 
 This package proves two exact equilibrium time-integral formulas for
-explicit finite generators, and two-sided bounds for the actual full
-East-plus-adjacent-exchanges model. The proofs connect actual transition
+explicit finite generators, two-sided bounds for the actual full
+East-plus-adjacent-exchanges model, and its fixed-size fast-swap IAT limit. The proofs connect actual transition
 rules, equilibrium laws, Poisson equations and variances to constructed
 flows satisfying the original generator equations. The integrals are
 Lean Lebesgue integrals over `Set.Ioi 0`, with integrability proved.
 
-The current inventory contains **25 modules and 273 theorem/lemma
+The current inventory contains **30 modules and 307 theorem/lemma
 declarations**, including intermediate and generic results. The
-[current verification receipt](../verification/GEOMETRIC_HIERARCHY_ACTIONS_RECEIPT.md)
+[current verification receipt](../verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md)
 records the final clean build, exhaustive axiom audit, tested source
 commit, downloaded artifact, and source hashes. The allowed axioms are
-`propext`, `Classical.choice` and `Quot.sound`. Earlier 244-, 183- and
+`propext`, `Classical.choice` and `Quot.sound`. Earlier 273-, 244-, 183- and
 33-declaration receipts remain historical evidence for earlier snapshots.
 
 ## 1. Exact averaged count-chain correlation
@@ -55,8 +55,9 @@ hypotheses are the size and density restrictions.
 See [the finite count flow scope](FINITE_COUNT_FLOW_SCOPE.md) and
 [the binomial equilibrium scope](BINOMIAL_EQUILIBRIUM_SCOPE.md) for the
 definitions and intermediate certificates. The count model is the finite
-averaged chain; convergence to it from the full configuration process is
-a separate singular-limit problem.
+averaged chain. The full-model scalar IAT convergence is now formalized
+below; convergence of the whole configuration process to an averaged
+process is a separate statement.
 
 ## 2. Exact reservoir-plus-swaps correlation
 
@@ -149,6 +150,50 @@ strictly positive variance at every rate. The generic `OperatorConvexity`
 module permits zero modes. No strictness or infinite-volume statement is
 claimed. See [the independent rate review](../reviews/INDEPENDENT_RATE_REVIEW.md).
 
+### Actual fixed-size fast-swap limit
+
+[`FullEastFastLimit.lean`](FiniteSwap/FullEastFastLimit.lean) proves
+
+\[
+\lim_{\epsilon\to\infty}\tau_n(c,\epsilon)=\frac{1-(1-c)^n}{c},
+\]
+
+and, at each fixed `n>=1` and `0<c<1`,
+
+\[
+\exists C\ge0\quad\forall\epsilon>0:\qquad
+0\le\tau_n(c,\epsilon)-\frac{1-(1-c)^n}{c}\le\frac C\epsilon.
+\]
+
+The final declarations are `configuration_east_iat_fast_swap_limit` and
+`configuration_east_iat_fast_swap_error_bound`. The code uses `n=N+1`.
+Their only final premises are the physical size and density conditions.
+The quantified constant depends on those parameters and is not asserted
+to be uniform or given by an explicit sharp expression.
+
+The actual exchange operator is the rate-one minus rate-zero conjugated
+full generator. Its exact squared-increment energy and strict product-law
+positivity identify its kernel with adjacent-swap-invariant observables.
+Equal-count configurations are related by a coordinate permutation, and
+adjacent transpositions generate all such permutations. The kernel is
+therefore exactly the weighted count functions.
+
+Polarizing the actual count-trial energy and applying the proved binomial
+Stein identity shows that the harmonic residual is orthogonal to every
+count function. Symmetry supplies an actual exchange corrector `w`.
+The generic `FastRateLimit` theorem derives Poisson existence,
+integrability and the error bound from this residual and energy
+domination. The last module evaluates and normalizes the limit in the
+original model coordinates. Thus the model-specific corrector and kernel
+claims are proved, rather than left as final hypotheses.
+
+The existing rate theorem also proves the IAT is nonincreasing, so the
+convergence is from above. Strict decrease is not asserted. The one-site
+case has constant IAT equal to one. See
+[the completed fast-swap scope](FULL_EAST_FAST_LIMIT_SCOPE.md),
+[the residual bridge](FAST_RATE_BRIDGE.md), and
+[the independent semantic review](../reviews/INDEPENDENT_FAST_LIMIT_REVIEW.md).
+
 ## 4. Why these are actual generator integrals
 
 All three model constructions use the proved change of coordinates
@@ -221,7 +266,12 @@ identities and generic infrastructure.
 | `FullEastGeometricLower` | 7 | Harmonic trial, geometric lower bound and comparison to the prior bound |
 | `OperatorConvexity` | 2 | Poisson-pairing and spectral-integral convexity with zero modes |
 | `FullEastRateComparison` | 7 | Actual affine energy, nonincreasing rate dependence and convexity |
-| **Total** | **273** | **25 modules** |
+| `ConfigurationCountFibers` | 6 | Equal-count permutations and factorization of adjacent-swap invariants |
+| `ConfigurationExchangeKernel` | 8 | Actual exchange energy, kernel characterization, count-rate independence and domination |
+| `CountHarmonicOrthogonality` | 5 | Actual count cross form and harmonic residual orthogonality |
+| `FastRateLimit` | 8 | Derived Poisson existence, integrability, residual bound and fast-rate convergence |
+| `FullEastFastLimit` | 7 | Actual exchange corrector, normalized IAT limit and fixed-size error |
+| **Total** | **307** | **30 modules** |
 
 ## 6. Reproduction and remaining scope
 
@@ -242,18 +292,21 @@ receipt above, together with independently downloaded evidence. Local
 compilation of individual modules was also used during repair; it does
 not replace the integrated clean-run record.
 
-The singular averaging limit, graph-wide transfer of the local comparison,
+Full process averaging, graph-wide transfer of the local comparison,
 full East gap/correlation crossover, size-uniform rapid-swap error,
 attainment of the full-model density envelope, and infinite-volume or
-joint-parameter limits remain written arguments. The full-model upper
-comparison with the reservoir is now formalized; the sharp density limit
-is separate. The protected-marker witnesses and matching crossover remain
-written proofs: the second-marker finite theorem has `Nc>=8` and
-`epsilon>=c^3`, while the fourth-marker bulk theorem has `epsilon>=c^4`
-at each fixed density and rate. The latter uses an exhaustive Python
-truth-table certificate, which is not a Lean theorem. The generic
-comparison lemmas provide infrastructure for the remaining tasks, without
-discharging their model-specific obligations.
+joint-parameter limits remain written arguments. The scalar fixed-size
+IAT fast-swap limit and an existential fixed-size C/epsilon error bound are
+now formalized. The explicit corrector coefficient and size-uniform sharp
+error theorem remain outside the current formal coverage.
+
+The protected-marker witnesses and matching crossover remain written
+proofs: the finite theorem covers Nc>=20 and epsilon>=c^4, while the
+general hierarchy covers every fixed algebraic lower exchange scale in
+bulk. Exact Python certificates support those derivations, with the
+arbitrary-cutoff result established by a written mathematical proof.
+Neither is a Lean theorem. The generic comparison lemmas provide
+infrastructure for those remaining model-specific formalization tasks.
 
 The [formal bridge review](../reviews/INDEPENDENT_FORMAL_BRIDGE_REVIEW.md),
 [concrete model review](../reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md)

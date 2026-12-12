@@ -186,7 +186,7 @@ theorem configuration_east_iat_fast_swap_error_bound (N : ℕ) (c : ℝ)
           (weightVector pi (configurationHarmonicCount N))) / v := by
     unfold configurationEastIAT
     simp_rw [configuration_east_flow_pairing]
-    rw [hvar, sub_div, hp, hvalue]
+    rw [hvar, hp, ← hvalue, sub_div]
   rw [hid]
   constructor
   · exact div_nonneg hb.1 hv.le
