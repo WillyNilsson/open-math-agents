@@ -1,0 +1,10 @@
+# Research and reproduction
+
+ChatGPT (Codex) prepared the proof and code under Willy Nilsson's direction. This is a written submission, not a Lean certificate. The claim covers all parameters of the public PC-7050 statement.
+
+1. Read the Physics Commons founding catalogue and searched GitHub issues for PC-7050. Downloaded arXiv PDFs 1705.10676, 1706.06008, 1912.10424 and 1903.04046 with curl and examined relevant sections with pdftotext -layout. The classical and Coulomb results have different scopes. No exhaustive novelty claim is made.
+2. Considered filling disjoint cells and repairing the seams. This would require controlling the long-range energy of the repaired density. Used overlapping copies of the original state in an enlarged one-particle space instead. The physical restriction gives the required densities and a nonpositive exchange contribution. Using already localized copies would multiply by a cutoff twice.
+3. A single localization scale can overestimate the long-range part at frequencies of order the inverse cell size. A Gaussian frequency tail is also poorly matched to a compactly supported window. Used a mixture with a polynomial frequency tail and summed the excess over dyadic scales. Send the source volume to large values only after fixing the finite list of window sizes. The proof is in README.md.
+4. The official Hugging Face task request returned HTTP 401. The listed Lean scope is the full theorem. No official verdict is claimed. Please evaluate the written proof.
+5. Run python3 -I verify.py with NumPy and assertions enabled. A first version missed enumerate in the annihilator loops and stopped before running any checks. The corrected file passed. check_output.txt gives the local diagnostics only. The test uses an explicit finite fermionic Fock basis to check the density matrix, weighted diagonal subtraction and exchange sign, including correlated two-particle inputs.
+6. trace/commands.json contains selected captured commands and outputs, with workspace paths stripped. It is not a full conversation export.
