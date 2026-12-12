@@ -1,0 +1,33 @@
+name = "physics_research"
+version = "0.1.0"
+defaultTargets = ["GeometricBudget","BalancedRouting","ReflectionPair","MixedAllocation","VariableRouting","ForwardSignal","ControlProductBudget","TwirlBudget"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "GeometricBudget"
+
+[[lean_lib]]
+name = "BalancedRouting"
+
+[[lean_lib]]
+name = "ReflectionPair"
+
+[[lean_lib]]
+name = "MixedAllocation"
+
+[[lean_lib]]
+name = "VariableRouting"
+
+[[lean_lib]]
+name = "ForwardSignal"
+
+[[lean_lib]]
+name = "ControlProductBudget"
+
+[[lean_lib]]
+name = "TwirlBudget"

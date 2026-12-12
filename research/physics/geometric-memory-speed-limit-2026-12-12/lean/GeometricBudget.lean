@@ -24,7 +24,9 @@ theorem average_sin_le {d : ℕ} (hd : 0 < d) (x : Fin d → ℝ)
   have hm : ∀ i ∈ (Finset.univ : Finset (Fin d)), x i ∈ Set.Icc (0:ℝ) Real.pi := by
     intro i _
     exact ⟨(hx i).1,(hx i).2.trans (by linarith [Real.pi_pos])⟩
-  have h := Real.strictConcaveOn_sin_Icc.concaveOn.le_map_sum
+  have hc : ConcaveOn ℝ (Set.Icc (0:ℝ) Real.pi) Real.sin :=
+    StrictConcaveOn.concaveOn strictConcaveOn_sin_Icc
+  have h := ConcaveOn.le_map_sum hc
     (t:=Finset.univ) (w:=w) (p:=x) hw hs hm
   have he (f : Fin d → ℝ) : (∑ i, w i • f i) = average f := by
     simp only [w,smul_eq_mul,average,← Finset.mul_sum]

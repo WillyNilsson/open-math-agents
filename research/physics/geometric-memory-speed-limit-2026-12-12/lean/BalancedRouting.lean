@@ -37,7 +37,12 @@ theorem balanced_cycle_count (J b : ℕ) [NeZero J] (x : ZMod J) :
     (∑ s : ZMod J, ∑ i : Fin b, if route s i=x then (1:ℕ) else 0) = b := by
   classical
   rw [Finset.sum_comm]
-  simp only [route,shift_count,Finset.sum_const,Finset.card_univ,Fintype.card_fin,nsmul_eq_mul,mul_one]
+  calc
+    _ = ∑ _i : Fin b, (1:ℕ) := by
+      apply Finset.sum_congr rfl
+      intro i _
+      exact shift_count J x (i.val : ZMod J)
+    _ = b := by simp
 
 theorem balanced_cycle_time (J b : ℕ) (hb : 0 < b) (rate θ : ℝ) (hrate : 0 < rate) :
     (J:ℝ)*(θ/((b:ℝ)*rate)) = ((J:ℝ)/(b:ℝ))*(θ/rate) := by

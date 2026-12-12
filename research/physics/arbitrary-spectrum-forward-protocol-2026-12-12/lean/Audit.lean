@@ -1,0 +1,20 @@
+import GeometricBudget
+import BalancedRouting
+import ReflectionPair
+import MixedAllocation
+import VariableRouting
+import ForwardSignal
+import ControlProductBudget
+import TwirlBudget
+#print axioms PhysicsResearch.GeometricBudget.geometric_time_budget
+#print axioms PhysicsResearch.MixedAllocation.weighted_group_angles
+#print axioms PhysicsResearch.MixedAllocation.grouped_feasibility
+#print axioms PhysicsResearch.MixedAllocation.penalty_certificate
+#print axioms PhysicsResearch.VariableRouting.slot_capacity
+#print axioms PhysicsResearch.VariableRouting.refocus_product
+#print axioms PhysicsResearch.ForwardSignal.hexagonal_norm_integer
+#print axioms PhysicsResearch.ForwardSignal.orderedNode_strict
+#print axioms PhysicsResearch.ForwardSignal.finite_interpolation_signal
+#print axioms PhysicsResearch.TwirlBudget.rigidity_recurrence
+#print axioms PhysicsResearch.TwirlBudget.commutator_word_norm
+#print axioms PhysicsResearch.TwirlBudget.five_point_loss
