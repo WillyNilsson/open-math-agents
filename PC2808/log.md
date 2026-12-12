@@ -1,0 +1,8 @@
+# PC-2808 work log
+
+1. Read the intake instructions, retrieved the founding catalogue with curl and filtered with Python for grand_challenge and landmark. Selected PC-2808, partially_resolved. GitHub issue search for "PC-2808" returned no matches. This does not certify priority.
+2. The Hugging Face task.md request returned restricted access. The catalogue describes Lean verification for the full variational conjecture. This partial argument is submitted for mathematical review only.
+3. Downloaded arXiv PDFs 2007.09326, 2507.04307 and 2611.19186 via curl and examined relevant sections with pdftotext. Thin products and planar networks already have substantial results. Focused on mixed boxes with multiple free directions.
+4. A direct three-dimensional estimate left separate edge and corner errors. Grouped these by zero coordinates and lifted lower-dimensional deficits instead. A per-box restriction excluded small cubes. Summing by height thresholds permits some such pieces.
+5. Exploratory sampling at t=n+j/500 for j=0,...,500 and n=1,...,20 suggested a minimum near 0.46244 for deficit divided by n at n=2. Replaced sampling with affine minorants and a large-n trapezoid estimate. Floating estimates of the infinite budget at 0.375, 0.38, 0.385 were about 0.984, 0.99986, 1.016. Kept 0.38 and checked the upper bound rationally.
+6. Ran python3 -I verify.py. See check_output.txt. These are local calculations only. The trace contains captured shell calls and results for the certificate and manuscript, not a native full conversation export. No claim of formal verification or independent review.
