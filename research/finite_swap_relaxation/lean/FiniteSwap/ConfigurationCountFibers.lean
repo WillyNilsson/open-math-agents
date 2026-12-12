@@ -18,8 +18,9 @@ open scoped BigOperators
 theorem configuration_true_fiber_card (N : ℕ) (eta : BinaryConfiguration N) :
     Fintype.card {i : Fin N // eta i = true} = configurationNatCount eta := by
   classical
-  simp [Fintype.card_subtype, configurationNatCount, Finset.card_eq_sum_ones,
-    Finset.sum_filter]
+  rw [Fintype.card_subtype]
+  unfold configurationNatCount
+  exact (Finset.sum_boole (fun i : Fin N => eta i = true) Finset.univ).symm
 
 theorem configuration_bool_fiber_card_eq (N : ℕ)
     (eta xi : BinaryConfiguration N)
@@ -70,13 +71,13 @@ theorem configuration_adjacent_invariant_permutation (N : ℕ)
     (p : Equiv.Perm (Fin (N + 1))) (eta : BinaryConfiguration (N + 1)) :
     f (eta ∘ p) = f eta := by
   classical
-  let S : Submonoid (Equiv.Perm (Fin (N + 1))) where
-    carrier := {p | ∀ eta, f (eta ∘ p) = f eta}
-    one_mem' := by intro eta; rfl
-    mul_mem' := by
-      intro p q hp hq eta
-      change f ((eta ∘ p) ∘ q) = f eta
-      rw [hq, hp]
+  let S : Submonoid (Equiv.Perm (Fin (N + 1))) :=
+    { carrier := {p | ∀ xi : BinaryConfiguration (N + 1), f (xi ∘ p) = f xi}
+      one_mem' := by intro xi; rfl
+      mul_mem' := by
+        intro p q hp hq xi
+        change f ((xi ∘ p) ∘ q) = f xi
+        exact (hq (xi ∘ p)).trans (hp xi) }
   have hgen : Set.range (fun i : Fin N => Equiv.swap i.castSucc i.succ) ⊆ S := by
     rintro _ ⟨i, rfl⟩
     intro xi

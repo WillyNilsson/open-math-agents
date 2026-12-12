@@ -25,3 +25,6 @@ import FiniteSwap.OperatorConvexity
 import FiniteSwap.FullEastRateComparison
 import FiniteSwap.ConfigurationCountFibers
 import FiniteSwap.ConfigurationExchangeKernel
+import FiniteSwap.FullEastFastLimit
+import FiniteSwap.FastRateLimit
+import FiniteSwap.CountHarmonicOrthogonality
