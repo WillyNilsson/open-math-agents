@@ -367,7 +367,8 @@ a separate probability measure on sample paths is not constructed.
 The generic spectral bridge derives its flow from the actual operator's
 spectral theorem and proves the real time integral. Zero modes are handled
 through the proved equation `Hu=f`. A separate theorem proves uniqueness
-for every globally differentiable solution of the original operator ODE.
+for every globally differentiable solution of the symmetric finite-dimensional
+equation `y'=-Hy`.
 Generic finite reversible-rate Dirichlet, variational, comparison and
 residual identities are also formalized. The previous local comparison,
 weighted-row and killed-walk algebra are retained.

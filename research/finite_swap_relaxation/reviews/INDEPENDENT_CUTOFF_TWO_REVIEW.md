@@ -29,9 +29,11 @@ threshold in the additional region `c^3<=epsilon<c^2`, and it leaves the
 settled finite c-squared theorem unchanged.
 
 The matching opposite inequalities depend on the previously written block
-comparison. This review checks the new witness argument and the algebra
-combining it with that stated comparison; it does not re-audit the block
-comparison or assert existence of thermodynamic limits.
+comparison. The initial review below checks the new witness argument and
+the algebra combining it with that comparison. A separately requested
+follow-up audit of the block comparison and its all-size premises is
+recorded in the addendum. Neither review asserts existence of
+thermodynamic limits.
 
 ## Retained renewal gaps and conditioning
 
@@ -205,6 +207,146 @@ It does not by itself prove the conditional independence or the boundary
 passage reviewed above. No complete Lean formalization, uniform new
 finite-size threshold, or mathematical priority claim follows from this
 review.
+
+## Addendum: all-size block comparison and final constants
+
+The follow-up review independently checked
+`joint_limit/JOINT_CROSSOVER_BLOCK_PROOF.md` and the harmonic pair and
+endpoint identities it imports from
+`glass_corrector/UNIFORM_FAST_SWAP_CORRECTOR.md`. **Finding: PASS; no
+premise gap or incorrect constant found.** This is an additional written
+mathematical audit. No project proof was edited and no new numerical
+testing was needed. The cutoff-two source hash recorded at the top remains
+the original frozen d62 snapshot; the N=1,2 qualification above is part of
+this review.
+
+### Precisely quantified prior result
+
+Equation (1) of the block proof states, for every physical size N>=1 and
+0<c<=1/2,
+
+\[
+ \epsilon\ge32/c\quad\Longrightarrow\quad\gamma_N\ge c/288.
+\]
+
+Equation (2) consequently states, for every N>=1, 0<c<=1/2, and every
+epsilon>0,
+
+\[
+ \gamma_N\ge\min\{c/288,\epsilon c^2/9216\}.
+\]
+
+There is **no Nc lower threshold and no epsilon>=c premise in (2)**.
+The older epsilon>=c and Nc>=4 restrictions occur only in the former
+matching-witness statement (3)-(4), not in the lower-gap comparison.
+Both new matching regimes have 0<c<=1/4 and strictly positive epsilon,
+so all premises of (2) are met.
+
+### Checks of the all-size proof
+
+The canonical exchange estimate (5) uses the uniform fixed-count slice
+and gives `Var_k <= n^2 E_B`. Its complete-transposition induction,
+adjacent-word length, and congestion factor include the Dirichlet
+one-half convention consistently.
+
+For a closed nonempty block, (14) requires n>=2,
+`epsilon>=16n/3`, and `nc<=16` in the density range under consideration.
+The count-gradient calculation covers every nonzero count eigenvalue and
+gives c/3. The arbitrary-count corrector estimate is
+`<QAu,B^dagger QAu> <= (4n/3)<u,Au>`. I checked its pair projection,
+the exact pair inverse value `(n-1)(n-3)/6`, both directional conductance
+divisions, the endpoint Green norm `(n-1)/2`, and the separately handled
+n=2,3 cases. Young's inequality then gives the active gap
+`min(c/6,epsilon/(2n^2))`, which is at least c/6 under the displayed
+conditions. No desired global gap is used inside this argument.
+
+The reservoir estimate (15) applies to every n>=1 and epsilon>0:
+`gap >= 1/[2n(1+2n/epsilon)]`. Moving a coordinate to the reservoir,
+resampling, and reversing the swaps preserves the product marginal at
+each step. The path resistance and the factor two for repeated edges
+give the stated conservative constant.
+
+The heterogeneous coarse projector estimate (16) needs only a finite
+path, a reservoir at its first coarse site, and `0<q_j<=1/2`. The weighted
+empty-set row expression is
+`-(1-sqrt(q_i))(1-sqrt(q_j))/(1+sqrt(q_i q_j)) <= -1/24`.
+The centered empty-set functions span the whole centered space; the
+reservoir controls the full subset. The extension to the larger physical
+block spaces is valid because every sector outside a distinguished block
+subspace receives identity from an incident projector or the reservoir.
+
+For m=ceil(1/c), one has `1<=mc<=3/2`. If N>=2m, the partition has
+first block of size m and adjacent unions of size n<3m, hence `nc<9/2`.
+The global assumption epsilon>=32/c implies each closed-block rate
+condition. The first reservoir block has gap at least 32c/105, hence at
+least c/6. Each physical term occurs at most twice in the local sum,
+yielding the factor c/12 before the coarse Hamiltonian. Since
+`q^m<=1/(1+mc)<=1/2`, its gap is at least 1/24, giving c/288.
+If N<2m, the separate reservoir argument gives 8c/57 and explicitly
+includes N=1. There is therefore no missing small-volume case.
+
+Finally, write the unchanged positive East part as A and the positive
+unit-rate exchange part as B. For `0<epsilon<=32/c`,
+
+\[
+ A+\epsilon B\ \ge\ (\epsilon c/32)(A+(32/c)B),
+\]
+
+because the difference is `(1-epsilon c/32)A>=0`. For larger epsilon
+ordinary form monotonicity applies. All operators share the same product
+equilibrium, so this proves (2) on the same centered space.
+
+### Constants for the finite c-squared theorem
+
+Let `a=c`, `b=epsilon c^2`, and
+`M=max(1/a,1/b)=1/min(a,b)`. The prior comparison gives, for all N,
+
+\[
+ \gamma_N\ge\frac{\min(a,b)}{9216},\qquad
+ \tau_N\le\frac1{\gamma_N}\le9216M.
+\]
+
+Under `Nc>=4`, `0<c<=1/4`, and `epsilon>=c^2`, the finite witness gives
+`tau_N >= 1/(600b)`, since
+`312c^4+288epsilon c^2 <= 600epsilon c^2`. The actual count trial gives
+`tau_N >= N/[1+(N-1)c] >= 4/(5a)`. Consequently
+
+\[
+ \tau_N\ge\max\{4/(5a),1/(600b)\}\ge M/600,
+\]
+
+and `tau_N<=1/gamma_N` gives
+
+\[
+ \gamma_N\le\min\{5a/4,600b\}\le600\min(a,b).
+\]
+
+These are exactly the finite 600/9216 two-sided constants. Their Nc>=4
+restriction comes from the finite lower-IAT witness and count estimate,
+not from the lower-gap comparison.
+
+### Constants for the bulk c-cubed theorem
+
+At fixed `0<c<=1/4` and `epsilon>=c^3`, the new witness denominator is
+at most `441640b<500000b`. The count trial tends to 1/a. Therefore
+
+\[
+ \liminf_N\tau_N\ge\max\{1/a,1/(500000b)\}\ge M/500000,
+\]
+
+and the corresponding count and witness gap upper bounds give
+
+\[
+ \limsup_N\gamma_N\le\min\{a,441640b\}
+ \le500000\min(a,b).
+\]
+
+Since the block lower-gap and upper-IAT bounds hold for each N, they pass
+directly to `liminf gamma_N >= min(a,b)/9216` and
+`limsup tau_N <= 9216M`. This proves the claimed 500000/9216 comparison
+chain without assuming that either thermodynamic limit exists. The
+epsilon=0 one-sided witness result is separate: the matching c-squared
+and c-cubed regimes both have epsilon>0, as required by the block theorem.
 
 ## Integration addendum by the coordinating reviewer
 

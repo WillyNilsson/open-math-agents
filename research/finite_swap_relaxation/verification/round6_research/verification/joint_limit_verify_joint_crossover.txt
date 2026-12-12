@@ -1,0 +1,13 @@
+{
+  "status": "all exact checks passed",
+  "closed_block_cross_matrix_cases": 10,
+  "quadratic_energy_cases": 12,
+  "reservoir_cases": 36,
+  "full_model_finite_rate_cases": 30,
+  "inhomogeneous_comparator_cases": 3,
+  "all_symbolic_identities": {
+    "closed_gradient_rows": true,
+    "heterogeneous_cut_row": true,
+    "half_line_endpoint_and_bulk": true
+  }
+}
