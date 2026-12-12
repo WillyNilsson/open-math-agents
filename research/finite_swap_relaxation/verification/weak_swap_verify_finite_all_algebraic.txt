@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "configurations": 742400,
+    "enabled_births": 3261696,
+    "reservoir_births": 371200,
+    "oriented_swaps": 2890496,
+    "crossing_buffer_swaps": 2093120,
+    "interior_unretained_swaps": 501200,
+    "interior_retained_swaps": 293424
+  },
+  "finite_cases": 44,
+  "influence_counts": {
+    "no_marker_words": 138348,
+    "coordinate_pairs": 1023408,
+    "pivotal_pairs": 174898,
+    "untouched_success_word_exclusions": 82609
+  },
+  "influence_cases": 48,
+  "constant_cutoffs": 16,
+  "theorem_size_covariances": 3,
+  "elapsed_seconds": 16.436498700000016
+}

@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational, no floating point",
+  "coarse_chain_psd_checks": [
+    {
+      "bad_probability": "1/8",
+      "coordinates": 1,
+      "local_states": 2,
+      "dimension": 2,
+      "proved_rational_gap_lower_bound": "9/32",
+      "exact_psd_rank": 1
+    },
+    {
+      "bad_probability": "1/8",
+      "coordinates": 1,
+      "local_states": 3,
+      "dimension": 3,
+      "proved_rational_gap_lower_bound": "9/32",
+      "exact_psd_rank": 2
+    },
+    {
+      "bad_probability": "1/8",
+      "coordinates": 2,
+      "local_states": 2,
+      "dimension": 4,
+      "proved_rational_gap_lower_bound": "9/32",
+      "exact_psd_rank": 3
+    },
+    {
+      "bad_probability": "1/8",
+      "coordinates": 2,
+      "local_states": 3,
+      "dimension": 9,
+      "proved_rational_gap_lower_bound": "9/32",
+      "exact_psd_rank": 8
+    },
+    {
+      "bad_probability": "1/8",
+      "coordinates": 3,
+      "local_states": 2,
+      "dimension": 8,
+      "proved_rational_gap_lower_bound": "9/32",
+      "exact_psd_rank": 7
+    },
+    {
+      "bad_probability": "1/8",
+      "coordinates": 3,
+      "local_states": 3,
+      "dimension": 27,
+      "proved_rational_gap_lower_bound": "9/32",
+      "exact_psd_rank": 26
+    },
+    {
+      "bad_probability": "1/4",
+      "coordinates": 1,
+      "local_states": 2,
+      "dimension": 2,
+      "proved_rational_gap_lower_bound": "1/8",
+      "exact_psd_rank": 1
+    },
+    {
+      "bad_probability": "1/4",
+      "coordinates": 1,
+      "local_states": 3,
+      "dimension": 3,
+      "proved_rational_gap_lower_bound": "1/8",
+      "exact_psd_rank": 2
+    },
+    {
+      "bad_probability": "1/4",
+      "coordinates": 2,
+      "local_states": 2,
+      "dimension": 4,
+      "proved_rational_gap_lower_bound": "1/8",
+      "exact_psd_rank": 3
+    },
+    {
+      "bad_probability": "1/4",
+      "coordinates": 2,
+      "local_states": 3,
+      "dimension": 9,
+      "proved_rational_gap_lower_bound": "1/8",
+      "exact_psd_rank": 8
+    },
+    {
+      "bad_probability": "1/4",
+      "coordinates": 3,
+      "local_states": 2,
+      "dimension": 8,
+      "proved_rational_gap_lower_bound": "1/8",
+      "exact_psd_rank": 7
+    },
+    {
+      "bad_probability": "1/4",
+      "coordinates": 3,
+      "local_states": 3,
+      "dimension": 27,
+      "proved_rational_gap_lower_bound": "1/8",
+      "exact_psd_rank": 26
+    },
+    {
+      "bad_probability": "3/8",
+      "coordinates": 1,
+      "local_states": 2,
+      "dimension": 2,
+      "proved_rational_gap_lower_bound": "1/32",
+      "exact_psd_rank": 1
+    },
+    {
+      "bad_probability": "3/8",
+      "coordinates": 1,
+      "local_states": 3,
+      "dimension": 3,
+      "proved_rational_gap_lower_bound": "1/32",
+      "exact_psd_rank": 2
+    },
+    {
+      "bad_probability": "3/8",
+      "coordinates": 2,
+      "local_states": 2,
+      "dimension": 4,
+      "proved_rational_gap_lower_bound": "1/32",
+      "exact_psd_rank": 3
+    },
+    {
+      "bad_probability": "3/8",
+      "coordinates": 2,
+      "local_states": 3,
+      "dimension": 9,
+      "proved_rational_gap_lower_bound": "1/32",
+      "exact_psd_rank": 8
+    },
+    {
+      "bad_probability": "3/8",
+      "coordinates": 3,
+      "local_states": 2,
+      "dimension": 8,
+      "proved_rational_gap_lower_bound": "1/32",
+      "exact_psd_rank": 7
+    },
+    {
+      "bad_probability": "3/8",
+      "coordinates": 3,
+      "local_states": 3,
+      "dimension": 27,
+      "proved_rational_gap_lower_bound": "1/32",
+      "exact_psd_rank": 26
+    },
+    {
+      "bad_probability": "49/100",
+      "coordinates": 1,
+      "local_states": 2,
+      "dimension": 2,
+      "proved_rational_gap_lower_bound": "1/5000",
+      "exact_psd_rank": 1
+    },
+    {
+      "bad_probability": "49/100",
+      "coordinates": 1,
+      "local_states": 3,
+      "dimension": 3,
+      "proved_rational_gap_lower_bound": "1/5000",
+      "exact_psd_rank": 2
+    },
+    {
+      "bad_probability": "49/100",
+      "coordinates": 2,
+      "local_states": 2,
+      "dimension": 4,
+      "proved_rational_gap_lower_bound": "1/5000",
+      "exact_psd_rank": 3
+    },
+    {
+      "bad_probability": "49/100",
+      "coordinates": 2,
+      "local_states": 3,
+      "dimension": 9,
+      "proved_rational_gap_lower_bound": "1/5000",
+      "exact_psd_rank": 8
+    },
+    {
+      "bad_probability": "49/100",
+      "coordinates": 3,
+      "local_states": 2,
+      "dimension": 8,
+      "proved_rational_gap_lower_bound": "1/5000",
+      "exact_psd_rank": 7
+    },
+    {
+      "bad_probability": "49/100",
+      "coordinates": 3,
+      "local_states": 3,
+      "dimension": 27,
+      "proved_rational_gap_lower_bound": "1/5000",
+      "exact_psd_rank": 26
+    }
+  ],
+  "factorial_index_and_ratio_samples": 156,
+  "prefix_and_overlap_configuration_checks": 784,
+  "scope": "Finite supporting checks; the universal statement is proved in the companion note."
+}

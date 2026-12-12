@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-12",
+  "repository": "WillyNilsson/open-math-agents",
+  "branch": "research/finite-swap-glass-20261211",
+  "pull_request": "https://github.com/WillyNilsson/open-math-agents/pull/1",
+  "tested_commit": "1576660b8e99cda0aa1b3507f26a8e68b33aef6b",
+  "status": "both_clean_workflows_passed_downloaded_artifacts_verified",
+  "research": {
+    "run_id": 48913396329,
+    "job_id": 150434204276,
+    "artifact_id": 16589277037,
+    "archive_bytes": 33429,
+    "archive_sha256": "da9a444a99ec01d426c4b0d0a7a9e3cf5a3d13b5375442ac78b70efb6320dc48",
+    "checks": 10,
+    "source_hashes_checked": 10,
+    "log_hashes_checked": 10,
+    "result_hashes_checked": 10,
+    "summary": "round6_research/verification/verification_summary.json"
+  },
+  "lean": {
+    "run_id": 48913396321,
+    "job_id": 150434204287,
+    "artifact_id": 16590156240,
+    "archive_bytes": 8425,
+    "archive_sha256": "b15f72dc0c065ee4a6bf2eab85898e3239038d6d68377625ef887941f6884913",
+    "modules": 21,
+    "audited_theorems": 244,
+    "source_configuration_and_generated_audit_hashes_checked": 27,
+    "toolchain": "Lean 4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "allowed_standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "summary": "round6_lean/lean-verification.json"
+  },
+  "scope": {
+    "lean_complete": "Actual finite averaged-count and reservoir generator-semigroup correlation formulas, plus the actual full-East finite count-IAT bracket with derived Poisson existence and integrability.",
+    "written_proofs": "Finite protected-cluster crossover for Nc>=4 and epsilon>=c^2; additional bulk protected-marker crossover for fixed density and epsilon>=c^3; block, averaging, corrector/error and density-envelope arguments.",
+    "not_claimed": "A molecular-glass landmark solution, mathematical priority, external peer review, a uniform finite threshold in the new c^3 region, or a separate probability measure on sample paths."
+  },
+  "credit": {
+    "research_proofs_formalization_code_and_writing": "ChatGPT, GPT-6 Astra Pro",
+    "project_direction": "Willy Nilsson"
+  },
+  "retained_evidence_sha256": {
+    "round6_lean/AxiomAudit.lean": "0a3f100bebefe90a0b6dcebc985d17f2bbed11d6a899e9c3422d34b963d2943c",
+    "round6_lean/axioms.log": "a7bffec75acee35f286d863df6dc2187aa955b93fba63667075119221043b8ba",
+    "round6_lean/build.log": "a24c1ef0b2507b362e80952684a8e33234d008a20e9af3aa69a261832496d6ea",
+    "round6_lean/lean-verification.json": "21c0ecdcd88c9a96d6ba5a535c7efcc3051733c8895f116f4c762555c4d25e30",
+    "round6_lean/mathlib-revision.txt": "b8229665c405f86369704b424ffcfc2e08db2b809280cab9e0aaaa806fddf2e7",
+    "round6_lean/toolchain.txt": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+    "round6_research/glass_corrector/uniform_corrector_results.json": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee",
+    "round6_research/glass_fast_limit/fast_swap_results.json": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da",
+    "round6_research/glass_numerics/empty_interval_witness_results.json": "cca5ecc3e37afa7ea6d21e16a7cbb92fab295718bdb3eb0d9c2f96f8cbab3691",
+    "round6_research/glass_numerics/finite_swap_numerics.json": "5662cd3c38ca96e7482b6275cd97cf1550ce3d99ba6943142c48aa400c5ba737",
+    "round6_research/glass_uniform/uniform_gap_results.json": "90ac798b43f24fd1abc46e1c623fddda0688c2bbfac1a22e4e46802af4c88347",
+    "round6_research/joint_limit/joint_crossover_results.json": "1b74697b9e3cfdc445ce70aab6f2ac82b9bdd0f3b5cbfabcff40cc43bdc36a6a",
+    "round6_research/verification/glass_corrector_verify_uniform_corrector.txt": "e57b48154e76421800a545baff7ca9fabc162d0a16b8227a15d71cfe581967da",
+    "round6_research/verification/glass_fast_limit_verify_fast_swap.txt": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409",
+    "round6_research/verification/glass_numerics_explore_finite_swaps.txt": "00c85b592a30749e16c592de6402777ad394cc521703a88465f3b2b2fc8d5a6e",
+    "round6_research/verification/glass_numerics_verify_empty_interval_witness.txt": "bd631dcade1d03e1efb2bd91f6f4abd7f8276f0b1d12bc644704ac955f249b97",
+    "round6_research/verification/glass_uniform_verify_uniform_gap.txt": "3675baee8a1b8bec88e065a98fe4f407adf6e81c2663e1b9528b5e7a99b9aee8",
+    "round6_research/verification/joint_limit_verify_joint_crossover.txt": "4d778f50e8adeefed1692f43fd7d8ad9e0a8d0a538a4d097d0db5f52e826a720",
+    "round6_research/verification/verification_summary.json": "5fde798135c717793eef3a86047e5d68114040cd5b10c670ddd232b44cd1e7cd",
+    "round6_research/verification/weak_swap_explore_short_gap_pruning.txt": "6f9017562de850486392a63635f8e16b479ea045ae699d4219be8486054cc514",
+    "round6_research/verification/weak_swap_verify_cluster_start_witness.txt": "5ffe732e727294000ce892546223206c972127af4a9d399b61cd36e0ddcbe5d2",
+    "round6_research/verification/weak_swap_verify_cutoff_two_bulk.txt": "b513e324b7c4c73376d37ed2815c8d36a60621fb5c5a7143feda6692e3ab2b90",
+    "round6_research/verification/weak_swap_verify_finite_cluster_start.txt": "5091997500d288da6c62f3bbafe454fc2962b7b59db403f75967d74819fea08d",
+    "round6_research/weak_swap/cluster_start_results.json": "775b5d40468f1f0df7ac0a4605c6c84b13050abda5202b8dfa6447225a692b04",
+    "round6_research/weak_swap/cutoff_two_bulk_results.json": "04c814c234637380c84f7e735f11c59893f7c2920679252773bbf06985768617",
+    "round6_research/weak_swap/finite_cluster_start_results.json": "f64f09821f019e0c6c53006690f4cccaa686e114298545b95121172dfecdf26a",
+    "round6_research/weak_swap/short_gap_pruning_exploration.json": "6f9017562de850486392a63635f8e16b479ea045ae699d4219be8486054cc514"
+  }
+}

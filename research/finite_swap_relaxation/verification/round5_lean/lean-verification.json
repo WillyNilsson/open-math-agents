@@ -1,0 +1,948 @@
+{
+  "commit": "6349163d5453a09a714df7876b2bf3222d2d56fd",
+  "run_id": "48830125343",
+  "status": "compiled_and_axiom_audited",
+  "scope": "Actual finite averaged-count and reservoir-plus-swap generator flows and normalized improper correlation integrals, derived through explicit equilibrium laws, Dirichlet forms, Poisson solutions and a finite-dimensional spectral integral theorem; also variational/comparison identities and the earlier local and weighted-row results. The singular averaging limit, full East-plus-swap crossover, weak-swap thermodynamic passage and uniform corrector estimates remain written proofs.",
+  "audited_theorems": {
+    "FiniteSwap.binomialExpectation_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialExpectation_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialExpectation_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialExpectation_mul_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialExpectation_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialExpectation_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialExpectation_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialExpectation_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialWeight_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialWeight_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomialWeight_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_centered_stein": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_count_centered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_count_detailed_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_count_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_count_poisson_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_count_stationary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_count_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_count_variance_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_first_moment_stein": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_harmonic_poisson_quadratic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_normalized_poisson_quadratic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_positive_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_reciprocal_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.binomial_zero_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.centered_count_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.comparator_energy_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.comparator_numerator_squares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_adjacent_delta_reversible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_adjacent_dirichlet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_adjacent_swap_pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_centered_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_count_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_adjacent_swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_affine_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_count_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_eq_weighted_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_head_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_linear_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_square_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_expectation_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_heatBath_dirichlet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_heatBath_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_heatBath_reversible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_linear_cons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_linear_swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_linear_update": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_correlation_integrable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_correlation_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_dirichlet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_energy_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_flow_hasDerivAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_flow_pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_flow_semigroup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_flow_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_iat_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_operator_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_operator_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_operator_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_poisson_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_reversible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_stationary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_symmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_symmetric_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_reservoir_symmetric_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_swap_cons_succ": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_swap_head": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_swap_involutive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_update_head": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_weight_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_weight_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_weighted_pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.configuration_weighted_path_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedJumpOperator_isPositive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedJumpOperator_isSymmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedJumpOperator_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedJumpOperator_pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedJumpOperator_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedJumpOperator_weightVector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedWeightedOperator_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedWeightedOperator_isPositive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedWeightedOperator_isSymmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedWeightedOperator_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedWeightedOperator_pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedWeightedOperator_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.conjugatedWeightedOperator_weightVector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countBirth_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countBirth_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countCorrelation_eq_weightedFlow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countCorrelation_integrable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countCorrelation_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countCorrelation_normalized_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countDeath_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countDeath_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countEquilibrium_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countGenerator_sub_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countHamiltonian_isPositive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countHamiltonian_isSymmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countHamiltonian_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countHamiltonian_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countObservableVector_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countObservableVector_poisson_pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.count_poisson_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.density_edge_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.density_sqrt_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_cut_row_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_delta_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_reservoir_row_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_reservoir_row_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.eigenvalue_le_of_positive_weighted_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountFlow_hasDerivAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountFlow_normalized_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountFlow_semigroup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountFlow_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountGenerator_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountRates_detailed_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountRates_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCount_jumpOperator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCount_jump_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finite_count_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.harmonicPotential_backward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.harmonicPotential_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpBilinear_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpBilinear_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpEnergy_eq_pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpEnergy_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpEnergy_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpEnergy_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpOperator_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.jumpOperator_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.killedLifetime_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.killedLifetime_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.killedWalk_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.local_comparison_sos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.local_edge_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.orthonormal_pairing_coordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.poisson_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.poisson_mode_integrable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.poisson_mode_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.poisson_residual_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.poisson_variational_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.poisson_variational_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.rapidSwapGeometric_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.rapidSwapGeometric_telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.real_sum_range_id": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.real_sum_range_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.scalar_decay_ode_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.simple_density_gap_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectralFlow_coordinate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectralFlow_correlation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectralFlow_hasDerivAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectralFlow_ode_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectralFlow_semigroup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectralFlow_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectralFlow_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectral_eigenvalue_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectral_poisson_correlation_integrable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectral_poisson_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.spectral_poisson_integral_of_solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.sqrt_density_square_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.unweight_countHamiltonian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.unweight_weightVector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weightVector_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weight_unweightVector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weightedPairing_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weightedPairing_count_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weightedPairing_jumpOperator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weightedPairing_sub_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weighted_row_eigenvalue_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weighted_row_mulVec_eigenvalue_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "allowed_standard_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": {
+    "FiniteSwap/BernoulliConfiguration.lean": "c0c8c0fa3e1eaee6fb99d78dc5acd021f7f2494e6c8811d89d24ecbdacaa4452",
+    "FiniteSwap/BinomialPoisson.lean": "899a72176315433770d0c00131b9a60da37976cb059299ae568951b6f0a1ae99",
+    "FiniteSwap/Configuration.lean": "a9a2ddb838235c11ae73e045c586ba1b0e38cee59f2206a5650168119223dc7a",
+    "FiniteSwap/ConfigurationEnergy.lean": "9319d3eb0091fc6e0d093aba709c9dc7b3ba081761d784c23500c71206069b2c",
+    "FiniteSwap/ConfigurationReversible.lean": "d6c8e4bbc71b999838196c8e5e468c0035df08abf73a343b73daa3d80913e6e3",
+    "FiniteSwap/ConfigurationSemigroup.lean": "45ab6e8c893b63a198028c9debc0cdb9ef510fb087a7d32bc5a378a3f12d465e",
+    "FiniteSwap/CountChain.lean": "f39751ef986fd1aaaf2f7ddb928384b21e20cdf25e7f99d17ea89ef35c057fce",
+    "FiniteSwap/CountFlow.lean": "62bd90ec0c819af259609730098ce6c1dae2d8022b939f33aa4a9a2a39d1b4dc",
+    "FiniteSwap/CountHamiltonian.lean": "e890eefac8490b1f90037930d2c40cb2e166ae662550c716e2167b4993dec0bc",
+    "FiniteSwap/LocalComparison.lean": "2189af8450f1cdee988755c16dae535bde268a9d350335762959566cf638dede",
+    "FiniteSwap/Reversible.lean": "20f941ed09f3724fe1196fbefba7aaadca151a8e5755f206bcf37ef945be37c7",
+    "FiniteSwap/SpectralPoisson.lean": "e04abc69f7a8d01ebe265994d04e40284dabbcb57089133363596a2fabf0602b",
+    "FiniteSwap/SpectralUniqueness.lean": "0e0b1bf80517dca0f8d479899ca2501dabc502edbf0f2add89985f34b2358427",
+    "FiniteSwap/WeightedJump.lean": "b57296b0496a316943b3b12f2f51012c19c810329668d293d2e86fddf457f27e",
+    "FiniteSwap/WeightedLinear.lean": "ab79005feba032997e1f5f0239ce2c79942d5511c2b222db8607dae72700dd2d",
+    "FiniteSwap/WeightedRow.lean": "e4dd833e02fbc93e43a6b78a2c8eb8dc4c6fa0b8d0ac73911a8177e187aeb94a",
+    "FiniteSwap.lean": "17fc140d671d1eb68b389fbfcd38a5aee8143739495bebed7988eb4f88253196",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "4a2d3987e113ff2ad3446b25edba1173df13550428861709c5a163671bd1078b",
+    "lake-manifest.json": "8b083f5e0a2241913cf5d366cd235304c4cd1fd05bd00890b57636b623dd5a1f",
+    "audit_lean.py": "5df996110089a7e4c10a3b8c8f2f301228e51b5b2b2f14acf0ac56ca8b34a9d2",
+    "AxiomAudit.lean": "72ce47981981536d56495de6198e2a464f7f854661f52c5cb1e0986c4e55c712"
+  }
+}

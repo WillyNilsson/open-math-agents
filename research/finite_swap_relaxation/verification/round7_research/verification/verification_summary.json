@@ -1,0 +1,142 @@
+{
+  "commit": "338aaf2001e8824e872325ab84519193d925f8a4",
+  "run_id": "48982299301",
+  "status": "passed",
+  "generated_at_utc": "2026-12-12T13:55:15.670018+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "checks": [
+    {
+      "script": "glass_fast_limit/verify_fast_swap.py",
+      "arguments": [],
+      "source_sha256": "c3fd407d5960962d253371ef3e638e8bde1886cb3a2bca7ec52a3f88e66edc8c",
+      "exit_code": 0,
+      "elapsed_seconds": 0.6386283289999994,
+      "log": "verification/glass_fast_limit_verify_fast_swap.txt",
+      "log_sha256": "ff33e29d6170db299766788613b85916a4ed098fb795d8b1ab7460ec7d1ee409"
+    },
+    {
+      "script": "glass_uniform/verify_uniform_gap.py",
+      "arguments": [],
+      "source_sha256": "ba15e7fe0525213f66dbab2d67ff00d9e79cd1d99b23236e5e701e2b703294e2",
+      "exit_code": 0,
+      "elapsed_seconds": 1.6645159249999963,
+      "log": "verification/glass_uniform_verify_uniform_gap.txt",
+      "log_sha256": "3675baee8a1b8bec88e065a98fe4f407adf6e81c2663e1b9528b5e7a99b9aee8"
+    },
+    {
+      "script": "glass_numerics/verify_empty_interval_witness.py",
+      "arguments": [],
+      "source_sha256": "39bd9ef6dda8871726b2d0f80ef7520e369618cbdb62433f2e0bf73f163ac8a2",
+      "exit_code": 0,
+      "elapsed_seconds": 0.1575708210000002,
+      "log": "verification/glass_numerics_verify_empty_interval_witness.txt",
+      "log_sha256": "bd631dcade1d03e1efb2bd91f6f4abd7f8276f0b1d12bc644704ac955f249b97"
+    },
+    {
+      "script": "glass_corrector/verify_uniform_corrector.py",
+      "arguments": [],
+      "source_sha256": "819c44cd7234a27e6e0bf5b579c9a964abef2c049fa8845445cc761e622dbe02",
+      "exit_code": 0,
+      "elapsed_seconds": 1.8628678030000003,
+      "log": "verification/glass_corrector_verify_uniform_corrector.txt",
+      "log_sha256": "e57b48154e76421800a545baff7ca9fabc162d0a16b8227a15d71cfe581967da"
+    },
+    {
+      "script": "glass_numerics/explore_finite_swaps.py",
+      "arguments": [
+        "--large"
+      ],
+      "source_sha256": "0b24f2cbc67d4246cca2f67a02fee9f310f2171121d514de790e1b64e19f6e53",
+      "exit_code": 0,
+      "elapsed_seconds": 7.786650265999995,
+      "log": "verification/glass_numerics_explore_finite_swaps.txt",
+      "log_sha256": "0da9dec47297e9661b94769aadb9b3d60b9f4805ce5f32fbeb42640567ce6d74"
+    },
+    {
+      "script": "joint_limit/verify_joint_crossover.py",
+      "arguments": [],
+      "source_sha256": "de4cdf073e810dd72c1da973bf4846f29c563b21cfd0d7d14119df8a4ea36463",
+      "exit_code": 0,
+      "elapsed_seconds": 1.1625097590000024,
+      "log": "verification/joint_limit_verify_joint_crossover.txt",
+      "log_sha256": "4d778f50e8adeefed1692f43fd7d8ad9e0a8d0a538a4d097d0db5f52e826a720"
+    },
+    {
+      "script": "weak_swap/verify_cluster_start_witness.py",
+      "arguments": [],
+      "source_sha256": "46a41f57095c8ea88d10c6aa4f0f50c051450feef682235595022a16cb03c53f",
+      "exit_code": 0,
+      "elapsed_seconds": 0.6483134029999889,
+      "log": "verification/weak_swap_verify_cluster_start_witness.txt",
+      "log_sha256": "5ffe732e727294000ce892546223206c972127af4a9d399b61cd36e0ddcbe5d2"
+    },
+    {
+      "script": "weak_swap/verify_finite_cluster_start.py",
+      "arguments": [],
+      "source_sha256": "eadcdf4f7bed84f07badaab0c1db8c92d033ec9955a059c97861dedd4d266ed1",
+      "exit_code": 0,
+      "elapsed_seconds": 1.142481281000002,
+      "log": "verification/weak_swap_verify_finite_cluster_start.txt",
+      "log_sha256": "5091997500d288da6c62f3bbafe454fc2962b7b59db403f75967d74819fea08d"
+    },
+    {
+      "script": "weak_swap/verify_cutoff_two_bulk.py",
+      "arguments": [],
+      "source_sha256": "0abe9c38c7322487b53cfd06982a65e3cf5fae1060a976adb950c412cfb15aae",
+      "exit_code": 0,
+      "elapsed_seconds": 0.8535015009999967,
+      "log": "verification/weak_swap_verify_cutoff_two_bulk.txt",
+      "log_sha256": "b513e324b7c4c73376d37ed2815c8d36a60621fb5c5a7143feda6692e3ab2b90"
+    },
+    {
+      "script": "weak_swap/explore_short_gap_pruning.py",
+      "arguments": [],
+      "source_sha256": "66fc9bf4189ff93abcce5145bcc3516a280d3d3d805b1e86e2004ec47143c000",
+      "exit_code": 0,
+      "elapsed_seconds": 0.09197771600000237,
+      "log": "verification/weak_swap_explore_short_gap_pruning.txt",
+      "log_sha256": "6f9017562de850486392a63635f8e16b479ea045ae699d4219be8486054cc514"
+    },
+    {
+      "script": "weak_swap/verify_finite_cutoff_two.py",
+      "arguments": [],
+      "source_sha256": "3cf84e77548b270bc61e93fd42df2c21fdf2c96475a0d2dcc4d07548e0f123ba",
+      "exit_code": 0,
+      "elapsed_seconds": 1.7317587480000043,
+      "log": "verification/weak_swap_verify_finite_cutoff_two.txt",
+      "log_sha256": "f0a28ce748e686308ce19813873217d72bed19e5b8e448eca67db723060e15bb"
+    },
+    {
+      "script": "weak_swap/verify_cutoff_four_bulk.py",
+      "arguments": [],
+      "source_sha256": "511e3507980d52d402cf0f1140b3ea01ce4dfeaa0227526dc52c4927b82c5245",
+      "exit_code": 0,
+      "elapsed_seconds": 5.792627023999998,
+      "log": "verification/weak_swap_verify_cutoff_four_bulk.txt",
+      "log_sha256": "ec3b98e3a7731b316757f5265a4e0f1cbcfb151094ecb6e8d90b8a7e1a33ffc1"
+    }
+  ],
+  "result_sha256": {
+    "glass_fast_limit/fast_swap_results.json": "ecf46b0120c2a34b40fc82569a9001a0208ef7386ab346051f393a7a56a545da",
+    "glass_uniform/uniform_gap_results.json": "90ac798b43f24fd1abc46e1c623fddda0688c2bbfac1a22e4e46802af4c88347",
+    "glass_numerics/empty_interval_witness_results.json": "cca5ecc3e37afa7ea6d21e16a7cbb92fab295718bdb3eb0d9c2f96f8cbab3691",
+    "glass_numerics/finite_swap_numerics.json": "f88e7a6dcc4954deee0710ce4a3fed7cbc10965f5448828919f7ec5c4b3e5c9a",
+    "glass_corrector/uniform_corrector_results.json": "8dd34a8652fe105b34c96dbdac8e57cfc66218a4bec415f2a1190e90846c9fee",
+    "joint_limit/joint_crossover_results.json": "1b74697b9e3cfdc445ce70aab6f2ac82b9bdd0f3b5cbfabcff40cc43bdc36a6a",
+    "weak_swap/finite_cluster_start_results.json": "f64f09821f019e0c6c53006690f4cccaa686e114298545b95121172dfecdf26a",
+    "weak_swap/cutoff_four_bulk_results.json": "ec3b98e3a7731b316757f5265a4e0f1cbcfb151094ecb6e8d90b8a7e1a33ffc1",
+    "weak_swap/cutoff_two_bulk_results.json": "04c814c234637380c84f7e735f11c59893f7c2920679252773bbf06985768617",
+    "weak_swap/cluster_start_results.json": "775b5d40468f1f0df7ac0a4605c6c84b13050abda5202b8dfa6447225a692b04",
+    "weak_swap/short_gap_pruning_exploration.json": "6f9017562de850486392a63635f8e16b479ea045ae699d4219be8486054cc514",
+    "weak_swap/finite_cutoff_two_results.json": "0b57b6aac1d0e618f5404cee65218526f71a6f9682af63978b3de2a9094343ce"
+  },
+  "scope": "Twelve reproducibility programs for explicit stochastic-model theorems, including exact algebra and separate floating diagnostics. No physical glass landmark completion.",
+  "formal_proof_assistant": "Separate Lean build and exhaustive axiom audit verifies the finite averaged-count and reservoir generator-flow correlation formulas, the actual full-East geometric count IAT bounds, rate monotonicity and convexity, and their supporting bridges; see lean/README.md. The full East-plus-swap crossover, protected-anchor and asymptotic theorems remain written proofs."
+}

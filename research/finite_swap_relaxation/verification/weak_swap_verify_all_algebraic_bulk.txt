@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "isolation_pairs": 12288,
+  "below_threshold_windows": 62761,
+  "sharpness_cases": 21,
+  "renewal_future_words": 8190,
+  "constant_cutoffs": 16,
+  "output": "/home/runner/work/open-math-agents/open-math-agents/research/finite_swap_relaxation/weak_swap/all_algebraic_bulk_results.json"
+}

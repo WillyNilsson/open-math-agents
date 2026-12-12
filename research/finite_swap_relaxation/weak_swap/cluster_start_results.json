@@ -1,0 +1,479 @@
+{
+  "scope": "Exact finite checks of the cluster-start weak-swap witness; thermodynamic conclusions use the written geometric-tail and variational arguments. No full Lean or priority claim.",
+  "finite_cases": [
+    {
+      "N": 1,
+      "c": "1/5",
+      "expectation": "1",
+      "covariance": "0",
+      "variance": "0",
+      "East_energy": "0",
+      "unit_swap_energy": "0"
+    },
+    {
+      "N": 1,
+      "c": "1/4",
+      "expectation": "1",
+      "covariance": "0",
+      "variance": "0",
+      "East_energy": "0",
+      "unit_swap_energy": "0"
+    },
+    {
+      "N": 1,
+      "c": "2/5",
+      "expectation": "1",
+      "covariance": "0",
+      "variance": "0",
+      "East_energy": "0",
+      "unit_swap_energy": "0"
+    },
+    {
+      "N": 1,
+      "c": "3/5",
+      "expectation": "1",
+      "covariance": "0",
+      "variance": "0",
+      "East_energy": "0",
+      "unit_swap_energy": "0"
+    },
+    {
+      "N": 2,
+      "c": "1/5",
+      "expectation": "67/25",
+      "covariance": "-24/125",
+      "variance": "336/625",
+      "East_energy": "16/125",
+      "unit_swap_energy": "16/25"
+    },
+    {
+      "N": 2,
+      "c": "1/4",
+      "expectation": "21/8",
+      "covariance": "-3/16",
+      "variance": "39/64",
+      "East_energy": "3/16",
+      "unit_swap_energy": "3/4"
+    },
+    {
+      "N": 2,
+      "c": "2/5",
+      "expectation": "63/25",
+      "covariance": "-12/125",
+      "variance": "456/625",
+      "East_energy": "48/125",
+      "unit_swap_energy": "24/25"
+    },
+    {
+      "N": 2,
+      "c": "3/5",
+      "expectation": "63/25",
+      "covariance": "12/125",
+      "variance": "456/625",
+      "East_energy": "72/125",
+      "unit_swap_energy": "24/25"
+    },
+    {
+      "N": 3,
+      "c": "1/5",
+      "expectation": "122/25",
+      "covariance": "-84/125",
+      "variance": "1716/625",
+      "East_energy": "356/625",
+      "unit_swap_energy": "312/125"
+    },
+    {
+      "N": 3,
+      "c": "1/4",
+      "expectation": "75/16",
+      "covariance": "-21/32",
+      "variance": "759/256",
+      "East_energy": "219/256",
+      "unit_swap_energy": "183/64"
+    },
+    {
+      "N": 3,
+      "c": "2/5",
+      "expectation": "108/25",
+      "covariance": "-42/125",
+      "variance": "1986/625",
+      "East_energy": "1176/625",
+      "unit_swap_energy": "426/125"
+    },
+    {
+      "N": 3,
+      "c": "3/5",
+      "expectation": "108/25",
+      "covariance": "42/125",
+      "variance": "1986/625",
+      "East_energy": "1926/625",
+      "unit_swap_energy": "384/125"
+    },
+    {
+      "N": 4,
+      "c": "1/5",
+      "expectation": "4682/625",
+      "covariance": "-4608/3125",
+      "variance": "3161376/390625",
+      "East_energy": "4128/3125",
+      "unit_swap_energy": "3664/625"
+    },
+    {
+      "N": 4,
+      "c": "1/4",
+      "expectation": "905/128",
+      "covariance": "-183/128",
+      "variance": "136623/16384",
+      "East_energy": "129/64",
+      "unit_swap_energy": "429/64"
+    },
+    {
+      "N": 4,
+      "c": "2/5",
+      "expectation": "3922/625",
+      "covariance": "-2256/3125",
+      "variance": "3100416/390625",
+      "East_energy": "14736/3125",
+      "unit_swap_energy": "4944/625"
+    },
+    {
+      "N": 4,
+      "c": "3/5",
+      "expectation": "3922/625",
+      "covariance": "2256/3125",
+      "variance": "3100416/390625",
+      "East_energy": "26784/3125",
+      "unit_swap_energy": "4344/625"
+    },
+    {
+      "N": 5,
+      "c": "1/5",
+      "expectation": "6519/625",
+      "covariance": "-8136/3125",
+      "variance": "7098264/390625",
+      "East_energy": "36424/15625",
+      "unit_swap_energy": "1344/125"
+    },
+    {
+      "N": 5,
+      "c": "1/4",
+      "expectation": "2481/256",
+      "covariance": "-639/256",
+      "variance": "1173663/65536",
+      "East_energy": "14679/4096",
+      "unit_swap_energy": "12555/1024"
+    },
+    {
+      "N": 5,
+      "c": "2/5",
+      "expectation": "5199/625",
+      "covariance": "-3852/3125",
+      "variance": "5916024/390625",
+      "East_energy": "137016/15625",
+      "unit_swap_energy": "9018/625"
+    },
+    {
+      "N": 5,
+      "c": "3/5",
+      "expectation": "5199/625",
+      "covariance": "3852/3125",
+      "variance": "5916024/390625",
+      "East_energy": "275436/15625",
+      "unit_swap_energy": "7956/625"
+    },
+    {
+      "N": 6,
+      "c": "1/5",
+      "expectation": "212997/15625",
+      "covariance": "-316152/78125",
+      "variance": "8426543616/244140625",
+      "East_energy": "277264/78125",
+      "unit_swap_energy": "266992/15625"
+    },
+    {
+      "N": 6,
+      "c": "1/4",
+      "expectation": "25581/2048",
+      "covariance": "-15681/4096",
+      "variance": "136812183/4194304",
+      "East_energy": "22389/4096",
+      "unit_swap_energy": "4959/256"
+    },
+    {
+      "N": 6,
+      "c": "2/5",
+      "expectation": "162693/15625",
+      "covariance": "-143796/78125",
+      "variance": "6013440876/244140625",
+      "East_energy": "1077072/78125",
+      "unit_swap_energy": "353628/15625"
+    },
+    {
+      "N": 6,
+      "c": "3/5",
+      "expectation": "162693/15625",
+      "covariance": "143796/78125",
+      "variance": "6013440876/244140625",
+      "East_energy": "2374128/78125",
+      "unit_swap_energy": "315888/15625"
+    },
+    {
+      "N": 7,
+      "c": "1/5",
+      "expectation": "266296/15625",
+      "covariance": "-451836/78125",
+      "variance": "14275627884/244140625",
+      "East_energy": "77068/15625",
+      "unit_swap_energy": "1934088/78125"
+    },
+    {
+      "N": 7,
+      "c": "1/4",
+      "expectation": "63175/4096",
+      "covariance": "-44187/8192",
+      "variance": "891167055/16777216",
+      "East_energy": "497067/65536",
+      "unit_swap_energy": "456015/16384"
+    },
+    {
+      "N": 7,
+      "c": "2/5",
+      "expectation": "195874/15625",
+      "covariance": "-196878/78125",
+      "variance": "8806844874/244140625",
+      "East_energy": "1523544/78125",
+      "unit_swap_energy": "2509554/78125"
+    },
+    {
+      "N": 7,
+      "c": "3/5",
+      "expectation": "195874/15625",
+      "covariance": "196878/78125",
+      "variance": "8806844874/244140625",
+      "East_energy": "3645162/78125",
+      "unit_swap_energy": "2272536/78125"
+    },
+    {
+      "N": 8,
+      "c": "1/5",
+      "expectation": "8055412/390625",
+      "covariance": "-15212256/1953125",
+      "variance": "13905812510256/152587890625",
+      "East_energy": "12593312/1953125",
+      "unit_swap_energy": "2627504/78125"
+    },
+    {
+      "N": 8,
+      "c": "1/4",
+      "expectation": "604785/32768",
+      "covariance": "-117303/16384",
+      "variance": "85637831199/1073741824",
+      "East_energy": "161871/16384",
+      "unit_swap_energy": "613491/16384"
+    },
+    {
+      "N": 8,
+      "c": "2/5",
+      "expectation": "5733192/390625",
+      "covariance": "-6347832/1953125",
+      "variance": "7492757928636/152587890625",
+      "East_energy": "50179344/1953125",
+      "unit_swap_energy": "3323544/78125"
+    },
+    {
+      "N": 8,
+      "c": "3/5",
+      "expectation": "5733192/390625",
+      "covariance": "6347832/1953125",
+      "variance": "7492757928636/152587890625",
+      "East_energy": "128987496/1953125",
+      "unit_swap_energy": "3047784/78125"
+    }
+  ],
+  "increment_comparisons": {
+    "birth": 4096,
+    "swap_10": 1024,
+    "swap_00": 768,
+    "swap_11": 768,
+    "swap_01": 516
+  },
+  "symbolic": {
+    "all_gap_increment_identities": true,
+    "geometric_East_coefficient": "-c*(c**2 - 3*c + 4)*(3*c**2 - 3*c + 2)/(c - 1)**3",
+    "geometric_swap_coefficient": "2*(2*c**2 - 2*c - 1)/(c*(c - 1))",
+    "bulk_mean_and_count_covariance": true,
+    "universal_constant_128": true
+  },
+  "full_Poisson_cases": [
+    {
+      "N": 2,
+      "c": "1/5",
+      "epsilon": "1/125",
+      "exact_count_IAT": "643/135",
+      "exact_cluster_witness_lower": "45/52"
+    },
+    {
+      "N": 2,
+      "c": "1/5",
+      "epsilon": "1/16",
+      "exact_count_IAT": "49/13",
+      "exact_cluster_witness_lower": "24/35"
+    },
+    {
+      "N": 2,
+      "c": "1/5",
+      "epsilon": "1/4",
+      "exact_count_IAT": "19/7",
+      "exact_cluster_witness_lower": "2/5"
+    },
+    {
+      "N": 2,
+      "c": "1/4",
+      "epsilon": "1/125",
+      "exact_count_IAT": "514/133",
+      "exact_cluster_witness_lower": "125/258"
+    },
+    {
+      "N": 2,
+      "c": "1/4",
+      "epsilon": "1/16",
+      "exact_count_IAT": "13/4",
+      "exact_cluster_witness_lower": "2/5"
+    },
+    {
+      "N": 2,
+      "c": "1/4",
+      "epsilon": "1/4",
+      "exact_count_IAT": "5/2",
+      "exact_cluster_witness_lower": "1/4"
+    },
+    {
+      "N": 3,
+      "c": "1/5",
+      "epsilon": "1/125",
+      "exact_count_IAT": "1472535799/113328975",
+      "exact_cluster_witness_lower": "75/47"
+    },
+    {
+      "N": 3,
+      "c": "1/5",
+      "epsilon": "1/16",
+      "exact_count_IAT": "32867269/3886305",
+      "exact_cluster_witness_lower": "1176/907"
+    },
+    {
+      "N": 3,
+      "c": "1/5",
+      "epsilon": "1/4",
+      "exact_count_IAT": "827359/161835",
+      "exact_cluster_witness_lower": "294/373"
+    },
+    {
+      "N": 3,
+      "c": "1/4",
+      "epsilon": "1/125",
+      "exact_count_IAT": "8185991493/898905524",
+      "exact_cluster_witness_lower": "24500/28107"
+    },
+    {
+      "N": 3,
+      "c": "1/4",
+      "epsilon": "1/16",
+      "exact_count_IAT": "298679/44736",
+      "exact_cluster_witness_lower": "784/1059"
+    },
+    {
+      "N": 3,
+      "c": "1/4",
+      "epsilon": "1/4",
+      "exact_count_IAT": "3505/792",
+      "exact_cluster_witness_lower": "98/201"
+    },
+    {
+      "N": 4,
+      "c": "1/5",
+      "epsilon": "1/125",
+      "exact_count_IAT": "359723271716638210136504/15404170193383874792625",
+      "exact_cluster_witness_lower": "82944/33395"
+    },
+    {
+      "N": 4,
+      "c": "1/5",
+      "epsilon": "1/16",
+      "exact_count_IAT": "14985426467282911767/1051362674076805675",
+      "exact_cluster_witness_lower": "1327104/659125"
+    },
+    {
+      "N": 4,
+      "c": "1/5",
+      "epsilon": "1/4",
+      "exact_count_IAT": "447090245447493/57044581948465",
+      "exact_cluster_witness_lower": "331776/272125"
+    },
+    {
+      "N": 4,
+      "c": "1/4",
+      "epsilon": "1/125",
+      "exact_count_IAT": "1574790640327179115668635225/104236582965078988434758608",
+      "exact_cluster_witness_lower": "465125/353152"
+    },
+    {
+      "N": 4,
+      "c": "1/4",
+      "epsilon": "1/16",
+      "exact_count_IAT": "4576537659201/433217931584",
+      "exact_cluster_witness_lower": "3721/3324"
+    },
+    {
+      "N": 4,
+      "c": "1/4",
+      "epsilon": "1/4",
+      "exact_count_IAT": "10512601/1628656",
+      "exact_cluster_witness_lower": "3721/5040"
+    },
+    {
+      "N": 5,
+      "c": "1/5",
+      "epsilon": "1/125",
+      "exact_count_IAT": "3777071768112554372782323608259478670946953297742791317/104856736031812314557126884007008108188243270585198125",
+      "exact_cluster_witness_lower": "2068578/590125"
+    },
+    {
+      "N": 5,
+      "c": "1/5",
+      "epsilon": "1/16",
+      "exact_count_IAT": "763284765697029826595595502091986693928586379/36955634443032766084658075017376940355055375",
+      "exact_cluster_witness_lower": "4137156/1466375"
+    },
+    {
+      "N": 5,
+      "c": "1/5",
+      "epsilon": "1/4",
+      "exact_count_IAT": "1149801835057682826952443116765170543/107905102875027088265303739047871875",
+      "exact_cluster_witness_lower": "2068578/1225375"
+    },
+    {
+      "N": 5,
+      "c": "1/4",
+      "epsilon": "1/125",
+      "exact_count_IAT": "2875735410529926701499061366526259108550469570058610571041696449587/132312735107572413978196359683503150435889838183800047774199030912",
+      "exact_cluster_witness_lower": "75615/41891"
+    },
+    {
+      "N": 5,
+      "c": "1/4",
+      "epsilon": "1/16",
+      "exact_count_IAT": "164718860991453909850202213314571/11323029825627127678963093187200",
+      "exact_cluster_witness_lower": "60492/39595"
+    },
+    {
+      "N": 5,
+      "c": "1/4",
+      "epsilon": "1/4",
+      "exact_count_IAT": "2050979643903279482919/243862388555929906720",
+      "exact_cluster_witness_lower": "15123/15130"
+    }
+  ],
+  "sympy": "1.14.0",
+  "status": "all exact checks passed"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "all exact local and symbolic checks passed",
+  "geometry_checks": {
+    "births": 8704,
+    "removal_edits": 2176,
+    "insertion_edits": 1088,
+    "both_birth_edits": 544,
+    "swaps_no_initial_retained_mark": 4408,
+    "swaps_initial_retained_mark": 2920
+  },
+  "scope": "Supports the separate written bulk cutoff-two theorem; conditional independence and boundary passage are written arguments, not a complete Lean proof."
+}
+PASS: renewal moments, independent 8-state automaton, uniform rational inequalities and all constants.

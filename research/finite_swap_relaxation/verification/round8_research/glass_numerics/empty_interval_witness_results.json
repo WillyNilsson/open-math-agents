@@ -1,0 +1,611 @@
+{
+  "status": "all exact finite-volume witness and killed-walk checks passed",
+  "arithmetic": "Python fractions.Fraction; no floating assertions",
+  "scope": "finite cases certify formulas; all-size and limiting arguments are written separately",
+  "moment_and_energy_cases": [
+    {
+      "N": 1,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 1,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 1,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 1,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 1,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 1,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 1,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 1,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0,
+      "count_IAT_lower": 1.0
+    },
+    {
+      "N": 2,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5198358413132695,
+      "count_IAT_lower": 1.9
+    },
+    {
+      "N": 2,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5198358413132695,
+      "count_IAT_lower": 1.9
+    },
+    {
+      "N": 2,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5198358413132695,
+      "count_IAT_lower": 1.9
+    },
+    {
+      "N": 2,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5198358413132695,
+      "count_IAT_lower": 1.9
+    },
+    {
+      "N": 2,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5769230769230769,
+      "count_IAT_lower": 1.6666666666666667
+    },
+    {
+      "N": 2,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5769230769230769,
+      "count_IAT_lower": 1.6666666666666667
+    },
+    {
+      "N": 2,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5769230769230769,
+      "count_IAT_lower": 1.6666666666666667
+    },
+    {
+      "N": 2,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.5769230769230769,
+      "count_IAT_lower": 1.6666666666666667
+    },
+    {
+      "N": 3,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.28891677298944507,
+      "count_IAT_lower": 3.3066058394160582
+    },
+    {
+      "N": 3,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.28954943745584527,
+      "count_IAT_lower": 3.2993809176984703
+    },
+    {
+      "N": 3,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.3521832196294695,
+      "count_IAT_lower": 2.7126047904191615
+    },
+    {
+      "N": 3,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.9215812393896897,
+      "count_IAT_lower": 1.03662471395881
+    },
+    {
+      "N": 3,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.36394790952707334,
+      "count_IAT_lower": 2.4915254237288136
+    },
+    {
+      "N": 3,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.3646881425633996,
+      "count_IAT_lower": 2.486468200270636
+    },
+    {
+      "N": 3,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.43797121315969845,
+      "count_IAT_lower": 2.0704225352112675
+    },
+    {
+      "N": 3,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.1041809458533243,
+      "count_IAT_lower": 0.8212290502793296
+    },
+    {
+      "N": 4,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.17659941061794374,
+      "count_IAT_lower": 5.231504043126685
+    },
+    {
+      "N": 4,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.17745622716541623,
+      "count_IAT_lower": 5.206244635193133
+    },
+    {
+      "N": 4,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.2622810653651941,
+      "count_IAT_lower": 3.5224827586206895
+    },
+    {
+      "N": 4,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.033415958090447,
+      "count_IAT_lower": 0.8940064486411792
+    },
+    {
+      "N": 4,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.2531306502377285,
+      "count_IAT_lower": 3.386243386243386
+    },
+    {
+      "N": 4,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.2542154958816045,
+      "count_IAT_lower": 3.371792845477056
+    },
+    {
+      "N": 4,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.3616152146253265,
+      "count_IAT_lower": 2.3703703703703702
+    },
+    {
+      "N": 4,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.3379762941137079,
+      "count_IAT_lower": 0.6406406406406406
+    },
+    {
+      "N": 5,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.11658205520462653,
+      "count_IAT_lower": 7.685976327261112
+    },
+    {
+      "N": 5,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.11747218434908027,
+      "count_IAT_lower": 7.627736910241791
+    },
+    {
+      "N": 5,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.20559496965000001,
+      "count_IAT_lower": 4.358311480147674
+    },
+    {
+      "N": 5,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.0067111996583613,
+      "count_IAT_lower": 0.8900734558136347
+    },
+    {
+      "N": 5,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.18987552822597453,
+      "count_IAT_lower": 4.2932626671266245
+    },
+    {
+      "N": 5,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.19109098884696382,
+      "count_IAT_lower": 4.2659547771055255
+    },
+    {
+      "N": 5,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.31142159032490485,
+      "count_IAT_lower": 2.6176268507364706
+    },
+    {
+      "N": 5,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.405336149215278,
+      "count_IAT_lower": 0.5800644331170968
+    },
+    {
+      "N": 6,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.08170103895064632,
+      "count_IAT_lower": 10.668429095975709
+    },
+    {
+      "N": 6,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.08255268678719224,
+      "count_IAT_lower": 10.558369146232911
+    },
+    {
+      "N": 6,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.16686582260523863,
+      "count_IAT_lower": 5.223488713890509
+    },
+    {
+      "N": 6,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.9333488754965694,
+      "count_IAT_lower": 0.933864885891453
+    },
+    {
+      "N": 6,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.1507890259030803,
+      "count_IAT_lower": 5.174119403781031
+    },
+    {
+      "N": 6,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.15203963035117496,
+      "count_IAT_lower": 5.131559600613952
+    },
+    {
+      "N": 6,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.27584947071254645,
+      "count_IAT_lower": 2.828355707143586
+    },
+    {
+      "N": 6,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.401393473997742,
+      "count_IAT_lower": 0.5567318810017702
+    },
+    {
+      "N": 7,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.060004230439967464,
+      "count_IAT_lower": 14.165657879732247
+    },
+    {
+      "N": 7,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.06079446216274247,
+      "count_IAT_lower": 13.98152676264832
+    },
+    {
+      "N": 7,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.13902740271746875,
+      "count_IAT_lower": 6.1138982900843075
+    },
+    {
+      "N": 7,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.8502359532149804,
+      "count_IAT_lower": 0.9997217790368764
+    },
+    {
+      "N": 7,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.12507672701682965,
+      "count_IAT_lower": 6.005190817864305
+    },
+    {
+      "N": 7,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.12632148620299866,
+      "count_IAT_lower": 5.946016273137829
+    },
+    {
+      "N": 7,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.24955264563372895,
+      "count_IAT_lower": 3.0098242825780224
+    },
+    {
+      "N": 7,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.3698359131858224,
+      "count_IAT_lower": 0.5483208648422224
+    },
+    {
+      "N": 8,
+      "c": "1/10",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.045751597883365594,
+      "count_IAT_lower": 18.155333349517765
+    },
+    {
+      "N": 8,
+      "c": "1/10",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.04647673479395117,
+      "count_IAT_lower": 17.872071145447567
+    },
+    {
+      "N": 8,
+      "c": "1/10",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.11826528894192298,
+      "count_IAT_lower": 7.023493691826157
+    },
+    {
+      "N": 8,
+      "c": "1/10",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.7708885084689394,
+      "count_IAT_lower": 1.0775040770750595
+    },
+    {
+      "N": 8,
+      "c": "1/3",
+      "epsilon": "0",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.10730888453260538,
+      "count_IAT_lower": 6.773894700322305
+    },
+    {
+      "N": 8,
+      "c": "1/3",
+      "epsilon": "1/100",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.1085312337280844,
+      "count_IAT_lower": 6.697602701671083
+    },
+    {
+      "N": 8,
+      "c": "1/3",
+      "epsilon": "1",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 0.2295438040805073,
+      "count_IAT_lower": 3.166711848941784
+    },
+    {
+      "N": 8,
+      "c": "1/3",
+      "epsilon": "10",
+      "all_exact_moments_and_energies_verified": true,
+      "gap_upper": 1.3296580800116247,
+      "count_IAT_lower": 0.5466812071164633
+    }
+  ],
+  "killed_walk_cases": [
+    {
+      "N": 1,
+      "epsilon": "1/100",
+      "fixed_N_dilute_IAT": "1"
+    },
+    {
+      "N": 1,
+      "epsilon": "1",
+      "fixed_N_dilute_IAT": "1"
+    },
+    {
+      "N": 1,
+      "epsilon": "10",
+      "fixed_N_dilute_IAT": "1"
+    },
+    {
+      "N": 2,
+      "epsilon": "1/100",
+      "fixed_N_dilute_IAT": "52"
+    },
+    {
+      "N": 2,
+      "epsilon": "1",
+      "fixed_N_dilute_IAT": "5/2"
+    },
+    {
+      "N": 2,
+      "epsilon": "10",
+      "fixed_N_dilute_IAT": "41/20"
+    },
+    {
+      "N": 3,
+      "epsilon": "1/100",
+      "fixed_N_dilute_IAT": "509/3"
+    },
+    {
+      "N": 3,
+      "epsilon": "1",
+      "fixed_N_dilute_IAT": "14/3"
+    },
+    {
+      "N": 3,
+      "epsilon": "10",
+      "fixed_N_dilute_IAT": "19/6"
+    },
+    {
+      "N": 8,
+      "epsilon": "1/100",
+      "fixed_N_dilute_IAT": "1758"
+    },
+    {
+      "N": 8,
+      "epsilon": "1",
+      "fixed_N_dilute_IAT": "51/2"
+    },
+    {
+      "N": 8,
+      "epsilon": "10",
+      "fixed_N_dilute_IAT": "39/4"
+    },
+    {
+      "N": 18,
+      "epsilon": "1/100",
+      "fixed_N_dilute_IAT": "29804/3"
+    },
+    {
+      "N": 18,
+      "epsilon": "1",
+      "fixed_N_dilute_IAT": "703/6"
+    },
+    {
+      "N": 18,
+      "epsilon": "10",
+      "fixed_N_dilute_IAT": "335/12"
+    },
+    {
+      "N": 101,
+      "epsilon": "1/100",
+      "fixed_N_dilute_IAT": "335101"
+    },
+    {
+      "N": 101,
+      "epsilon": "1",
+      "fixed_N_dilute_IAT": "3451"
+    },
+    {
+      "N": 101,
+      "epsilon": "10",
+      "fixed_N_dilute_IAT": "436"
+    }
+  ]
+}

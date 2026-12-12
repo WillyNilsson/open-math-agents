@@ -1,0 +1,1446 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite cross-checks for the separately written all-cutoff proof; not Lean.",
+  "isolation_checks": [
+    {
+      "span": 1,
+      "source_pairs": 64
+    },
+    {
+      "span": 2,
+      "source_pairs": 192
+    },
+    {
+      "span": 3,
+      "source_pairs": 512
+    },
+    {
+      "span": 4,
+      "source_pairs": 1280
+    },
+    {
+      "span": 5,
+      "source_pairs": 3072
+    },
+    {
+      "span": 6,
+      "source_pairs": 7168
+    }
+  ],
+  "below_threshold_screens": [
+    {
+      "cutoff": 1,
+      "radius": 1,
+      "minimum_existing_seeds": 2,
+      "checked_by_free_excitation_count": [
+        1
+      ],
+      "total_nonpivotal_windows": 1
+    },
+    {
+      "cutoff": 2,
+      "radius": 3,
+      "minimum_existing_seeds": 3,
+      "checked_by_free_excitation_count": [
+        1,
+        5
+      ],
+      "total_nonpivotal_windows": 6
+    },
+    {
+      "cutoff": 3,
+      "radius": 6,
+      "minimum_existing_seeds": 3,
+      "checked_by_free_excitation_count": [
+        1,
+        11
+      ],
+      "total_nonpivotal_windows": 12
+    },
+    {
+      "cutoff": 4,
+      "radius": 10,
+      "minimum_existing_seeds": 4,
+      "checked_by_free_excitation_count": [
+        1,
+        19,
+        171
+      ],
+      "total_nonpivotal_windows": 191
+    },
+    {
+      "cutoff": 5,
+      "radius": 15,
+      "minimum_existing_seeds": 4,
+      "checked_by_free_excitation_count": [
+        1,
+        29,
+        406
+      ],
+      "total_nonpivotal_windows": 436
+    },
+    {
+      "cutoff": 6,
+      "radius": 21,
+      "minimum_existing_seeds": 4,
+      "checked_by_free_excitation_count": [
+        1,
+        41,
+        820
+      ],
+      "total_nonpivotal_windows": 862
+    },
+    {
+      "cutoff": 7,
+      "radius": 28,
+      "minimum_existing_seeds": 4,
+      "checked_by_free_excitation_count": [
+        1,
+        55,
+        1485
+      ],
+      "total_nonpivotal_windows": 1541
+    },
+    {
+      "cutoff": 8,
+      "radius": 36,
+      "minimum_existing_seeds": 5,
+      "checked_by_free_excitation_count": [
+        1,
+        71,
+        2485,
+        57155
+      ],
+      "total_nonpivotal_windows": 59712
+    }
+  ],
+  "sharpness_checks": [
+    {
+      "seeds": 2,
+      "cutoff": 1,
+      "changed_marker": 1,
+      "selected": [
+        -1,
+        1
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    },
+    {
+      "seeds": 3,
+      "cutoff": 2,
+      "changed_marker": 3,
+      "selected": [
+        -1,
+        1,
+        3
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ]
+      ]
+    },
+    {
+      "seeds": 3,
+      "cutoff": 3,
+      "changed_marker": 3,
+      "selected": [
+        -1,
+        1,
+        3
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ]
+      ]
+    },
+    {
+      "seeds": 4,
+      "cutoff": 4,
+      "changed_marker": 7,
+      "selected": [
+        -1,
+        1,
+        3,
+        7
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ]
+      ]
+    },
+    {
+      "seeds": 4,
+      "cutoff": 7,
+      "changed_marker": 7,
+      "selected": [
+        -1,
+        1,
+        3,
+        7
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ]
+      ]
+    },
+    {
+      "seeds": 5,
+      "cutoff": 8,
+      "changed_marker": 15,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ]
+      ]
+    },
+    {
+      "seeds": 5,
+      "cutoff": 15,
+      "changed_marker": 15,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ]
+      ]
+    },
+    {
+      "seeds": 6,
+      "cutoff": 16,
+      "changed_marker": 31,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ]
+      ]
+    },
+    {
+      "seeds": 6,
+      "cutoff": 31,
+      "changed_marker": 31,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ]
+      ]
+    },
+    {
+      "seeds": 7,
+      "cutoff": 32,
+      "changed_marker": 63,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ]
+      ]
+    },
+    {
+      "seeds": 7,
+      "cutoff": 63,
+      "changed_marker": 63,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ]
+      ]
+    },
+    {
+      "seeds": 8,
+      "cutoff": 64,
+      "changed_marker": 127,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ]
+      ]
+    },
+    {
+      "seeds": 8,
+      "cutoff": 127,
+      "changed_marker": 127,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ]
+      ]
+    },
+    {
+      "seeds": 9,
+      "cutoff": 128,
+      "changed_marker": 255,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ]
+      ]
+    },
+    {
+      "seeds": 9,
+      "cutoff": 255,
+      "changed_marker": 255,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ]
+      ]
+    },
+    {
+      "seeds": 10,
+      "cutoff": 256,
+      "changed_marker": 511,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ],
+        [
+          -1,
+          511
+        ]
+      ]
+    },
+    {
+      "seeds": 10,
+      "cutoff": 511,
+      "changed_marker": 511,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ],
+        [
+          -1,
+          511
+        ]
+      ]
+    },
+    {
+      "seeds": 11,
+      "cutoff": 512,
+      "changed_marker": 1023,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511,
+        1023
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ],
+        [
+          -1,
+          511
+        ],
+        [
+          -1,
+          1023
+        ]
+      ]
+    },
+    {
+      "seeds": 11,
+      "cutoff": 1023,
+      "changed_marker": 1023,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511,
+        1023
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ],
+        [
+          -1,
+          511
+        ],
+        [
+          -1,
+          1023
+        ]
+      ]
+    },
+    {
+      "seeds": 12,
+      "cutoff": 1024,
+      "changed_marker": 2047,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511,
+        1023,
+        2047
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ],
+        [
+          -1,
+          511
+        ],
+        [
+          -1,
+          1023
+        ],
+        [
+          -1,
+          2047
+        ]
+      ]
+    },
+    {
+      "seeds": 12,
+      "cutoff": 2047,
+      "changed_marker": 2047,
+      "selected": [
+        -1,
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511,
+        1023,
+        2047
+      ],
+      "intervals": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -1,
+          15
+        ],
+        [
+          -1,
+          31
+        ],
+        [
+          -1,
+          63
+        ],
+        [
+          -1,
+          127
+        ],
+        [
+          -1,
+          255
+        ],
+        [
+          -1,
+          511
+        ],
+        [
+          -1,
+          1023
+        ],
+        [
+          -1,
+          2047
+        ]
+      ]
+    }
+  ],
+  "renewal_word_checks": [
+    {
+      "level": 1,
+      "future_words": 2,
+      "r_polynomial": "c",
+      "event_histogram": [
+        0,
+        1
+      ],
+      "derivative_bernstein_min": "1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 2,
+      "future_words": 4,
+      "r_polynomial": "-c*(c - 1)",
+      "event_histogram": [
+        0,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 3,
+      "future_words": 8,
+      "r_polynomial": "-c*(c - 1)",
+      "event_histogram": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 4,
+      "future_words": 16,
+      "r_polynomial": "-c*(c - 1)*(c**2 - c + 1)",
+      "event_histogram": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 5,
+      "future_words": 32,
+      "r_polynomial": "-c*(c - 1)*(c**2 - c + 1)",
+      "event_histogram": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 6,
+      "future_words": 64,
+      "r_polynomial": "-c*(c - 1)*(2*c**2 - 2*c + 1)",
+      "event_histogram": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 7,
+      "future_words": 128,
+      "r_polynomial": "-c*(c - 1)*(c**2 - c + 1)**2",
+      "event_histogram": [
+        0,
+        1,
+        3,
+        5,
+        5,
+        3,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 8,
+      "future_words": 256,
+      "r_polynomial": "-c*(c - 1)*(c**2 - c + 1)**3",
+      "event_histogram": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        6,
+        3,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 9,
+      "future_words": 512,
+      "r_polynomial": "-c*(c - 1)*(c**2 - c + 1)**3",
+      "event_histogram": [
+        0,
+        1,
+        4,
+        9,
+        13,
+        13,
+        9,
+        4,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 10,
+      "future_words": 1024,
+      "r_polynomial": "-c*(c - 1)*(c**2 - c + 1)*(3*c**4 - 6*c**3 + 6*c**2 - 3*c + 1)",
+      "event_histogram": [
+        0,
+        1,
+        4,
+        10,
+        17,
+        20,
+        17,
+        10,
+        4,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 11,
+      "future_words": 2048,
+      "r_polynomial": "-c*(c - 1)*(c**2 - c + 1)*(c**6 - 3*c**5 + 7*c**4 - 9*c**3 + 7*c**2 - 3*c + 1)",
+      "event_histogram": [
+        0,
+        1,
+        5,
+        15,
+        30,
+        42,
+        42,
+        30,
+        15,
+        5,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    },
+    {
+      "level": 12,
+      "future_words": 4096,
+      "r_polynomial": "-c*(c - 1)*(2*c**8 - 8*c**7 + 22*c**6 - 38*c**5 + 43*c**4 - 32*c**3 + 16*c**2 - 5*c + 1)",
+      "event_histogram": [
+        0,
+        1,
+        5,
+        16,
+        36,
+        57,
+        66,
+        57,
+        36,
+        16,
+        5,
+        1,
+        0
+      ],
+      "derivative_bernstein_min": "-1",
+      "derivative_bernstein_max": "1"
+    }
+  ],
+  "constant_checks": [
+    {
+      "cutoff": 1,
+      "radius": 1,
+      "seed_exponent": 2,
+      "delta": "1/4",
+      "union_constant": 1,
+      "maximum_birth_edits": 2,
+      "A": "53482/81",
+      "B": "422335/144",
+      "C": "4656727/324"
+    },
+    {
+      "cutoff": 2,
+      "radius": 3,
+      "seed_exponent": 3,
+      "delta": "1/20",
+      "union_constant": 10,
+      "maximum_birth_edits": 2,
+      "A": "173528890/729",
+      "B": "2427575707/11664",
+      "C": "5204037947/2916"
+    },
+    {
+      "cutoff": 3,
+      "radius": 6,
+      "seed_exponent": 3,
+      "delta": "1/56",
+      "union_constant": 55,
+      "maximum_birth_edits": 4,
+      "A": "4120271108800/59049",
+      "B": "3109187452679/472392",
+      "C": "36071356323079/118098"
+    },
+    {
+      "cutoff": 4,
+      "radius": 10,
+      "seed_exponent": 4,
+      "delta": "1/120",
+      "union_constant": 969,
+      "maximum_birth_edits": 4,
+      "A": "147643564134929600/14348907",
+      "B": "4598475235014539/38263752",
+      "C": "1194943938784480417/28697814"
+    },
+    {
+      "cutoff": 5,
+      "radius": 15,
+      "seed_exponent": 4,
+      "delta": "1/220",
+      "union_constant": 3654,
+      "maximum_birth_edits": 6,
+      "A": "2677772870754132550/4782969",
+      "B": "9356612231942514907/6198727824",
+      "C": "3479750252729298299707/1549681956"
+    },
+    {
+      "cutoff": 6,
+      "radius": 21,
+      "seed_exponent": 4,
+      "delta": "1/364",
+      "union_constant": 10660,
+      "maximum_birth_edits": 6,
+      "A": "30913583360680904212420/3486784401",
+      "B": "7343490095008016779615/502096953744",
+      "C": "4458899494033058223368095/125524238436"
+    },
+    {
+      "cutoff": 7,
+      "radius": 28,
+      "seed_exponent": 4,
+      "delta": "1/560",
+      "union_constant": 26235,
+      "maximum_birth_edits": 8,
+      "A": "479964749255148215222743040/2541865828329",
+      "B": "2398884111043667422997561/20334926626632",
+      "C": "426901875350247709911660209/564859072962"
+    },
+    {
+      "cutoff": 8,
+      "radius": 36,
+      "seed_exponent": 5,
+      "delta": "1/816",
+      "union_constant": 971635,
+      "maximum_birth_edits": 8,
+      "A": "724128282426652855149379072000/22876792454961",
+      "B": "152681548452637227326890889/183014339639688",
+      "C": "295216721235542016"
+    },
+    {
+      "cutoff": 9,
+      "radius": 45,
+      "seed_exponent": 5,
+      "delta": "1/1140",
+      "union_constant": 2441626,
+      "maximum_birth_edits": 10,
+      "A": "992577802801631195004204870606250/1853020188851841",
+      "B": "159006173422364402777851340119/29648323021629456",
+      "C": "2194972623936000000"
+    },
+    {
+      "cutoff": 10,
+      "radius": 55,
+      "seed_exponent": 5,
+      "delta": "1/1540",
+      "union_constant": 5563251,
+      "maximum_birth_edits": 10,
+      "A": "6873961893753697847866486050001451875/1350851717672992089",
+      "B": "694789162095513532505766714906955/21613627482767873424",
+      "C": "109984085089221261079396282566738136955/5403406870691968356"
+    },
+    {
+      "cutoff": 11,
+      "radius": 66,
+      "seed_exponent": 5,
+      "delta": "1/2024",
+      "union_constant": 11716640,
+      "maximum_birth_edits": 12,
+      "A": "764728282278093948632622575170637219840/12157665459056928801",
+      "B": "160070899484795133260462932629051347/875351913052098873672",
+      "C": "55060596394922249096682085875218508879827/218837978263024718418"
+    },
+    {
+      "cutoff": 12,
+      "radius": 78,
+      "seed_exponent": 5,
+      "delta": "1/2600",
+      "union_constant": 23130030,
+      "maximum_birth_edits": 12,
+      "A": "163525368701563429421750426223005305866880/328256967394537077627",
+      "B": "70856272903265812971697285584755095871/70903504957220008767432",
+      "C": "35321550495810604020911063761454730822341951/17725876239305002191858"
+    },
+    {
+      "cutoff": 13,
+      "radius": 91,
+      "seed_exponent": 5,
+      "delta": "1/3276",
+      "union_constant": 43252665,
+      "maximum_birth_edits": 14,
+      "A": "10829763385711893909302893196689869224169392675/2153693963075557766310747",
+      "B": "60758553781877192472136731376000440125227/11486367803069641420323984",
+      "C": "173276396447051648180423707557232035588030658481/8614775852302231065242988"
+    },
+    {
+      "cutoff": 14,
+      "radius": 105,
+      "seed_exponent": 5,
+      "delta": "1/4060",
+      "union_constant": 77238876,
+      "maximum_birth_edits": 14,
+      "A": "684143998351377341321043002580604047027973566100/19383245667680019896796723",
+      "B": "25368655980072473047303714393112405343588031/930395792048640955046242704",
+      "C": "32838937289522092455883111427583387369748074760831/232598948012160238761560676"
+    },
+    {
+      "cutoff": 15,
+      "radius": 120,
+      "seed_exponent": 5,
+      "delta": "1/4960",
+      "union_constant": 132563501,
+      "maximum_birth_edits": 16,
+      "A": "1454046874549260404167767163943124371782421479424000/4710128697246244834921603689",
+      "B": "5176184579557750728358147818116075255374846853/37681029577969958679372829512",
+      "C": "3877460057526220930364288556564271030111542403412951/3140085798164163223281069126"
+    },
+    {
+      "cutoff": 16,
+      "radius": 136,
+      "seed_exponent": 6,
+      "delta": "1/5984",
+      "union_constant": 11736811899,
+      "maximum_birth_edits": 16,
+      "A": "13473355415495053101322309462098826290652282021686280192/127173474825648610542883299603",
+      "B": "2069481260824485004424976516168340738802084568485/3052163395815566653029199190472",
+      "C": "323360532041362535256220431515348347143995507322555293093/763040848953891663257299797618"
+    }
+  ]
+}

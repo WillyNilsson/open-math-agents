@@ -1,0 +1,407 @@
+⚠ [9047/9081] Built FiniteSwap.Reversible (5.5s)
+warning: FiniteSwap/Reversible.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9081] Built FiniteSwap.ProtectedMarker (5.6s)
+warning: FiniteSwap/ProtectedMarker.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9049/9081] Built FiniteSwap.WeightedRow (5.8s)
+warning: FiniteSwap/WeightedRow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteSwap/WeightedRow.lean:117:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: FiniteSwap/WeightedRow.lean:130:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/WeightedRow.lean:130:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/WeightedRow.lean:138:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/WeightedRow.lean:138:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/WeightedRow.lean:138:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9050/9081] Built FiniteSwap.SpectralPoisson (6.7s)
+warning: FiniteSwap/SpectralPoisson.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteSwap/SpectralPoisson.lean:87:0: automatically included section variable(s) unused in theorem `FiniteSwap.orthonormal_pairing_coordinates`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FiniteSwap/SpectralPoisson.lean:128:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/SpectralPoisson.lean:128:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/SpectralPoisson.lean:128:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9051/9081] Built FiniteSwap.CountChain (4.0s)
+warning: FiniteSwap/CountChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteSwap/CountChain.lean:78:12: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heq, countBirth]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/CountChain.lean:82:12: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heq, countDeath]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/CountChain.lean:119:33: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [countGenerator, Nat.add_sub_cancel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/CountChain.lean:117:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/CountChain.lean:126:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/CountChain.lean:117:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/CountChain.lean:117:10: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/CountChain.lean:126:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/CountChain.lean:184:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/CountChain.lean:184:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/CountChain.lean:196:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteSwap/CountChain.lean:218:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteSwap/CountChain.lean:229:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FiniteSwap/CountChain.lean:214:46: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.succ_ne_zero, ite_false, Nat.add_sub_cancel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/CountChain.lean:208:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/CountChain.lean:228:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/CountChain.lean:234:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/CountChain.lean:208:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/CountChain.lean:228:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/CountChain.lean:234:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/CountChain.lean:273:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/CountChain.lean:273:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9052/9081] Built FiniteSwap.WeightedJump (5.6s)
+warning: FiniteSwap/WeightedJump.lean:25:0: automatically included section variable(s) unused in theorem `FiniteSwap.unweight_weightVector`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FiniteSwap/WeightedJump.lean:32:0: automatically included section variable(s) unused in theorem `FiniteSwap.weight_unweightVector`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9053/9081] Built FiniteSwap.LocalComparison (6.3s)
+warning: FiniteSwap/LocalComparison.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteSwap/LocalComparison.lean:66:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/LocalComparison.lean:66:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/LocalComparison.lean:66:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/LocalComparison.lean:117:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/LocalComparison.lean:117:10: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/LocalComparison.lean:117:14: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9054/9081] Built FiniteSwap.ProtectedMarkerSeeds (5.9s)
+⚠ [9055/9081] Built FiniteSwap.SpectralUniqueness (5.3s)
+warning: FiniteSwap/SpectralUniqueness.lean:27:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/SpectralUniqueness.lean:27:34: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9056/9081] Built FiniteSwap.OperatorComparison (5.4s)
+warning: FiniteSwap/OperatorComparison.lean:71:0: automatically included section variable(s) unused in theorem `FiniteSwap.operator_nonneg_of_energy_le`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FiniteSwap/OperatorComparison.lean:112:0: automatically included section variable(s) unused in theorem `FiniteSwap.operator_poisson_pairing_le`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FiniteSwap/OperatorComparison.lean:127:0: automatically included section variable(s) unused in theorem `FiniteSwap.operator_poisson_variational_le`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FiniteSwap/OperatorComparison.lean:150:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/OperatorComparison.lean:150:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9057/9081] Built FiniteSwap.BinomialPoisson (5.5s)
+⚠ [9058/9081] Built FiniteSwap.Configuration (5.2s)
+warning: FiniteSwap/Configuration.lean:171:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/Configuration.lean:171:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9059/9081] Built FiniteSwap.WeightedLinear (5.3s)
+warning: FiniteSwap/WeightedLinear.lean:41:0: automatically included section variable(s) unused in theorem `FiniteSwap.conjugatedWeightedOperator_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9060/9081] Built FiniteSwap.OperatorConvexity (5.0s)
+✔ [9061/9081] Built FiniteSwap.FastRateLimit (5.6s)
+⚠ [9062/9081] Built FiniteSwap.CountHamiltonian (5.2s)
+warning: FiniteSwap/CountHamiltonian.lean:68:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteSwap/CountHamiltonian.lean:83:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FiniteSwap/CountHamiltonian.lean:93:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteSwap/CountHamiltonian.lean:110:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9063/9081] Built FiniteSwap.BernoulliConfiguration (3.9s)
+warning: FiniteSwap/BernoulliConfiguration.lean:179:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/BernoulliConfiguration.lean:182:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/BernoulliConfiguration.lean:182:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/BernoulliConfiguration.lean:179:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/BernoulliConfiguration.lean:179:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/BernoulliConfiguration.lean:182:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/BernoulliConfiguration.lean:182:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9064/9081] Built FiniteSwap.CountFlow (3.6s)
+⚠ [9065/9081] Built FiniteSwap.ConfigurationReversible (3.2s)
+warning: FiniteSwap/ConfigurationReversible.lean:75:10: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:83:29: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap, Ne.symm (Fin.succ_ne_zero i), Ne.symm (Fin.succ_ne_zero j)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:94:29: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:96:31: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:102:31: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:110:29: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap, hij, hij.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:110:57: This simp argument is unused:
+  hij.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap, Function.update_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:113:31: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap, hij, hij.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FiniteSwap/ConfigurationReversible.lean:113:59: This simp argument is unused:
+  hij.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationSwap, Function.update_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9066/9081] Built FiniteSwap.ConfigurationEnergy (2.0s)
+⚠ [9067/9081] Built FiniteSwap.ConfigurationLocalEnergy (3.3s)
+warning: FiniteSwap/ConfigurationLocalEnergy.lean:29:10: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm (Fin.succ_ne_zero i)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9068/9081] Built FiniteSwap.ConfigurationSemigroup (4.2s)
+warning: FiniteSwap/ConfigurationSemigroup.lean:246:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/ConfigurationSemigroup.lean:246:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/ConfigurationSemigroup.lean:246:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9069/9081] Built FiniteSwap.FullEast (3.1s)
+⚠ [9070/9081] Built FiniteSwap.FullEastCountEnergy (2.8s)
+warning: FiniteSwap/FullEastCountEnergy.lean:61:34: This simp argument is unused:
+  configurationCount
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [configurationLinear, sub_zero, one_mul, sub_self, zero_mul] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9071/9081] Built FiniteSwap.FullEastFlow (3.7s)
+warning: FiniteSwap/FullEastFlow.lean:71:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/FullEastFlow.lean:71:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/FullEastFlow.lean:71:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/FullEastFlow.lean:231:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/FullEastFlow.lean:231:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/FullEastFlow.lean:231:10: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9072/9081] Built FiniteSwap.ConfigurationCountProjection (3.1s)
+warning: FiniteSwap/ConfigurationCountProjection.lean:84:33: This simp argument is unused:
+  configuration_update_head
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [configurationDifference, configurationCountLift, configuration_nat_count_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9073/9081] Built FiniteSwap.FullEastRateComparison (3.1s)
+✔ [9074/9081] Built FiniteSwap.ConfigurationCountFibers (2.0s)
+⚠ [9075/9081] Built FiniteSwap.FullEastGeometricLower (3.3s)
+warning: FiniteSwap/FullEastGeometricLower.lean:52:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/FullEastGeometricLower.lean:52:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/FullEastGeometricLower.lean:52:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/FullEastGeometricLower.lean:155:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FiniteSwap/FullEastGeometricLower.lean:155:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FiniteSwap/FullEastGeometricLower.lean:155:10: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9076/9081] Built FiniteSwap.FullEastDensityEnvelope (3.7s)
+✔ [9077/9081] Built FiniteSwap.ConfigurationExchangeKernel (4.2s)
+✔ [9078/9081] Built FiniteSwap.CountHarmonicOrthogonality (4.2s)
+⚠ [9079/9081] Built FiniteSwap.FullEastFastLimit (3.0s)
+warning: FiniteSwap/FullEastFastLimit.lean:194:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FiniteSwap/FullEastFastLimit.lean:194:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9080/9081] Built FiniteSwap (2.7s)
+Build completed successfully (9081 jobs).

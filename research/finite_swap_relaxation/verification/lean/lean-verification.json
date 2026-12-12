@@ -1,0 +1,189 @@
+{
+  "commit": "2fb683d23d67e87e0d50cb777c475a2c2efc9e0f",
+  "run_id": "48819609138",
+  "status": "compiled_and_axiom_audited",
+  "scope": "Concrete local quadratic-form comparison, finite real-matrix weighted eigenvalue bound, exact count-generator and killed-walk Poisson identities. The entire graph spectral gap, stochastic IAT identification and uniform corrector proof are not yet formalized.",
+  "audited_theorems": {
+    "FiniteSwap.centered_count_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.comparator_energy_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.comparator_numerator_squares": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countBirth_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countBirth_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countDeath_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countDeath_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.countGenerator_sub_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.count_poisson_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.density_edge_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.density_sqrt_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_cut_row_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_delta_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_reservoir_row_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.dual_reservoir_row_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.eigenvalue_le_of_positive_weighted_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finiteCountGenerator_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.finite_count_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.harmonicPotential_backward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.harmonicPotential_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.killedLifetime_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.killedLifetime_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.killedWalk_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.local_comparison_sos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.local_edge_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.rapidSwapGeometric_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.rapidSwapGeometric_telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.real_sum_range_id": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.real_sum_range_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.simple_density_gap_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.sqrt_density_square_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weighted_row_eigenvalue_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiniteSwap.weighted_row_mulVec_eigenvalue_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "allowed_standard_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": {
+    "FiniteSwap/CountChain.lean": "f39751ef986fd1aaaf2f7ddb928384b21e20cdf25e7f99d17ea89ef35c057fce",
+    "FiniteSwap/LocalComparison.lean": "2189af8450f1cdee988755c16dae535bde268a9d350335762959566cf638dede",
+    "FiniteSwap/WeightedRow.lean": "e4dd833e02fbc93e43a6b78a2c8eb8dc4c6fa0b8d0ac73911a8177e187aeb94a",
+    "FiniteSwap.lean": "b46d45d1b8ac98b7390488864d06a9d2cb0097cc659906aade046633be17a827",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "4a2d3987e113ff2ad3446b25edba1173df13550428861709c5a163671bd1078b",
+    "lake-manifest.json": "8b083f5e0a2241913cf5d366cd235304c4cd1fd05bd00890b57636b623dd5a1f",
+    "audit_lean.py": "48bf2c63d228defabec2dc32d72428c83eb397fd39f2a5d4cf0364216ade539f",
+    "AxiomAudit.lean": "dd84659c782f0215d7de18c2f3f563f054a6957abdafe52beb41a813928f5119"
+  }
+}

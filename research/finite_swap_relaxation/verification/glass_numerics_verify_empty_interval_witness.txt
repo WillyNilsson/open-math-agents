@@ -1,0 +1,5 @@
+{
+  "status": "all exact finite-volume witness and killed-walk checks passed",
+  "exact_configurational_cases": 64,
+  "exact_killed_walk_cases": 18
+}

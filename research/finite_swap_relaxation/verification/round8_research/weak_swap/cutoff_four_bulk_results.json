@@ -1,0 +1,92 @@
+{
+  "status": "all exact Boolean, symbolic and geometric checks passed",
+  "birth_boolean_certificate": {
+    "windows": 524288,
+    "independent_truth_table_comparisons": 5767168,
+    "pivotal_windows": 123136,
+    "free_excitation_histogram": [
+      0,
+      0,
+      0,
+      7,
+      92,
+      571,
+      2221,
+      6059,
+      12292,
+      19183,
+      23493,
+      22822,
+      17652,
+      10845,
+      5247,
+      1967,
+      556,
+      113,
+      15,
+      1
+    ],
+    "edit_histogram": [
+      0,
+      61792,
+      49960,
+      10640,
+      744
+    ],
+    "beta_power_coefficients": [
+      7,
+      -20,
+      31,
+      -33,
+      27,
+      -18,
+      10,
+      -4,
+      1
+    ],
+    "beta_on_zero_to_quarter_bernstein": [
+      "7",
+      "51/8",
+      "2607/448",
+      "19079/3584",
+      "87447/17920",
+      "128511/28672",
+      "236521/57344",
+      "124603/32768",
+      "230161/65536"
+    ]
+  },
+  "renewal_and_automaton": {
+    "renewal_gap_probabilities": [
+      "c",
+      "-c*(c - 1)",
+      "-c*(c - 1)",
+      "-c*(c - 1)*(c**2 - c + 1)"
+    ],
+    "word_automaton_states": 14,
+    "word_automaton_mean": "-(11*c**8 - 44*c**7 + 84*c**6 - 98*c**5 + 80*c**4 - 48*c**3 + 19*c**2 - 4*c + 1)/(c*(c - 1)*(c**2 - c + 1)*(c**4 - 2*c**3 + 2*c**2 - c + 1))",
+    "mean_identity": "exact rational-function equality",
+    "covariance_lower_constant": "1/3"
+  },
+  "constants": {
+    "birth_left_second_moment_bound": "7707536/6561",
+    "swap_left_second_moment_bound": "8142425/6561",
+    "birth_right_second_moment_times_c_squared_bound": "14826425/26244",
+    "swap_right_second_moment_times_c_squared_bound": "60272921/104976",
+    "retained_gap_second_moment_times_c_squared_bound": "2816/243",
+    "computed_birth_constant": 80640000,
+    "computed_swap_constant": "2021789379/16",
+    "rounded_birth_energy_constant": 81000000,
+    "rounded_swap_energy_constant": 130000000,
+    "rounded_matching_constant": 2000000000
+  },
+  "finite_geometry": {
+    "sizes": [
+      2,
+      14
+    ],
+    "swap_case_a": 81760,
+    "swap_case_b": 16545
+  },
+  "scope": "Supports the computer-assisted written bulk cutoff-four theorem. The common-anchor conditioning, renewal theorem and fixed-density boundary passage remain written proofs; there is no Lean proof or new uniform finite-size threshold."
+}

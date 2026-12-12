@@ -1,0 +1,8 @@
+{
+  "source": "/workspace/scratch/b7886e546d9a/round9/density_lean/FiniteSwap/FullEastDensityEnvelope.lean",
+  "source_sha256": "ed2ef2358f7eacee8148cba71c61d34aee2c823a90318eb8a33dfadd64c20565",
+  "exit_code": 0,
+  "elapsed_seconds": 30.42266969100092,
+  "log": "/workspace/scratch/b7886e546d9a/round9/density_lean/FiniteSwap/FullEastDensityEnvelope.compile.log",
+  "output": "/workspace/scratch/b7886e546d9a/round9/density_lean/FiniteSwap/FullEastDensityEnvelope.olean"
+}

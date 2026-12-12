@@ -1,0 +1,64 @@
+{
+  "status": "all exact checks passed",
+  "finite_configuration_cases": 48,
+  "distinct_transition_checks_before_density_evaluation": {
+    "birth": 296960,
+    "swap": 261121,
+    "all_one_prefix_birth": 17908
+  },
+  "long_chain_finite_covariance_cases": 20,
+  "direct_variational_cases_at_Nc_at_least_4": 3,
+  "symbolic": {
+    "finite_even_polynomial_identities_through_degree": 20,
+    "exact_series_and_covariance_identities": true,
+    "Bernstein_nonnegative_coefficient_certificates": {
+      "U_plus_2": [
+        "0",
+        "0",
+        "1/32",
+        "11/256",
+        "1/64"
+      ],
+      "U_plus_1": [
+        "0",
+        "0",
+        "1/48",
+        "7/256",
+        "1/256"
+      ],
+      "W_plus_1": [
+        "1",
+        "13/16",
+        "31/48",
+        "129/256",
+        "99/256"
+      ],
+      "U_plus_Z_plus_1": [
+        "3",
+        "39/16",
+        "61/32",
+        "181/128",
+        "247/256"
+      ],
+      "V_plus_W": [
+        "2",
+        "11/8",
+        "13/16"
+      ],
+      "q_times_V_plus_W": [
+        "2/3",
+        "23/36",
+        "13/24",
+        "27/64"
+      ],
+      "covariance_polynomial": [
+        "2",
+        "17/12",
+        "11/16",
+        "3/32"
+      ]
+    },
+    "final_constants": true
+  },
+  "scope": "Exact finite and symbolic support for the written finite-size theorem; no full Lean or novelty claim."
+}

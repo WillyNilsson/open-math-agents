@@ -1,0 +1,20 @@
+{
+  "status": "all exact finite, symbolic, automaton and paired-word checks passed",
+  "geometry": {
+    "configurations": 360446,
+    "enabled_births": 1638400,
+    "reservoir_births": 180223,
+    "births_with_changed_marker": 170028,
+    "maximum_birth_marker_changes": 3,
+    "oriented_swaps": 1458177,
+    "swaps_with_empty_window": 9217,
+    "swaps_at_bonds_one_through_eleven": 979968,
+    "swaps_without_initial_mark": 361820,
+    "swaps_with_initial_mark": 107172
+  },
+  "finite_cases": 64,
+  "longer_covariance_cases": 12,
+  "theorem_size_variational_checks": 3,
+  "maximum_pair_states": 2758,
+  "elapsed_seconds": 19.428966798999994
+}

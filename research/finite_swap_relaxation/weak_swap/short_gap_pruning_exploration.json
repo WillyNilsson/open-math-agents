@@ -1,0 +1,272 @@
+{
+  "status": "bounded exact local screen completed",
+  "cutoffs": [
+    {
+      "cutoff": 1,
+      "local_radius": 1,
+      "minimum_existing_ones_found": 2,
+      "levels": [
+        {
+          "existing_local_ones": 1,
+          "patterns_checked": 1,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 2,
+          "patterns_checked": 1,
+          "anchor_changes": 1,
+          "first_change": {
+            "existing_excitation_offsets": [
+              -1,
+              1
+            ],
+            "removed_anchor_offsets": [
+              1
+            ],
+            "added_anchor_offsets": []
+          }
+        }
+      ]
+    },
+    {
+      "cutoff": 2,
+      "local_radius": 3,
+      "minimum_existing_ones_found": 3,
+      "levels": [
+        {
+          "existing_local_ones": 1,
+          "patterns_checked": 1,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 2,
+          "patterns_checked": 5,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 3,
+          "patterns_checked": 10,
+          "anchor_changes": 2,
+          "first_change": {
+            "existing_excitation_offsets": [
+              -2,
+              -1,
+              1
+            ],
+            "removed_anchor_offsets": [
+              1
+            ],
+            "added_anchor_offsets": []
+          }
+        }
+      ]
+    },
+    {
+      "cutoff": 3,
+      "local_radius": 6,
+      "minimum_existing_ones_found": 3,
+      "levels": [
+        {
+          "existing_local_ones": 1,
+          "patterns_checked": 1,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 2,
+          "patterns_checked": 11,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 3,
+          "patterns_checked": 55,
+          "anchor_changes": 1,
+          "first_change": {
+            "existing_excitation_offsets": [
+              -1,
+              1,
+              3
+            ],
+            "removed_anchor_offsets": [],
+            "added_anchor_offsets": [
+              3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "cutoff": 4,
+      "local_radius": 10,
+      "minimum_existing_ones_found": 4,
+      "levels": [
+        {
+          "existing_local_ones": 1,
+          "patterns_checked": 1,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 2,
+          "patterns_checked": 19,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 3,
+          "patterns_checked": 171,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 4,
+          "patterns_checked": 969,
+          "anchor_changes": 7,
+          "first_change": {
+            "existing_excitation_offsets": [
+              -4,
+              -2,
+              -1,
+              1
+            ],
+            "removed_anchor_offsets": [
+              1
+            ],
+            "added_anchor_offsets": []
+          }
+        }
+      ]
+    },
+    {
+      "cutoff": 5,
+      "local_radius": 15,
+      "minimum_existing_ones_found": 4,
+      "levels": [
+        {
+          "existing_local_ones": 1,
+          "patterns_checked": 1,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 2,
+          "patterns_checked": 29,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 3,
+          "patterns_checked": 406,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 4,
+          "patterns_checked": 3654,
+          "anchor_changes": 5,
+          "first_change": {
+            "existing_excitation_offsets": [
+              -4,
+              -1,
+              1,
+              3
+            ],
+            "removed_anchor_offsets": [],
+            "added_anchor_offsets": [
+              3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "cutoff": 6,
+      "local_radius": 21,
+      "minimum_existing_ones_found": 4,
+      "levels": [
+        {
+          "existing_local_ones": 1,
+          "patterns_checked": 1,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 2,
+          "patterns_checked": 41,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 3,
+          "patterns_checked": 820,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 4,
+          "patterns_checked": 10660,
+          "anchor_changes": 3,
+          "first_change": {
+            "existing_excitation_offsets": [
+              -4,
+              -1,
+              1,
+              3
+            ],
+            "removed_anchor_offsets": [],
+            "added_anchor_offsets": [
+              3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "cutoff": 7,
+      "local_radius": 28,
+      "minimum_existing_ones_found": 4,
+      "levels": [
+        {
+          "existing_local_ones": 1,
+          "patterns_checked": 1,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 2,
+          "patterns_checked": 55,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 3,
+          "patterns_checked": 1485,
+          "anchor_changes": 0,
+          "first_change": null
+        },
+        {
+          "existing_local_ones": 4,
+          "patterns_checked": 26235,
+          "anchor_changes": 1,
+          "first_change": {
+            "existing_excitation_offsets": [
+              -1,
+              1,
+              3,
+              7
+            ],
+            "removed_anchor_offsets": [
+              7
+            ],
+            "added_anchor_offsets": []
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Anchor-set changes only. No uniform gap-distance energy, covariance, or relaxation theorem is established by this screen."
+}

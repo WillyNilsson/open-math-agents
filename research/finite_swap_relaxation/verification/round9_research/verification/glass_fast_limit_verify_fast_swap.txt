@@ -1,0 +1,24 @@
+{
+  "all_exact_assertions_passed": true,
+  "N8_c_0_1_limit": "56953279/10000000",
+  "finite_rate_examples": [
+    {
+      "N": 2,
+      "c": "1/10",
+      "limit": 1.9,
+      "tau_at_epsilon_1000": 1.9004049797510125
+    },
+    {
+      "N": 3,
+      "c": "1/5",
+      "limit": 2.44,
+      "tau_at_epsilon_1000": 2.440954545273131
+    },
+    {
+      "N": 4,
+      "c": "1/5",
+      "limit": 2.952,
+      "tau_at_epsilon_1000": 2.953782461701214
+    }
+  ]
+}

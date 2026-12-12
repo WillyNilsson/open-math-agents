@@ -1,0 +1,702 @@
+{
+  "status": "PASS",
+  "scope": "Exact supporting checks for a written universal theorem; no numerical asymptotic fit or Lean claim.",
+  "local_certificate_enumeration": [
+    {
+      "cutoff": 1,
+      "windows": 2,
+      "pivotal_windows": 1,
+      "selected_certificate_count": 1,
+      "universal_certificate_cap": 2,
+      "probability_polynomial": "-c**2*(c - 1)",
+      "excess_bernstein_min": "1"
+    },
+    {
+      "cutoff": 2,
+      "windows": 32,
+      "pivotal_windows": 10,
+      "selected_certificate_count": 4,
+      "universal_certificate_cap": 8,
+      "probability_polynomial": "-c**3*(c - 1)*(c**2 - 2*c + 2)",
+      "excess_bernstein_min": "6"
+    },
+    {
+      "cutoff": 3,
+      "windows": 2048,
+      "pivotal_windows": 544,
+      "selected_certificate_count": 5,
+      "universal_certificate_cap": 8,
+      "probability_polynomial": "-c**3*(c - 1)*(2*c**5 - 6*c**4 + 9*c**3 - 7*c**2 + 2*c + 1)",
+      "excess_bernstein_min": "1669/240"
+    }
+  ],
+  "geometric_certificate_counting": [
+    {
+      "selected_seeds": 1,
+      "geometric_paths": 1,
+      "universal_cap": 1,
+      "maximum_span": 1
+    },
+    {
+      "selected_seeds": 2,
+      "geometric_paths": 2,
+      "universal_cap": 2,
+      "maximum_span": 2
+    },
+    {
+      "selected_seeds": 3,
+      "geometric_paths": 8,
+      "universal_cap": 8,
+      "maximum_span": 4
+    },
+    {
+      "selected_seeds": 4,
+      "geometric_paths": 56,
+      "universal_cap": 64,
+      "maximum_span": 8
+    },
+    {
+      "selected_seeds": 5,
+      "geometric_paths": 656,
+      "universal_cap": 1024,
+      "maximum_span": 16
+    },
+    {
+      "selected_seeds": 6,
+      "geometric_paths": 12704,
+      "universal_cap": 32768,
+      "maximum_span": 32
+    },
+    {
+      "selected_seeds": 7,
+      "geometric_paths": 408128,
+      "universal_cap": 2097152,
+      "maximum_span": 64
+    },
+    {
+      "selected_seeds": 8,
+      "geometric_paths": 22001408,
+      "universal_cap": 268435456,
+      "maximum_span": 128
+    },
+    {
+      "selected_seeds": 9,
+      "geometric_paths": 2020516352,
+      "universal_cap": 68719476736,
+      "maximum_span": 256
+    },
+    {
+      "selected_seeds": 10,
+      "geometric_paths": 321198585344,
+      "universal_cap": 35184372088832,
+      "maximum_span": 512
+    },
+    {
+      "selected_seeds": 11,
+      "geometric_paths": 89738381686784,
+      "universal_cap": 36028797018963968,
+      "maximum_span": 1024
+    },
+    {
+      "selected_seeds": 12,
+      "geometric_paths": 44663011278903296,
+      "universal_cap": 73786976294838206464,
+      "maximum_span": 2048
+    },
+    {
+      "selected_seeds": 13,
+      "geometric_paths": 40060053605411151872,
+      "universal_cap": 302231454903657293676544,
+      "maximum_span": 4096
+    },
+    {
+      "selected_seeds": 14,
+      "geometric_paths": 65386497296778105700352,
+      "universal_cap": 2475880078570760549798248448,
+      "maximum_span": 8192
+    },
+    {
+      "selected_seeds": 15,
+      "geometric_paths": 195792027863732775921041408,
+      "universal_cap": 40564819207303340847894502572032,
+      "maximum_span": 16384
+    },
+    {
+      "selected_seeds": 16,
+      "geometric_paths": 1082865864406294089296771219456,
+      "universal_cap": 1329227995784915872903807060280344576,
+      "maximum_span": 32768
+    }
+  ],
+  "uniform_constants": {
+    "universal_rational_arithmetic": "PASS",
+    "threshold_difference_at_s_equals_one_plus_x": "190*x**3 + 977*x**2/2 + 651*x/2",
+    "exact_geometric_moment_cases": [
+      {
+        "cutoff": 1,
+        "c": "1/4"
+      },
+      {
+        "cutoff": 1,
+        "c": "1/8"
+      },
+      {
+        "cutoff": 1,
+        "c": "1/16"
+      },
+      {
+        "cutoff": 2,
+        "c": "1/8"
+      },
+      {
+        "cutoff": 2,
+        "c": "1/16"
+      },
+      {
+        "cutoff": 2,
+        "c": "1/32"
+      },
+      {
+        "cutoff": 3,
+        "c": "1/12"
+      },
+      {
+        "cutoff": 3,
+        "c": "1/24"
+      },
+      {
+        "cutoff": 3,
+        "c": "1/48"
+      },
+      {
+        "cutoff": 4,
+        "c": "1/16"
+      },
+      {
+        "cutoff": 4,
+        "c": "1/32"
+      },
+      {
+        "cutoff": 4,
+        "c": "1/64"
+      },
+      {
+        "cutoff": 5,
+        "c": "1/20"
+      },
+      {
+        "cutoff": 5,
+        "c": "1/40"
+      },
+      {
+        "cutoff": 5,
+        "c": "1/80"
+      },
+      {
+        "cutoff": 6,
+        "c": "1/24"
+      },
+      {
+        "cutoff": 6,
+        "c": "1/48"
+      },
+      {
+        "cutoff": 6,
+        "c": "1/96"
+      },
+      {
+        "cutoff": 7,
+        "c": "1/28"
+      },
+      {
+        "cutoff": 7,
+        "c": "1/56"
+      },
+      {
+        "cutoff": 7,
+        "c": "1/112"
+      },
+      {
+        "cutoff": 8,
+        "c": "1/32"
+      },
+      {
+        "cutoff": 8,
+        "c": "1/64"
+      },
+      {
+        "cutoff": 8,
+        "c": "1/128"
+      },
+      {
+        "cutoff": 9,
+        "c": "1/36"
+      },
+      {
+        "cutoff": 9,
+        "c": "1/72"
+      },
+      {
+        "cutoff": 9,
+        "c": "1/144"
+      },
+      {
+        "cutoff": 10,
+        "c": "1/40"
+      },
+      {
+        "cutoff": 10,
+        "c": "1/80"
+      },
+      {
+        "cutoff": 10,
+        "c": "1/160"
+      },
+      {
+        "cutoff": 11,
+        "c": "1/44"
+      },
+      {
+        "cutoff": 11,
+        "c": "1/88"
+      },
+      {
+        "cutoff": 11,
+        "c": "1/176"
+      },
+      {
+        "cutoff": 12,
+        "c": "1/48"
+      },
+      {
+        "cutoff": 12,
+        "c": "1/96"
+      },
+      {
+        "cutoff": 12,
+        "c": "1/192"
+      },
+      {
+        "cutoff": 13,
+        "c": "1/52"
+      },
+      {
+        "cutoff": 13,
+        "c": "1/104"
+      },
+      {
+        "cutoff": 13,
+        "c": "1/208"
+      },
+      {
+        "cutoff": 14,
+        "c": "1/56"
+      },
+      {
+        "cutoff": 14,
+        "c": "1/112"
+      },
+      {
+        "cutoff": 14,
+        "c": "1/224"
+      },
+      {
+        "cutoff": 15,
+        "c": "1/60"
+      },
+      {
+        "cutoff": 15,
+        "c": "1/120"
+      },
+      {
+        "cutoff": 15,
+        "c": "1/240"
+      },
+      {
+        "cutoff": 16,
+        "c": "1/64"
+      },
+      {
+        "cutoff": 16,
+        "c": "1/128"
+      },
+      {
+        "cutoff": 16,
+        "c": "1/256"
+      },
+      {
+        "cutoff": 32,
+        "c": "1/128"
+      },
+      {
+        "cutoff": 32,
+        "c": "1/256"
+      },
+      {
+        "cutoff": 32,
+        "c": "1/512"
+      },
+      {
+        "cutoff": 64,
+        "c": "1/256"
+      },
+      {
+        "cutoff": 64,
+        "c": "1/512"
+      },
+      {
+        "cutoff": 64,
+        "c": "1/1024"
+      },
+      {
+        "cutoff": 128,
+        "c": "1/512"
+      },
+      {
+        "cutoff": 128,
+        "c": "1/1024"
+      },
+      {
+        "cutoff": 128,
+        "c": "1/2048"
+      },
+      {
+        "cutoff": 256,
+        "c": "1/1024"
+      },
+      {
+        "cutoff": 256,
+        "c": "1/2048"
+      },
+      {
+        "cutoff": 256,
+        "c": "1/4096"
+      }
+    ]
+  },
+  "dyadic_optimization": {
+    "logarithmic_identity": "PASS",
+    "fractional_dyadic_remainder_bernstein": [
+      "2",
+      "3/2",
+      "0"
+    ],
+    "dyadic_density_checks": [
+      {
+        "density_exponent": 2,
+        "cutoff": 1,
+        "certificate_probability_base_two_exponent": -3
+      },
+      {
+        "density_exponent": 3,
+        "cutoff": 2,
+        "certificate_probability_base_two_exponent": -6
+      },
+      {
+        "density_exponent": 4,
+        "cutoff": 4,
+        "certificate_probability_base_two_exponent": -10
+      },
+      {
+        "density_exponent": 5,
+        "cutoff": 8,
+        "certificate_probability_base_two_exponent": -15
+      },
+      {
+        "density_exponent": 6,
+        "cutoff": 16,
+        "certificate_probability_base_two_exponent": -21
+      },
+      {
+        "density_exponent": 7,
+        "cutoff": 32,
+        "certificate_probability_base_two_exponent": -28
+      },
+      {
+        "density_exponent": 8,
+        "cutoff": 64,
+        "certificate_probability_base_two_exponent": -36
+      },
+      {
+        "density_exponent": 9,
+        "cutoff": 128,
+        "certificate_probability_base_two_exponent": -45
+      },
+      {
+        "density_exponent": 10,
+        "cutoff": 256,
+        "certificate_probability_base_two_exponent": -55
+      },
+      {
+        "density_exponent": 11,
+        "cutoff": 512,
+        "certificate_probability_base_two_exponent": -66
+      },
+      {
+        "density_exponent": 12,
+        "cutoff": 1024,
+        "certificate_probability_base_two_exponent": -78
+      },
+      {
+        "density_exponent": 13,
+        "cutoff": 2048,
+        "certificate_probability_base_two_exponent": -91
+      },
+      {
+        "density_exponent": 14,
+        "cutoff": 4096,
+        "certificate_probability_base_two_exponent": -105
+      },
+      {
+        "density_exponent": 15,
+        "cutoff": 8192,
+        "certificate_probability_base_two_exponent": -120
+      },
+      {
+        "density_exponent": 16,
+        "cutoff": 16384,
+        "certificate_probability_base_two_exponent": -136
+      },
+      {
+        "density_exponent": 17,
+        "cutoff": 32768,
+        "certificate_probability_base_two_exponent": -153
+      },
+      {
+        "density_exponent": 18,
+        "cutoff": 65536,
+        "certificate_probability_base_two_exponent": -171
+      },
+      {
+        "density_exponent": 19,
+        "cutoff": 131072,
+        "certificate_probability_base_two_exponent": -190
+      },
+      {
+        "density_exponent": 20,
+        "cutoff": 262144,
+        "certificate_probability_base_two_exponent": -210
+      },
+      {
+        "density_exponent": 21,
+        "cutoff": 524288,
+        "certificate_probability_base_two_exponent": -231
+      },
+      {
+        "density_exponent": 22,
+        "cutoff": 1048576,
+        "certificate_probability_base_two_exponent": -253
+      },
+      {
+        "density_exponent": 23,
+        "cutoff": 2097152,
+        "certificate_probability_base_two_exponent": -276
+      },
+      {
+        "density_exponent": 24,
+        "cutoff": 4194304,
+        "certificate_probability_base_two_exponent": -300
+      },
+      {
+        "density_exponent": 25,
+        "cutoff": 8388608,
+        "certificate_probability_base_two_exponent": -325
+      },
+      {
+        "density_exponent": 26,
+        "cutoff": 16777216,
+        "certificate_probability_base_two_exponent": -351
+      },
+      {
+        "density_exponent": 27,
+        "cutoff": 33554432,
+        "certificate_probability_base_two_exponent": -378
+      },
+      {
+        "density_exponent": 28,
+        "cutoff": 67108864,
+        "certificate_probability_base_two_exponent": -406
+      },
+      {
+        "density_exponent": 29,
+        "cutoff": 134217728,
+        "certificate_probability_base_two_exponent": -435
+      },
+      {
+        "density_exponent": 30,
+        "cutoff": 268435456,
+        "certificate_probability_base_two_exponent": -465
+      },
+      {
+        "density_exponent": 31,
+        "cutoff": 536870912,
+        "certificate_probability_base_two_exponent": -496
+      },
+      {
+        "density_exponent": 32,
+        "cutoff": 1073741824,
+        "certificate_probability_base_two_exponent": -528
+      },
+      {
+        "density_exponent": 33,
+        "cutoff": 2147483648,
+        "certificate_probability_base_two_exponent": -561
+      },
+      {
+        "density_exponent": 34,
+        "cutoff": 4294967296,
+        "certificate_probability_base_two_exponent": -595
+      },
+      {
+        "density_exponent": 35,
+        "cutoff": 8589934592,
+        "certificate_probability_base_two_exponent": -630
+      },
+      {
+        "density_exponent": 36,
+        "cutoff": 17179869184,
+        "certificate_probability_base_two_exponent": -666
+      },
+      {
+        "density_exponent": 37,
+        "cutoff": 34359738368,
+        "certificate_probability_base_two_exponent": -703
+      },
+      {
+        "density_exponent": 38,
+        "cutoff": 68719476736,
+        "certificate_probability_base_two_exponent": -741
+      },
+      {
+        "density_exponent": 39,
+        "cutoff": 137438953472,
+        "certificate_probability_base_two_exponent": -780
+      },
+      {
+        "density_exponent": 40,
+        "cutoff": 274877906944,
+        "certificate_probability_base_two_exponent": -820
+      },
+      {
+        "density_exponent": 41,
+        "cutoff": 549755813888,
+        "certificate_probability_base_two_exponent": -861
+      },
+      {
+        "density_exponent": 42,
+        "cutoff": 1099511627776,
+        "certificate_probability_base_two_exponent": -903
+      },
+      {
+        "density_exponent": 43,
+        "cutoff": 2199023255552,
+        "certificate_probability_base_two_exponent": -946
+      },
+      {
+        "density_exponent": 44,
+        "cutoff": 4398046511104,
+        "certificate_probability_base_two_exponent": -990
+      },
+      {
+        "density_exponent": 45,
+        "cutoff": 8796093022208,
+        "certificate_probability_base_two_exponent": -1035
+      },
+      {
+        "density_exponent": 46,
+        "cutoff": 17592186044416,
+        "certificate_probability_base_two_exponent": -1081
+      },
+      {
+        "density_exponent": 47,
+        "cutoff": 35184372088832,
+        "certificate_probability_base_two_exponent": -1128
+      },
+      {
+        "density_exponent": 48,
+        "cutoff": 70368744177664,
+        "certificate_probability_base_two_exponent": -1176
+      },
+      {
+        "density_exponent": 49,
+        "cutoff": 140737488355328,
+        "certificate_probability_base_two_exponent": -1225
+      },
+      {
+        "density_exponent": 50,
+        "cutoff": 281474976710656,
+        "certificate_probability_base_two_exponent": -1275
+      },
+      {
+        "density_exponent": 51,
+        "cutoff": 562949953421312,
+        "certificate_probability_base_two_exponent": -1326
+      },
+      {
+        "density_exponent": 52,
+        "cutoff": 1125899906842624,
+        "certificate_probability_base_two_exponent": -1378
+      },
+      {
+        "density_exponent": 53,
+        "cutoff": 2251799813685248,
+        "certificate_probability_base_two_exponent": -1431
+      },
+      {
+        "density_exponent": 54,
+        "cutoff": 4503599627370496,
+        "certificate_probability_base_two_exponent": -1485
+      },
+      {
+        "density_exponent": 55,
+        "cutoff": 9007199254740992,
+        "certificate_probability_base_two_exponent": -1540
+      },
+      {
+        "density_exponent": 56,
+        "cutoff": 18014398509481984,
+        "certificate_probability_base_two_exponent": -1596
+      },
+      {
+        "density_exponent": 57,
+        "cutoff": 36028797018963968,
+        "certificate_probability_base_two_exponent": -1653
+      },
+      {
+        "density_exponent": 58,
+        "cutoff": 72057594037927936,
+        "certificate_probability_base_two_exponent": -1711
+      },
+      {
+        "density_exponent": 59,
+        "cutoff": 144115188075855872,
+        "certificate_probability_base_two_exponent": -1770
+      },
+      {
+        "density_exponent": 60,
+        "cutoff": 288230376151711744,
+        "certificate_probability_base_two_exponent": -1830
+      },
+      {
+        "density_exponent": 61,
+        "cutoff": 576460752303423488,
+        "certificate_probability_base_two_exponent": -1891
+      },
+      {
+        "density_exponent": 62,
+        "cutoff": 1152921504606846976,
+        "certificate_probability_base_two_exponent": -1953
+      },
+      {
+        "density_exponent": 63,
+        "cutoff": 2305843009213693952,
+        "certificate_probability_base_two_exponent": -2016
+      },
+      {
+        "density_exponent": 64,
+        "cutoff": 4611686018427387904,
+        "certificate_probability_base_two_exponent": -2080
+      }
+    ]
+  }
+}

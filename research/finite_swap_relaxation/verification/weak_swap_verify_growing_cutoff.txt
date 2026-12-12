@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "complete_local_windows": 2082,
+  "certificate_growth_depths": 16,
+  "exact_geometric_moment_cases": 60,
+  "dyadic_density_checks": 63,
+  "output": "/home/runner/work/open-math-agents/open-math-agents/research/finite_swap_relaxation/weak_swap/growing_cutoff_results.json"
+}
