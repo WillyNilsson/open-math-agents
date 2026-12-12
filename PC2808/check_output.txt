@@ -1,0 +1,2 @@
+Certified D1/n > 0.46 on 63 unit intervals
+Certified infinite coefficient sum < 0.99987
