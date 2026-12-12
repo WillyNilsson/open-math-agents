@@ -1,0 +1,2 @@
+Remaining bands: 57 2 58
+Certified terminal rectangles: 9756
