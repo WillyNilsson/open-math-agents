@@ -45,6 +45,7 @@ def physical(L):
 
 def lie_rank(p):
     S=np.diag(np.ones(2,dtype=np.int64),-1);T=np.zeros((p,p),np.int64);T[0,1]=1
+    if p==4:T[2,3]=1  # actual embedded boundary lowering, with ancilla spectator
     H=np.kron(T,S)+np.kron(T.T,S.T);n=3*p;q=1009
     gs=[H]
     for i in range(p):
