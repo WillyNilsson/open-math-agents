@@ -1,0 +1,9 @@
+2 transverse dimensions, 5 nested cycles, 1600 vertices verified
+3 transverse dimensions, 3 nested cycles, 13824 vertices verified
+L=5, W=256, 32 coherent inputs, all potential identities verified
+L=5, W=12, all hot plus cold forward occupation sums verified
+L=8, W=256, 32 coherent inputs, all potential identities verified
+L=8, W=12, all hot plus cold forward occupation sums verified
+L=11, W=256, 32 coherent inputs, all potential identities verified
+L=11, W=12, all hot plus cold forward occupation sums verified
+Finite diagnostics only. No official verdict.
