@@ -1,0 +1,32 @@
+[
+  {
+    "command": "mkdir -p PC1134cube/trace; python3 -c 'import numpy,scipy;print(\"NumPy\",numpy.__version__,\"SciPy\",scipy.__version__)'; OPENBLAS_NUM_THREADS=1 python3 -I PC1134extension/verify.py",
+    "exit": 0,
+    "output": "NumPy 2.3.5 SciPy 1.17.0\n2 transverse dimensions, 5 nested cycles, 1600 vertices verified\n3 transverse dimensions, 3 nested cycles, 13824 vertices verified\nL=5, W=256, 32 coherent inputs, all potential identities verified\nL=5, W=12, all hot plus cold forward occupation sums verified\nL=8, W=256, 32 coherent inputs, all potential identities verified\nL=8, W=12, all hot plus cold forward occupation sums verified\nL=11, W=256, 32 coherent inputs, all potential identities verified\nL=11, W=12, all hot plus cold forward occupation sums verified\nFinite diagnostics only. No official verdict.\n"
+  },
+  {
+    "command": "cd PC1134cube && OPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt && cat check_output.txt",
+    "exit": 0,
+    "output": "Parallel local rotations, skew-generator and derivative checks passed.\nL=8  weighted current / diagonal prediction  0.9999957\nL= 8  2T/L  frozen 1.095211  twirled 1.096123  first pass 0.665842\nL=16  2T/L  frozen 1.004705  twirled 1.003629  first pass 0.657625\nL=24  2T/L  frozen 0.987780  twirled 1.006884  first pass 0.639587\nL=32  2T/L  frozen 1.046311  twirled 1.035099  first pass 0.681439\nL=48  2T/L  frozen 1.025232  twirled 1.032277  first pass 0.671463\nL=64  2T/L  frozen 1.016761  twirled 1.017957  first pass 0.683966\nFinite examples only. No official verdict.\n"
+  },
+  {
+    "command": "cd PC1134cube && OPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt && cat check_output.txt",
+    "exit": 1,
+    "output": "Traceback (most recent call last):\n  File \"PC1134cube/verify.py\", line 222, in <module>\n    visits(L,records,A,G,R)\n  File \"PC1134cube/verify.py\", line 192, in visits\n    Z,C=sweep(np.eye(n),1.,1.,rev)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"PC1134cube/verify.py\", line 177, in sweep\n    count[y%2::2] += np.diag(X).reshape(-1,2).sum(axis=1)\nValueError: operands could not be broadcast together with shapes (4,) (3,) (4,) \n"
+  },
+  {
+    "command": "cd PC1134cube && sed -i 's/count\\[y%2::2\\]/count[1-y%2::2]/g' verify.py && OPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt && cat check_output.txt",
+    "exit": 0,
+    "output": "Parallel local rotations, skew-generator and derivative checks passed.\nL=8  weighted current / diagonal prediction  0.9999957\nL= 8  maximum profile deviation 0.045073  full forward and reverse mass checks passed\nL= 8  2T/L  frozen 1.095211  twirled 1.096123  first pass 0.665842\nL=16  maximum profile deviation 0.041265  full forward and reverse mass checks passed\nL=16  2T/L  frozen 1.004705  twirled 1.003629  first pass 0.657625\nL=24  maximum profile deviation 0.015661  full forward and reverse mass checks passed\nL=24  2T/L  frozen 0.987780  twirled 1.006884  first pass 0.639587\nL=32  maximum profile deviation 0.026977  full forward and reverse mass checks passed\nL=32  2T/L  frozen 1.046311  twirled 1.035099  first pass 0.681439\nL=48  2T/L  frozen 1.025232  twirled 1.032277  first pass 0.671463\nL=64  2T/L  frozen 1.016761  twirled 1.017957  first pass 0.683966\nFinite examples only. No official verdict.\n"
+  },
+  {
+    "command": "cd PC1134cube && OPENBLAS_NUM_THREADS=1 python3 ensemble.py | tee ensemble.txt",
+    "exit": 0,
+    "output": "   L    n    first mean    complete mean    complete SD    twirled mean\n   8   64      0.691068         1.070917       0.079281        1.073239\n  16   32      0.680632         1.034478       0.049152        1.036805\n  24   24      0.661762         1.004346       0.031227        1.002648\n  32   16      0.657265         1.008094       0.034129        1.007800\n  48   12      0.686627         1.026844       0.024757        1.026863\n  64    8      0.662691         1.003355       0.015066        1.003407\n"
+  },
+  {
+    "command": "cd PC1134cube && OPENBLAS_NUM_THREADS=1 python3 -I verify.py | diff -u check_output.txt - && sha256sum README.md verify.py ensemble.py check_output.txt ensemble.txt",
+    "exit": 0,
+    "output": "6663bc1bf69169448946631e3ebde41215c69d7eecf31f1508d9bdee7d8da4ee  README.md\nb3d7160fcaa60cdee87a7c2bdf206b5dd73ccbd3aeadf9baa5cfa8b7ed34533b  verify.py\n656ab2ad3428c812f1fcd174acd6db8dd95be2be5daa642e0aa6e749c3436486  ensemble.py\n4e5a3bf9f399ed94ef6bb7a199d0b55a661f236dbc36e775fcee491f7f7013fc  check_output.txt\n6b687145f22f5b7483e3b7c688dcde701bd590488d50939f265984a1372f897e  ensemble.txt\n"
+  }
+]
