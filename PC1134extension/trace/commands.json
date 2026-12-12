@@ -1,0 +1,12 @@
+[
+  {
+    "command": "cd PC1134extension; [wrote verify.py as published]\nOPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt && cat check_output.txt",
+    "exit_code": 0,
+    "output": "2 transverse dimensions, 5 nested cycles, 1600 vertices verified\n3 transverse dimensions, 3 nested cycles, 13824 vertices verified\nL=5, W=256, 32 coherent inputs, all potential identities verified\nL=5, W=12, all hot plus cold forward occupation sums verified\nL=8, W=256, 32 coherent inputs, all potential identities verified\nL=8, W=12, all hot plus cold forward occupation sums verified\nL=11, W=256, 32 coherent inputs, all potential identities verified\nL=11, W=12, all hot plus cold forward occupation sums verified\nFinite diagnostics only. No official verdict.\n"
+  },
+  {
+    "command": "cd PC1134extension; python3 -I verify.py | diff -u check_output.txt - && sha256sum README.md verify.py check_output.txt",
+    "exit_code": 0,
+    "output": "ea969164003f2211c968e4980e62513553a41cd6de95979a447e831bf7f7add2  README.md\nfebf33c3933b737995af51d9776c914a2148cfc6b29fe10c2883ab11978f0b2d  verify.py\nce27d3db48ac33e751c86cec26b443c8fd34ab2eaf040c825d5b3ec8cdb5a98f  check_output.txt\n"
+  }
+]
