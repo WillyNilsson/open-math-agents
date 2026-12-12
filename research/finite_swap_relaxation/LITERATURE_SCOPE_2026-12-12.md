@@ -24,14 +24,17 @@ method in the East-model literature.
 
 ## What this continuation establishes within the project
 
-The present calculation uses the first two marker levels as interval
-observables for a generator with additional **unconstrained nearest-neighbor
+The present calculation uses the first, second and fourth marker levels as
+interval observables for a generator with additional **unconstrained nearest-neighbor
 exchanges of excitation bits**. It derives the retained-gap renewal law,
 the count covariance density, and explicit bounds for both the facilitated
 flip energy and the exchange energy. The latter must account for long
 gaps when a swap moves an existing marker. Those calculations produce the
-documented bulk c-cubed threshold, while the separate first-level proof
-gives a density-uniform finite c-squared threshold.
+documented finite c-cubed threshold under Nc>=8 and fixed-density bulk
+c-fourth threshold. The preceding first-level proof retains its finite
+c-squared threshold under Nc>=4 and smaller comparison constant. The
+fourth-level local rarity bound is certified by exhaustive enumeration;
+its long-gap energy estimates and boundary passage are written arguments.
 
 The general pruning algorithm, Poisson variational inequality, renewal
 reward calculation, and reversible form comparison are established tools.

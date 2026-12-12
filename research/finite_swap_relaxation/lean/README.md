@@ -10,12 +10,12 @@ rules, equilibrium laws, Poisson equations and variances to constructed
 flows satisfying the original generator equations. The integrals are
 Lean Lebesgue integrals over `Set.Ioi 0`, with integrability proved.
 
-The current inventory contains **21 modules and 244 theorem/lemma
+The current inventory contains **25 modules and 273 theorem/lemma
 declarations**, including intermediate and generic results. The
-[current verification receipt](../verification/FULL_EAST_ACTIONS_RECEIPT.md)
+[current verification receipt](../verification/GEOMETRIC_HIERARCHY_ACTIONS_RECEIPT.md)
 records the final clean build, exhaustive axiom audit, tested source
 commit, downloaded artifact, and source hashes. The allowed axioms are
-`propext`, `Classical.choice` and `Quot.sound`. Earlier 183- and
+`propext`, `Classical.choice` and `Quot.sound`. Earlier 244-, 183- and
 33-declaration receipts remain historical evidence for earlier snapshots.
 
 ## 1. Exact averaged count-chain correlation
@@ -97,26 +97,57 @@ actual full-model Poisson solution from the existing reservoir solution.
 The original-coordinate full-East flow and its correlation integrability
 are then proved from the actual generator.
 
-For `n>=1`, `0<c<1`, and `epsilon>0`, the final statement is
+For `n>=1`, `0<c<1`, and `epsilon>0`, the current final statement is
 
 \[
-\boxed{\frac{n}{1+(n-1)c}\le\tau_n(c,\epsilon)
+\boxed{\frac{1-(1-c)^n}{c}\le\tau_n(c,\epsilon)
 \le n+\frac{(n-1)(2n-1)}{6\epsilon}.}
 \]
 
-The declaration `FiniteSwap.configuration_east_iat_bounds` in
-[`FullEastFlow.lean`](FiniteSwap/FullEastFlow.lean) combines separate lower
-and upper theorems. Its only hypotheses are the physical parameter
-conditions. The definition `configurationEastIAT` is the actual full-flow
-correlation integral divided by the actual count variance. The upper
-bound uses proved energy domination and actual integral monotonicity.
-The lower bound uses the proved exact count energy
-`c(1-c)[1+(n-1)c]` and the one-dimensional Poisson variational trial.
+The declaration `FiniteSwap.configuration_east_iat_geometric_bounds` in
+[`FullEastGeometricLower.lean`](FiniteSwap/FullEastGeometricLower.lean)
+combines the stronger lower bound with the reservoir upper bound. Its only
+hypotheses are the physical parameter conditions. `configurationEastIAT`
+is the actual full-flow correlation integral divided by the actual count
+variance. The upper bound uses proved energy domination and actual integral
+monotonicity.
 
-Again the code uses `n=N+1`, including the one-site case N=0, where both
-bounds equal one. This completes the model-to-integral link for the
-stated full-East bounds. The matching finite crossover is a separate
-written theorem. See [the complete scope map](FULL_EAST_IAT_SCOPE.md).
+For the lower bound, `ConfigurationCountProjection` proves that the actual
+product expectation pushes forward to the explicit binomial count law.
+It evaluates the actual Dirichlet form for every count trial, including
+the reservoir and every facilitated adjacent position. Exchanges preserve
+the count pointwise. With `h(k)=n H_k`, the covariance and energy both equal
+`n(1-c)[1-(1-c)^n]`. The completed-square variational inequality and the
+actual Poisson-to-integral identity give the displayed bound. The source
+also proves it dominates the preceding `n/[1+(n-1)c]` estimate. This bridge
+does not assume that the full generator preserves count-only functions.
+
+The code uses `n=N+1`, including the one-site case N=0, where both bounds
+equal one. See [the harmonic count bridge](COUNT_VARIATIONAL_BRIDGE.md) and
+the [preceding full-East scope map](FULL_EAST_IAT_SCOPE.md).
+
+### Dependence on exchange rate
+
+[`FullEastRateComparison.lean`](FiniteSwap/FullEastRateComparison.lean)
+proves for the actual full-model integral:
+
+\[
+0<e_1\le e_2\implies\tau_n(c,e_2)\le\tau_n(c,e_1),
+\]
+
+\[
+\tau_n(c,ae_1+(1-a)e_2)
+\le a\tau_n(c,e_1)+(1-a)\tau_n(c,e_2)
+\quad(0\le a\le1,\ e_1,e_2>0).
+\]
+
+The final declarations are `configuration_east_iat_antitone_rate` and
+`configuration_east_iat_convex_rate`. The energy's affine dependence is
+derived from the actual exchange clocks. Actual Poisson existence supplies
+all operator-level source equations, and normalization uses the same
+strictly positive variance at every rate. The generic `OperatorConvexity`
+module permits zero modes. No strictness or infinite-volume statement is
+claimed. See [the independent rate review](../reviews/INDEPENDENT_RATE_REVIEW.md).
 
 ## 4. Why these are actual generator integrals
 
@@ -186,7 +217,11 @@ identities and generic infrastructure.
 | `FullEastCountEnergy` | 9 | Count preservation, coordinate differences and exact full count energy |
 | `OperatorComparison` | 14 | Kernel/range order, derived Poisson existence, variational and integral comparisons |
 | `FullEastFlow` | 12 | Actual full flow, integrability and two-sided count-IAT bounds |
-| **Total** | **244** | **21 modules** |
+| `ConfigurationCountProjection` | 13 | Actual product-to-binomial pushforward and full count-trial energy |
+| `FullEastGeometricLower` | 7 | Harmonic trial, geometric lower bound and comparison to the prior bound |
+| `OperatorConvexity` | 2 | Poisson-pairing and spectral-integral convexity with zero modes |
+| `FullEastRateComparison` | 7 | Actual affine energy, nonincreasing rate dependence and convexity |
+| **Total** | **273** | **25 modules** |
 
 ## 6. Reproduction and remaining scope
 
@@ -212,10 +247,13 @@ full East gap/correlation crossover, size-uniform rapid-swap error,
 attainment of the full-model density envelope, and infinite-volume or
 joint-parameter limits remain written arguments. The full-model upper
 comparison with the reservoir is now formalized; the sharp density limit
-is separate. The cluster-start witness and its new finite-size crossover
-also remain written, as does the second-marker bulk extension to
-`epsilon>=c^3`. The generic comparison lemmas provide infrastructure
-for the remaining tasks, without discharging their model-specific obligations.
+is separate. The protected-marker witnesses and matching crossover remain
+written proofs: the second-marker finite theorem has `Nc>=8` and
+`epsilon>=c^3`, while the fourth-marker bulk theorem has `epsilon>=c^4`
+at each fixed density and rate. The latter uses an exhaustive Python
+truth-table certificate, which is not a Lean theorem. The generic
+comparison lemmas provide infrastructure for the remaining tasks, without
+discharging their model-specific obligations.
 
 The [formal bridge review](../reviews/INDEPENDENT_FORMAL_BRIDGE_REVIEW.md),
 [concrete model review](../reviews/INDEPENDENT_MODEL_FORMALIZATION_REVIEW.md)

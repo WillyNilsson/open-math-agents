@@ -1,43 +1,53 @@
-# Full-East correlation bounds in Lean and protected-marker crossover proofs
+# Full-East geometric correlation bounds and protected-marker crossover proofs
 
 **12 December 2026. Project direction: Willy Nilsson. Mathematical derivation,
 literature review, formalization, code and writing: ChatGPT, GPT-6 Astra Pro.**
 
-This continuation closes three gaps in the finite-swap East-model project.
-The cluster-start theorem now gives matching spectral-gap and count-relaxation
-orders at every finite size satisfying `Nc>=4`, throughout `epsilon>=c^2`
-and `0<c<=1/4`. The new argument supplies explicit density-uniform boundary
-estimates, so the added weak-swap range no longer requires a volume limit.
-An additional protected-marker argument extends the matching bulk orders
-to `epsilon>=c^3`, taking volume to infinity at each fixed density and rate.
+The current continuation strengthens both the formal result and the range
+of the written crossover theorem. For every physical size `n>=1`, `0<c<1`
+and `epsilon>0`, the Lean development proves
 
-The Lean development now reaches the actual full East-plus-exchanges model.
-For every physical size `n>=1`, `0<c<1`, and `epsilon>0`, it proves
-`n/[1+(n-1)c] <= tau_n <= n+(n-1)(2n-1)/(6epsilon)` from the actual
-transition rules through the actual normalized improper correlation
-integral. It derives Poisson existence from proved energy domination.
-The two earlier exact count-chain and reservoir-model formulas remain
-included.
+\[
+\boxed{\frac{1-(1-c)^n}{c}\le\tau_n(c,\epsilon)
+\le n+\frac{(n-1)(2n-1)}{6\epsilon}.}
+\]
 
-The matching crossover and the cluster-start witness retain their written
-proof scope, with independent AI-assisted reviews and exact finite and
-symbolic checks. Mathematical priority and external acceptance remain
-unestablished. These are results for the stipulated kinetic model;
-they do not complete the molecular glass-transition landmark PC-911.
+The lower bound follows directly from the actual full-model harmonic count
+trial. Its derivation does not require the singular averaging limit. Lean
+also proves that the actual count correlation time is nonincreasing and
+convex as a function of positive exchange rate.
+
+The written protected-marker analysis now gives matching spectral-gap and
+count-correlation orders at every finite size satisfying `Nc>=8`, throughout
+`epsilon>=c^3` and `0<c<=1/4`. A further computer-assisted written proof
+extends the matching bulk orders to `epsilon>=c^4`, taking volume to infinity
+at each fixed density and rate. The constants are conservative: they
+establish scaling powers, rather than accurate numerical prefactors.
+
+| Current result | Conditions | Verification scope |
+|---|---|---|
+| Geometric lower and reservoir upper count-IAT bounds | Every physical size, `0<c<1`, `epsilon>0` | Lean, actual generator to normalized improper integral |
+| Rate monotonicity and convexity | Every physical size, `0<c<1`, positive rates | Lean, actual configuration model |
+| Finite matching crossover | `0<c<=1/4`, `Nc>=8`, `epsilon>=c^3` | Written proof, exact checks, independent AI-assisted review |
+| Bulk matching crossover | Fixed `0<c<=1/4`, `epsilon>=c^4` | Computer-assisted written proof, exhaustive local certificate, independent AI-assisted review |
 
 The work is published in [research review PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
-The continuation contains **244 public theorem/lemma declarations in 21
-modules**, including intermediate and generic results. The final clean
-verification details are in the [current receipt](verification/FULL_EAST_ACTIONS_RECEIPT.md).
-Historical round-five receipts retain the preceding 183-declaration and
-seven-check stage; they are not evidence for the new modules.
+The formal inventory contains **273 public theorem/lemma declarations in
+25 modules**, including intermediate and generic results. The
+[current verification receipt](verification/GEOMETRIC_HIERARCHY_ACTIONS_RECEIPT.md)
+records the tested source, clean builds and downloaded evidence. Earlier
+receipts retain the preceding stages as historical provenance.
 
-[Current exploration and review record](FULL_EAST_AND_FINITE_SIZE_REVIEW.md),
+[Current exploration and review record](GEOMETRIC_AND_PROTECTED_HIERARCHY_REVIEW.md),
 [precise formal coverage](lean/README.md),
-[full-model statement review](reviews/INDEPENDENT_FULL_EAST_REVIEW.md), and
-[finite-witness audit](reviews/ROOT_FINITE_SIZE_AUDIT.md). The
-[literature comparison](LITERATURE_SCOPE_2026-12-12.md) credits the established
-East gap-elimination algorithm used by the protected markers.
+[harmonic count bridge](lean/COUNT_VARIATIONAL_BRIDGE.md),
+[finite second-marker review](reviews/INDEPENDENT_FINITE_CUTOFF_TWO_REVIEW.md), and
+[fourth-marker review](reviews/INDEPENDENT_CUTOFF_FOUR_REVIEW.md).
+The [literature comparison](LITERATURE_SCOPE_2026-12-12.md) credits the
+established East gap-elimination algorithm used by the protected markers.
+Mathematical priority and external acceptance remain unestablished. These
+are results for the stipulated kinetic model; they do not complete the
+molecular glass-transition landmark PC-911.
 
 ## Model and observables
 
@@ -182,7 +192,7 @@ boundary argument using uniform eighth moments at fixed density.
 [exact verifier](weak_swap/verify_cluster_start_witness.py), and
 [independent audit](reviews/ROOT_WEAK_SWAP_AUDIT.md).
 
-### Additional bulk extension to `epsilon>=c^3`
+### Earlier bulk second-marker estimate with a smaller constant
 
 A second protected marker keeps an ordinary cluster start only when its
 preceding cluster start is more than two sites away:
@@ -215,10 +225,11 @@ gives, for every fixed `0<c<=1/4` and **`epsilon>=c^3`**,
 \le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
 \]
 
-No existence of a thermodynamic limit is assumed. The added interval
-`c^3<=epsilon<c^2` has a written bulk theorem, without a new uniform
-finite-size threshold. The preceding finite `Nc>=4` theorem and its
-smaller constant 600 continue to apply for `epsilon>=c^2`.
+No existence of a thermodynamic limit is assumed. This earlier bulk
+calculation has constant 500000. The finite theorem below now supplies
+`Nc>=8` throughout `epsilon>=c^3`, with constant 1000000. The preceding
+finite `Nc>=4` theorem and its smaller constant 600 continue to apply
+for `epsilon>=c^2`.
 
 The second witness has East energy density at most `410c^2`, unit-exchange
 energy density at most `110000/c`, and count covariance density with
@@ -231,6 +242,92 @@ its rare-pattern counts alone do not prove the energy estimates.
 [exact checker](weak_swap/verify_cutoff_two_bulk.py),
 [independent semantic review](reviews/INDEPENDENT_CUTOFF_TWO_REVIEW.md), and
 [exploratory record](weak_swap/SHORT_GAP_PRUNING_EXPLORATION.md).
+
+### Finite extension to `epsilon>=c^3`
+
+Keep the same second marker, but count mark-free intervals only inside
+physical sites `5,...,N`. Its input bits lie in `2,...,N`, so the witness
+is independent of the reservoir bit at site 1. The dynamics and all
+exchange bonds remain unchanged. The proof bounds crossing exchanges at
+the counting endpoint explicitly and retains both ends of the physical
+chain.
+
+For `0<c<=1/4`, `Nc>=8`, and every `epsilon>=0`,
+
+\[
+\boxed{\tau_N\ge\frac1{3690c^5+990000\epsilon c^2},\qquad
+\gamma_N\le3690c^5+990000\epsilon c^2.}
+\]
+
+Consequently, throughout **`epsilon>=c^3`**,
+
+\[
+\boxed{\frac1{9216}\min(c,\epsilon c^2)
+\le\gamma_N\le10^6\min(c,\epsilon c^2),}
+\]
+
+\[
+\boxed{\frac1{10^6}\max\{c^{-1},(\epsilon c^2)^{-1}\}
+\le\tau_N\le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
+\]
+
+The estimates hold for each permitted finite size and along joint
+parameter sequences satisfying these conditions. The proof establishes
+`-Cov(K,F)>=N/(3c)`, actual East energy at most `410Nc^2`, and unit-exchange
+energy at most `110000N/c`. A coefficientwise positive generating-function
+derivative supplies the covariance estimate at every length; finite
+enumeration alone is not used to extrapolate it.
+
+[Complete finite second-marker proof](weak_swap/FINITE_CUTOFF_TWO_CROSSOVER.md),
+[exact checker](weak_swap/verify_finite_cutoff_two.py), and
+[independent review](reviews/INDEPENDENT_FINITE_CUTOFF_TWO_REVIEW.md).
+
+### Bulk extension to `epsilon>=c^4`
+
+Continue the protected-marker rule to level four:
+`a_0(i)=eta_i` and `a_s(i)=a_(s-1)(i)[1-a_(s-1)(i-s)]`.
+For every fixed `0<c<=1/4` and `epsilon>=0`,
+
+\[
+\liminf_N\tau_N\ge
+\frac1{729000000c^6+1170000000\epsilon c^2},
+\]
+
+\[
+\limsup_N\gamma_N\le729000000c^6+1170000000\epsilon c^2.
+\]
+
+Set `C=2000000000`. For **`epsilon>=c^4`**, this gives
+
+\[
+\boxed{\frac1{9216}\min(c,\epsilon c^2)
+\le\liminf_N\gamma_N\le\limsup_N\gamma_N
+\le C\min(c,\epsilon c^2),}
+\]
+
+\[
+\boxed{\frac1C\max\{c^{-1},(\epsilon c^2)^{-1}\}
+\le\liminf_N\tau_N\le\limsup_N\tau_N
+\le9216\max\{c^{-1},(\epsilon c^2)^{-1}\}.}
+\]
+
+No existence of the limits is assumed. The added range
+`c^4<=epsilon<c^3` remains a bulk result with no new density-uniform
+finite-size threshold. The large constant establishes matching powers;
+it should not be used as an accurate physical relaxation estimate.
+
+The local birth event is certified over all 524288 input windows. Its
+exact probability is `c^4(1-c) beta(c)` with `0<=beta(c)<=7` on
+`0<=c<=1/4`. Outside anchors are independent of this entire input window,
+which preserves the rare-event factor when bounding long gap lengths.
+This gives East energy density at most `81000000c^3`, unit-exchange energy
+density at most `130000000/c`, and covariance density magnitude at least `1/(3c)`.
+A proposed shortcut using only seven minimal pivotal patterns fails; the
+proof uses the complete enumerated probability polynomial.
+
+[Complete fourth-marker proof](weak_swap/CUTOFF_FOUR_BULK_CROSSOVER.md),
+[exact checker](weak_swap/verify_cutoff_four_bulk.py), and
+[independent review](reviews/INDEPENDENT_CUTOFF_FOUR_REVIEW.md).
 
 ## 2. Optimal rapid-swap error uniformly in both density and size
 
@@ -315,7 +412,7 @@ results are proved in the [joint-error note](joint_limit/SHARP_JOINT_FAST_SWAP_E
 
 The toolchain is Lean 4.35.0, with mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679` and all transitive revisions pinned.
-There are 244 public theorem/lemma declarations across 21 modules.
+There are 273 public theorem/lemma declarations across 25 modules.
 
 For the explicit count rates
 
@@ -345,20 +442,35 @@ Poisson formula. For every physical size `n>=1`, `0<c<1`, `epsilon>0`,
 \tau_n^{\mathrm{res}}=n+\frac{(n-1)(2n-1)}{6\epsilon}.
 \]
 
-For the actual full model, the five added modules prove the exact interior
-Dirichlet form, full-generator stationarity and symmetry, reservoir energy
-domination, count energy, actual Poisson existence, original-coordinate
-flow, and integrability. They establish
+For the actual full model, the original-coordinate flow is constructed
+from its actual transition rules and its correlation is proved integrable.
+The harmonic trial `h(K)=n H_K` has equal covariance and energy
+`n(1-c)[1-(1-c)^n]` under the actual product law. Its evaluated variational
+bound strengthens the earlier count-energy lower bound to
 
 \[
-\boxed{\frac{n}{1+(n-1)c}\le\tau_n(c,\epsilon)
+\boxed{\frac{1-(1-c)^n}{c}\le\tau_n(c,\epsilon)
 \le n+\frac{(n-1)(2n-1)}{6\epsilon}.}
 \]
 
-The final declarations are `configuration_east_iat_lower`,
-`configuration_east_iat_upper`, and `configuration_east_iat_bounds`.
-Their hypotheses contain only the physical size, density and positive
-exchange rate. No target integral or model Poisson identity is assumed.
+The combined declaration is `configuration_east_iat_geometric_bounds`.
+Its hypotheses contain only the physical size, density and positive
+exchange rate. No target integral, Poisson identity or averaging limit
+is assumed. The source also proves that the geometric bound dominates
+the preceding `n/[1+(n-1)c]` bound.
+
+The new rate theorems establish, for positive `e1<=e2`,
+`tau_n(c,e2)<=tau_n(c,e1)`, and for `0<=a<=1`,
+
+\[
+\tau_n(c,ae_1+(1-a)e_2)
+\le a\tau_n(c,e_1)+(1-a)\tau_n(c,e_2).
+\]
+
+These are inequalities for the genuine full-model normalized integral.
+The source derives the affine energy from actual exchange clocks and
+supplies the required Poisson solutions. No strictness is claimed: for
+one physical site the rate has no effect.
 
 The formal configuration files use `N+1` for the physical number of sites.
 All three model results use equilibrium generator-semigroup correlations;
@@ -383,6 +495,8 @@ weighted-row and killed-walk algebra are retained.
 | Spectral time-integral bridge and uniqueness | 15 | Constructed flow, integrability, actual integral and ODE uniqueness |
 | Full-East model, count energy and actual IAT bounds | 47 | Actual facilitated transitions to the two-sided normalized integral bound |
 | Nonnegative operator comparison | 14 | Derived range inclusion, Poisson existence and actual integral comparison |
+| Actual count pushforward and harmonic trial | 20 | Geometric lower bound from actual full-model energy |
+| Operator convexity and actual rate comparison | 9 | Nonincreasing and convex count IAT at positive rates |
 
 The complete full-model crossover, empty-set basis identification, finite
 cluster witness, thermodynamic passages, uniform corrector estimates and
@@ -408,7 +522,7 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-The runner executes ten check programs and retains stdout, stderr, return
+The runner executes twelve check programs and retains stdout, stderr, return
 codes, source and result hashes, elapsed times and dependency versions under
 `verification/`. The retained earlier programs cover the fast-limit Poisson
 formula, graph comparison, empty-interval witness, uniform corrector, and
@@ -449,7 +563,24 @@ and 2,920 with one, the symbolic renewal moments and uniform inequalities,
 and an independent eight-state word automaton for the exact interval mean.
 The exploratory program checks 44,633 local configurations across cutoffs
 one through seven and records the first excitation counts that can change
-a marker. Only cutoff two is promoted here to an additional written theorem.
+a marker. The current fourth-marker result uses the separate exhaustive
+certificate described below.
+
+The finite second-marker checker verifies 364544 enabled births, including
+45055 reservoir births with zero increment, and 319489 oriented exchanges.
+It covers 56 exact finite rational cases, 12 longer covariance cases through
+N=768, an independent eight-state automaton, and an exact transition-energy
+dynamic program at N=32 and c=1/4. The three resulting variational quotients
+are witness bounds, not additional full-model Poisson solves.
+
+The fourth-marker checker verifies all 524288 nineteen-free-bit birth
+windows and 5767168 independent positionwise truth-table comparisons.
+It reproduces the pivotal polynomial, rational Bernstein bounds, renewal
+moments, an independent fourteen-state word automaton, and exact energy
+constant inequalities. It checks 81760 exchanges without an initial retained
+mark and 16545 with one through N=14. The finite local truth table is part
+of this computer-assisted written theorem; the remaining analytic bounds
+are stated and reviewed separately.
 
 Exact finite checks support the arbitrary-size written proofs. Floating
 spectrum and Poisson residual checks are separate diagnostics. Earlier
@@ -483,15 +614,19 @@ Section 5.2.2, equations (5.12)-(5.13) and Remark 5.6. The
 [targeted literature note](LITERATURE_SCOPE_2026-12-12.md) distinguishes
 that known construction from the calculations documented in this project.
 
-The next substantive questions are matching orders for `epsilon<c^3`,
-a density-uniform finite-size threshold for the new c-cubed region, exact
-crossover prefactors, and formalizing the remaining block, witness,
-averaging and limiting arguments. The full-model IAT comparison is now
-formalized; the crossover and uniform relative-error theorems retain their
-written scope. Their relation to molecular liquids requires additional
-physical assumptions and evidence.
+The next substantive questions are a density-uniform finite-size threshold
+in the new `c^4<=epsilon<c^3` region, matching orders at still smaller rates,
+exact crossover prefactors, and formalizing the remaining block, witness,
+averaging and limiting arguments. The fixed-cutoff renewal and independent
+anchor constructions provide reusable steps toward a broader hierarchy.
+No general cutoff-uniform theorem has yet been established. The crossover
+and uniform relative-error theorems retain their written scope. Their
+relation to molecular liquids requires additional physical assumptions
+and evidence.
 
-[Current exploration and review record](FULL_EAST_AND_FINITE_SIZE_REVIEW.md).
+[Current exploration and review record](GEOMETRIC_AND_PROTECTED_HIERARCHY_REVIEW.md).
+The [full-East and finite-size record](FULL_EAST_AND_FINITE_SIZE_REVIEW.md)
+documents the preceding stage.
 The [weak-swap and two-model formalization record](WEAK_SWAP_AND_FORMALIZATION_REVIEW.md)
 documents the preceding stage.
 The [joint-crossover record](JOINT_EXPLORATION_AND_REVIEW.md) documents the preceding stage.
