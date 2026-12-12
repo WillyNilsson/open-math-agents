@@ -90,7 +90,8 @@ theorem protectedMarker_sample_site_readout {N : ℕ} (sites : Fin N → ℤ)
   cases he : eta j <;>
     simp [Finset.mem_image, hinj.eq_iff, bernoulliOccupiedCoordinates, he]
 
-@[simp] theorem protectedMarker_product_cons {N : ℕ} (sites : Fin N → ℤ)
+@[simp]
+theorem protectedMarker_product_cons {N : ℕ} (sites : Fin N → ℤ)
     (facilitator source : Bool) (eta : BinaryConfiguration N) :
     protectedMarkerProductConfiguration sites (Fin.cons facilitator (Fin.cons source eta)) =
       protectedMarkerSample sites facilitator source eta := by

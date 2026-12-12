@@ -26,12 +26,14 @@ def protectedMarkerSample {N : ℕ} (sites : Fin N → ℤ)
   fun i => if i = -1 then facilitator else if i = 0 then source
     else decide (i ∈ (bernoulliOccupiedCoordinates eta).image sites)
 
-@[simp] theorem protectedMarker_sample_facilitator {N : ℕ}
+@[simp]
+theorem protectedMarker_sample_facilitator {N : ℕ}
     (sites : Fin N → ℤ) (facilitator source : Bool) (eta : BinaryConfiguration N) :
     protectedMarkerSample sites facilitator source eta (-1) = facilitator := by
   simp [protectedMarkerSample]
 
-@[simp] theorem protectedMarker_sample_source {N : ℕ}
+@[simp]
+theorem protectedMarker_sample_source {N : ℕ}
     (sites : Fin N → ℤ) (facilitator source : Bool) (eta : BinaryConfiguration N) :
     protectedMarkerSample sites facilitator source eta 0 = source := by
   simp [protectedMarkerSample]
@@ -121,10 +123,9 @@ theorem protectedMarker_birth_indicator_actual_event {N : ℕ}
               (Function.update (protectedMarkerProductConfiguration sites eta) 0 true)
         then 1 else 0 := by
   classical
-  simp only [protectedMarkerProductConfiguration,
-    protectedMarker_sample_facilitator, protectedMarker_sample_source]
-  unfold protectedMarkerBirthIndicator protectedMarkerPivotalIndicator
-  split_ifs <;> simp_all [protectedMarkerProductConfiguration]
+  cases hfac : eta 0 <;> cases hsource : eta (Fin.succ 0) <;>
+    simp [protectedMarkerBirthIndicator, protectedMarkerPivotalIndicator,
+      protectedMarkerProductConfiguration, hfac, hsource]
 
 /-- Actual product probability, not a surrogate expression for it. -/
 def protectedMarkerBirthProbability {N : ℕ} (s : ℕ) (sites : Fin N → ℤ) (c : ℝ) : ℝ :=

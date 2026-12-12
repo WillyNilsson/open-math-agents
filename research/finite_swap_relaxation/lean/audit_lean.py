@@ -55,6 +55,8 @@ for path in sources:
     assert not re.search(r'^\s*(opaque|constant|private\s+(theorem|lemma))\b', text, re.M), path
     names = re.findall(r"^(?:theorem|lemma)\s+([\w.']+)", text, re.M)
     assert names, f'No audited declarations in {path}'
+    all_named = re.findall(r"\b(?:theorem|lemma)\s+([\w.']+)", text)
+    assert sorted(all_named) == sorted(names), f'Unaudited declaration syntax in {path}'
     for name in names:
         full = 'FiniteSwap.' + name
         assert full not in declared, f'Duplicate theorem {full}'
@@ -95,9 +97,11 @@ report = {
               'also variational/comparison identities and the earlier local '
               'and weighted-row results. Also the actual integer-lattice protected-marker '
               'recursion, two-buffer isolation, causal truncation and arbitrary-cutoff '
-              'pivotal seed barrier. Full process averaging, the full '
-              'East-plus-swap crossover, stochastic marker probability, renewal, '
-              'covariance and energy estimates, bulk passage and '
+              'pivotal seed barrier, actual finite-cylinder Bernoulli pivotal probability, '
+              'canonical window equivalence, and actual product-law density derivatives, '
+              'count covariance and signed/absolute influence identities. Full process averaging, the full '
+              'East-plus-swap crossover, factorial certificate count, renewal, '
+              'finite witness covariance and energy estimates, block comparisons, bulk passage and '
               'uniform corrector estimates remain written proofs.'),
     'audited_theorems': {n: sorted(a) for n, a in sorted(found.items())},
     'allowed_standard_axioms': sorted(allowed),
