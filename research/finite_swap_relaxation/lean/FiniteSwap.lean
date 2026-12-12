@@ -23,3 +23,5 @@ import FiniteSwap.ConfigurationCountProjection
 import FiniteSwap.FullEastGeometricLower
 import FiniteSwap.OperatorConvexity
 import FiniteSwap.FullEastRateComparison
+import FiniteSwap.ConfigurationCountFibers
+import FiniteSwap.ConfigurationExchangeKernel
