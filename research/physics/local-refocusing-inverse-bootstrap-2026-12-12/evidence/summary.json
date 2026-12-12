@@ -1,0 +1,42 @@
+{
+  "physical_gauge_sizes": 4,
+  "max_edge_isolation_error": 2.5706567507777297e-15,
+  "local_lie_ranks": [
+    {
+      "p": 2,
+      "rank": 21,
+      "target": 35
+    },
+    {
+      "p": 3,
+      "rank": 80,
+      "target": 80
+    },
+    {
+      "p": 4,
+      "rank": 143,
+      "target": 143
+    }
+  ],
+  "sixth_order_splitting_max_error": 3.659067200759386e-13,
+  "mixed_radix_dimensions": [
+    12,
+    36,
+    108
+  ],
+  "mixed_radix_max_shift_error": 2.605842131343009e-15,
+  "eulerian_checks": 24,
+  "eulerian_dimensions": [
+    2,
+    3,
+    4,
+    6,
+    9,
+    12
+  ],
+  "terminal_1000_slice_model_one_error": 0.0003206374738801141,
+  "gauge_budget_checks": 1000,
+  "gauge_budget_max_L": 12,
+  "max_gauge_endpoint_error": 4.440892098500626e-16,
+  "scope": "Actual local container diagnostics; no full recursive physical schedule executed."
+}
