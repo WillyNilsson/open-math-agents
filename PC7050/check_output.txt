@@ -1,0 +1,3 @@
+12 four-site two-copy tests, maximum absolute error 6.66e-16
+Minimum subtracted exchange cross term 0.025241617
+Only finite Fock identities tested. The Fourier and limit proofs are analytic.
