@@ -1,0 +1,5 @@
+Dependent rounding passed for 10 fixed-count determinants
+All 240 ordered type probabilities passed for 120 assignments
+All 2016 label pairs require at least three orbital substitutions
+96 exact Hartree mixture identities passed
+These tests do not check the continuum trial or the thermodynamic limit.
