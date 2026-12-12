@@ -1,0 +1,207 @@
+{
+  "scope": "Fixed finite N first, then swap rate tends to infinity; not the glass landmark.",
+  "dependencies": {
+    "python": "3.10+",
+    "sympy": "1.14.0"
+  },
+  "symbolic_certificates": {
+    "poisson_generator_action": "N*c - k",
+    "weighted_gradient_potential": "c*(N + 2)*(k + 1)/(N*(k + 3)) + (1 - c)/N",
+    "potential_increment": "2*c*(N + 2)/(N*(k + 3)*(k + 4))",
+    "gap_lower_bound": "(N*c - c + 3)/(3*N)",
+    "symbolic_N_1_through_8": [
+      {
+        "N": 1,
+        "tau_polynomial": "1"
+      },
+      {
+        "N": 2,
+        "tau_polynomial": "2 - c"
+      },
+      {
+        "N": 3,
+        "tau_polynomial": "c**2 - 3*c + 3"
+      },
+      {
+        "N": 4,
+        "tau_polynomial": "-(c - 2)*(c**2 - 2*c + 2)"
+      },
+      {
+        "N": 5,
+        "tau_polynomial": "c**4 - 5*c**3 + 10*c**2 - 10*c + 5"
+      },
+      {
+        "N": 6,
+        "tau_polynomial": "-(c - 2)*(c**2 - 3*c + 3)*(c**2 - c + 1)"
+      },
+      {
+        "N": 7,
+        "tau_polynomial": "c**6 - 7*c**5 + 21*c**4 - 35*c**3 + 35*c**2 - 21*c + 7"
+      },
+      {
+        "N": 8,
+        "tau_polynomial": "-(c - 2)*(c**2 - 2*c + 2)*(c**4 - 4*c**3 + 6*c**2 - 4*c + 2)"
+      }
+    ]
+  },
+  "sector_averaging": [
+    {
+      "N": 1,
+      "states": 2,
+      "all_sector_rates_and_connectivity_exact": true
+    },
+    {
+      "N": 2,
+      "states": 4,
+      "all_sector_rates_and_connectivity_exact": true
+    },
+    {
+      "N": 3,
+      "states": 8,
+      "all_sector_rates_and_connectivity_exact": true
+    },
+    {
+      "N": 4,
+      "states": 16,
+      "all_sector_rates_and_connectivity_exact": true
+    },
+    {
+      "N": 5,
+      "states": 32,
+      "all_sector_rates_and_connectivity_exact": true
+    },
+    {
+      "N": 6,
+      "states": 64,
+      "all_sector_rates_and_connectivity_exact": true
+    },
+    {
+      "N": 7,
+      "states": 128,
+      "all_sector_rates_and_connectivity_exact": true
+    },
+    {
+      "N": 8,
+      "states": 256,
+      "all_sector_rates_and_connectivity_exact": true
+    }
+  ],
+  "finite_swap_rate_exact_checks": [
+    {
+      "N": 2,
+      "c": "1/10",
+      "tau_limit_exact": "19/10",
+      "tau_limit_decimal": 1.9,
+      "values": [
+        {
+          "epsilon": 0,
+          "tau_exact": "10",
+          "tau_decimal": 10.0,
+          "excess_above_limit": 8.1
+        },
+        {
+          "epsilon": 1,
+          "tau_exact": "16/7",
+          "tau_decimal": 2.2857142857142856,
+          "excess_above_limit": 0.38571428571428573
+        },
+        {
+          "epsilon": 10,
+          "tau_exact": "130/67",
+          "tau_decimal": 1.9402985074626866,
+          "excess_above_limit": 0.04029850746268657
+        },
+        {
+          "epsilon": 100,
+          "tau_exact": "1270/667",
+          "tau_decimal": 1.904047976011994,
+          "excess_above_limit": 0.004047976011994003
+        },
+        {
+          "epsilon": 1000,
+          "tau_exact": "12670/6667",
+          "tau_decimal": 1.9004049797510125,
+          "excess_above_limit": 0.00040497975101244936
+        }
+      ]
+    },
+    {
+      "N": 3,
+      "c": "1/5",
+      "tau_limit_exact": "61/25",
+      "tau_limit_decimal": 2.44,
+      "values": [
+        {
+          "epsilon": 0,
+          "tau_exact": "223/15",
+          "tau_decimal": 14.866666666666667,
+          "excess_above_limit": 12.426666666666666
+        },
+        {
+          "epsilon": 1,
+          "tau_exact": "72979/22155",
+          "tau_decimal": 3.294019408711352,
+          "excess_above_limit": 0.8540194087113518
+        },
+        {
+          "epsilon": 10,
+          "tau_exact": "343729373/135631965",
+          "tau_decimal": 2.5342799759628933,
+          "excess_above_limit": 0.0942799759628934
+        },
+        {
+          "epsilon": 100,
+          "tau_exact": "2810166896723/1147224844515",
+          "tau_decimal": 2.449534553020445,
+          "excess_above_limit": 0.009534553020444966
+        },
+        {
+          "epsilon": 1000,
+          "tau_exact": "27514769104465223/11272134975945015",
+          "tau_decimal": 2.440954545273131,
+          "excess_above_limit": 0.0009545452731313076
+        }
+      ]
+    },
+    {
+      "N": 4,
+      "c": "1/5",
+      "tau_limit_exact": "369/125",
+      "tau_limit_decimal": 2.952,
+      "values": [
+        {
+          "epsilon": 0,
+          "tau_exact": "2553/95",
+          "tau_decimal": 26.873684210526317,
+          "excess_above_limit": 23.921684210526315
+        },
+        {
+          "epsilon": 1,
+          "tau_exact": "2424003054096/536612067425",
+          "tau_decimal": 4.51723545042116,
+          "excess_above_limit": 1.5652354504211605
+        },
+        {
+          "epsilon": 10,
+          "tau_exact": "198821454280992676437/63572946477753912955",
+          "tau_decimal": 3.1274538195357406,
+          "excess_above_limit": 0.17545381953574052
+        },
+        {
+          "epsilon": 100,
+          "tau_exact": "2155186384288791520476284156553/725701269444482417201946458095",
+          "tau_decimal": 2.9697982834432226,
+          "excess_above_limit": 0.017798283443222696
+        },
+        {
+          "epsilon": 1000,
+          "tau_exact": "196607397820560772537895893342493372417553/66561231360052792938878879447753537705095",
+          "tau_decimal": 2.953782461701214,
+          "excess_above_limit": 0.0017824617012138413
+        }
+      ]
+    }
+  ],
+  "N8_c_0_1_limit": "56953279/10000000",
+  "all_exact_assertions_passed": true
+}

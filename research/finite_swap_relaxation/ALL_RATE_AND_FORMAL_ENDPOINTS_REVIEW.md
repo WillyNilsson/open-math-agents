@@ -185,13 +185,14 @@ Separate agents reviewed the mathematics and reproduced the result files.
 These are exact supporting checks; the universal conclusions come from
 the written proofs and identified Lean theorems.
 
-The expanded integration is expected to run sixteen research checks,
-the complete Lean build, and the exhaustive declaration/axiom audit.
-At preparation of this report, those new integrated CI gates are pending.
-The authoritative update belongs in the
+The expanded integration passed all sixteen research checks, the complete
+Lean build, and the exhaustive declaration/axiom audit at tested source
+`bad94ee1db64953f85466b5e2ed9db117d634781`. Both downloaded archives match
+their GitHub byte lengths and SHA256 digests. Source verification covers
+all 341 declarations, 39 Lean source/configuration/generated-audit hashes,
+all sixteen checker/log/result identities, and 58 exact Git source,
+configuration and workflow files. The full record is in the
 [new verification receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md).
-Local compilation and checker success do not establish that the new
-integrated CI run has passed.
 
 The uniform leading-logarithmic profile is complete under its stated
 finite condition. Remaining mathematical questions concern finer scales:
@@ -201,3 +202,9 @@ finite-size thresholds. Formalizing the stochastic analytic arguments
 and imported intrinsic-gap input is also separate work. None of these
 questions changes the completed finite hierarchy, all-rate profile, or
 the newly formalized deterministic and density endpoints.
+
+The [bounded primary-literature comparison](reviews/PRIMARY_GENERATOR_COMPARISON.md)
+records nearby reaction-diffusion and asymmetric-facilitation results and
+compares their generators explicitly. No exact match was located among the
+six inspected papers; priority remains unestablished. The result is submitted
+for research review with its stated model, proof and formalization scope.

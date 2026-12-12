@@ -14,5 +14,5 @@
   "finite_cases": 56,
   "longer_covariance_cases": 12,
   "theorem_size_variational_checks": 3,
-  "elapsed_seconds": 1.774603116999998
+  "elapsed_seconds": 2.2281725709999876
 }

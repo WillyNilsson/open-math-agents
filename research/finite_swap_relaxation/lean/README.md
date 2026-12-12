@@ -17,9 +17,9 @@ arbitrary-cutoff logarithmic pivotal seed barrier.
 The current inventory contains **33 modules and 341 theorem/lemma
 declarations**, including intermediate and generic results. The
 [current verification receipt](../verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
-tracks this candidate and its verification evidence. The three newly
-added modules have successful local compiler checks; the new integrated
-clean build and exhaustive project-wide axiom audit are pending. The
+records the successful clean build and exhaustive project-wide axiom audit
+at tested source `bad94ee1db64953f85466b5e2ed9db117d634781`, together with
+independently downloaded evidence and exact source hashes. The
 allowed axioms are `propext`, `Classical.choice` and `Quot.sound`.
 The preceding 307-declaration
 [clean-build receipt](../verification/ALL_ALGEBRAIC_FAST_LIMIT_ACTIONS_RECEIPT.md)
@@ -412,11 +412,11 @@ python3 audit_lean.py
 The audit enumerates declarations from every module, invokes Lean's axiom
 printer, checks the complete result against the three allowed standard
 axioms, and records the theorem list and source hashes. The current
-receipt tracks the new integrated clean build and exhaustive audit,
-which are pending at this candidate stage. Successful individual local
-checks cover the new density-envelope and marker modules, and a separate
-marker axiom audit found only the allowed standard axioms. Those checks
-do not replace the integrated clean-run record. The preceding
+receipt records the passed integrated clean build and exhaustive audit.
+All 341 declarations use only the permitted standard axioms. The downloaded
+axiom log and all 39 source/configuration/generated-audit hashes were
+verified against the tested source. Successful individual local checks
+and a separate marker audit are retained as supporting evidence. The preceding
 307-declaration receipt remains evidence for its earlier source snapshot.
 
 Formal coverage now includes the actual scalar fixed-size fast-swap

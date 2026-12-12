@@ -16,5 +16,5 @@
   "longer_covariance_cases": 12,
   "theorem_size_variational_checks": 3,
   "maximum_pair_states": 2758,
-  "elapsed_seconds": 19.428966798999994
+  "elapsed_seconds": 24.025115991999996
 }

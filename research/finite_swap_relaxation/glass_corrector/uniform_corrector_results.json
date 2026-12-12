@@ -328,9 +328,9 @@
     {
       "N": 4,
       "epsilon": 16.0,
-      "quadratic_resolvent_per_site": 0.0072170900692840635,
+      "quadratic_resolvent_per_site": 0.007217090069284065,
       "proved_uniform_bound_per_site": 0.5303300858899106,
-      "relative_linear_solve_residual": 0.0,
+      "relative_linear_solve_residual": 3.925231146709438e-17,
       "half_line_limit_lower_value": 0.11034777731716484
     },
     {
@@ -346,23 +346,23 @@
       "epsilon": 1.0,
       "quadratic_resolvent_per_site": 0.17258274846522134,
       "proved_uniform_bound_per_site": 2.4748737341529163,
-      "relative_linear_solve_residual": 1.4791404317453769e-16,
+      "relative_linear_solve_residual": 1.4422220147876727e-16,
       "half_line_limit_lower_value": 0.3090169943749474
     },
     {
       "N": 8,
       "epsilon": 16.0,
-      "quadratic_resolvent_per_site": 0.03553910280772322,
+      "quadratic_resolvent_per_site": 0.035539102807723225,
       "proved_uniform_bound_per_site": 0.6187184335382291,
-      "relative_linear_solve_residual": 3.8298671591131183e-16,
+      "relative_linear_solve_residual": 3.823827943015728e-16,
       "half_line_limit_lower_value": 0.11034777731716484
     },
     {
       "N": 8,
       "epsilon": 256.0,
-      "quadratic_resolvent_per_site": 0.002796101016693945,
+      "quadratic_resolvent_per_site": 0.0027961010166939445,
       "proved_uniform_bound_per_site": 0.15467960838455727,
-      "relative_linear_solve_residual": 4.641077514761722e-16,
+      "relative_linear_solve_residual": 4.943298406366467e-16,
       "half_line_limit_lower_value": 0.03028869256559008
     },
     {
@@ -370,7 +370,7 @@
       "epsilon": 1.0,
       "quadratic_resolvent_per_site": 0.239205708002347,
       "proved_uniform_bound_per_site": 2.651650429449553,
-      "relative_linear_solve_residual": 1.6967306491354974e-16,
+      "relative_linear_solve_residual": 1.6737644179504845e-16,
       "half_line_limit_lower_value": 0.3090169943749474
     },
     {
@@ -378,39 +378,39 @@
       "epsilon": 16.0,
       "quadratic_resolvent_per_site": 0.06727031621503217,
       "proved_uniform_bound_per_site": 0.6629126073623882,
-      "relative_linear_solve_residual": 7.339500020063423e-16,
+      "relative_linear_solve_residual": 7.715120683317041e-16,
       "half_line_limit_lower_value": 0.11034777731716484
     },
     {
       "N": 16,
       "epsilon": 256.0,
-      "quadratic_resolvent_per_site": 0.007420145008587651,
+      "quadratic_resolvent_per_site": 0.00742014500858765,
       "proved_uniform_bound_per_site": 0.16572815184059705,
-      "relative_linear_solve_residual": 1.5972400237314642e-15,
+      "relative_linear_solve_residual": 1.4053457629465894e-15,
       "half_line_limit_lower_value": 0.03028869256559008
     },
     {
       "N": 32,
       "epsilon": 1.0,
-      "quadratic_resolvent_per_site": 0.2737923640602149,
+      "quadratic_resolvent_per_site": 0.27379236406021484,
       "proved_uniform_bound_per_site": 2.7400387770978716,
-      "relative_linear_solve_residual": 2.3265552463651107e-16,
+      "relative_linear_solve_residual": 2.326920949653148e-16,
       "half_line_limit_lower_value": 0.3090169943749474
     },
     {
       "N": 32,
       "epsilon": 16.0,
-      "quadratic_resolvent_per_site": 0.08793390245476959,
+      "quadratic_resolvent_per_site": 0.08793390245476956,
       "proved_uniform_bound_per_site": 0.6850096942744679,
-      "relative_linear_solve_residual": 9.10440544426424e-16,
+      "relative_linear_solve_residual": 1.0961528935534633e-15,
       "half_line_limit_lower_value": 0.11034777731716484
     },
     {
       "N": 32,
       "epsilon": 256.0,
-      "quadratic_resolvent_per_site": 0.014617056910862259,
+      "quadratic_resolvent_per_site": 0.014617056910862257,
       "proved_uniform_bound_per_site": 0.17125242356861697,
-      "relative_linear_solve_residual": 4.05429861184357e-15,
+      "relative_linear_solve_residual": 4.219017892871471e-15,
       "half_line_limit_lower_value": 0.03028869256559008
     },
     {
@@ -418,23 +418,23 @@
       "epsilon": 1.0,
       "quadratic_resolvent_per_site": 0.29133264986477714,
       "proved_uniform_bound_per_site": 2.7842329509220307,
-      "relative_linear_solve_residual": 2.637394211379695e-16,
+      "relative_linear_solve_residual": 2.6420326911656915e-16,
       "half_line_limit_lower_value": 0.3090169943749474
     },
     {
       "N": 64,
       "epsilon": 16.0,
-      "quadratic_resolvent_per_site": 0.09895172517771743,
+      "quadratic_resolvent_per_site": 0.09895172517771741,
       "proved_uniform_bound_per_site": 0.6960582377305077,
-      "relative_linear_solve_residual": 1.2050346696374434e-15,
+      "relative_linear_solve_residual": 1.2161157790008585e-15,
       "half_line_limit_lower_value": 0.11034777731716484
     },
     {
       "N": 64,
       "epsilon": 256.0,
-      "quadratic_resolvent_per_site": 0.021671559757251237,
+      "quadratic_resolvent_per_site": 0.021671559757251234,
       "proved_uniform_bound_per_site": 0.17401455943262692,
-      "relative_linear_solve_residual": 7.807042515778835e-15,
+      "relative_linear_solve_residual": 7.800855845690869e-15,
       "half_line_limit_lower_value": 0.03028869256559008
     }
   ],

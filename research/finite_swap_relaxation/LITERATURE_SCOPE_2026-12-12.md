@@ -50,9 +50,9 @@ Their Section 1.1 uses unit heat-bath refresh clocks and a fixed facilitating
 vacancy. Complementing the spins identifies that vacancy density with our
 c and requires no time rescaling. The growing-cutoff result imports this
 theorem; it does not claim to derive the intrinsic East asymptotic anew.
-The every-interval comparison is needed for the finite all-rate bound and
-its uniform size statement. A result only at interval length approximately
-1/c would not supply that input.
+The every-interval comparison is needed for the matching logarithmic
+profile uniformly over finite sizes. A result only at interval length
+approximately 1/c would not supply that input.
 
 ## What this continuation establishes within the project
 
@@ -71,7 +71,9 @@ seed bound is proved by isolation and interval growth, with a separate
 sharpness construction; finite screens are supporting checks.
 
 The [finite hierarchy](weak_swap/FINITE_ALL_ALGEBRAIC_CROSSOVER.md) now
-covers every fixed algebraic scale with explicit constants and threshold
+covers every fixed algebraic scale with explicit constants throughout
+0<c<=1/4. At cutoff s>=1 its rate condition is
+epsilon>=c^(floor(log_2 s)+2), with threshold
 Nc>=27(s+1)^3+s(s+1)/2. A coordinate-influence argument bounds the signed
 finite covariance error without requiring individual no-marker
 derivatives to have one sign. It also retains every physical boundary
@@ -144,3 +146,13 @@ settle the molecular glass-transition landmark PC-911.
 - R. Gutierrez, J. P. Garrahan and R. L. Jack, *Journal of Statistical
   Mechanics* (2019), 094006, [doi:10.1088/1742-5468/ab39d8](https://doi.org/10.1088/1742-5468/ab39d8),
   [arXiv:1901.07797v2](https://arxiv.org/abs/1901.07797v2).
+
+## Additional bounded generator comparison
+
+The [six-paper primary-source comparison](reviews/PRIMARY_GENERATOR_COMPARISON.md)
+checks the exact local transitions of nearby CBSEP, asymmetric-facilitation,
+coagulation/decoagulation, softness-swap and passive-tracer models. It found
+no exact generator-and-theorem match among those inspected sources. CBSEP
+and the earlier fragile-to-strong asymmetric-facilitation work are substantial
+antecedents and useful starting points for a fuller citation-network review.
+The bounded search does not establish mathematical priority.

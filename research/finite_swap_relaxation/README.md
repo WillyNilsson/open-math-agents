@@ -18,8 +18,8 @@ comparison determines a uniform logarithmic profile. Both `log tau_N` and
 `min(a_E ell^2,log_+(1/epsilon))` by `o(ell^2)`, uniformly over every rate
 and every finite size satisfying `Nc^4>=4`. Here `log_+` is the nonnegative
 part of the logarithm and is infinite at zero exchange. The explicit error
-bound appears below. This fixes the leading logarithmic crossover; finer
-multiplicative constants remain open.
+bound appears below. This fixes the leading logarithmic crossover; a
+uniform multiplicative crossover formula remains open.
 
 A separate finite hierarchy gives matching bounds of order
 `min(c,epsilon*c^2)` for the gap and `max(1/c,1/(epsilon*c^2))` for the
@@ -48,8 +48,8 @@ conditional-energy arguments for the stochastic crossover remain written.
 
 Research review continues in [PR #1](https://github.com/WillyNilsson/open-math-agents/pull/1).
 The formal inventory contains **341 public theorem/lemma declarations in
-33 modules**, including intermediate and generic results. The new modules
-have compiled locally. Integrated CI for this snapshot is pending; the
+33 modules**, including intermediate and generic results. The clean build,
+exhaustive axiom audit and all sixteen reproducibility programs passed; the
 [current verification receipt](verification/ALL_RATE_DENSITY_MARKER_ACTIONS_RECEIPT.md)
 tracks its status and source evidence. Earlier receipts retain their
 historical snapshots. Sixteen reproducibility programs cover the exact
@@ -334,7 +334,7 @@ Set `C=2000000000`. For **`epsilon>=c^4`**, this gives
 No existence of the limits is assumed. The finite theorem below now covers
 `c^4<=epsilon<c^3` under `Nc>=20`. The earlier bulk constant remains
 smaller. These large constants establish matching powers;
-it should not be used as an accurate physical relaxation estimate.
+they should not be used as accurate physical relaxation estimates.
 
 The local birth event is certified over all 524288 input windows. Its
 exact probability is `c^4(1-c) beta(c)` with `0<=beta(c)<=7` on
@@ -458,7 +458,7 @@ at most one disjoint `0^s1` block to be discarded. This yields
 \]
 
 A signed finite-tail estimate then gives
-`-Cov(K,F_N)>=N/(4c)` under `Nc>=M_s`. It does not require the separate
+`-Cov(K,F_N)>=N/(4c)` under `sc<=1/4` and `Nc>=M_s`. It does not require the separate
 derivatives to have one sign. Conditional outside anchors bound the actual
 energies, including every exchange crossing the counting endpoint. The
 count trial extends the matching result from `c<=1/(4s)` to `c<=1/4`.
@@ -512,7 +512,8 @@ and all rates,
 
 The normalized error therefore tends to zero uniformly, even when the
 normalized log-rate has no limit. If a family has
-`beta=lim log(1/epsilon(c))/ell^2` in the extended reals, and
+`beta=lim log(1/epsilon(c))/ell^2` in the extended reals, with
+`log(1/0)=+infinity`, and
 `N(c)c^4>=4` eventually, both normalized log-observables converge to
 
 \[
@@ -526,7 +527,7 @@ to zero whenever `log(1/epsilon)/ell -> infinity` in that range.
 
 The proof counts ordered interval-growth certificates, obtaining pivotal
 probability at most `2^(m(m-1)/2)c^m`. It retains `q^s>=1-sc>=3/4` when
-`sc<=1/4` and proves finite energy bounds
+`sc<=1/4` and bounds the finite energy per physical site by
 `832s^8 W_m(c)/c` and `4000s^10/c`. Taking
 `m=floor(log_2(1/c))` and `s=2^(m-2)` gives
 `W_m(c)<=2 sqrt(c) E(c)`. The condition `Nc^4>=4` implies the finite
@@ -648,8 +649,9 @@ written derivations of the density envelope and explicit corrector estimate.
 The toolchain is Lean 4.35.0, with mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679` and all transitive revisions pinned.
 There are 341 public theorem/lemma declarations across 33 modules. The
-three added modules have compiled locally; the integrated build and full
-axiom audit for this snapshot are pending in the current receipt.
+integrated clean build and exhaustive axiom audit passed at tested source
+`bad94ee1db64953f85466b5e2ed9db117d634781`. The current receipt records the
+downloaded evidence and exact-source verification.
 
 For the explicit count rates
 
