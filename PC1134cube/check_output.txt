@@ -1,0 +1,13 @@
+Parallel local rotations, skew-generator and derivative checks passed.
+L=8  weighted current / diagonal prediction  0.9999957
+L= 8  maximum profile deviation 0.045073  full forward and reverse mass checks passed
+L= 8  2T/L  frozen 1.095211  twirled 1.096123  first pass 0.665842
+L=16  maximum profile deviation 0.041265  full forward and reverse mass checks passed
+L=16  2T/L  frozen 1.004705  twirled 1.003629  first pass 0.657625
+L=24  maximum profile deviation 0.015661  full forward and reverse mass checks passed
+L=24  2T/L  frozen 0.987780  twirled 1.006884  first pass 0.639587
+L=32  maximum profile deviation 0.026977  full forward and reverse mass checks passed
+L=32  2T/L  frozen 1.046311  twirled 1.035099  first pass 0.681439
+L=48  2T/L  frozen 1.025232  twirled 1.032277  first pass 0.671463
+L=64  2T/L  frozen 1.016761  twirled 1.017957  first pass 0.683966
+Finite examples only. No official verdict.
