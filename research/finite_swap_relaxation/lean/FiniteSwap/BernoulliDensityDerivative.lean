@@ -31,7 +31,7 @@ theorem configuration_expectation_hasDerivAt (N : ℕ)
     (f : BinaryConfiguration N → ℝ) (c : ℝ) :
     HasDerivAt (fun d => configurationExpectation N d f)
       (configurationDensityDerivative N c f) c := by
-  induction N generalizing f with
+  induction N with
   | zero =>
       exact hasDerivAt_const c (f Fin.elim0)
   | succ N ih =>
@@ -39,8 +39,8 @@ theorem configuration_expectation_hasDerivAt (N : ℕ)
       have htrue := ih (fun eta => f (Fin.cons true eta))
       have h := (((hasDerivAt_const c (1 : ℝ)).sub (hasDerivAt_id c)).mul hfalse).add
         ((hasDerivAt_id c).mul htrue)
-      convert h using 1 <;> simp only [configurationExpectation,
-        configurationDensityDerivative] <;> ring
+      convert h using 1 <;>
+        first | rfl | (simp only [configurationDensityDerivative, Pi.sub_apply, id_eq]; ring)
 
 theorem configuration_expectation_differentiable (N : ℕ)
     (f : BinaryConfiguration N → ℝ) :
