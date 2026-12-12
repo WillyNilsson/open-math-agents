@@ -22,8 +22,8 @@ def configurationDifference {N : ℕ} (i : Fin N)
 
 theorem configuration_update_cons_succ (N : ℕ) (b d : Bool)
     (eta : BinaryConfiguration N) (i : Fin N) :
-    Function.update (Fin.cons b eta) i.succ d =
-      Fin.cons b (Function.update eta i d) := by
+    Function.update (Fin.cons b eta : BinaryConfiguration (N + 1)) i.succ d =
+      (Fin.cons b (Function.update eta i d) : BinaryConfiguration (N + 1)) := by
   funext k
   refine Fin.cases ?_ (fun j => ?_) k
   · simp [Function.update_apply, Ne.symm (Fin.succ_ne_zero i)]

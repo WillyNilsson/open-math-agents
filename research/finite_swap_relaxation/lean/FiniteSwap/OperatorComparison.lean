@@ -118,9 +118,9 @@ theorem operator_poisson_pairing_le (A B : E →ₗ[ℝ] E)
     rw [← hA u₀ u, hu₀]
   have hnonneg := hApos (u₀ - u)
   simp only [map_sub, inner_sub_left, inner_sub_right] at hnonneg
-  rw [hu₀, hcross, real_inner_comm u₀ f, real_inner_comm u f] at hnonneg
+  rw [hu₀, hcross, real_inner_comm f u₀, real_inner_comm f u] at hnonneg
   have hmono := hdom u
-  rw [hu, real_inner_comm u f] at hmono
+  rw [hu, real_inner_comm f u] at hmono
   linarith
 
 /-- The Poisson pairing dominates every trial-vector variational value. -/
@@ -132,7 +132,7 @@ theorem operator_poisson_variational_le (H : E →ₗ[ℝ] E)
     rw [← hH u v, hu]
   have hnonneg := hpos (u - v)
   simp only [map_sub, inner_sub_left, inner_sub_right] at hnonneg
-  rw [hu, hcross, real_inner_comm u f, real_inner_comm v f] at hnonneg
+  rw [hu, hcross, real_inner_comm f u, real_inner_comm f v] at hnonneg
   linarith
 
 /-- A one-dimensional variational trial gives the useful count-energy lower
