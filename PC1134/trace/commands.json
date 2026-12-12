@@ -1,0 +1,37 @@
+[
+  {
+    "command": "mkdir -p PC1134/trace\npython -c 'from scan import p; print(p[1134][\"statement\"],p[1134][\"checker_scope\"],sep=\"\\n\")'\ncurl -sSL -o /dev/null -w 'scoped task HTTP status %{http_code}\\n' https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks/resolve/main/tasks/PC-001134/environment/task/task.md\ngrep -in -E 'geometry|disorder|harmonic|dimension' 0002052.txt | head -23",
+    "exit_code": 0,
+    "output": "[Catalogue statement and source excerpts omitted.]\nscoped task HTTP status 401\n"
+  },
+  {
+    "command": "curl -Ls https://clopen.solutions/OP-00573/ | python -c 'import re,sys; print(re.sub(r\"<[^>]*>\",\" \",sys.stdin.read()).split(\"For N ≥ 2\")[-1][:550])'",
+    "exit_code": 0,
+    "output": "[Web excerpts omitted.]"
+  },
+  {
+    "command": "curl -Ls https://clopen.solutions/OP-00573/ |python -c 'import re,sys; print(\" \".join(re.sub(r\"<[^>]*>\",\" \",sys.stdin.read().split(\"<body\")[-1]).split())[:1100])'",
+    "exit_code": 0,
+    "output": "[Web excerpts omitted.]"
+  },
+  {
+    "command": "cd PC1134; [initial verify.py source here, see verify.py and one-line fix below]\nOPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt && cat check_output.txt",
+    "exit_code": 1,
+    "output": "Traceback (most recent call last):\n  File \"PC1134/verify.py\", line 105, in <module>\n    finite_walk(length)\n  File \"PC1134/verify.py\", line 78, in finite_walk\n    assert np.max(abs(survive+reflect+transmit-1))<1.e-11\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  {
+    "command": "cd PC1134; sed -i '/^        a\\[:,2:,0\\]=/i\\        a.fill(0.)' verify.py; OPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt; cat check_output.txt",
+    "exit_code": 0,
+    "output": "L=3 W=8   spectral radius 0.707107  scattering tests passed\nL=4 W=6   spectral radius 0.840896  scattering tests passed\nL=5 W=8   spectral radius 0.910651  scattering tests passed\nL=6 W=10   spectral radius 0.948458  scattering tests passed\nL=4  empirical L * transmission 1.00846   mean surviving fraction 2.33e-10\nL=8  empirical L * transmission 0.98812   mean surviving fraction 7.48e-10\nL=12  empirical L * transmission 1.00469   mean surviving fraction 6.64e-10\nband formula 0.19672633   velocity quadrature 0.19672635\nAbel eta=0.10000   equilibrium quadrature 0.18413882\nAbel eta=0.02500   equilibrium quadrature 0.19338086\nAbel eta=0.00625   equilibrium quadrature 0.19587156\nAbel eta=0.00200   equilibrium quadrature 0.19645125\nLocal diagnostics only. No official verdict.\n"
+  },
+  {
+    "command": "cd PC1134\n[added time_evolution() diagnostic in verify.py]\nOPENBLAS_NUM_THREADS=1 python3 -I verify.py > check_output.txt && cat check_output.txt",
+    "exit_code": 0,
+    "output": "L=3 W=8   spectral radius 0.707107  scattering tests passed\nL=4 W=6   spectral radius 0.840896  scattering tests passed\nL=5 W=8   spectral radius 0.910651  scattering tests passed\nL=6 W=10   spectral radius 0.948458  scattering tests passed\nL=4  empirical L * transmission 1.00846   mean surviving fraction 2.33e-10\nL=8  empirical L * transmission 0.98812   mean surviving fraction 7.48e-10\nL=12  empirical L * transmission 1.00469   mean surviving fraction 6.64e-10\nband formula 0.19672633   velocity quadrature 0.19672635\nAbel eta=0.10000   equilibrium quadrature 0.18413882\nAbel eta=0.02500   equilibrium quadrature 0.19338086\nAbel eta=0.00625   equilibrium quadrature 0.19587156\nAbel eta=0.00200   equilibrium quadrature 0.19645125\nL=4 W=4   direct finite-ray hot flux 0.0352969   infinite-ray scattering 0.0352966\nLocal diagnostics only. No official verdict.\n"
+  },
+  {
+    "command": "cd PC1134; python3 -I verify.py | diff -u check_output.txt - && sha256sum README.md verify.py check_output.txt",
+    "exit_code": 0,
+    "output": "b208243e83ae6359988a40068443b4b53a71d0f3cee5309ed58f6e32a5446a20  README.md\n1eab8a589b2bddba22d0870ac3ae520e1f666bf9b2096e83e2e4b75ac377eb3e  verify.py\n27f639dd19fc2b4cbd4d746e779dda62d04d8a4d614f9b8524c21c2aeaab7cbd  check_output.txt\n"
+  }
+]
