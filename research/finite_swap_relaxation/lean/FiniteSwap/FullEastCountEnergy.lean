@@ -60,7 +60,9 @@ theorem configuration_count_adjacent_swap (N : ℕ)
   have h := configuration_linear_swap 0 (fun _ => 1) eta i.castSucc i.succ hne
   simp only [configurationLinear, configurationCount, sub_zero, one_mul,
     sub_self, zero_mul] at h
-  linarith
+  change configurationCount (configurationSwap eta i.castSucc i.succ) -
+    configurationCount eta = 0 at h
+  exact sub_eq_zero.mp h
 
 theorem configuration_centered_count_adjacent_swap (N : ℕ) (c : ℝ)
     (eta : BinaryConfiguration (N + 1)) (i : Fin N) :
