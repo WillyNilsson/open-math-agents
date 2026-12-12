@@ -11,3 +11,7 @@ The copied Lean files target the actual block multiplication, triangular powers,
 ## Correction
 
 The failed block-module build was caused by order-notation ambiguity (`k<i` parsed as a principal segment) and an over-applied finite-index tactic. Corrected source commit 73f2c0bd661150e5f7b82e91fc2612d4f85f4f5f is now copied here. Its verification workflow is [48828821004](https://github.com/WillyNilsson/Physics-challenge-solution/actions/runs/48828821004); no successful completion is asserted until its result is confirmed. The companion numerical workflow 48828820970 completed successfully. All prior physical proof and exact-test scopes are unchanged.
+
+## Update: completed 389-declaration audit
+
+The corrected private workflow [48828821004](https://github.com/WillyNilsson/Physics-challenge-solution/actions/runs/48828821004) passed the clean build, axiom audit and independent finite checks at source commit 73f2c0bd661150e5f7b82e91fc2612d4f85f4f5f. The audit found 389 distinct names, all with permitted axioms. The even block trace, mixed projector insertion and closed potential count are included. The source copy in lean/QutritCarryBlocks.lean already matches that commit. Full physical tensor assembly, finite-temperature complex time argument and simultaneous-control proof remain written mathematics.

@@ -1,0 +1,8 @@
+{
+  "residue_sizes": 16,
+  "exact_modular_gauge_sizes": 5,
+  "thermal_checks": 20,
+  "coherent_protocols": 30,
+  "largest_observed_distance": 0.025431917501351705,
+  "scope": "Actual local container run; exact finite charge counts/modular conjugations and numerical thermal/control diagnostics."
+}

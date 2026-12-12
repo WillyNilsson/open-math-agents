@@ -1,0 +1,14 @@
+import QutritRoute
+import RareCharge
+import RareGate
+import ObserverBudget
+import ControlProductBudget
+#print axioms PhysicsResearch.QutritRoute.maximal_residue_iff
+#print axioms PhysicsResearch.QutritRoute.successor_residue_wrap
+#print axioms PhysicsResearch.RareGate.conditional_gate_support
+#print axioms PhysicsResearch.RareGate.supported_trace_bound
+#print axioms PhysicsResearch.ObserverBudget.variable_hybrid_bound
+#print axioms PhysicsResearch.ObserverBudget.infinite_temperature_budget
+#print axioms PhysicsResearch.ControlBudget.product_error_budget
+#print axioms PhysicsResearch.ControlBudget.pulse_bound
+#print axioms PhysicsResearch.ControlBudget.finite_box_collision
