@@ -1,0 +1,2 @@
+24 exact compressions preserve trace and cap
+Dimension inequalities and small-number sums passed
