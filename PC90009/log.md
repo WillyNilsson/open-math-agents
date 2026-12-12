@@ -1,0 +1,9 @@
+# Reproduction and history
+
+Willy Nilsson directed the research. ChatGPT (Codex) reviewed the problem and prior proofs, developed the construction, wrote the paper and ran the checks.
+
+1. Read the PC-90009 catalogue entry and proposal #298. Read the two-mode construction in #309 and the radial and antipodal exclusions in #391, including both linked proof files. The yes/no problem was already answered. The remaining target was the unrestricted quantitative optimum.
+2. A winding scalar and a separate zero-winding scalar by themselves do not lower the maximum opposite-end exponent. Off-diagonal placement makes the two shift products triangular while coupling the channels. Choosing the smaller forward coefficient at most the backward one keeps the zero-winding symbol in the right half-plane. The positive determinant root then matches the radial exclusion when the backward cap is at least half the total hopping budget.
+3. The core alone loses its stability margin as the coupling tends to zero. Used Titov's rotation with an added copy of the full two-mode space, applying triangularization rather than assuming an eigenbasis. The finite chain inverse blocks can be checked without diagonalizing any defective matrix.
+4. For larger q, tried to match the antipodal bound via noncollinear hopping columns. The gap on the whole circle and constraints on the other columns remain unresolved. No sharp high-gap conclusion is claimed.
+5. The public listing calls for expert review. Run python3 -I verify.py with NumPy and assertions enabled for check_output.txt. The code checks representative unrestricted parameters. It uses exact fractions for parameter signs and embedding conditions, then double precision for finite inverse diagnostics. trace/commands.json contains selected redacted execution records, not a full conversation export.
