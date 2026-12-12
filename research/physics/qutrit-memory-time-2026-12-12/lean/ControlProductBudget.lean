@@ -52,7 +52,7 @@ theorem product_error_budget (w : List (R × R))
       _ ≤ ‖p.1-p.2‖*1+1*‖(w.map Prod.fst).prod-(w.map Prod.snd).prod‖ :=
         add_le_add (mul_le_mul_of_nonneg_left hn (norm_nonneg _))
           (mul_le_mul_of_nonneg_right hp.2 (norm_nonneg _))
-      _ ≤ _ := by simp only [mul_one,one_mul]; exact add_le_add_left (ih ht) _
+      _ ≤ _ := by simp only [mul_one,one_mul]; exact add_le_add le_rfl (ih ht)
 
 /-- A nested commutator word uses at most four to the nesting depth
 primitive pulses. This recurrence includes the inverse word. -/

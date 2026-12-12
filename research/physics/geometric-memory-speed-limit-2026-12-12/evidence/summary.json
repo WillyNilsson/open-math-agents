@@ -1,0 +1,9 @@
+{
+  "geometric_checks": 60,
+  "oracle_protocol_checks": 36,
+  "optimal_oracle_checks": 114,
+  "max_protocol_error": 1.1102230246251565e-16,
+  "max_direct_error": 2.55351295663786e-15,
+  "min_lower_bound_slack": 0.024207385438338044,
+  "scope": "Actual independent local container diagnostic output, not proof or a physical boundary-only synthesis."
+}

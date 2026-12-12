@@ -1,0 +1,12 @@
+import GeometricBudget
+import BalancedRouting
+import ReflectionPair
+#print axioms PhysicsResearch.GeometricBudget.average_sin_le
+#print axioms PhysicsResearch.GeometricBudget.sum_angle_lower
+#print axioms PhysicsResearch.GeometricBudget.geometric_time_budget
+#print axioms PhysicsResearch.GeometricBudget.perfect_geometric_time_budget
+#print axioms PhysicsResearch.BalancedRouting.route_injective
+#print axioms PhysicsResearch.BalancedRouting.balanced_cycle_count
+#print axioms PhysicsResearch.BalancedRouting.min_capacity_time
+#print axioms PhysicsResearch.ReflectionPair.difference_square
+#print axioms PhysicsResearch.ReflectionPair.product_reflections

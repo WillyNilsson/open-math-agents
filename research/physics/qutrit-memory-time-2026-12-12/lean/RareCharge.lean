@@ -28,12 +28,14 @@ theorem maximal_residue_unique (xs : List ℕ) (hv : bounded 2 xs)
     have hq : chargeDigits xs=m-1+m*q := by omega
     have hmod : chargeDigits xs % m = m-1 := by
       rw [hq]
-      simp [Nat.add_mod, Nat.mul_mod, Nat.mod_eq_of_lt (show m-1<m by omega)]
+      have hlt : m - 1 < m := by omega
+      simp [Nat.add_mod, Nat.mul_mod, Nat.mod_eq_of_lt hlt]
     have hmod' : chargeDigits xs % (2^xs.length) = 2^xs.length-1 := by
       simpa only [m] using hmod
     have hxs := ih htail hmod'
-    rw [ha1,hxs]
-    simp
+    change a :: xs = List.replicate (xs.length+1) 1
+    rw [ha1,List.replicate_succ]
+    exact congrArg (List.cons 1) hxs
 
 theorem all_one_charge (n : ℕ) :
     chargeDigits (List.replicate n 1)=2^n-1 := by
