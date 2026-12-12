@@ -24,6 +24,7 @@ CHECKS = [
     ('glass_numerics/explore_finite_swaps.py', ['--large']),
     ('joint_limit/verify_joint_crossover.py', []),
     ('weak_swap/verify_cluster_start_witness.py', []),
+    ('weak_swap/verify_finite_cluster_start.py', []),
 ]
 
 
@@ -97,13 +98,14 @@ def main():
             for name in ('numpy', 'scipy', 'sympy', 'mpmath')
         },
         'checks': rows, 'result_sha256': result_files,
-        'scope': ('Seven reproducibility checks for explicit stochastic-model '
+        'scope': ('Eight reproducibility checks for explicit stochastic-model '
                   'theorems, including exact algebra and separate floating '
                   'diagnostics. No physical glass landmark completion.'),
         'formal_proof_assistant': ('Separate Lean build and exhaustive axiom audit '
                                   'verifies the finite averaged-count and reservoir '
-                                  'generator-flow correlation formulas and their '
-                                  'supporting bridges; see lean/README.md. The '
+                                  'generator-flow correlation formulas, the actual '
+                                  'full-East count IAT bounds, and their supporting '
+                                  'bridges; see lean/README.md. The '
                                   'full East-plus-swap crossover and asymptotic '
                                   'theorems remain written proofs.'),
     }
@@ -112,7 +114,7 @@ def main():
     )
     if receipt['status'] != 'passed':
         raise SystemExit(1)
-    print('All seven checks passed. See verification/verification_summary.json.')
+    print('All eight checks passed. See verification/verification_summary.json.')
 
 
 if __name__ == '__main__':

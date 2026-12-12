@@ -2,12 +2,17 @@ import FiniteSwap.BernoulliConfiguration
 import FiniteSwap.BinomialPoisson
 import FiniteSwap.Configuration
 import FiniteSwap.ConfigurationEnergy
+import FiniteSwap.ConfigurationLocalEnergy
 import FiniteSwap.ConfigurationReversible
 import FiniteSwap.ConfigurationSemigroup
 import FiniteSwap.CountChain
 import FiniteSwap.CountFlow
 import FiniteSwap.CountHamiltonian
+import FiniteSwap.FullEast
+import FiniteSwap.FullEastCountEnergy
+import FiniteSwap.FullEastFlow
 import FiniteSwap.LocalComparison
+import FiniteSwap.OperatorComparison
 import FiniteSwap.Reversible
 import FiniteSwap.SpectralPoisson
 import FiniteSwap.SpectralUniqueness
