@@ -1,0 +1,15 @@
+import QutritRoute
+import LocalRefocusing
+import InverseBootstrap
+import GaugeSpeed
+import EndGauge
+#print axioms PhysicsResearch.LocalRefocusing.crossing_isolation
+#print axioms PhysicsResearch.LocalRefocusing.parity_average
+#print axioms PhysicsResearch.LocalRefocusing.invariant_average_obstruction
+#print axioms PhysicsResearch.LocalRefocusing.parity_shift
+#print axioms PhysicsResearch.LocalRefocusing.parity_top
+#print axioms PhysicsResearch.InverseBootstrap.zero_linear_product
+#print axioms PhysicsResearch.GaugeSpeed.spread_sin
+#print axioms PhysicsResearch.GaugeSpeed.endpoint_speed_min
+#print axioms PhysicsResearch.EndGauge.raw_move_charge
+#print axioms PhysicsResearch.EndGauge.graded_gauge
