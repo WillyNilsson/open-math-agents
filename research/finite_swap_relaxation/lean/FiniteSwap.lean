@@ -19,3 +19,7 @@ import FiniteSwap.SpectralUniqueness
 import FiniteSwap.WeightedJump
 import FiniteSwap.WeightedLinear
 import FiniteSwap.WeightedRow
+import FiniteSwap.ConfigurationCountProjection
+import FiniteSwap.FullEastGeometricLower
+import FiniteSwap.OperatorConvexity
+import FiniteSwap.FullEastRateComparison
