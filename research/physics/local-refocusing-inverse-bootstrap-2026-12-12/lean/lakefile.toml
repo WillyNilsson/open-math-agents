@@ -1,6 +1,6 @@
 name = "physics_research"
 version = "0.1.0"
-defaultTargets = ["QutritRoute","LocalRefocusing","InverseBootstrap","GaugeSpeed","EndGauge"]
+defaultTargets = ["QutritRoute","LocalRefocusing","InverseBootstrap","GaugeSpeed","EndGauge", "QutritPotential", "ActualTerminalGauge"]
 
 [[require]]
 name = "mathlib"
@@ -22,3 +22,9 @@ name = "GaugeSpeed"
 
 [[lean_lib]]
 name = "EndGauge"
+
+[[lean_lib]]
+name = "QutritPotential"
+
+[[lean_lib]]
+name = "ActualTerminalGauge"

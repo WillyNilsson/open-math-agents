@@ -18,7 +18,11 @@ theorem nearProd_bound (w : List R) (e : ℝ) (he : 0 ≤ e)
   | cons x w ih =>
     have hx := hw x (by simp)
     have ht : ∀ y∈w, ‖y‖≤e := fun y hy => hw y (List.mem_cons_of_mem _ hy)
-    have hn : ‖(1:R)+x‖≤1+e := (norm_add_le _ _).trans (by simpa using add_le_add le_rfl hx)
+    have hn : ‖(1:R)+x‖≤1+e := by
+      calc
+        _ ≤ ‖(1:R)‖+‖x‖ := norm_add_le _ _
+        _ = 1+‖x‖ := by rw [norm_one]
+        _ ≤ _ := add_le_add le_rfl hx
     simp only [nearProd,List.map_cons,List.prod_cons,List.length_cons]
     calc
       _ ≤ ‖1+x‖*‖nearProd w‖ := norm_mul_le _ _
@@ -46,7 +50,7 @@ theorem nearProd_delta (w : List R) (e : ℝ) (he : 0 ≤ e)
         add_le_add hi ((norm_mul_le _ _).trans (mul_le_mul hx hn (norm_nonneg _) he))
       _ = ((w.length:ℝ)+1)*e*(1+e)^w.length := by ring
       _ ≤ _ := by
-        rw [pow_succ]
+        rw [pow_succ (1+e) w.length]
         have hnn : 0≤((w.length:ℝ)+1)*e*(1+e)^w.length := by positivity
         calc
           _ ≤ (((w.length:ℝ)+1)*e*(1+e)^w.length)*(1+e) := by
@@ -79,7 +83,7 @@ theorem nearProd_quadratic (w : List R) (e : ℝ) (he : 0 ≤ e)
         have h : (w.length:ℝ)^2+(w.length:ℝ) ≤ ((w.length:ℝ)+1)^2 := by nlinarith
         exact mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_right h (sq_nonneg _)) (by positivity)
       _ ≤ _ := by
-        rw [pow_succ]
+        rw [pow_succ (1+e) w.length]
         have hnn : 0≤((w.length:ℝ)+1)^2*e^2*(1+e)^w.length := by positivity
         have hp : (1:ℝ)≤1+e := by linarith
         calc

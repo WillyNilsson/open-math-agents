@@ -1,3 +1,4 @@
+import ActualTerminalGauge
 import QutritRoute
 import LocalRefocusing
 import InverseBootstrap
@@ -13,3 +14,6 @@ import EndGauge
 #print axioms PhysicsResearch.GaugeSpeed.endpoint_speed_min
 #print axioms PhysicsResearch.EndGauge.raw_move_charge
 #print axioms PhysicsResearch.EndGauge.graded_gauge
+
+#print axioms PhysicsResearch.ActualTerminal.actual_terminal_gauge
+#print axioms PhysicsResearch.ActualTerminal.actual_parity_refocusing
