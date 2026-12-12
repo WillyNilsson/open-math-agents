@@ -1,0 +1,10 @@
+# Research and reproduction
+
+Willy Nilsson directed the research. ChatGPT (Codex) developed the proof, wrote the paper and ran the finite checks. No independent review or formal certification is claimed.
+
+1. Read the public catalogue and searched for PC-5579 submissions. Used curl and pdftotext -layout to inspect the relevant parts of arXiv 1705.10676, 1912.10424, 2610.20910 and 1903.04046. The neutral Jellium identification alone does not give a pure trial of the stated density. The only thermodynamic input to this proof is the established grand-canonical Coulomb theorem.
+2. Tried to tile a constant plateau by pure cells. Disjoint supports leave walls that violate the density constraint. Introduced a second branch to pay for the missing density, keeping each cell neutral. The crude cube Poincaré estimate is insufficient for the wall defects. The product primitive gives the needed uniform small field.
+3. Rather than enforcing an integer number separately in every pure type, permute a fixed multiset across the cells. Approximate the original ensemble only at fixed cell size, correct the mean count with an auxiliary type and vacuum, then recover the exact pointwise density in the second branch.
+4. A naive purification in an external register would not meet the pure-state requirement. Use a logarithmic number of physical sites, already counted in the total population. The threefold repetition code removes off-diagonal terms inside each branch. A separate occupied orbital on a plateau vacant in the other branch handles the final superposition. All constructions are in README.md.
+5. Hugging Face returned HTTP 401 for the task file. This is a written submission with no official Lean verdict. Run python3 -I verify.py with assertions enabled to reproduce check_output.txt. The standard-library checks concern finite combinatorial and quadratic identities, not the continuum theorem.
+6. trace/commands.json contains selected captured computation calls and outputs, redacted for public release. It is not a complete chat export.
